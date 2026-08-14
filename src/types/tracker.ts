@@ -8,6 +8,11 @@ export type TrackerConfig = {
   keywords: string[];
 };
 
+export type ClientConfig = TrackerConfig & {
+  id: string;
+  name: string;
+};
+
 /** Exact SerpApi query params used for a request. */
 export type SerpQueryParams = {
   engine: "google";
@@ -36,7 +41,6 @@ export type SerpLocalPlace = {
 export type SerpResult = {
   organic: SerpOrganicResult[];
   localPack: SerpLocalPlace[];
-  /** Full parameter set used for this request (api_key redacted) */
   params: Omit<SerpQueryParams, "api_key"> & { api_key: "[redacted]" };
   raw: unknown;
 };
@@ -54,10 +58,10 @@ export type RunStatus = "partial" | "complete";
 
 export type Run = {
   id: string;
+  clientId: string;
   date: string;
   domain: string;
   location: string;
-  /** Full pinned parameter set for this run (q and start vary per request) */
   serpParams: {
     engine: "google";
     location: string;
@@ -66,7 +70,6 @@ export type Run = {
     device: string;
     maxPages: number;
   };
-  /** partial = checkpoint mid-run; complete = finished all keywords */
   status: RunStatus;
   apiRequestsUsed: number;
   results: Result[];

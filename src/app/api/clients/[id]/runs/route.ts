@@ -1,30 +1,51 @@
-import { loadConfig } from "@/lib/config";
+import { loadClient, toTrackerConfig } from "@/lib/clients";
 import { runTracker } from "@/lib/rank";
-import { runIdFromDate, saveRun, listRuns, getLatestRun, getRun } from "@/lib/runs";
+import {
+  runIdFromDate,
+  saveRun,
+  listRuns,
+  getLatestRun,
+  getRun,
+} from "@/lib/runs";
 import type { Result, Run } from "@/types/tracker";
 import { NextResponse } from "next/server";
 
 export const runtime = "nodejs";
 export const maxDuration = 300;
 
-export async function GET(request: Request) {
-  const { searchParams } = new URL(request.url);
-  if (searchParams.get("latest") === "1") {
-    return NextResponse.json({ run: getLatestRun() });
+export async function GET(
+  request: Request,
+  context: { params: Promise<{ id: string }> },
+) {
+  try {
+    const { id: clientId } = await context.params;
+    loadClient(clientId); // validate exists
+    const { searchParams } = new URL(request.url);
+    if (searchParams.get("latest") === "1") {
+      return NextResponse.json({ run: getLatestRun(clientId) });
+    }
+    const runs = listRuns(clientId).map((run) => ({
+      id: run.id,
+      date: run.date,
+      domain: run.domain,
+      location: run.location,
+      apiRequestsUsed: run.apiRequestsUsed,
+      keywordCount: run.results.length,
+      status: run.status ?? "complete",
+    }));
+    return NextResponse.json({ runs });
+  } catch (err) {
+    const message = err instanceof Error ? err.message : String(err);
+    const status = message.includes("not found") ? 404 : 500;
+    return NextResponse.json({ error: message }, { status });
   }
-  const runs = listRuns().map((run) => ({
-    id: run.id,
-    date: run.date,
-    domain: run.domain,
-    location: run.location,
-    apiRequestsUsed: run.apiRequestsUsed,
-    keywordCount: run.results.length,
-    status: run.status ?? "complete",
-  }));
-  return NextResponse.json({ runs });
 }
 
-export async function POST(request: Request) {
+export async function POST(
+  request: Request,
+  context: { params: Promise<{ id: string }> },
+) {
+  const { id: clientId } = await context.params;
   const { searchParams } = new URL(request.url);
   const resumeId = searchParams.get("resume");
 
@@ -38,14 +59,15 @@ export async function POST(request: Request) {
       };
 
       try {
-        const config = loadConfig();
+        const client = loadClient(clientId);
+        const config = toTrackerConfig(client);
         const now = new Date();
 
         let run: Run;
         let existingResults: Result[] = [];
 
         if (resumeId) {
-          const prior = getRun(resumeId);
+          const prior = getRun(clientId, resumeId);
           if (!prior) {
             send({ type: "error", message: `Run ${resumeId} not found` });
             return;
@@ -57,7 +79,7 @@ export async function POST(request: Request) {
             });
             return;
           }
-          run = { ...prior, status: "partial" };
+          run = { ...prior, clientId, status: "partial" };
           existingResults = prior.results;
           send({
             type: "start",
@@ -76,6 +98,7 @@ export async function POST(request: Request) {
           const id = runIdFromDate(now);
           run = {
             id,
+            clientId,
             date: now.toISOString(),
             domain: config.domain,
             location: config.location,
@@ -91,7 +114,7 @@ export async function POST(request: Request) {
             apiRequestsUsed: 0,
             results: [],
           };
-          saveRun(run);
+          saveRun(clientId, run);
           send({
             type: "start",
             id: run.id,
@@ -107,7 +130,6 @@ export async function POST(request: Request) {
           existingResults,
           startingApiRequests: run.apiRequestsUsed,
           onKeyword: (progress) => {
-            // Only persist newly finished keywords (skip echoes of existing)
             const doneKeywords = new Set(existingResults.map((r) => r.keyword));
             if (!doneKeywords.has(progress.keyword)) {
               run = {
@@ -119,12 +141,11 @@ export async function POST(request: Request) {
                   progress.result,
                 ],
               };
-              // Keep keyword order matching config
               const byKw = new Map(run.results.map((r) => [r.keyword, r]));
               run.results = config.keywords
                 .map((kw) => byKw.get(kw))
                 .filter((r): r is NonNullable<typeof r> => Boolean(r));
-              saveRun(run);
+              saveRun(clientId, run);
             }
 
             send({
@@ -144,7 +165,7 @@ export async function POST(request: Request) {
           apiRequestsUsed,
           results,
         };
-        saveRun(run);
+        saveRun(clientId, run);
         send({ type: "done", run });
       } catch (err) {
         const message = err instanceof Error ? err.message : String(err);

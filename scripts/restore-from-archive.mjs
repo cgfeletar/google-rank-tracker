@@ -18,7 +18,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, "..");
 const archiveDir = resolve(root, "data/runs/_archive");
 const config = JSON.parse(
-  readFileSync(resolve(root, "config/tracker.json"), "utf8"),
+  readFileSync(resolve(root, "config/clients/the-artistry-np.json"), "utf8"),
 );
 
 // Load .env.local
@@ -210,8 +210,10 @@ for (const keyword of config.keywords) {
 
 const now = new Date();
 const id = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}-${String(now.getHours()).padStart(2, "0")}${String(now.getMinutes()).padStart(2, "0")}`;
+const out = resolve(root, "data/runs/the-artistry-np", `${id}.json`);
 const run = {
   id,
+  clientId: "the-artistry-np",
   date: now.toISOString(),
   domain: config.domain,
   location: config.location,
@@ -228,7 +230,6 @@ const run = {
   results,
 };
 
-const out = resolve(root, "data/runs", `${id}.json`);
 writeFileSync(out, JSON.stringify(run, null, 2));
 console.error(`\nWrote ${out}`);
 console.error(

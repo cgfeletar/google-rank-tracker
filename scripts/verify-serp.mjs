@@ -33,7 +33,7 @@ try {
 }
 
 const config = JSON.parse(
-  readFileSync(resolve(root, "config/tracker.json"), "utf8"),
+  readFileSync(resolve(root, "config/clients/the-artistry-np.json"), "utf8"),
 );
 
 const KEYWORD = "botox portland";

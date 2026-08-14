@@ -7,12 +7,14 @@ const newsreader = Newsreader({
   variable: "--font-newsreader",
   display: "swap",
   style: ["normal", "italic"],
+  weight: ["400", "500", "600", "700"],
 });
 
 const arimo = Arimo({
   subsets: ["latin"],
   variable: "--font-arimo",
   display: "swap",
+  weight: ["400", "500", "600", "700"],
 });
 
 export const metadata: Metadata = {
@@ -26,10 +28,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className={`${newsreader.variable} ${arimo.variable}`}>
-        {children}
-      </body>
+    <html
+      lang="en"
+      className={`${newsreader.variable} ${arimo.variable}`}
+    >
+      <body className={arimo.className}>{children}</body>
     </html>
   );
 }

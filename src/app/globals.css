@@ -23,9 +23,9 @@
   --color-accent-warm: #f3cb7c;
   --color-accent-pale: #e9d9ae;
 
-  /* Type */
-  --font-display: var(--font-newsreader), Georgia, "Times New Roman", serif;
-  --font-body: var(--font-arimo), Arial, Helvetica, sans-serif;
+  /* Type — Newsreader (display/headers) & Arimo (body) via next/font */
+  --font-display: var(--font-newsreader), "Newsreader", Georgia, "Times New Roman", serif;
+  --font-body: var(--font-arimo), "Arimo", Arial, Helvetica, sans-serif;
 
   --text-display-l: clamp(2.125rem, 4.2vw, 3.5rem);
   --text-display-m: clamp(1.5rem, 2.4vw, 1.75rem);
@@ -299,6 +299,20 @@
 
   .change-same {
     color: var(--color-ink-soft);
+  }
+
+  .compare-metrics {
+    display: grid;
+    gap: var(--space-stack-m);
+    grid-template-columns: repeat(
+      auto-fit,
+      minmax(min(100%, calc(var(--width-page) / 5)), 1fr)
+    );
+  }
+
+  .compare-metrics .body-copy {
+    font-size: var(--text-small);
+    margin-top: var(--space-stack-s);
   }
 
   .select-field {
