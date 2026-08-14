@@ -1,0 +1,392 @@
+{
+  "search_metadata": {
+    "id": "6a7e5ca209a51a65ff865f74",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/3AgIJVn2lbY2CJmmmdlOHw/6a7e5ca209a51a65ff865f74.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/3AgIJVn2lbY2CJmmmdlOHw/6a7e5ca209a51a65ff865f74.json_with_pixel_position",
+    "created_at": "2026-08-14 00:09:06 UTC",
+    "processed_at": "2026-08-14 00:09:06 UTC",
+    "google_url": "https://www.google.com/search?q=semaglutide+portland&oq=semaglutide+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=50&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/3AgIJVn2lbY2CJmmmdlOHw/6a7e5ca209a51a65ff865f74.html",
+    "total_time_taken": 2.38
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "semaglutide portland",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 50,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "semaglutide portland",
+    "total_results": 94,
+    "page_number": 6,
+    "time_taken_displayed": 0.35,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "GLP-1 Weight Loss Program Portland & Lake Oswego",
+      "link": "https://hormonesynergy.com/pages/glp1-weight-loss-portland-lake-oswego?srsltid\\u003dAfmBOopN_BtjLKw2oQEH_M2NhI-L2YnWw25TGlz8anY7PWogz8KVTVFa",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESwAEB7keqTZT-NNfTNsevtQMjOfd-C6ceqQJV3k627WE5C4MFzRxM9pdxQb8FbxGXlAhKjL5IFb0MJ9-Gkw-B32SGvmCUM3WmLpAIoZH-bRCA6v8Rh6qLJlc667z-_VA-EdmlTskdk_Ng-mSKdlMVKW4pTCXb4QSRzgqDfScgV61kDdGZanp3qg7DU9b1-jpmUu5m9kmoRaGC-DOYzxqtiHQiTO4J9JJxATgZ5tjHkIziZG4oG5Vtq3PHZ0q7KVFua2w=&ved=2ahUKEwiN8dmI6p6WAxWKYEEAHbEhBgg4MhAWegQIFBAB&uoh=1",
+      "displayed_link": "https://hormonesynergy.com › pages › glp1-weight-loss-...",
+      "snippet": "When medically appropriate, the program may incorporate medications such as semaglutide or tirzepatide alongside body composition testing, nutrition strategy, ...",
+      "snippet_highlighted_words": [
+        "semaglutide"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "When medically appropriate, the program may incorporate medications such as semaglutide or tirzepatide alongside body composition testing, nutrition strategy, ...",
+          "source_info_link": "https://hormonesynergy.com/pages/glp1-weight-loss-portland-lake-oswego?srsltid=AfmBOopN_BtjLKw2oQEH_M2NhI-L2YnWw25TGlz8anY7PWogz8KVTVFa"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://hormonesynergy.com/pages/glp1-weight-loss-portland-lake-oswego?srsltid=AfmBOopN_BtjLKw2oQEH_M2NhI-L2YnWw25TGlz8anY7PWogz8KVTVFa&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fhormonesynergy.com%2Fpages%2Fglp1-weight-loss-portland-lake-oswego%3Fsrsltid%3DAfmBOopN_BtjLKw2oQEH_M2NhI-L2YnWw25TGlz8anY7PWogz8KVTVFa",
+      "source": "HormoneSynergy",
+      "read_more_link": "https://www.google.com/goto?url=CAEStQIB7keqTbCNonV-XS6gfHb2R89QwJWMnkbR11-0Y4dandBOrzLYVp9-z1ZLeE9Y3Zl4ukFw9T0x-RG3x1OdUel2nzO2Jf0fpwsvEnqSe-IqPrGppdxgrmIK_XnTEr7y0oGcMEOsmFK0ohpqEx5e1WNi5hOheOT1ZfqGQqURS2icmqEe8sWF4Ge9qNhimv8QzaZL7bY_lZsBSdVLHId_fu-HBD2K3gtX_8jb9fiYM6S68y0tDVsB6WFA3eVK6tbcx2hFIDB6aErTKfVyITFrkJFe7clxy6K9PL4XigOsje-NVZokbeVQRyWQH6JYQbuYX9ZSLh3gPXc8BhyNWlHHdesK5IW945fFEC9s4z1yICoHOWVj5nMlSwZ04kFZXAUrqd_zY_WA5Fh1kcQuIq80WZQl5NRvZDI="
+    },
+    {
+      "position": 2,
+      "title": "GLP-1 Weight Loss — Wegovy & Zepbound | Portland, OR",
+      "link": "https://www.drdanielmilligan.com/glp-1-weight-loss-portland",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAEScwHuR6pN5SP4NvRp-PpLPPDdCmF_ga0bsvFFiieGseTUkXD8tuk6QqqLF03ndl8HVQDW-1SZMQLWOfMCdTG-1Pi5cXk0KChnRHvSrDfBUt3AxKc6ZzzuphnGN_H52Wox_NxmLqopQ0dELX_I87806GAckO4=&ved=2ahUKEwiN8dmI6p6WAxWKYEEAHbEhBgg4MhAWegQIFRAB&uoh=1",
+      "displayed_link": "https://www.drdanielmilligan.com › glp-1-weight-loss-po...",
+      "snippet": "Direct-pay GLP-1 weight management in Portland and via telehealth in Oregon and Washington ... Do you prescribe compounded semaglutide or tirzepatide? No — I ...",
+      "snippet_highlighted_words": [
+        "Portland",
+        "semaglutide"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Direct-pay GLP-1 weight management in Portland and via telehealth in Oregon and Washington ... Do you prescribe compounded semaglutide or tirzepatide? No — I ...",
+          "source_info_link": "https://www.drdanielmilligan.com/glp-1-weight-loss-portland"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.drdanielmilligan.com/glp-1-weight-loss-portland&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.drdanielmilligan.com%2Fglp-1-weight-loss-portland",
+      "source": "drdanielmilligan.com",
+      "read_more_link": "https://www.google.com/goto?url=CAES5gEB7keqTYxgnaH5sJU7BZWxXXKaMvkfHGszoB3IBYUAEnpNsEvnm6cOI66lNpBByJWkZ5wlj639TELhqXafO5WR1mUVFNlqG-uEic0tz-3svSeiSyT4vEL1-tpu4EVXSY6zyro8fmmENqtE_xmJCS12V4fuG-iLyBSM_ZBff_uOwzfGWoutnkiGUJAWYI-nrTMBuffkoDpHZMalVe5dnmsG3HKOnfl7tmSFcaV-QTV5tWESZUGZWqR0UpUqmjR89wGS528g5pcAogTVPXS4YqHaxRlJT_VyMPOATScOxg65-9QM9KoL9A=="
+    },
+    {
+      "position": 3,
+      "title": "Medical Weight Loss Near Beaverton, OR",
+      "link": "https://bioloungepdx.com/pages/medical-weight-loss-near-beaverton-or",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESfAHuR6pN4Rpx0MKpLrascV2z095VYONBDW4X6b2nwrSH0KjlNFwVm5HO5jT6-TXfphgOK2Gy0SBJWR_HQhPFNWotlbgAIsF5s8vW7QhgWcvt0oAxPLsm_iKCDdU68oVzz3NKh4rkM3y8qU8GtcvzoMAlzTy8Cd-qFjDbzIQ=&ved=2ahUKEwiN8dmI6p6WAxWKYEEAHbEhBgg4MhAWegQIKxAB&uoh=1",
+      "displayed_link": "https://bioloungepdx.com › pages › medical-weight-los...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAM1BMVEVHcEyOrYuProyOroyPrYyQsZCOrYuPrYyOrYuKa06DYkODYkKCYUGAXz-CYUGEYkOCYUGYdouvAAAAEXRSTlMANwMVSAtrVC8MXFmt9axYqZiQzuEAAADPSURBVHgBfZMFDsMwEATHe2CX-__PllyrPSnKhLOGQwqtsYHsc3fnjamIkQIxRWVQ6A6idwDvVCLtLTrCMqio-ZwpvMFC8X2uZcWHEGDZpzzFNaPn14FstkQJwFq6lpM9R_xciZHdWEgjcwgi4POOfhqEZ-NwPB3w9Jj__jA7nC-X68EMFs29D_HmeHlxm4uN7t52xbLs9XK5z2Ur1SAKH_P_XfmxE4QSPmr4auDFZAZ-N2WLmuyKpU1xq0y6s6xVLbBamlLGRlGzXdTb7fAERtAF0CIRaDQAAAAASUVORK5CYII.png",
+      "snippet": "We use FDA-approved medications like Semaglutide (Ozempic, Wegovy) and other GLP-1 agonists that are clinically proven to support weight loss by reducing ...",
+      "snippet_highlighted_words": [
+        "Semaglutide"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "We use FDA-approved medications like Semaglutide (Ozempic, Wegovy) and other GLP-1 agonists that are clinically proven to support weight loss by reducing ...",
+          "source_info_link": "https://bioloungepdx.com/pages/medical-weight-loss-near-beaverton-or",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAM1BMVEVHcEyOrYuProyOroyPrYyQsZCOrYuPrYyOrYuKa06DYkODYkKCYUGAXz-CYUGEYkOCYUGYdouvAAAAEXRSTlMANwMVSAtrVC8MXFmt9axYqZiQzuEAAADPSURBVHgBfZMFDsMwEATHe2CX-__PllyrPSnKhLOGQwqtsYHsc3fnjamIkQIxRWVQ6A6idwDvVCLtLTrCMqio-ZwpvMFC8X2uZcWHEGDZpzzFNaPn14FstkQJwFq6lpM9R_xciZHdWEgjcwgi4POOfhqEZ-NwPB3w9Jj__jA7nC-X68EMFs29D_HmeHlxm4uN7t52xbLs9XK5z2Ur1SAKH_P_XfmxE4QSPmr4auDFZAZ-N2WLmuyKpU1xq0y6s6xVLbBamlLGRlGzXdTb7fAERtAF0CIRaDQAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://bioloungepdx.com/pages/medical-weight-loss-near-beaverton-or&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fbioloungepdx.com%2Fpages%2Fmedical-weight-loss-near-beaverton-or",
+      "source": "BioLounge",
+      "read_more_link": "https://www.google.com/goto?url=CAES4wEB7keqTQ8FLHkJkXMBiRhZ_nVnMuVjM_CZ_uMI8YQL1RkCEt8PvkLdqW0qy7qtNF5BrGq47n5jsX_Yx_yusaPHmo2d8EA2Q36InYc7QRXYZmWneJF3D1-R3VwUhyHawYbsnWNvOwhMEsz-5RsakBVoSlmgMTQV9SYI5noYKkvGiJwCYbZ04_YT_kHpfOGcQSJo8Jz0-pyo-mRbJgvnRMjZdJ5kplS2tKQHj_kVjFyqIWs81ijHMSGNFhK-tjA6IFVzQSY8ubCCvMzWP0JHy1ZEB2MeNnQZJxY8fNjQXbAswHEbAQ=="
+    },
+    {
+      "position": 4,
+      "title": "Semaglutide Weight Loss Injections Tualatin, OR",
+      "link": "https://www.bpwcenter.com/semaglutide-weight-loss/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESagHuR6pN2Jez0xuSN2wBl3ColVS7gUPUkcVegABvXNZvgR1OulIkdSxN3y0EaFW6v0Sk8YFP4qpKirg8lav01BjAVX010sDmRQJxGT_giAXslbKke4cjGTe3D7D-s0yuAuipzea9kw77ZzA=&ved=2ahUKEwiN8dmI6p6WAxWKYEEAHbEhBgg4MhAWegQIKBAB&uoh=1",
+      "displayed_link": "https://www.bpwcenter.com › semaglutide-weight-loss",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAJ1BMVEXTrrTTrrTTrrTSrbTWsbh7WFzCnqSDYGWeeoCWc3iphYu4lJt_XGEiADM-AAAAAnRSTlPjJ6bK2HwAAADRSURBVCiRfVNZFsQgCKOCu_c_74AV9yn9aJ8hEIKFB_BPwANglsDptWNrIuAHCnOdg6lfpHEDY0gphBhDpqG35zlrs3Op2ECd2ZtRsUiGOKcfQZdDvp5yjjt6TiAa7Yk6h4BcNtmhaGFml0N0N7Xki4ziA6NGnq2nOCETGQVxF5SKl0GPntjM6HMKHVeQmWOUBpZWVvzD3YTXPrR-mDAWJMbnZCOqo9M-eWc8ZnLaUO2rmceu556XGGpnijIVvN2wr4sLfOer6uo11nW8O5Hf4QfdAwlIAnUfMgAAAABJRU5ErkJggg.png",
+      "snippet": "Learn how Semaglutide injections in Tualatin, OR promote weight loss by ... Our Tualatin team welcomes new and returning patients from Portland, Tigard ...",
+      "snippet_highlighted_words": [
+        "Semaglutide",
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Learn how Semaglutide injections in Tualatin, OR promote weight loss by ... Our Tualatin team welcomes new and returning patients from Portland, Tigard ...",
+          "source_info_link": "https://www.bpwcenter.com/semaglutide-weight-loss/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAJ1BMVEXTrrTTrrTTrrTSrbTWsbh7WFzCnqSDYGWeeoCWc3iphYu4lJt_XGEiADM-AAAAAnRSTlPjJ6bK2HwAAADRSURBVCiRfVNZFsQgCKOCu_c_74AV9yn9aJ8hEIKFB_BPwANglsDptWNrIuAHCnOdg6lfpHEDY0gphBhDpqG35zlrs3Op2ECd2ZtRsUiGOKcfQZdDvp5yjjt6TiAa7Yk6h4BcNtmhaGFml0N0N7Xki4ziA6NGnq2nOCETGQVxF5SKl0GPntjM6HMKHVeQmWOUBpZWVvzD3YTXPrR-mDAWJMbnZCOqo9M-eWc8ZnLaUO2rmceu556XGGpnijIVvN2wr4sLfOer6uo11nW8O5Hf4QfdAwlIAnUfMgAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.bpwcenter.com/semaglutide-weight-loss/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.bpwcenter.com%2Fsemaglutide-weight-loss%2F",
+      "source": "Bridgeport Laser & Wellness Center",
+      "read_more_link": "https://www.google.com/goto?url=CAESwgEB7keqTdmoVfnremVZQhERrOolbYsqwtDkLegnvlkdXBVrjogtV5hbYlUpkERCiYJjNEjao50Gu3mVywf00xT_KOxonTMcxj3ODRJio230gficyqP9r7D8fTyQCSfbVVGgB34BRtXwJ7zPj5N0U3zr0N9QkI0dsO0sV7m0fewUDJjVDXnwfQ8-cbq39lbV7xyy0TSdy-y71uJG6ycg1Q_3Ybxy0sqX87CRL95c8mtcuMQTfOryhqKvsmtZ_jbRzcCMFw=="
+    },
+    {
+      "position": 5,
+      "title": "Optifit Medical Weight Loss & Wellness Clinic | Portland OR",
+      "link": "https://www.optifitclinics.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESVwHuR6pN-XJFoGyGIPIvmp4yDvae0GOEqyYknzczcQqYNGtKtJL6hfNX2slavaPfDWZBzSdzy5moXUbIUQrF6sWVFiG_TIl-KpDOHR-OAbDY8EDAhAWJuA==&ved=2ahUKEwiN8dmI6p6WAxWKYEEAHbEhBgg4MhAWegQIJxAB&uoh=1",
+      "displayed_link": "https://www.optifitclinics.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAolBMVEVHcEwbDIIcDYIbDYIbDIEbDIEbDIEbDYIbDIEcDYIZC4IbDIEcDYEbDIEbDIEbDIEbCn4bDIEUpskTpskUpckUpskUpskUpskUpskTqMoUpskUpskbDIEZpMEUnsUUl8QTj8A_mYNhpSpzyxAQaK5RkFheoC9krClquSMWAIIaJYhQgEtquSNquCMcCIE8W2ZquCRquCRotCZquCRquCNpuCSg88lnAAAANnRSTlMAqf_PCFR-vxfskWLaKHM_NZ4QIT-R2unmpLjESWTk_f7__wn___3tcv___9q4___q4NTDiz9e2Wt8AAABJ0lEQVR4AWzRBRLCUAwE0CV1d8PdXe5_NdJmcF69O1-DHy1SVHzTdNR0IjL-NWmZ9Z3IAqDazkfqEtnwOPQBjSx8UOtGnqkHgE0U4lNAzEGTKfgWEdPh8F3DD4uYTQxPcRKjEZJ4ribN8qIsyyqV9QhZdNIuclF0EkAl0UUtk6xR9iBzei6k90z7_UHvMaoJkXTKOhmy0XgCCfGUVvlgMBhOZ_PFEspXiHC1Xq9Xm_F8u5NBXTyZRPv96jCeL7Zb6MQiPLnEVvP5fLs9wpcNftCIcUPOtidpaT5DpQk3iy3bwZZqP8vILPtcZ6clDKk2hKl1QxU41eFR1olvHJ25YZezAN8u3OmumXmEH9fT6QI4UspvtyO3MyX7tQRgkY_7cAFGNpScAAB0wxj2cEw_1QAAAABJRU5ErkJggg.png",
+      "snippet": "This may include the option of Semaglutide, a groundbreaking weight loss injection that has shown remarkable results in clinical trials. Semaglutide works by ...",
+      "snippet_highlighted_words": [
+        "Semaglutide",
+        "Semaglutide"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "This may include the option of Semaglutide, a groundbreaking weight loss injection that has shown remarkable results in clinical trials. Semaglutide works by ...",
+          "source_info_link": "https://www.optifitclinics.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAolBMVEVHcEwbDIIcDYIbDYIbDIEbDIEbDIEbDYIbDIEcDYIZC4IbDIEcDYEbDIEbDIEbDIEbCn4bDIEUpskTpskUpckUpskUpskUpskUpskTqMoUpskUpskbDIEZpMEUnsUUl8QTj8A_mYNhpSpzyxAQaK5RkFheoC9krClquSMWAIIaJYhQgEtquSNquCMcCIE8W2ZquCRquCRotCZquCRquCNpuCSg88lnAAAANnRSTlMAqf_PCFR-vxfskWLaKHM_NZ4QIT-R2unmpLjESWTk_f7__wn___3tcv___9q4___q4NTDiz9e2Wt8AAABJ0lEQVR4AWzRBRLCUAwE0CV1d8PdXe5_NdJmcF69O1-DHy1SVHzTdNR0IjL-NWmZ9Z3IAqDazkfqEtnwOPQBjSx8UOtGnqkHgE0U4lNAzEGTKfgWEdPh8F3DD4uYTQxPcRKjEZJ4ribN8qIsyyqV9QhZdNIuclF0EkAl0UUtk6xR9iBzei6k90z7_UHvMaoJkXTKOhmy0XgCCfGUVvlgMBhOZ_PFEspXiHC1Xq9Xm_F8u5NBXTyZRPv96jCeL7Zb6MQiPLnEVvP5fLs9wpcNftCIcUPOtidpaT5DpQk3iy3bwZZqP8vILPtcZ6clDKk2hKl1QxU41eFR1olvHJ25YZezAN8u3OmumXmEH9fT6QI4UspvtyO3MyX7tQRgkY_7cAFGNpScAAB0wxj2cEw_1QAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.optifitclinics.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.optifitclinics.com%2F",
+      "source": "Optifit Medical Weight Loss & Wellness Clinic",
+      "read_more_link": "https://www.google.com/goto?url=CAESvAEB7keqTd6hKnh_-6KhsuEZm5k5qI7t12xd9FodC2ZaxWV_5wFCMowVbkscTchgKThOWcbPFAP3OnZdvpZ-Da94y9LJpxCyLn3KqfRu62pw1oU61xoNlMt826l-jOwZ2TCpgM_LhAxbGMoggIpJDCXyIeYu0S_ai4oApwjMX2PQzA_ELvf7A0DSk7hiIVD_zF-uqCzBzv5f78dUuh2U_fI3D6FYmHBiSyFhnqCG6aHMznT7Gd9IRfG6kIcaCw=="
+    },
+    {
+      "position": 6,
+      "title": "Monarch Medical Weight Loss Oregon - GLP-1, personalized ...",
+      "link": "https://monarchmedical.net/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESUwHuR6pNn4OMWxIssy9KvpSUnGpTR3gW6_EVuczGSRf9MXGlE5ImBlPk-EWoEqtUMZlnBCFQsuNTV2uImbHK4_Thl3ujGcEo7pkJUmNTZiE-cNe_&ved=2ahUKEwiN8dmI6p6WAxWKYEEAHbEhBgg4MhAWegQIJhAB&uoh=1",
+      "displayed_link": "https://monarchmedical.net",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAATlBMVEVHcEz7nSH7nyT6nyT8nyL7nSD7nyP6nyT6mx77nyL5oRz7nyT8nyL6nyP7nyMfEgMFAwMFBAUIBgYYDgMIBgcGBAUKCAgLCQkLCAkKBwfLViQEAAAAGnRSTlMAQN3wUymx_xh3CcRmnokIKlRvFI1BxvnfsKNgN2gAAAEYSURBVHgBddIFgoAwEAPA1N1b5P8fvT23EpzBAz7DuJB4iNLGaPuAzhjD2d58MEGbuEcmhFQ8PV01KDjtt5hN8mDJbjGZDNisHjCieLnHLGRtUHt0hB3WbpFxOWbBPjZIzIaHpIg1S1v_wFulckY9-tEB2lDW-g9iWVOcb-c5ByGTOaUcmQVU4joypXw9zvOYqwDkLgiuJbQJFpRFNlebs7079SugBZek7TqvVoBSFy28ZYH6hZXOMVsvOs9HFyUluhSEEZqB4v24yYbVOQfOhTB0yeA-PteY59UHrGZesehyfn_W9_TzWtZDBQYKPL5T2n0vMAUZ_rdS71kBGW1K_h-ORUanaR7_Uqnjo7TNT73qR2np_x1fACpCDbH40uLRAAAAAElFTkSuQmCC.png",
+      "snippet": "Monarch Medical Weight Loss in Eugene, Bend, Albany, and Roseburg, Oregon offers a compassionate local staff that takes a more comprehensive approach and ...",
+      "about_this_result": {
+        "source": {
+          "description": "Monarch Medical Weight Loss in Eugene, Bend, Albany, and Roseburg, Oregon offers a compassionate local staff that takes a more comprehensive approach and ...",
+          "source_info_link": "https://monarchmedical.net/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAATlBMVEVHcEz7nSH7nyT6nyT8nyL7nSD7nyP6nyT6mx77nyL5oRz7nyT8nyL6nyP7nyMfEgMFAwMFBAUIBgYYDgMIBgcGBAUKCAgLCQkLCAkKBwfLViQEAAAAGnRSTlMAQN3wUymx_xh3CcRmnokIKlRvFI1BxvnfsKNgN2gAAAEYSURBVHgBddIFgoAwEAPA1N1b5P8fvT23EpzBAz7DuJB4iNLGaPuAzhjD2d58MEGbuEcmhFQ8PV01KDjtt5hN8mDJbjGZDNisHjCieLnHLGRtUHt0hB3WbpFxOWbBPjZIzIaHpIg1S1v_wFulckY9-tEB2lDW-g9iWVOcb-c5ByGTOaUcmQVU4joypXw9zvOYqwDkLgiuJbQJFpRFNlebs7079SugBZek7TqvVoBSFy28ZYH6hZXOMVsvOs9HFyUluhSEEZqB4v24yYbVOQfOhTB0yeA-PteY59UHrGZesehyfn_W9_TzWtZDBQYKPL5T2n0vMAUZ_rdS71kBGW1K_h-ORUanaR7_Uqnjo7TNT73qR2np_x1fACpCDbH40uLRAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://monarchmedical.net/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fmonarchmedical.net%2F",
+      "source": "Monarch Medical Weight Loss Center"
+    },
+    {
+      "position": 7,
+      "title": "Elevate Wellness — Medical Weight Loss in Portland, OR",
+      "link": "https://www.mypeptidematch.com/clinic/elevate-wellness-portland-or",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESegHuR6pNle_l5IQh5rIUitcUADjaQQqL5DfpZfBhr6ZCuclDdxTD_mOn3OQ3N0r9fsf5jZpYWiAKz16pblg5S9G9D6zBn5Pq9--D0oYNQDstMxIQALqhQiQMMljhZ3cV7PSnxqXjVwPG30A8eSk8zZ1rx88mic1WuFo-&ved=2ahUKEwiN8dmI6p6WAxWKYEEAHbEhBgg4MhAWegQIKhAB&uoh=1",
+      "displayed_link": "https://www.mypeptidematch.com › Oregon › Portland",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABo0lEQVR4Ac3XAWcCcRgG8Au2PkGxJoCyDgj6BgnM1AAEkAB9g4umJIDtU1T6HAWmL5A7LBLchUqePea10Wr_3urmHn6Q3t435727v6XMDdn0TA59CEc-s-U7V88Dteid1oQj1vKdltRcnHt6JZ-g5EvtPZ2VJ5oRLjST31KlQVvClWypoWmOcJiHeNT_c5Wt9DiYO3IJIfMoRb_yRtDI5_OoVqvQD8Fee8lQQNAYjUZYLBZIJpPaAVaUpe-8EDSKxSJ2ux0Y9Ho9Ta1gT8ktTTXF8Xgc4_EYkARBANu2tQNMpbeVo42muFarYT_D4RCxWEwzwEZ6WxVN80QiAdd1sR9eDpRKJc0AxN6Moynqdrs4lslkAl4ezQBNsuanFuRyOfi-j79Sr9c1A8xVA_T7fZjieR64lqoBmpq1M0S7lg5ZFcXaGaJey4p5DWXttBkMBieuoeFGlE6nsVwucU7K5bL5RmS6FRcKha_Va7fbKp1Ox_SgYs-fZGlF-CcBZQyP4zCx14GkyCOEzKVUJF_JIvFSGv5refQPJhE6mkXicBr68fwTVWYuwEfZOWcAAAAASUVORK5CYII.png",
+      "snippet": "Semaglutide protocols at Elevate Wellness typically begin with low-dose titration schedules that allow patients to adapt to the medication's effects on ...",
+      "snippet_highlighted_words": [
+        "Semaglutide"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Semaglutide protocols at Elevate Wellness typically begin with low-dose titration schedules that allow patients to adapt to the medication's effects on ...",
+          "source_info_link": "https://www.mypeptidematch.com/clinic/elevate-wellness-portland-or",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABo0lEQVR4Ac3XAWcCcRgG8Au2PkGxJoCyDgj6BgnM1AAEkAB9g4umJIDtU1T6HAWmL5A7LBLchUqePea10Wr_3urmHn6Q3t435727v6XMDdn0TA59CEc-s-U7V88Dteid1oQj1vKdltRcnHt6JZ-g5EvtPZ2VJ5oRLjST31KlQVvClWypoWmOcJiHeNT_c5Wt9DiYO3IJIfMoRb_yRtDI5_OoVqvQD8Fee8lQQNAYjUZYLBZIJpPaAVaUpe-8EDSKxSJ2ux0Y9Ho9Ta1gT8ktTTXF8Xgc4_EYkARBANu2tQNMpbeVo42muFarYT_D4RCxWEwzwEZ6WxVN80QiAdd1sR9eDpRKJc0AxN6Moynqdrs4lslkAl4ezQBNsuanFuRyOfi-j79Sr9c1A8xVA_T7fZjieR64lqoBmpq1M0S7lg5ZFcXaGaJey4p5DWXttBkMBieuoeFGlE6nsVwucU7K5bL5RmS6FRcKha_Va7fbKp1Ox_SgYs-fZGlF-CcBZQyP4zCx14GkyCOEzKVUJF_JIvFSGv5refQPJhE6mkXicBr68fwTVWYuwEfZOWcAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.mypeptidematch.com/clinic/elevate-wellness-portland-or&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.mypeptidematch.com%2Fclinic%2Felevate-wellness-portland-or",
+      "source": "mypeptidematch.com",
+      "read_more_link": "https://www.google.com/goto?url=CAES4AEB7keqTU8JtN2eBgJ8iPh8Sg0_WUG_wLTY1tcCBZ6x_Qphp9VLOolIZ0rz-gzSl7Mp09rtERAZt1dqVKSOPLyJCcd9EYkshw-x4VCgfDjCjzFQDv-Jf_B_JhXyULgW1STOQJRzUj0pH0oLm_ieGbrVVLFNgS2AKghcAE9sGhrftPoXQLZ9qUCFUZ7cwejN5kMPLZVgHLbhEiQikojXEJ-IlOlIjtnnmm8GzHlzlW0Fzqp9WIM6RX8Nw-I3bTSpzKraAV8TouTf6mqc4YncKVN7JiIL0Spx2xMgsANlJfr-ng=="
+    },
+    {
+      "position": 8,
+      "title": "Oregon Telehealth Platform Online",
+      "link": "https://joinmochi.com/locations/oregon",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESXgHuR6pNQ-w5HtV8yQj_NOSkEwoB7GnWLBbkGFzD2Z6ipupP2HNqKZH2LKAq93flikD8o1vcTRv22_eTnpbnMXj60ImOyi0P3hM86zvS_9dp_V0EmIw-ENs4t7hpFn4=&ved=2ahUKEwiN8dmI6p6WAxWKYEEAHbEhBgg4MhAWegQILBAB&uoh=1",
+      "displayed_link": "https://joinmochi.com › locations › oregon",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAV1BMVEVHcEwAAEUAAEUAAEUAAEUAAEUAAEUAAEUAAEUAAEUAAEUAAEX___8AADQAADsAAEIoKFnMzNiDg5mIiJ_t7fKxscHFxdIYGFFiYoLe3ueYmK3Nzdg-PmhJv0jpAAAAC3RSTlMAMgKdWt_4z_PCnOI9J7kAAADTSURBVCiRxZLrDoMgDIXr5o3Rizq8-_7PucKMujn8u5OQEr5yIG0BAFJTnmRS8Lpl9qeym8IIU6qeMWYlhSIKbQH5nvkRVDmsGyaxRNYvIV4PV0jDiIgtc6thHOgIucGgunvHhncovc9vnT93rffoZYM8qSURKXUa1HriDZK6LRJyJv3QgtjRDmvESsLLT7ZSIc5XsP4znK9-e4KHmzxgx76Kzvm6cYfDXiFtWMgUolBTWpt2aPZJJZg4NBcDZnV0o1cLP9URasLIQ3I3xZfMI1HwAoZHJCjOV2OnAAAAAElFTkSuQmCC.png",
+      "snippet": "Our telehealth approach means you can connect with weight loss specialists from Portland to Pendleton without the hassle of a traditional clinic visit.",
+      "snippet_highlighted_words": [
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Our telehealth approach means you can connect with weight loss specialists from Portland to Pendleton without the hassle of a traditional clinic visit.",
+          "source_info_link": "https://joinmochi.com/locations/oregon",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAV1BMVEVHcEwAAEUAAEUAAEUAAEUAAEUAAEUAAEUAAEUAAEUAAEUAAEX___8AADQAADsAAEIoKFnMzNiDg5mIiJ_t7fKxscHFxdIYGFFiYoLe3ueYmK3Nzdg-PmhJv0jpAAAAC3RSTlMAMgKdWt_4z_PCnOI9J7kAAADTSURBVCiRxZLrDoMgDIXr5o3Rizq8-_7PucKMujn8u5OQEr5yIG0BAFJTnmRS8Lpl9qeym8IIU6qeMWYlhSIKbQH5nvkRVDmsGyaxRNYvIV4PV0jDiIgtc6thHOgIucGgunvHhncovc9vnT93rffoZYM8qSURKXUa1HriDZK6LRJyJv3QgtjRDmvESsLLT7ZSIc5XsP4znK9-e4KHmzxgx76Kzvm6cYfDXiFtWMgUolBTWpt2aPZJJZg4NBcDZnV0o1cLP9URasLIQ3I3xZfMI1HwAoZHJCjOV2OnAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://joinmochi.com/locations/oregon&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fjoinmochi.com%2Flocations%2Foregon",
+      "source": "Mochi Health",
+      "read_more_link": "https://www.google.com/goto?url=CAEStwEB7keqTdEZfHGA7O_kLTe9arJ_gnsNy226PxFSayQ_KwEnW1sOQEH-r5kdO05dWxTJV2B2yAbLTEGhIGYXleJJH6rm9bmDwy7zSomyjpo9w6FV1BZwWzYK5UFQTirYT-jSKtHoLsLPOMn_BpwOBFJkHGeuIO13oSAOaLEBxrB0IG3NWW2lavUX0JZrGgVm34l9oalfE2wkcBEOiWwJc5-fxQIEzQDgcCc1ypCOK9-FVduzHC2wOVY="
+    },
+    {
+      "position": 9,
+      "title": "Semaglutide Weight Loss Beaverton, OR",
+      "link": "https://celebritymedspa.com/semaglutide-weight-loss/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESbAHuR6pNkORH7YJ9ErfkXQPWCEU9JmEBG-pAyttuLB_DS58gu2rUhUPv_1VwNJ2Y7DPYGpbx5OYXx5jQyjgaRjxaizvSy1g5ezjaVEdswgvBXQCDImAEQamzyANRxcBUsYz5vlAqAP_4Cq9Xrw==&ved=2ahUKEwiN8dmI6p6WAxWKYEEAHbEhBgg4MhAWegQILRAB&uoh=1",
+      "displayed_link": "https://celebritymedspa.com › semaglutide-weight-loss",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAMFBMVEWPOIOPOIOPOIOMMICJKHzCmrzVu9GjYpm4ibCyf6rLqsaVRImqcKGaUI_j0eCFGXhq-HI3AAAAAnRSTlP5_AfmKfsAAABwSURBVHgBY0ADQkpIQACVq0BPrrKzkhEQGkO5rukuTcYtKjOMlUFclRV7OlevfbVrzsudRiDue9t3y1alp55MygJz031TY9LTTtbEPwLrNXvxe_f1LdXVTsFgroqz5ZoZU2KOFhtB7UWxCAYGlIsKAJpLRkQq4SKrAAAAAElFTkSuQmCC.png",
+      "snippet": "Supervised Weight Loss With Semaglutide in Beaverton, OR. We Offer Safe, Effective Support for Lasting Results. No Judgment, Just Expert Care.",
+      "snippet_highlighted_words": [
+        "Semaglutide"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Supervised Weight Loss With Semaglutide in Beaverton, OR. We Offer Safe, Effective Support for Lasting Results. No Judgment, Just Expert Care.",
+          "source_info_link": "https://celebritymedspa.com/semaglutide-weight-loss/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAMFBMVEWPOIOPOIOPOIOMMICJKHzCmrzVu9GjYpm4ibCyf6rLqsaVRImqcKGaUI_j0eCFGXhq-HI3AAAAAnRSTlP5_AfmKfsAAABwSURBVHgBY0ADQkpIQACVq0BPrrKzkhEQGkO5rukuTcYtKjOMlUFclRV7OlevfbVrzsudRiDue9t3y1alp55MygJz031TY9LTTtbEPwLrNXvxe_f1LdXVTsFgroqz5ZoZU2KOFhtB7UWxCAYGlIsKAJpLRkQq4SKrAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://celebritymedspa.com/semaglutide-weight-loss/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcelebritymedspa.com%2Fsemaglutide-weight-loss%2F",
+      "source": "Celebrity Med Spa"
+    },
+    {
+      "position": 10,
+      "title": "Clinics Near You in Portland, Oregon - Mounjaro",
+      "link": "https://klinic.com/mounjaro/oregon/portland",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESYwHuR6pNJR32CY9dgy4mEZi7iDrH0DVzg7Il1NaGXxxZ0w4lsSuwAMUEmudA_q1Tp3qsYXOe1QRCgrwYifwUIcvolxFq3jZxoreWPrP4PMcBTAIe5-4l_uM_oVgVY7cE9jx3RA==&ved=2ahUKEwiN8dmI6p6WAxWKYEEAHbEhBgg4MhAWegQIKRAB&uoh=1",
+      "displayed_link": "https://klinic.com › Mounjaro › Oregon",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEwY37US1LUW3LUY37UY37UT1rYOybUW27UU2LUR0bUHsbQR1LYS1LUS0rUR0bUR0LUPzbUNyrQJwLQMxrQKw7QKw7QJwLQFuLUCpbQHv7UGu7QFtbQFtbQFtbQEsrQCqbQDr7QCqbQCqbQCqrQBobQBp7QBo7MAm7MAn7MAmLMAmLPhtg_BAAAAK3RSTlMA_3j-WeUpDYr_oAU2_1T_0___tv-j__5DGSX_oP-J_3H-YOD_tP__y_-YJbwgcgAAALhJREFUeAGFygMWxEAURNEa21bs7H9_81Md8x40XmHQaNwXR5NpdxSzeVekBVpNaIlWK1qDNluaZ3FHKo53yj6LB2LcH5QjMidiPJ-UOTJnSuL4rFyQu9KNN2WB3J0k3tTtsQXRgyQ-X-8Eyj70lct3g7rLj5ErDTUL_Sck_hIGajRd1yXqZFq1uvmaEs2U_azll-ydnFurG8D1cjKts_1MgCYrTNWjYnRGimLRFbGJuiLry-2MzAD-E28ZjAt2PRAAAAAASUVORK5CYII.png",
+      "snippet": "... Portland. Wegovy (Semaglutide Injection) and Oral Wegovy. Wegovy is a GLP-1 receptor agonist injectable. It's been successful for weight management in ...",
+      "snippet_highlighted_words": [
+        "Portland",
+        "Semaglutide"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "... Portland. Wegovy (Semaglutide Injection) and Oral Wegovy. Wegovy is a GLP-1 receptor agonist injectable. It's been successful for weight management in ...",
+          "source_info_link": "https://klinic.com/mounjaro/oregon/portland",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEwY37US1LUW3LUY37UY37UT1rYOybUW27UU2LUR0bUHsbQR1LYS1LUS0rUR0bUR0LUPzbUNyrQJwLQMxrQKw7QKw7QJwLQFuLUCpbQHv7UGu7QFtbQFtbQFtbQEsrQCqbQDr7QCqbQCqbQCqrQBobQBp7QBo7MAm7MAn7MAmLMAmLPhtg_BAAAAK3RSTlMA_3j-WeUpDYr_oAU2_1T_0___tv-j__5DGSX_oP-J_3H-YOD_tP__y_-YJbwgcgAAALhJREFUeAGFygMWxEAURNEa21bs7H9_81Md8x40XmHQaNwXR5NpdxSzeVekBVpNaIlWK1qDNluaZ3FHKo53yj6LB2LcH5QjMidiPJ-UOTJnSuL4rFyQu9KNN2WB3J0k3tTtsQXRgyQ-X-8Eyj70lct3g7rLj5ErDTUL_Sck_hIGajRd1yXqZFq1uvmaEs2U_azll-ydnFurG8D1cjKts_1MgCYrTNWjYnRGimLRFbGJuiLry-2MzAD-E28ZjAt2PRAAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://klinic.com/mounjaro/oregon/portland&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fklinic.com%2Fmounjaro%2Foregon%2Fportland",
+      "source": "Klinic Care",
+      "read_more_link": "https://www.google.com/goto?url=CAESzgEB7keqTXy_tCvC-6Z2q2R6sm7RYs3j2c0p-JEnsfVO5PKStgLQ08xpV0Z2jdiApf6Ms4hICBJ5FltjGBodDgjwPyarjruQ_8pfwhtTeeYKC3te51gTCQE8JQR99aeFu6Ny2RSEIl5xBviaGZoqnjSQtISFI7Ksl-4oE39J-U5LDLghtzL3wQQ3SxzhNXT4kx-5bXivYALvq3KbtDD589stWjsGo79x2YvJeQqvWek5__5WcDYz7cljDP4IQr9a-Ejc7fJUDbcEM2oEGauhxQ=="
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Ozempic portland",
+      "link": "https://www.google.com/search?sca_esv=5af3cc99ef743818&gl=us&hl=en&sxsrf=APpeQnvXGVVP954GhkuvLxkkDkXJ-T__Fg:1786666148091&q=Ozempic+portland&sa=X&ved=2ahUKEwiN8dmI6p6WAxWKYEEAHbEhBgg4MhDVAnoECCQQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Ozempic+portland&start=50"
+    },
+    {
+      "block_position": 1,
+      "query": "Tirzepatide Portland",
+      "link": "https://www.google.com/search?sca_esv=5af3cc99ef743818&gl=us&hl=en&sxsrf=APpeQnvXGVVP954GhkuvLxkkDkXJ-T__Fg:1786666148091&q=Tirzepatide+Portland&sa=X&ved=2ahUKEwiN8dmI6p6WAxWKYEEAHbEhBgg4MhDVAnoECDsQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Tirzepatide+Portland&start=50"
+    },
+    {
+      "block_position": 1,
+      "query": "Biolounge semaglutide",
+      "link": "https://www.google.com/search?sca_esv=5af3cc99ef743818&gl=us&hl=en&sxsrf=APpeQnvXGVVP954GhkuvLxkkDkXJ-T__Fg:1786666148091&q=Biolounge+semaglutide&sa=X&ved=2ahUKEwiN8dmI6p6WAxWKYEEAHbEhBgg4MhDVAnoECDIQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Biolounge+semaglutide&start=50"
+    },
+    {
+      "block_position": 1,
+      "query": "Portland lipo",
+      "link": "https://www.google.com/search?sca_esv=5af3cc99ef743818&gl=us&hl=en&sxsrf=APpeQnvXGVVP954GhkuvLxkkDkXJ-T__Fg:1786666148091&q=Portland+lipo&sa=X&ved=2ahUKEwiN8dmI6p6WAxWKYEEAHbEhBgg4MhDVAnoECDEQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Portland+lipo&start=50"
+    },
+    {
+      "block_position": 1,
+      "query": "Lipo 360 Portland, Oregon",
+      "link": "https://www.google.com/search?sca_esv=5af3cc99ef743818&gl=us&hl=en&sxsrf=APpeQnvXGVVP954GhkuvLxkkDkXJ-T__Fg:1786666148091&q=Lipo+360+Portland,+Oregon&sa=X&ved=2ahUKEwiN8dmI6p6WAxWKYEEAHbEhBgg4MhDVAnoECDAQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Lipo+360+Portland%2C+Oregon&start=50"
+    },
+    {
+      "block_position": 1,
+      "query": "Peptide Portland",
+      "link": "https://www.google.com/search?sca_esv=5af3cc99ef743818&gl=us&hl=en&sxsrf=APpeQnvXGVVP954GhkuvLxkkDkXJ-T__Fg:1786666148091&q=Peptide+Portland&sa=X&ved=2ahUKEwiN8dmI6p6WAxWKYEEAHbEhBgg4MhDVAnoECC8QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Peptide+Portland&start=50"
+    },
+    {
+      "block_position": 1,
+      "query": "Panniculectomy portland",
+      "link": "https://www.google.com/search?sca_esv=5af3cc99ef743818&gl=us&hl=en&sxsrf=APpeQnvXGVVP954GhkuvLxkkDkXJ-T__Fg:1786666148091&q=Panniculectomy+portland&sa=X&ved=2ahUKEwiN8dmI6p6WAxWKYEEAHbEhBgg4MhDVAnoECC4QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Panniculectomy+portland&start=50"
+    },
+    {
+      "block_position": 1,
+      "query": "Portland medical weight loss",
+      "link": "https://www.google.com/search?sca_esv=5af3cc99ef743818&gl=us&hl=en&sxsrf=APpeQnvXGVVP954GhkuvLxkkDkXJ-T__Fg:1786666148091&q=Portland+medical+weight+loss&sa=X&ved=2ahUKEwiN8dmI6p6WAxWKYEEAHbEhBgg4MhDVAnoECCUQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Portland+medical+weight+loss&start=50"
+    }
+  ],
+  "pagination": {
+    "current": 6,
+    "next": "https://www.google.com/search?q=semaglutide+portland&oq=semaglutide+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=60&sourceid=chrome&ie=UTF-8",
+    "previous": "https://www.google.com/search?q=semaglutide+portland&oq=semaglutide+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "4": "https://www.google.com/search?q=semaglutide+portland&oq=semaglutide+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=30&sourceid=chrome&ie=UTF-8",
+      "5": "https://www.google.com/search?q=semaglutide+portland&oq=semaglutide+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8",
+      "7": "https://www.google.com/search?q=semaglutide+portland&oq=semaglutide+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=60&sourceid=chrome&ie=UTF-8",
+      "8": "https://www.google.com/search?q=semaglutide+portland&oq=semaglutide+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=70&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 6,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=semaglutide+portland&start=40",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=semaglutide+portland&start=40",
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=semaglutide+portland&start=60",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=semaglutide+portland&start=60",
+    "other_pages": {
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=semaglutide+portland&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=semaglutide+portland&start=40",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=semaglutide+portland&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=semaglutide+portland&start=70"
+    }
+  }
+}

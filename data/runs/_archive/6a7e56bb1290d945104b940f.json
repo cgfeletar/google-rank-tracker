@@ -1,0 +1,476 @@
+{
+  "search_metadata": {
+    "id": "6a7e56bb1290d945104b940f",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/FeNAHhWKUH6yjQbcW_jLxw/6a7e56bb1290d945104b940f.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/FeNAHhWKUH6yjQbcW_jLxw/6a7e56bb1290d945104b940f.json_with_pixel_position",
+    "created_at": "2026-08-13 23:43:55 UTC",
+    "processed_at": "2026-08-13 23:43:55 UTC",
+    "google_url": "https://www.google.com/search?q=semaglutide+portland&oq=semaglutide+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/FeNAHhWKUH6yjQbcW_jLxw/6a7e56bb1290d945104b940f.html",
+    "total_time_taken": 1.47
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "semaglutide portland",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 0,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "semaglutide portland",
+    "total_results": 95,
+    "time_taken_displayed": 0.35,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "local_map": {
+    "image": "https://www.google.com/maps/vt/data=nUq85d4izdHl3-G1i6-0BgK9aGpdCrt6USZdsucil3p-lrHSIjmkZWCiaT7HOR6ejc-Qx-Fvvp6j5P4KzVUt4T8HapZexCNtADqf7FxVIdXDCB4mNmBQZf54WZ-0DzlU80qZR6U2QZdzJBklDtkDArYYhVEHmRpQHOI8u7CqaTkeBcNaG6qviWuE8j5PJdCff2RWrKLdKukDQhmvY_LLRuW2gieEXBVSRY6b9HIKHURbt0GatVFdrZrU-b7CzBrA4gc9Ku9Azz6QkQsR04NWUmJPd3owIbIxNXKBCjwgDbm7xTKLJSJ1HxxuvsEuTBp2Qk7aX0QlHD5YVtyUaDD_EILo2mEtvS68-eeWACSSZJxKy2grL71l055Azk-vYZKqr7xsQMXNXUqtKI-Kd9awO4mYkNQNdYSY_yOJwqpDdBlYXkWdyxDgoO-mM1OESf0-VXpPMd9p5IXjseNDFeSay_wj46CLS7rKog1a-QCwL2ZQ9xNuRu0OX2BnUtNjxKfmR4OSc4AV3Uz0SgF_tfKBftnXjUlTsU9OMYu3XNUdxxnQrYuo21BlRfjTVPE_D4nQbceuKPSSXx8xBciJB20XjkafNMaZKHJAKEVrWEoGm6Qhxcctv6euv1kvhYCjBAaBd8_1_g2v7R7GzFo7gY696dHmBbl5AASxyY6c2MXi_Bv5pjFYYrGwIdM24lBljJYBPRAjR5xrV3pDWEtksakPM7YLjZ8eoBFp8p_zGYwECSFP4SKhpnqwGRIu8Hs5j8KeJ1Nk0xp6bxw_oZzFp-GOjxKKRIWr4t57iIwzJJ-a6RaYZRus3AqHD__gZaQ9Wlxs7iwyv-PFaUhczEgvkP0k8Y4StjcIcNapZbeRu0nYU75dGa3oWufkXECpUIZuSpLbQbmYN3YSaaaSbPxpFmn5x1JJ1JU6tZ16erhZr49-lu_aI1ikyWI26yRt1giK674xzqZjGvoaYTMexIGn1gBzgo98aETbPV3AOA-qhijh95ZzIEmeVQrw5Nla3ZIVqoaWh9tDrZrQZiAUyBYxDcMERUwr2xQ2xb9kMoAbKPXAnqbhjnzhzQ3iHUkMv-EvWWrMCDYsERy8tvGVdykjE_0_cfB6nqoVyZRpHf7zrKl4fZwyLjxtsW0Gnwl1v11dRD4iWg_2ygVI9u7r5kGnjtmU4nvexpKcJ9ai1vaFwaIOvFTiXc2_oAWT37n5CvumQzTJHd36MUYWSXzGz-Q_2FcvECjOECIqO49uEbD1xNqFWFKwwHVRBeYC7UpeMA4PGAYR4KXYWmCQmrGOM8MNPPPDa_Fcl0uzvmP7et1vtZ6P9bqzr6Ke6dTcOmnEpBeMNAZ15xrxBCUu1g",
+    "gps_coordinates": {
+      "latitude": 45.537136680398596,
+      "longitude": -122.71728515624999
+    }
+  },
+  "local_results": {
+    "places": [
+      {
+        "position": 1,
+        "rating": 5,
+        "reviews": 123,
+        "reviews_original": "(123)",
+        "description": "\"I am SO inspired and happy with putting my health 1st and seeing results.\"",
+        "links": {
+          "website": "https://www.naturalpathmed.com/",
+          "directions": "https://www.google.com/maps/dir//The+Natural+Path,+6030+SE+Division+St,+Portland,+OR+97206/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x549509e5a7e42925:0x308d9464f4d62519?sa=X&ved=2ahUKEwjzrva35J6WAxXWIjQIHc2hD8gQ48ADegQIFxAA&hl=en&gl=us"
+        },
+        "place_id": "3498615646862058777",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=3498615646862058777&q=semaglutide+portland&start=0",
+        "provider_id": "/g/1tfjkvhh",
+        "gps_coordinates": {
+          "latitude": 45.505175,
+          "longitude": -122.601017
+        },
+        "title": "The Natural Path",
+        "type": "Weight loss service",
+        "phone": "(503) 347-4625",
+        "address": "6030 SE Division St",
+        "hours": "Closed · Opens 10 AM Fri"
+      },
+      {
+        "position": 2,
+        "rating": 4.6,
+        "reviews": 149,
+        "reviews_original": "(149)",
+        "description": "\"I have no adverse reactions and leaves my skin glowing and fresh.\"",
+        "links": {
+          "website": "https://santepdx.com/",
+          "directions": "https://www.google.com/maps/dir//SANT%C3%89+Aesthetics+%26+Regenerative+Medicine,+210+NW+17th+Ave,+Portland,+OR+97209/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x549509f80954f151:0x85248b22b208b238?sa=X&ved=2ahUKEwjzrva35J6WAxXWIjQIHc2hD8gQ48ADegQIFhAA&hl=en&gl=us"
+        },
+        "place_id": "9593946087338062392",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=9593946087338062392&q=semaglutide+portland&start=0",
+        "provider_id": "/g/11b5yry6q0",
+        "gps_coordinates": {
+          "latitude": 45.5245,
+          "longitude": -122.68796
+        },
+        "title": "SANTÉ Aesthetics & Regenerative Medicine",
+        "type": "Medical clinic",
+        "phone": "(971) 407-3066",
+        "address": "210 NW 17th Ave",
+        "hours": "Open · Closes 7 PM"
+      },
+      {
+        "position": 3,
+        "rating": 4.9,
+        "reviews": 62,
+        "reviews_original": "(62)",
+        "description": "\"I feel better than I have in YEARS.\"",
+        "links": {
+          "website": "https://www.bioloungepdx.com/?utm_campaign=gmb",
+          "directions": "https://www.google.com/maps/dir//BioLounge,+1741+NW+24th+Ave,+Portland,+OR+97210/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x5495091342942d77:0xf57a8b9480f5345c?sa=X&ved=2ahUKEwjzrva35J6WAxXWIjQIHc2hD8gQ48ADegQIGBAA&hl=en&gl=us"
+        },
+        "place_id": "17688603956386018396",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=17688603956386018396&q=semaglutide+portland&start=0",
+        "provider_id": "/g/11gr0scwgn",
+        "gps_coordinates": {
+          "latitude": 45.535215,
+          "longitude": -122.701083
+        },
+        "title": "BioLounge",
+        "type": "Medical clinic",
+        "phone": "(971) 770-1655",
+        "address": "1741 NW 24th Ave",
+        "hours": "Closed · Opens 8:30 AM Fri"
+      }
+    ],
+    "more_locations_link": "https://www.google.com/search?q=semaglutide+portland&sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntqyCmCjxXHkHzABh7dvW_WettvSg:1786664636507&udm=1&lsack=vFZ-avPgHdbF0PEPzcO-wAw&sa=X&ved=2ahUKEwjzrva35J6WAxXWIjQIHc2hD8gQjGp6BAggEAA"
+  },
+  "related_questions": [
+    {
+      "question": "How do I get semaglutide for $25 a month?",
+      "type": "ai_overview",
+      "page_token": "jNMQr3icHdBRbpswGABg7TJ9bAwknRIpqkSx66TAYgeb8L9MxE5waxNYwwL12-6yU_U0nXaB7-H789e9Xuznt5sZhv66ms3Gcbxvuq5xp3vVtbP6-nFRM1U7d6yVXT18fwgez2qNf2_ip1-bmIm-lwlHRQKEXfI-x8FcU4t4u7SpXApFHTq2fJNKMe4J3OpIhVWbC44M1SGhzC6QaIkHsfX6mTyDb-YHtLimRUwh4RMIWegIqjIhRFyAHqU8lAJF0nPGSim1hxeFGl9jWBR22FVOy5NbDixsENDttEcy11E2Z4ERmXObU9mHWTnZtMh_SOpMEcT7AhuviXwrcf8EeKKABo6NDrnrhuoADJCxla1GgSU7tfkuPehYT90rE9yrN9cKATW4_l0HxmR4G0rEX_bhdpEh42VCPv65Oz3endVtHd39_1z_PLfDqn_vmi8O54KT",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=jNMQr3icHdBRbpswGABg7TJ9bAwknRIpqkSx66TAYgeb8L9MxE5waxNYwwL12-6yU_U0nXaB7-H789e9Xuznt5sZhv66ms3Gcbxvuq5xp3vVtbP6-nFRM1U7d6yVXT18fwgez2qNf2_ip1-bmIm-lwlHRQKEXfI-x8FcU4t4u7SpXApFHTq2fJNKMe4J3OpIhVWbC44M1SGhzC6QaIkHsfX6mTyDb-YHtLimRUwh4RMIWegIqjIhRFyAHqU8lAJF0nPGSim1hxeFGl9jWBR22FVOy5NbDixsENDttEcy11E2Z4ERmXObU9mHWTnZtMh_SOpMEcT7AhuviXwrcf8EeKKABo6NDrnrhuoADJCxla1GgSU7tfkuPehYT90rE9yrN9cKATW4_l0HxmR4G0rEX_bhdpEh42VCPv65Oz3endVtHd39_1z_PLfDqn_vmi8O54KT",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSTU5VVjNjbVpmYUV0eFVWcGxabGR5WkRKbFlYWmlTVGxRTVhkaU1reDJZMlZsTFY5Q1VrVkdUSGMzTTJGSVNGSmZTVUp2TTJ3emNYY3pURFJmYlU1VE0yTlNOMUY1ZGxGVlEwOWtURWg0Y2pGblpsWkdjbFZUUVU0dFFSSVhka1phTFdGMlVHZElaR0pHTUZCRlVIcGpUeTEzUVhjYUlrRkVjM0k1WmxKQ1pHSlVSbWRyVkVsemRHMW9SRlJuV0dGM1FtdFhSVGhmVVZFIiwiZmN2IjoiMyIsImVpIjoidkZaLWF2UGdIZGJGMFBFUHpjTy13QXciLCJxYyI6IkNoUnpaVzFoWjJ4MWRHbGtaU0J3YjNKMGJHRnVaQkFBR0FGOWpzMGdQdyIsInF1ZXN0aW9uIjoiSG93IGRvIEkgZ2V0IHNlbWFnbHV0aWRlIGZvciAkMjUgYSBtb250aD8iLCJsayI6IkdpaG9iM2NnWkc4Z2FTQm5aWFFnYzJWdFlXZHNkWFJwWkdVZ1ptOXlJQ1F5TlNCaElHMXZiblJvIiwiYnMiOiJjNVdRUFEtQ01CQ0c0M3FUYzZjYkhQeEN0SWx6Vl8wRlRBNjFITFFKcFlRZUlmNTdJU3ppZ200M1BPLVQ5ejNJWUhjTFBlWUI3MWdTWXlTdnk2cGpseE1Xb2NXTnZLSkdIMnEyU3U3RjFrNndXNEtCNER3VC05ZHdHeDRvRHRpMEZFM3JudlNwVVBJaTBwbF9PUU1hVHBuVmpDNGlXMEpqU1RjVUdadEtHeHBqWHoyVlRFWFNfNU9BQnh6SEpiNHpkcWhERVVOTjAwZ014ZXdISmtSV01oRUgtenVfWHIwQiIsImlkIjoiZmNfdkZaLWF2UGdIZGJGMFBFUHpjTy13QXdfNSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSTU5VVjNjbVpmYUV0eFVWcGxabGR5WkRKbFlYWmlTVGxRTVhkaU1reDJZMlZsTFY5Q1VrVkdUSGMzTTJGSVNGSmZTVUp2TTJ3emNYY3pURFJmYlU1VE0yTlNOMUY1ZGxGVlEwOWtURWg0Y2pGblpsWkdjbFZUUVU0dFFSSVhka1phTFdGMlVHZElaR0pHTUZCRlVIcGpUeTEzUVhjYUlrRkVjM0k1WmxKQ1pHSlVSbWRyVkVsemRHMW9SRlJuV0dGM1FtdFhSVGhmVVZFIiwiZmN2IjoiMyIsImVpIjoidkZaLWF2UGdIZGJGMFBFUHpjTy13QXciLCJxYyI6IkNoUnpaVzFoWjJ4MWRHbGtaU0J3YjNKMGJHRnVaQkFBR0FGOWpzMGdQdyIsInF1ZXN0aW9uIjoiSG93IGRvIEkgZ2V0IHNlbWFnbHV0aWRlIGZvciAkMjUgYSBtb250aD8iLCJsayI6IkdpaG9iM2NnWkc4Z2FTQm5aWFFnYzJWdFlXZHNkWFJwWkdVZ1ptOXlJQ1F5TlNCaElHMXZiblJvIiwiYnMiOiJjNVdRUFEtQ01CQ0c0M3FUYzZjYkhQeEN0SWx6Vl8wRlRBNjFITFFKcFlRZUlmNTdJU3ppZ200M1BPLVQ5ejNJWUhjTFBlWUI3MWdTWXlTdnk2cGpseE1Xb2NXTnZLSkdIMnEyU3U3RjFrNndXNEtCNER3VC05ZHdHeDRvRHRpMEZFM3JudlNwVVBJaTBwbF9PUU1hVHBuVmpDNGlXMEpqU1RjVUdadEtHeHBqWHoyVlRFWFNfNU9BQnh6SEpiNHpkcWhERVVOTjAwZ014ZXdISmtSV01oRUgtenVfWHIwQiIsImlkIjoiZmNfdkZaLWF2UGdIZGJGMFBFUHpjTy13QXdfNSJ9"
+    },
+    {
+      "question": "How do I get my doctor to prescribe semaglutide?",
+      "type": "ai_overview",
+      "page_token": "nIKS2nicHdDRbaMwAABQ3TL9bOxETaVIUVUuQC4l5mywDf45GTvBxSa4DQmEv67QGTrVTVOpb4T38eVeT_b_r0_T9_68ms2GYbivu652h3vVtTN5vp3UTEnnKqnsavm4hE9HtQ6vKvj9rgJMvWcbArJWXPhWvOATghS4MIcRwg7JihIgQA9Ky6aq2YWoiK4qxIAXdkw4HYoFonRDSDbfpWWhRjWZkoRi5HYXC-4eFBAwpXbAHEVy6xGLNd5TMVXc3wqI8jQeo4Mzl6QQO8mYUW10wQvhMiguGRiGfevPFHonGxRkucYyZ_OqQZ10ROax_pOw6Jjk5k20xGdRAPSGbQk3AWrMNWVuiRomBGRMsudRwOh2iAIUGj0nruvLQmABjC1tOdCQ4UOL_iaFDvTYvWJKJtW4lrIaIof8Pn5443ENNddTuiEvFWcWFw6o5nnC-O6oruvF3c_1-t-x7Vf-vau_AWVEjvA",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=nIKS2nicHdDRbaMwAABQ3TL9bOxETaVIUVUuQC4l5mywDf45GTvBxSa4DQmEv67QGTrVTVOpb4T38eVeT_b_r0_T9_68ms2GYbivu652h3vVtTN5vp3UTEnnKqnsavm4hE9HtQ6vKvj9rgJMvWcbArJWXPhWvOATghS4MIcRwg7JihIgQA9Ky6aq2YWoiK4qxIAXdkw4HYoFonRDSDbfpWWhRjWZkoRi5HYXC-4eFBAwpXbAHEVy6xGLNd5TMVXc3wqI8jQeo4Mzl6QQO8mYUW10wQvhMiguGRiGfevPFHonGxRkucYyZ_OqQZ10ROax_pOw6Jjk5k20xGdRAPSGbQk3AWrMNWVuiRomBGRMsudRwOh2iAIUGj0nruvLQmABjC1tOdCQ4UOL_iaFDvTYvWJKJtW4lrIaIof8Pn5443ENNddTuiEvFWcWFw6o5nnC-O6oruvF3c_1-t-x7Vf-vau_AWVEjvA",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSTU5VVjNjbVpmYUV0eFVWcGxabGR5WkRKbFlYWmlTVGxRTVhkaU1reDJZMlZsTFY5Q1VrVkdUSGMzTTJGSVNGSmZTVUp2TTJ3emNYY3pURFJmYlU1VE0yTlNOMUY1ZGxGVlEwOWtURWg0Y2pGblpsWkdjbFZUUVU0dFFSSVhka1phTFdGMlVHZElaR0pHTUZCRlVIcGpUeTEzUVhjYUlrRkVjM0k1WmxKQ1pHSlVSbWRyVkVsemRHMW9SRlJuV0dGM1FtdFhSVGhmVVZFIiwiZmN2IjoiMyIsImVpIjoidkZaLWF2UGdIZGJGMFBFUHpjTy13QXciLCJxYyI6IkNoUnpaVzFoWjJ4MWRHbGtaU0J3YjNKMGJHRnVaQkFBR0FGOWpzMGdQdyIsInF1ZXN0aW9uIjoiSG93IGRvIEkgZ2V0IG15IGRvY3RvciB0byBwcmVzY3JpYmUgc2VtYWdsdXRpZGU/IiwibGsiOiJHaTlvYjNjZ1pHOGdhU0JuWlhRZ2JYa2daRzlqZEc5eUlIUnZJSEJ5WlhOamNtbGlaU0J6WlcxaFoyeDFkR2xrWlEiLCJicyI6ImM1V1FQUS1DTUJDRzQzcVRjNmNiSFB4Q3RJbHpWXzBGVEE2MUhMUUpwWVFlSWY1N0lTemlnbTQzUE8tVDl6M0lZSGNMUGVZQjcxZ1NZeVN2eTZwamx4TVdvY1dOdktKR0gycTJTdTdGMWs2d1c0S0I0RHdULTlkd0d4NG9EdGkwRkUzcm52U3BVUElpMHBsX09RTWFUcG5WakM0aVcwSmpTVGNVR1p0S0d4cGpYejJWVEVYU181T0FCeHpISmI0emRxaERFVU5OMDBnTXhld0hKa1JXTWhFSC16dV9YcjBCIiwiaWQiOiJmY192RlotYXZQZ0hkYkYwUEVQemNPLXdBd181In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSTU5VVjNjbVpmYUV0eFVWcGxabGR5WkRKbFlYWmlTVGxRTVhkaU1reDJZMlZsTFY5Q1VrVkdUSGMzTTJGSVNGSmZTVUp2TTJ3emNYY3pURFJmYlU1VE0yTlNOMUY1ZGxGVlEwOWtURWg0Y2pGblpsWkdjbFZUUVU0dFFSSVhka1phTFdGMlVHZElaR0pHTUZCRlVIcGpUeTEzUVhjYUlrRkVjM0k1WmxKQ1pHSlVSbWRyVkVsemRHMW9SRlJuV0dGM1FtdFhSVGhmVVZFIiwiZmN2IjoiMyIsImVpIjoidkZaLWF2UGdIZGJGMFBFUHpjTy13QXciLCJxYyI6IkNoUnpaVzFoWjJ4MWRHbGtaU0J3YjNKMGJHRnVaQkFBR0FGOWpzMGdQdyIsInF1ZXN0aW9uIjoiSG93IGRvIEkgZ2V0IG15IGRvY3RvciB0byBwcmVzY3JpYmUgc2VtYWdsdXRpZGU%2FIiwibGsiOiJHaTlvYjNjZ1pHOGdhU0JuWlhRZ2JYa2daRzlqZEc5eUlIUnZJSEJ5WlhOamNtbGlaU0J6WlcxaFoyeDFkR2xrWlEiLCJicyI6ImM1V1FQUS1DTUJDRzQzcVRjNmNiSFB4Q3RJbHpWXzBGVEE2MUhMUUpwWVFlSWY1N0lTemlnbTQzUE8tVDl6M0lZSGNMUGVZQjcxZ1NZeVN2eTZwamx4TVdvY1dOdktKR0gycTJTdTdGMWs2d1c0S0I0RHdULTlkd0d4NG9EdGkwRkUzcm52U3BVUElpMHBsX09RTWFUcG5WakM0aVcwSmpTVGNVR1p0S0d4cGpYejJWVEVYU181T0FCeHpISmI0emRxaERFVU5OMDBnTXhld0hKa1JXTWhFSC16dV9YcjBCIiwiaWQiOiJmY192RlotYXZQZ0hkYkYwUEVQemNPLXdBd181In0%3D"
+    },
+    {
+      "question": "What is the cheapest place to get semaglutide?",
+      "type": "ai_overview",
+      "page_token": "tIEgTHicHdBNbqMwGIBh9TJdNhCSThspGokY6LTErY0_Y9iMHDuJi82PIAkpu16hZ5hTzWmmmuW7eDbv5x_33ti_N1_mdOqG1Ww2juPdsW2Pbn-n2nomh49GzZR0bieVXd3_uPd_HtQ6uqhw06uQQNdxRD32ZModj6GY4zPLdUsYTwp4XNBJb3IWU-bHsvDDFzaFhU7ilDRuyBDGFD1Xr8i8aNCdFGGq7HK7F3RR1ku6hWESQennyThXDT4r-wwsMB6fKGSx41twF4p4k4rvSJwtfHzOknIisOx5ECJdcx_AOcLCs6x0nyVLwFG82Qr1gT2_hclMvMa5nDuCER9Y8rDYRdcew_VJWkMk4FeKyl9ZYzpd04p6NmBIN5HRc-raUyFKUnrGFrYYIeJkX-O3VOhQX9t3AnRSlas5MvbbklTYCSo9lP4jyiEeNecid64uAiyA3B7UZR3c_n-9_n2oT6uub4__AIcHjnY",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=tIEgTHicHdBNbqMwGIBh9TJdNhCSThspGokY6LTErY0_Y9iMHDuJi82PIAkpu16hZ5hTzWmmmuW7eDbv5x_33ti_N1_mdOqG1Ww2juPdsW2Pbn-n2nomh49GzZR0bieVXd3_uPd_HtQ6uqhw06uQQNdxRD32ZModj6GY4zPLdUsYTwp4XNBJb3IWU-bHsvDDFzaFhU7ilDRuyBDGFD1Xr8i8aNCdFGGq7HK7F3RR1ku6hWESQennyThXDT4r-wwsMB6fKGSx41twF4p4k4rvSJwtfHzOknIisOx5ECJdcx_AOcLCs6x0nyVLwFG82Qr1gT2_hclMvMa5nDuCER9Y8rDYRdcew_VJWkMk4FeKyl9ZYzpd04p6NmBIN5HRc-raUyFKUnrGFrYYIeJkX-O3VOhQX9t3AnRSlas5MvbbklTYCSo9lP4jyiEeNecid64uAiyA3B7UZR3c_n-9_n2oT6uub4__AIcHjnY",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSTU5VVjNjbVpmYUV0eFVWcGxabGR5WkRKbFlYWmlTVGxRTVhkaU1reDJZMlZsTFY5Q1VrVkdUSGMzTTJGSVNGSmZTVUp2TTJ3emNYY3pURFJmYlU1VE0yTlNOMUY1ZGxGVlEwOWtURWg0Y2pGblpsWkdjbFZUUVU0dFFSSVhka1phTFdGMlVHZElaR0pHTUZCRlVIcGpUeTEzUVhjYUlrRkVjM0k1WmxKQ1pHSlVSbWRyVkVsemRHMW9SRlJuV0dGM1FtdFhSVGhmVVZFIiwiZmN2IjoiMyIsImVpIjoidkZaLWF2UGdIZGJGMFBFUHpjTy13QXciLCJxYyI6IkNoUnpaVzFoWjJ4MWRHbGtaU0J3YjNKMGJHRnVaQkFBR0FGOWpzMGdQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgY2hlYXBlc3QgcGxhY2UgdG8gZ2V0IHNlbWFnbHV0aWRlPyIsImxrIjoiR2kxM2FHRjBJR2x6SUhSb1pTQmphR1ZoY0dWemRDQndiR0ZqWlNCMGJ5Qm5aWFFnYzJWdFlXZHNkWFJwWkdVIiwiYnMiOiJjNVdRUFEtQ01CQ0c0M3FUYzZjYkhQeEN0SWx6Vl8wRlRBNjFITFFKcFlRZUlmNTdJU3ppZ200M1BPLVQ5ejNJWUhjTFBlWUI3MWdTWXlTdnk2cGpseE1Xb2NXTnZLSkdIMnEyU3U3RjFrNndXNEtCNER3VC05ZHdHeDRvRHRpMEZFM3JudlNwVVBJaTBwbF9PUU1hVHBuVmpDNGlXMEpqU1RjVUdadEtHeHBqWHoyVlRFWFNfNU9BQnh6SEpiNHpkcWhERVVOTjAwZ014ZXdISmtSV01oRUgtenVfWHIwQiIsImlkIjoiZmNfdkZaLWF2UGdIZGJGMFBFUHpjTy13QXdfNSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSTU5VVjNjbVpmYUV0eFVWcGxabGR5WkRKbFlYWmlTVGxRTVhkaU1reDJZMlZsTFY5Q1VrVkdUSGMzTTJGSVNGSmZTVUp2TTJ3emNYY3pURFJmYlU1VE0yTlNOMUY1ZGxGVlEwOWtURWg0Y2pGblpsWkdjbFZUUVU0dFFSSVhka1phTFdGMlVHZElaR0pHTUZCRlVIcGpUeTEzUVhjYUlrRkVjM0k1WmxKQ1pHSlVSbWRyVkVsemRHMW9SRlJuV0dGM1FtdFhSVGhmVVZFIiwiZmN2IjoiMyIsImVpIjoidkZaLWF2UGdIZGJGMFBFUHpjTy13QXciLCJxYyI6IkNoUnpaVzFoWjJ4MWRHbGtaU0J3YjNKMGJHRnVaQkFBR0FGOWpzMGdQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgY2hlYXBlc3QgcGxhY2UgdG8gZ2V0IHNlbWFnbHV0aWRlPyIsImxrIjoiR2kxM2FHRjBJR2x6SUhSb1pTQmphR1ZoY0dWemRDQndiR0ZqWlNCMGJ5Qm5aWFFnYzJWdFlXZHNkWFJwWkdVIiwiYnMiOiJjNVdRUFEtQ01CQ0c0M3FUYzZjYkhQeEN0SWx6Vl8wRlRBNjFITFFKcFlRZUlmNTdJU3ppZ200M1BPLVQ5ejNJWUhjTFBlWUI3MWdTWXlTdnk2cGpseE1Xb2NXTnZLSkdIMnEyU3U3RjFrNndXNEtCNER3VC05ZHdHeDRvRHRpMEZFM3JudlNwVVBJaTBwbF9PUU1hVHBuVmpDNGlXMEpqU1RjVUdadEtHeHBqWHoyVlRFWFNfNU9BQnh6SEpiNHpkcWhERVVOTjAwZ014ZXdISmtSV01oRUgtenVfWHIwQiIsImlkIjoiZmNfdkZaLWF2UGdIZGJGMFBFUHpjTy13QXdfNSJ9"
+    },
+    {
+      "question": "How much does one month of semaglutide cost?",
+      "type": "ai_overview",
+      "page_token": "FzcCKnicHZBLUoMwAEDHy3RZQpGqnek4phhaLHQSSAJsHAhQKAFSiwLdeRdP5Wn8LN7uzVu8zy9ZtfX3TVj2vbqsNG0Yhvmx644yn4uu0ZLL1ApNJFKmiahXy7ul_liI9fNlgJtugJgqxSwCfOZhDymc2Lsh2UKYhWjKuIOjhpqscW79xWXcc0Vx-7TAV89OmaozC52T2htj4C6CAFKCVJ1KBlmjnwkVZh5IkHNSHMIsElfo5rzXU0p638hGxs33OJBhLEuTUNfIajT9tkzfxgPmu4nIGPyRWrEZ8JLiOgLE8qQbeGEQlCih2EdGbPNKLzMJW98mFTlBTBhcRuC-zwAy7MqBZOtNBx5Tl3kvUQhLRh0e0Yd9NOkjOVEQA7TzW7URv_6sEB9rY_Z_bP1aNP1KvXXHH5Pyd-I",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=FzcCKnicHZBLUoMwAEDHy3RZQpGqnek4phhaLHQSSAJsHAhQKAFSiwLdeRdP5Wn8LN7uzVu8zy9ZtfX3TVj2vbqsNG0Yhvmx644yn4uu0ZLL1ApNJFKmiahXy7ul_liI9fNlgJtugJgqxSwCfOZhDymc2Lsh2UKYhWjKuIOjhpqscW79xWXcc0Vx-7TAV89OmaozC52T2htj4C6CAFKCVJ1KBlmjnwkVZh5IkHNSHMIsElfo5rzXU0p638hGxs33OJBhLEuTUNfIajT9tkzfxgPmu4nIGPyRWrEZ8JLiOgLE8qQbeGEQlCih2EdGbPNKLzMJW98mFTlBTBhcRuC-zwAy7MqBZOtNBx5Tl3kvUQhLRh0e0Yd9NOkjOVEQA7TzW7URv_6sEB9rY_Z_bP1aNP1KvXXHH5Pyd-I",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSTU5VVjNjbVpmYUV0eFVWcGxabGR5WkRKbFlYWmlTVGxRTVhkaU1reDJZMlZsTFY5Q1VrVkdUSGMzTTJGSVNGSmZTVUp2TTJ3emNYY3pURFJmYlU1VE0yTlNOMUY1ZGxGVlEwOWtURWg0Y2pGblpsWkdjbFZUUVU0dFFSSVhka1phTFdGMlVHZElaR0pHTUZCRlVIcGpUeTEzUVhjYUlrRkVjM0k1WmxKQ1pHSlVSbWRyVkVsemRHMW9SRlJuV0dGM1FtdFhSVGhmVVZFIiwiZmN2IjoiMyIsImVpIjoidkZaLWF2UGdIZGJGMFBFUHpjTy13QXciLCJxYyI6IkNoUnpaVzFoWjJ4MWRHbGtaU0J3YjNKMGJHRnVaQkFBR0FGOWpzMGdQdyIsInF1ZXN0aW9uIjoiSG93IG11Y2ggZG9lcyBvbmUgbW9udGggb2Ygc2VtYWdsdXRpZGUgY29zdD8iLCJsayI6IkdpdG9iM2NnYlhWamFDQmtiMlZ6SUc5dVpTQnRiMjUwYUNCdlppQnpaVzFoWjJ4MWRHbGtaU0JqYjNOMCIsImJzIjoiYzVXUVBRLUNNQkNHNDNxVGM2Y2JIUHhDdElselZfMEZUQTYxSExRSnBZUWVJZjU3SVN6aWdtNDNQTy1UOXozSVlIY0xQZVlCNzFnU1l5U3Z5NnBqbHhNV29jV052S0pHSDJxMlN1N0YxazZ3VzRLQjREd1QtOWR3R3g0b0R0aTBGRTNybnZTcFVQSWkwcGxfT1FNYVRwblZqQzRpVzBKalNUY1VHWnRLR3hwalh6MlZURVhTXzVPQUJ4ekhKYjR6ZHFoREVVTk4wMGdNeGV3SEprUldNaEVILXp1X1hyMEIiLCJpZCI6ImZjX3ZGWi1hdlBnSGRiRjBQRVB6Y08td0F3XzUifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSTU5VVjNjbVpmYUV0eFVWcGxabGR5WkRKbFlYWmlTVGxRTVhkaU1reDJZMlZsTFY5Q1VrVkdUSGMzTTJGSVNGSmZTVUp2TTJ3emNYY3pURFJmYlU1VE0yTlNOMUY1ZGxGVlEwOWtURWg0Y2pGblpsWkdjbFZUUVU0dFFSSVhka1phTFdGMlVHZElaR0pHTUZCRlVIcGpUeTEzUVhjYUlrRkVjM0k1WmxKQ1pHSlVSbWRyVkVsemRHMW9SRlJuV0dGM1FtdFhSVGhmVVZFIiwiZmN2IjoiMyIsImVpIjoidkZaLWF2UGdIZGJGMFBFUHpjTy13QXciLCJxYyI6IkNoUnpaVzFoWjJ4MWRHbGtaU0J3YjNKMGJHRnVaQkFBR0FGOWpzMGdQdyIsInF1ZXN0aW9uIjoiSG93IG11Y2ggZG9lcyBvbmUgbW9udGggb2Ygc2VtYWdsdXRpZGUgY29zdD8iLCJsayI6IkdpdG9iM2NnYlhWamFDQmtiMlZ6SUc5dVpTQnRiMjUwYUNCdlppQnpaVzFoWjJ4MWRHbGtaU0JqYjNOMCIsImJzIjoiYzVXUVBRLUNNQkNHNDNxVGM2Y2JIUHhDdElselZfMEZUQTYxSExRSnBZUWVJZjU3SVN6aWdtNDNQTy1UOXozSVlIY0xQZVlCNzFnU1l5U3Z5NnBqbHhNV29jV052S0pHSDJxMlN1N0YxazZ3VzRLQjREd1QtOWR3R3g0b0R0aTBGRTNybnZTcFVQSWkwcGxfT1FNYVRwblZqQzRpVzBKalNUY1VHWnRLR3hwalh6MlZURVhTXzVPQUJ4ekhKYjR6ZHFoREVVTk4wMGdNeGV3SEprUldNaEVILXp1X1hyMEIiLCJpZCI6ImZjX3ZGWi1hdlBnSGRiRjBQRVB6Y08td0F3XzUifQ%3D%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Medical Weight Loss Program",
+      "link": "https://www.portlandplasticsurgerygroup.com/plastic-surgery/semaglutide-medical-weight-loss-program/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.portlandplasticsurgerygroup.com/plastic-surgery/semaglutide-medical-weight-loss-program/&ved=2ahUKEwjzrva35J6WAxXWIjQIHc2hD8gQFnoECDkQAQ",
+      "displayed_link": "https://www.portlandplasticsurgerygroup.com › semaglut...",
+      "snippet": "At MD Beauty Lab and Portland Plastic Surgery Group, the cost of semaglutide is $499 for a 4 week supply. The cost of tirzepatide is $699 for 4 week supply.",
+      "snippet_highlighted_words": [
+        "semaglutide is $499 for a 4 week supply"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "At MD Beauty Lab and Portland Plastic Surgery Group, the cost of semaglutide is $499 for a 4 week supply. The cost of tirzepatide is $699 for 4 week supply.",
+          "source_info_link": "https://www.portlandplasticsurgerygroup.com/plastic-surgery/semaglutide-medical-weight-loss-program/"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.portlandplasticsurgerygroup.com/plastic-surgery/semaglutide-medical-weight-loss-program/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.portlandplasticsurgerygroup.com%2Fplastic-surgery%2Fsemaglutide-medical-weight-loss-program%2F",
+      "source": "Portland Plastic Surgery Group",
+      "read_more_link": "https://www.portlandplasticsurgerygroup.com/plastic-surgery/semaglutide-medical-weight-loss-program/#:~:text=At%20MD%20Beauty%20Lab%20and,%24699%20for%204%20week%20supply."
+    },
+    {
+      "position": 2,
+      "title": "Compound Semaglutide for Clinics in Portland, OR",
+      "link": "https://promisepharmacy.com/providers/glp1/semaglutide/portland-or/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://promisepharmacy.com/providers/glp1/semaglutide/portland-or/&ved=2ahUKEwjzrva35J6WAxXWIjQIHc2hD8gQFnoECDQQAQ",
+      "displayed_link": "https://promisepharmacy.com › ... › Semaglutide",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEU_OFs6NVk1M1gwMFZZRmV4WHJwVG5NQGCjcoW2fo-db4P6qLHXkp_1pa6LZHqXa4DmnKe9gpLzpK1pUGvMjJokK1MrLlXtoKpDOl3dlqJhS2hbSGYdKFGpdogNIk7IiZdmDSmBAAAAi0lEQVR4Ac3QRQLEIAwF0J-kHuru9z_l6LKh6-LwcDw4EAEsbFoQRhInaRIbzJm6UDXPtZArlnmVV2mdN9qSgU3XyxCMTScG5hMBkjU5Gzj3AGjJ85UMHG4w53-tbF2o3ljwudBg4Kgu20fPU9x-8wnzEdbnHjBMHEiECR6EHT6ofqSw3hleFcbTwxsIVAfylsO1iwAAAABJRU5ErkJggg.png",
+      "snippet": "Licensed 503A semaglutide compounding for weight loss clinics, telehealth platforms, and medical practices. Third-party tested, wholesale pricing, 42-state ...",
+      "snippet_highlighted_words": [
+        "semaglutide compounding"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Licensed 503A semaglutide compounding for weight loss clinics, telehealth platforms, and medical practices. Third-party tested, wholesale pricing, 42-state ...",
+          "source_info_link": "https://promisepharmacy.com/providers/glp1/semaglutide/portland-or/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEU_OFs6NVk1M1gwMFZZRmV4WHJwVG5NQGCjcoW2fo-db4P6qLHXkp_1pa6LZHqXa4DmnKe9gpLzpK1pUGvMjJokK1MrLlXtoKpDOl3dlqJhS2hbSGYdKFGpdogNIk7IiZdmDSmBAAAAi0lEQVR4Ac3QRQLEIAwF0J-kHuru9z_l6LKh6-LwcDw4EAEsbFoQRhInaRIbzJm6UDXPtZArlnmVV2mdN9qSgU3XyxCMTScG5hMBkjU5Gzj3AGjJ85UMHG4w53-tbF2o3ljwudBg4Kgu20fPU9x-8wnzEdbnHjBMHEiECR6EHT6ofqSw3hleFcbTwxsIVAfylsO1iwAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://promisepharmacy.com/providers/glp1/semaglutide/portland-or/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fpromisepharmacy.com%2Fproviders%2Fglp1%2Fsemaglutide%2Fportland-or%2F",
+      "source": "Promise Pharmacy",
+      "read_more_link": "https://promisepharmacy.com/providers/glp1/semaglutide/portland-or/#:~:text=Licensed%20503A%20semaglutide%20compounding%20for,tested%2C%20wholesale%20pricing%2C%2042%2Dstate%20shipping."
+    },
+    {
+      "position": 3,
+      "title": "Looking for Wegovy, Ozempic, or Semaglutide in Portland? ...",
+      "link": "https://www.pdxmonthly.com/health-and-wellness/2023/08/weight-loss-wegovy-ozempic-semaglutide-portland",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.pdxmonthly.com/health-and-wellness/2023/08/weight-loss-wegovy-ozempic-semaglutide-portland&ved=2ahUKEwjzrva35J6WAxXWIjQIHc2hD8gQFnoECDoQAQ",
+      "displayed_link": "https://www.pdxmonthly.com › 2023/08 › weight-loss-...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAclBMVEVHcEzTRDbTRDTRQzPSRzjRQzPSQzPRQzPRQzPRQzPRQzPRQzPRQzPQPCrPMx7RQzPbc2rvxcHyzszvtrPcfnbOKxHhj4j____77ezRQzP____hCwDnW1TjLB_55OPmpJ_329nMHQDOLRT-_Pz______fxUWzvpAAAAJnRSTlMABQ3_-uspiaLA3852__5P-Pf6-_f_9__6t_n_-P74-fj91dbk7xEjpMAAAADUSURBVHgBzdBFYsMwEAXQxCg2M9P9r1iPwFBaFfI3giecxy_maX1jtuN6twmI7lu2bfsGPIRtGawn9i7xLEQZoo59RC-GLhc6_I4BWBhFUbwnSbMb-oB5YVKqoyuFCPpOHhVFncSgci9TSGyICHdsmnbXEO61zGMhPAXsmr4oBkD_Mxw12uonN-z0sfpB7IptWRR9dlbINXj_CjGVPbEuB6HGrj71PHYS2a18N8zsM6aykEzt_BRFXMNjxlOfoKiqMKXzsq7rtm3CdV1CCKXUerxc3gCw1RMUZAaCeAAAAABJRU5ErkJggg.png",
+      "date": "Aug 30, 2023",
+      "snippet": "BioLounge, a Slabtown health clinic that offers services like “30-day hormone detox,” sells a three- to six-month semaglutide program for a $250 ...",
+      "snippet_highlighted_words": [
+        "BioLounge, a Slabtown health clinic"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "BioLounge, a Slabtown health clinic that offers services like “30-day hormone detox,” sells a three- to six-month semaglutide program for a $250 ...",
+          "source_info_link": "https://www.pdxmonthly.com/health-and-wellness/2023/08/weight-loss-wegovy-ozempic-semaglutide-portland",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAclBMVEVHcEzTRDbTRDTRQzPSRzjRQzPSQzPRQzPRQzPRQzPRQzPRQzPRQzPQPCrPMx7RQzPbc2rvxcHyzszvtrPcfnbOKxHhj4j____77ezRQzP____hCwDnW1TjLB_55OPmpJ_329nMHQDOLRT-_Pz______fxUWzvpAAAAJnRSTlMABQ3_-uspiaLA3852__5P-Pf6-_f_9__6t_n_-P74-fj91dbk7xEjpMAAAADUSURBVHgBzdBFYsMwEAXQxCg2M9P9r1iPwFBaFfI3giecxy_maX1jtuN6twmI7lu2bfsGPIRtGawn9i7xLEQZoo59RC-GLhc6_I4BWBhFUbwnSbMb-oB5YVKqoyuFCPpOHhVFncSgci9TSGyICHdsmnbXEO61zGMhPAXsmr4oBkD_Mxw12uonN-z0sfpB7IptWRR9dlbINXj_CjGVPbEuB6HGrj71PHYS2a18N8zsM6aykEzt_BRFXMNjxlOfoKiqMKXzsq7rtm3CdV1CCKXUerxc3gCw1RMUZAaCeAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.pdxmonthly.com/health-and-wellness/2023/08/weight-loss-wegovy-ozempic-semaglutide-portland&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.pdxmonthly.com%2Fhealth-and-wellness%2F2023%2F08%2Fweight-loss-wegovy-ozempic-semaglutide-portland",
+      "source": "Portland Monthly",
+      "read_more_link": "https://www.pdxmonthly.com/health-and-wellness/2023/08/weight-loss-wegovy-ozempic-semaglutide-portland#:~:text=BioLounge%2C%20a%20Slabtown%20health%20clinic,weeks%20and%20every%20three%20months."
+    },
+    {
+      "position": 4,
+      "title": "Pro-GLP-1 Providers in Portland, OR? : r/Semaglutide",
+      "link": "https://www.reddit.com/r/Semaglutide/comments/18j5l5m/proglp1_providers_in_portland_or/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/Semaglutide/comments/18j5l5m/proglp1_providers_in_portland_or/&ved=2ahUKEwjzrva35J6WAxXWIjQIHc2hD8gQFnoECDsQAQ",
+      "displayed_link": "20+ comments · 2 years ago",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PQD_NgD-XS32dlf5vK3____64dusLADUz9H-jXLOPAoSHiFrLBm3uLn3_f7jVS_b6e77pJDJo6H718__RQDw9ffs5-jm8fPIXlHqKwD5-PjolIP_VgP_SQLQ2uAyODvQ4ekABAhqcHK4ptuCAAAAHnRSTlMAPobB7P9mHdb__________________________8J6YdtgAAABWUlEQVR4AWySYZNDMBCGWyw2SI9TGnWqILT____dm6Enc-MZH8Qz2V3Je_rj7Lgekec659N_fIgPnn-yCULaYaYwsCqShYhiQXQ-dJxIedltQDZfqZQyY6K1st3vO78WsiyNDI3zySK_caJUygTMzN7eTnxdBXMcb3-0TsMC30RUJfciqSIs8JCZycHwWV1n2UVuXDKzxsDOySWu5AGVoB_TUh5imhJFpQTNfav7uDcSlBERJLUN9LOLewn6LnpCNS0EyvKg-vLRjVRLUIuxe8hSDYyyLqatyr68jdO6cxpvWGIeDOQQujagNs7YuumbJmYiZz0E3aJvMc95Ps8F-rV6PQQ0JY4XpVqVv0Cu2lYps9HbDp6HRS9Kv1-vt1Z4HeDI_1yZiFMNFIzWqYkChftl8zSkegE6HSYmENgxYYQHRGzUHiLHyh3ModvZo7nHxA71ofwdSnYAAPpVIo4RUPiIAAAAAElFTkSuQmCC.png",
+      "snippet": "Go see Jeff Grim at BioLounge 971-770-1655. Best price I found in PDX/vancouver. Down 51 lbs since August. Good luck!",
+      "snippet_highlighted_words": [
+        "Jeff Grim at BioLounge 971-770-1655"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Go see Jeff Grim at BioLounge 971-770-1655. Best price I found in PDX/vancouver. Down 51 lbs since August. Good luck!",
+          "source_info_link": "https://www.reddit.com/r/Semaglutide/comments/18j5l5m/proglp1_providers_in_portland_or/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PQD_NgD-XS32dlf5vK3____64dusLADUz9H-jXLOPAoSHiFrLBm3uLn3_f7jVS_b6e77pJDJo6H718__RQDw9ffs5-jm8fPIXlHqKwD5-PjolIP_VgP_SQLQ2uAyODvQ4ekABAhqcHK4ptuCAAAAHnRSTlMAPobB7P9mHdb__________________________8J6YdtgAAABWUlEQVR4AWySYZNDMBCGWyw2SI9TGnWqILT____dm6Enc-MZH8Qz2V3Je_rj7Lgekec659N_fIgPnn-yCULaYaYwsCqShYhiQXQ-dJxIedltQDZfqZQyY6K1st3vO78WsiyNDI3zySK_caJUygTMzN7eTnxdBXMcb3-0TsMC30RUJfciqSIs8JCZycHwWV1n2UVuXDKzxsDOySWu5AGVoB_TUh5imhJFpQTNfav7uDcSlBERJLUN9LOLewn6LnpCNS0EyvKg-vLRjVRLUIuxe8hSDYyyLqatyr68jdO6cxpvWGIeDOQQujagNs7YuumbJmYiZz0E3aJvMc95Ps8F-rV6PQQ0JY4XpVqVv0Cu2lYps9HbDp6HRS9Kv1-vt1Z4HeDI_1yZiFMNFIzWqYkChftl8zSkegE6HSYmENgxYYQHRGzUHiLHyh3ModvZo7nHxA71ofwdSnYAAPpVIo4RUPiIAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reddit.com/r/Semaglutide/comments/18j5l5m/proglp1_providers_in_portland_or/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reddit.com%2Fr%2FSemaglutide%2Fcomments%2F18j5l5m%2Fproglp1_providers_in_portland_or%2F",
+      "source": "Reddit · r/Semaglutide",
+      "read_more_link": "https://www.reddit.com/r/Semaglutide/comments/18j5l5m/proglp1_providers_in_portland_or/#:~:text=Go%20see%20Jeff%20Grim%20at,lbs%20since%20August.%20Good%20luck!"
+    },
+    {
+      "position": 5,
+      "title": "Compounding - Portland",
+      "link": "https://newerapharmacy.com/compounding/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://newerapharmacy.com/compounding/&ved=2ahUKEwjzrva35J6WAxXWIjQIHc2hD8gQFnoECDYQAQ",
+      "displayed_link": "https://newerapharmacy.com › compounding",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAATlBMVEVHcEzje0DmhkfjekDieD_ztWLztWLztmLje0DjekDztWLztWLztWLjeT_je0Dzt2PztWLje0DvjzPztWLztWLztWLje0DmgD3wn0jztWEJNPeIAAAAGnRSTlMAJQx2XjB2Vv_k8_-XmfOp6cH_JL3Xsf__BQ1e2RYAAACsSURBVHgB1NGFAYQwEETReBZ367_Rm7AEp4D7OA9H_FlSSoW51oa3rXPORyQirRIKaSF8mq3lOxYlcabKYnVE1DThgJahE32WDRFHgUaa2jlYjxtj4RnL7QYtI87psai2ezImG3YqC6WM-oL5eh56YNVZ3JF7ojh3w2z5wgk4sObujgTMssq5HAt3RwLG-iuWREX88Kk_ftlprfO_AaNMGFcESzJISkoOzrQHAPtFC-agBSMhAAAAAElFTkSuQmCC.png",
+      "snippet": "Semaglutide is indicated to treat type 2 diabetes mellitus, obesity, and for chronic weight management. Please call us 503-222-4822 if you have … 1286 SE ...",
+      "snippet_highlighted_words": [
+        "is indicated to treat type 2 diabetes mellitus, obesity, and for chronic weight management"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Semaglutide is indicated to treat type 2 diabetes mellitus, obesity, and for chronic weight management. Please call us 503-222-4822 if you have … 1286 SE ...",
+          "source_info_link": "https://newerapharmacy.com/compounding/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAATlBMVEVHcEzje0DmhkfjekDieD_ztWLztWLztmLje0DjekDztWLztWLztWLjeT_je0Dzt2PztWLje0DvjzPztWLztWLztWLje0DmgD3wn0jztWEJNPeIAAAAGnRSTlMAJQx2XjB2Vv_k8_-XmfOp6cH_JL3Xsf__BQ1e2RYAAACsSURBVHgB1NGFAYQwEETReBZ367_Rm7AEp4D7OA9H_FlSSoW51oa3rXPORyQirRIKaSF8mq3lOxYlcabKYnVE1DThgJahE32WDRFHgUaa2jlYjxtj4RnL7QYtI87psai2ezImG3YqC6WM-oL5eh56YNVZ3JF7ojh3w2z5wgk4sObujgTMssq5HAt3RwLG-iuWREX88Kk_ftlprfO_AaNMGFcESzJISkoOzrQHAPtFC-agBSMhAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://newerapharmacy.com/compounding/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fnewerapharmacy.com%2Fcompounding%2F",
+      "source": "NewEra Pharmacy"
+    },
+    {
+      "position": 6,
+      "title": "Semaglutide In Portland, OR | Weight Loss Medication",
+      "link": "https://www.drheatherfriedman.com/semaglutide",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.drheatherfriedman.com/semaglutide&ved=2ahUKEwjzrva35J6WAxXWIjQIHc2hD8gQFnoECDcQAQ",
+      "displayed_link": "https://www.drheatherfriedman.com › semaglutide",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAAAAABWESUoAAAA_0lEQVR4AazSIQzDIBAF0O-rJ-fmVeVUzVxNFT5TtSj0VN10FT5BNqmdQuJq8KYzJJgmJCykWQoTYIYidy8_BwBfWP8D5p0HK2Cz4DZdVQ5oeOgcYHxBdga4_hkVV6pToIjDdvQtCEvB8BqGKIA9GpWCZoU7-uYyknQG0_ZTFMD7yqZAgsRz36B8CkaYqGJwxLkd1LO3x1NQyO-JXtABuMpS4LHXtjvuHdBSRjvUiw_A4Eq9hwhtjvHMvddyEkKG1AAUWLi9U8M69KvD8_eq53rfSiFt4PQXuC0ucNbmvxyd6jxo5DkPsFQFoEtAXQpgJgXQic_wK9hWQv28SQAAALYmpbZ0fxJpAAAAAElFTkSuQmCC.png",
+      "snippet": "Experience sustainable weight loss with Semaglutide in Portland, a revolutionary medication that curbs appetite. Broadway Street Portland, OR 97232",
+      "snippet_highlighted_words": [
+        "Semaglutide",
+        "Portland",
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Experience sustainable weight loss with Semaglutide in Portland, a revolutionary medication that curbs appetite. Broadway Street Portland, OR 97232",
+          "source_info_link": "https://www.drheatherfriedman.com/semaglutide",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAAAAABWESUoAAAA_0lEQVR4AazSIQzDIBAF0O-rJ-fmVeVUzVxNFT5TtSj0VN10FT5BNqmdQuJq8KYzJJgmJCykWQoTYIYidy8_BwBfWP8D5p0HK2Cz4DZdVQ5oeOgcYHxBdga4_hkVV6pToIjDdvQtCEvB8BqGKIA9GpWCZoU7-uYyknQG0_ZTFMD7yqZAgsRz36B8CkaYqGJwxLkd1LO3x1NQyO-JXtABuMpS4LHXtjvuHdBSRjvUiw_A4Eq9hwhtjvHMvddyEkKG1AAUWLi9U8M69KvD8_eq53rfSiFt4PQXuC0ucNbmvxyd6jxo5DkPsFQFoEtAXQpgJgXQic_wK9hWQv28SQAAALYmpbZ0fxJpAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.drheatherfriedman.com/semaglutide&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.drheatherfriedman.com%2Fsemaglutide",
+      "source": "Dr. Heather Friedman"
+    },
+    {
+      "position": 7,
+      "title": "Ozempic Weight Loss Injections & Clinics Near You - Oregon",
+      "link": "https://klinic.com/ozempic/oregon/portland",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://klinic.com/ozempic/oregon/portland&ved=2ahUKEwjzrva35J6WAxXWIjQIHc2hD8gQFnoECGAQAQ",
+      "displayed_link": "https://klinic.com › Ozempic › Oregon",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEwY37US1LUW3LUY37UY37UT1rYOybUW27UU2LUR0bUHsbQR1LYS1LUS0rUR0bUR0LUPzbUNyrQJwLQMxrQKw7QKw7QJwLQFuLUCpbQHv7UGu7QFtbQFtbQFtbQEsrQCqbQDr7QCqbQCqbQCqrQBobQBp7QBo7MAm7MAn7MAmLMAmLPhtg_BAAAAK3RSTlMA_3j-WeUpDYr_oAU2_1T_0___tv-j__5DGSX_oP-J_3H-YOD_tP__y_-YJbwgcgAAALhJREFUeAGFygMWxEAURNEa21bs7H9_81Md8x40XmHQaNwXR5NpdxSzeVekBVpNaIlWK1qDNluaZ3FHKo53yj6LB2LcH5QjMidiPJ-UOTJnSuL4rFyQu9KNN2WB3J0k3tTtsQXRgyQ-X-8Eyj70lct3g7rLj5ErDTUL_Sck_hIGajRd1yXqZFq1uvmaEs2U_azll-ydnFurG8D1cjKts_1MgCYrTNWjYnRGimLRFbGJuiLry-2MzAD-E28ZjAt2PRAAAAAASUVORK5CYII.png",
+      "snippet": "Klinic in Portland does not prescribe Ozempic. These medications are available through Klinic. If considering semaglutide weight loss in Portland, Wegovy is ...",
+      "snippet_highlighted_words": [
+        "semaglutide weight loss in Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Klinic in Portland does not prescribe Ozempic. These medications are available through Klinic. If considering semaglutide weight loss in Portland, Wegovy is ...",
+          "source_info_link": "https://klinic.com/ozempic/oregon/portland",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEwY37US1LUW3LUY37UY37UT1rYOybUW27UU2LUR0bUHsbQR1LYS1LUS0rUR0bUR0LUPzbUNyrQJwLQMxrQKw7QKw7QJwLQFuLUCpbQHv7UGu7QFtbQFtbQFtbQEsrQCqbQDr7QCqbQCqbQCqrQBobQBp7QBo7MAm7MAn7MAmLMAmLPhtg_BAAAAK3RSTlMA_3j-WeUpDYr_oAU2_1T_0___tv-j__5DGSX_oP-J_3H-YOD_tP__y_-YJbwgcgAAALhJREFUeAGFygMWxEAURNEa21bs7H9_81Md8x40XmHQaNwXR5NpdxSzeVekBVpNaIlWK1qDNluaZ3FHKo53yj6LB2LcH5QjMidiPJ-UOTJnSuL4rFyQu9KNN2WB3J0k3tTtsQXRgyQ-X-8Eyj70lct3g7rLj5ErDTUL_Sck_hIGajRd1yXqZFq1uvmaEs2U_azll-ydnFurG8D1cjKts_1MgCYrTNWjYnRGimLRFbGJuiLry-2MzAD-E28ZjAt2PRAAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://klinic.com/ozempic/oregon/portland&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fklinic.com%2Fozempic%2Foregon%2Fportland",
+      "source": "Klinic Care"
+    },
+    {
+      "position": 8,
+      "title": "GLP-1 Medications in Portland, OR",
+      "link": "https://www.thriveportland.com/glp-1-medications/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.thriveportland.com/glp-1-medications/&ved=2ahUKEwjzrva35J6WAxXWIjQIHc2hD8gQFnoECDUQAQ",
+      "displayed_link": "https://www.thriveportland.com › glp-1-medications",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAqFBMVEX_______3-___y6NrawojYtnPTsG3XuX3hy6H8-fT__v_9_Pnt38b59u7KnTvMnj_LmS348eHv4sz-__vy8OHLmjPXvYL39uzPmjDTtHXv6tnRqVrHljPUrmPZtn7dyZrInjfKn0DNpUvn3cDs5s3o1rzHlR_InSzRplLm1rPRqmLcvorewZPdyqHJpVDLoEjHoDvVwH3l2bfFlR3Rs2zRmT_Hp0zx6Mn_rcQSAAAB50lEQVR4AW2S52KCMBRGv1wHBEhuFGMcoASQ4epu3__Jund7snN-3YEvBEBvxz8MhqPxOAglfhFRnChKNJvxBJMpUhGJTylmyth57BZLrNZZjgFSfLLZqsLrMq1kvdB6DL_DO0TLJpStZztEWrJ_ll1T0but8ryXe9-yR50VtjwgyMcOACjCCymozhvXN8cZKAUAEREIJ3--2Lr182_gwgTJMkBelpcDAgg7yzpAZ01PUlFgsm2smbWCQKpi9p7Tk70wK8LWejNLrLcHkgS6ihPLtkduiw1Jqxchci68qyoA3RzVhWlqcSyMuG7OFQ5NmyvFISAubKCwmlYx4jp2M5Cqaof6InuR3uYKalXHECp1CpjVqxiJt1sA65d8mpsd9WWTJje3NTaNvYpntgcwVwPDRYhbw0sow-0Oa767j64TApQombU4ZWwfgIPlzCXWZ8PIAQKJ8XqELjMhxTIdW3uS7FlL8SJPmvVWcrDCwYVT9PsRdcWFnoAAgEAQwGTZqN68tQl9VnswCq7l6N7eMdXW8n6L4eYqwjvDJnTtBRcHijV7naNrpvTeXSmGR6k583KaVgvmMc4JffarwEuD3TrpA9SdyeEIAl_E_Qz1hTVLmSZT_EIQuTAIgvm1IIFfUCTo_SY-5RNfwys3orQCagAAAABJRU5ErkJggg.png",
+      "snippet": "Achieve lasting weight loss with GLP-1 medications like semaglutide and tirzepatide at Thrive Aesthetic & Wellness in Portland, OR. Contact us today!",
+      "snippet_highlighted_words": [
+        "semaglutide"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Achieve lasting weight loss with GLP-1 medications like semaglutide and tirzepatide at Thrive Aesthetic & Wellness in Portland, OR. Contact us today!",
+          "source_info_link": "https://www.thriveportland.com/glp-1-medications/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAqFBMVEX_______3-___y6NrawojYtnPTsG3XuX3hy6H8-fT__v_9_Pnt38b59u7KnTvMnj_LmS348eHv4sz-__vy8OHLmjPXvYL39uzPmjDTtHXv6tnRqVrHljPUrmPZtn7dyZrInjfKn0DNpUvn3cDs5s3o1rzHlR_InSzRplLm1rPRqmLcvorewZPdyqHJpVDLoEjHoDvVwH3l2bfFlR3Rs2zRmT_Hp0zx6Mn_rcQSAAAB50lEQVR4AW2S52KCMBRGv1wHBEhuFGMcoASQ4epu3__Jund7snN-3YEvBEBvxz8MhqPxOAglfhFRnChKNJvxBJMpUhGJTylmyth57BZLrNZZjgFSfLLZqsLrMq1kvdB6DL_DO0TLJpStZztEWrJ_ll1T0but8ryXe9-yR50VtjwgyMcOACjCCymozhvXN8cZKAUAEREIJ3--2Lr182_gwgTJMkBelpcDAgg7yzpAZ01PUlFgsm2smbWCQKpi9p7Tk70wK8LWejNLrLcHkgS6ihPLtkduiw1Jqxchci68qyoA3RzVhWlqcSyMuG7OFQ5NmyvFISAubKCwmlYx4jp2M5Cqaof6InuR3uYKalXHECp1CpjVqxiJt1sA65d8mpsd9WWTJje3NTaNvYpntgcwVwPDRYhbw0sow-0Oa767j64TApQombU4ZWwfgIPlzCXWZ8PIAQKJ8XqELjMhxTIdW3uS7FlL8SJPmvVWcrDCwYVT9PsRdcWFnoAAgEAQwGTZqN68tQl9VnswCq7l6N7eMdXW8n6L4eYqwjvDJnTtBRcHijV7naNrpvTeXSmGR6k583KaVgvmMc4JffarwEuD3TrpA9SdyeEIAl_E_Qz1hTVLmSZT_EIQuTAIgvm1IIFfUCTo_SY-5RNfwys3orQCagAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.thriveportland.com/glp-1-medications/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.thriveportland.com%2Fglp-1-medications%2F",
+      "source": "Thrive Aesthetic & Wellness"
+    },
+    {
+      "position": 9,
+      "title": "Medical Weight Loss in Portland | Tirzepatide",
+      "link": "https://www.apresplasticsurgery.com/portland-med-spa/medical-weight-loss/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.apresplasticsurgery.com/portland-med-spa/medical-weight-loss/&ved=2ahUKEwjzrva35J6WAxXWIjQIHc2hD8gQFnoECDgQAQ",
+      "displayed_link": "https://www.apresplasticsurgery.com › portland-med-spa",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAP1BMVEVHcEwFBQUHBwcJCQkLCwsNDQ0ICAgFBQUaGhoREREWFhYBAQFDQ0OXl5dlZWUvLy9UVFSFhYW6urpzc3Pp6ensbgioAAAAC3RSTlMAIrv7________vD94NfcAAAFwSURBVHgBLZMBjsMwCASdFhbTTZy4vv-_9RbVW1kiDGNRKWnteL3NzRHR093N0vRk79chVrVgBFLRAGAGz7SjfQRTB4CL9exuEWHp8Wrd07x-0sXICEYmEHi3dM1WMnW8UIRbXR1NgrzSTDglKA6IRdv7bDOtRvb2Mk0UVrrtGbNi6jWgxgBBklYyitV0C0EDacbzGvfNRPW9_laLlEd_yPsi53dQQWbRRk_ImTe_ZGhkzHUzIJgtCI5Jfv86IwIkz-_f9URdC810Qg7rAHeXft5e14Z58vfMfp7kszrvp6vvMhHPZKx7cp3Pw3l2zvthmBXktQbnWFxrnrxG51iLaRDUjX3wIXX85Fwn1xhMoEUEFbCKnSpggoiooBq_SolqwGVWb1sGFJUVVRRUsO_LckyBcN9whx4ULGbuWZCblwWLoiots72L7gQisqB5SuzttZfZe8EBwaL9044ourGb7XV_L3V9Dhs6Ae9FC36O9g9SChiWJh8BVQAAAABJRU5ErkJggg.png",
+      "snippet": "Semaglutide weight loss injections works by mimicking a natural hormone that increases feelings of fullness and satisfaction, leading to reduced calorie intake.",
+      "snippet_highlighted_words": [
+        "Semaglutide weight loss injections"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Semaglutide weight loss injections works by mimicking a natural hormone that increases feelings of fullness and satisfaction, leading to reduced calorie intake.",
+          "source_info_link": "https://www.apresplasticsurgery.com/portland-med-spa/medical-weight-loss/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAP1BMVEVHcEwFBQUHBwcJCQkLCwsNDQ0ICAgFBQUaGhoREREWFhYBAQFDQ0OXl5dlZWUvLy9UVFSFhYW6urpzc3Pp6ensbgioAAAAC3RSTlMAIrv7________vD94NfcAAAFwSURBVHgBLZMBjsMwCASdFhbTTZy4vv-_9RbVW1kiDGNRKWnteL3NzRHR093N0vRk79chVrVgBFLRAGAGz7SjfQRTB4CL9exuEWHp8Wrd07x-0sXICEYmEHi3dM1WMnW8UIRbXR1NgrzSTDglKA6IRdv7bDOtRvb2Mk0UVrrtGbNi6jWgxgBBklYyitV0C0EDacbzGvfNRPW9_laLlEd_yPsi53dQQWbRRk_ImTe_ZGhkzHUzIJgtCI5Jfv86IwIkz-_f9URdC810Qg7rAHeXft5e14Z58vfMfp7kszrvp6vvMhHPZKx7cp3Pw3l2zvthmBXktQbnWFxrnrxG51iLaRDUjX3wIXX85Fwn1xhMoEUEFbCKnSpggoiooBq_SolqwGVWb1sGFJUVVRRUsO_LckyBcN9whx4ULGbuWZCblwWLoiots72L7gQisqB5SuzttZfZe8EBwaL9044ourGb7XV_L3V9Dhs6Ae9FC36O9g9SChiWJh8BVQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.apresplasticsurgery.com/portland-med-spa/medical-weight-loss/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.apresplasticsurgery.com%2Fportland-med-spa%2Fmedical-weight-loss%2F",
+      "source": "Après Plastic Surgery",
+      "read_more_link": "https://www.apresplasticsurgery.com/portland-med-spa/medical-weight-loss/#:~:text=Semaglutide%20weight%20loss%20injections%20works,leading%20to%20reduced%20calorie%20intake."
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Ozempic portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntqyCmCjxXHkHzABh7dvW_WettvSg:1786664636507&q=Ozempic+portland&sa=X&ved=2ahUKEwjzrva35J6WAxXWIjQIHc2hD8gQ1QJ6BAhbEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Ozempic+portland&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Tirzepatide Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntqyCmCjxXHkHzABh7dvW_WettvSg:1786664636507&q=Tirzepatide+Portland&sa=X&ved=2ahUKEwjzrva35J6WAxXWIjQIHc2hD8gQ1QJ6BAhfEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Tirzepatide+Portland&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Biolounge semaglutide",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntqyCmCjxXHkHzABh7dvW_WettvSg:1786664636507&q=Biolounge+semaglutide&sa=X&ved=2ahUKEwjzrva35J6WAxXWIjQIHc2hD8gQ1QJ6BAhdEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Biolounge+semaglutide&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Portland lipo",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntqyCmCjxXHkHzABh7dvW_WettvSg:1786664636507&q=Portland+lipo&sa=X&ved=2ahUKEwjzrva35J6WAxXWIjQIHc2hD8gQ1QJ6BAheEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Portland+lipo&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Lipo 360 Portland, Oregon",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntqyCmCjxXHkHzABh7dvW_WettvSg:1786664636507&q=Lipo+360+Portland,+Oregon&sa=X&ved=2ahUKEwjzrva35J6WAxXWIjQIHc2hD8gQ1QJ6BAhYEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Lipo+360+Portland%2C+Oregon&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Peptide Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntqyCmCjxXHkHzABh7dvW_WettvSg:1786664636507&q=Peptide+Portland&sa=X&ved=2ahUKEwjzrva35J6WAxXWIjQIHc2hD8gQ1QJ6BAhcEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Peptide+Portland&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Panniculectomy portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntqyCmCjxXHkHzABh7dvW_WettvSg:1786664636507&q=Panniculectomy+portland&sa=X&ved=2ahUKEwjzrva35J6WAxXWIjQIHc2hD8gQ1QJ6BAhaEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Panniculectomy+portland&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Portland medical weight loss",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntqyCmCjxXHkHzABh7dvW_WettvSg:1786664636507&q=Portland+medical+weight+loss&sa=X&ved=2ahUKEwjzrva35J6WAxXWIjQIHc2hD8gQ1QJ6BAhZEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Portland+medical+weight+loss&start=0"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=semaglutide+portland&oq=semaglutide+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=semaglutide+portland&oq=semaglutide+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+      "3": "https://www.google.com/search?q=semaglutide+portland&oq=semaglutide+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=20&sourceid=chrome&ie=UTF-8",
+      "4": "https://www.google.com/search?q=semaglutide+portland&oq=semaglutide+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=30&sourceid=chrome&ie=UTF-8",
+      "5": "https://www.google.com/search?q=semaglutide+portland&oq=semaglutide+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=semaglutide+portland&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=semaglutide+portland&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=semaglutide+portland&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=semaglutide+portland&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=semaglutide+portland&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=semaglutide+portland&start=40"
+    }
+  }
+}

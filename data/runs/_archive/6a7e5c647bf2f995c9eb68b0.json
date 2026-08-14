@@ -1,0 +1,388 @@
+{
+  "search_metadata": {
+    "id": "6a7e5c647bf2f995c9eb68b0",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/MDdrbX06H8qBBPKMjk5PFg/6a7e5c647bf2f995c9eb68b0.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/MDdrbX06H8qBBPKMjk5PFg/6a7e5c647bf2f995c9eb68b0.json_with_pixel_position",
+    "created_at": "2026-08-14 00:08:04 UTC",
+    "processed_at": "2026-08-14 00:08:04 UTC",
+    "google_url": "https://www.google.com/search?q=nurse+injector+portland&oq=nurse+injector+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=90&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/MDdrbX06H8qBBPKMjk5PFg/6a7e5c647bf2f995c9eb68b0.html",
+    "total_time_taken": 6.77
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "nurse injector portland",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 90,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "nurse injector portland",
+    "total_results": 131,
+    "page_number": 10,
+    "time_taken_displayed": 0.4,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Complete Aesthetics Training Institute | Portland OR",
+      "link": "https://www.facebook.com/completeaestheticstraining/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.facebook.com/completeaestheticstraining/&ved=2ahUKEwjko6jt6Z6WAxU2BdsEHd7fA-g4WhAWegQIFBAB",
+      "displayed_link": "880+ followers",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwHZv8HaP8IZ_8IZ_8IZv8IaP8IZ_8HZv8Haf8IZ_8IaP8IZ_8AXv8AV_8AYv-SqP_P1__m6__e5f9wlP____-tvP9jiv82c_8IZ_8Iaf-fsf________8AW_-wrobhAAAAH3RSTlMAM4bC6v1h7v8Z3UL_______7_________wRiFwenBhp_Z0gAAAOhJREFUeAFtk0UWwzAMBWWHFHOZe_9bBn9Nr7Mdg5AiQjZt17WNFFTTDxwZ-kKNigvUmJw2XGF0dByx1jlnPTPDjiYqDofj8XQ4L9bsL6vozpedq13_3eJk4G-XXPIac8zBHUs5EIl48Q4Tws3ziiAZ5f7j3Vq7O5b0iOGE1Z0cRxpqS3mwSbbU4VHndukW8GwHiQ_BzUO2KceIw7MIqJBHyIZk_WwKSv6KcD_frlsqt_P5joBELJ-3iNZD8YDC_82zz1pWS5U1u5bmmY1JLdMQmVoaOIxmIdVYDXWUxVAD8Xp_FvnN1mEG0f0e5ixC4ikAAAAASUVORK5CYII.png",
+      "snippet": "All trainings & model treatments are overseen by our Medical Director, Geneva Richardson, MSN, FNP-BC. 󱞴 Beauty, cosmetic & personal care.",
+      "snippet_highlighted_words": [
+        "cosmetic"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "All trainings & model treatments are overseen by our Medical Director, Geneva Richardson, MSN, FNP-BC. 󱞴 Beauty, cosmetic & personal care.",
+          "source_info_link": "https://www.facebook.com/completeaestheticstraining/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwHZv8HaP8IZ_8IZ_8IZv8IaP8IZ_8HZv8Haf8IZ_8IaP8IZ_8AXv8AV_8AYv-SqP_P1__m6__e5f9wlP____-tvP9jiv82c_8IZ_8Iaf-fsf________8AW_-wrobhAAAAH3RSTlMAM4bC6v1h7v8Z3UL_______7_________wRiFwenBhp_Z0gAAAOhJREFUeAFtk0UWwzAMBWWHFHOZe_9bBn9Nr7Mdg5AiQjZt17WNFFTTDxwZ-kKNigvUmJw2XGF0dByx1jlnPTPDjiYqDofj8XQ4L9bsL6vozpedq13_3eJk4G-XXPIac8zBHUs5EIl48Q4Tws3ziiAZ5f7j3Vq7O5b0iOGE1Z0cRxpqS3mwSbbU4VHndukW8GwHiQ_BzUO2KceIw7MIqJBHyIZk_WwKSv6KcD_frlsqt_P5joBELJ-3iNZD8YDC_82zz1pWS5U1u5bmmY1JLdMQmVoaOIxmIdVYDXWUxVAD8Xp_FvnN1mEG0f0e5ixC4ikAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.facebook.com/completeaestheticstraining/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.facebook.com%2Fcompleteaestheticstraining%2F",
+      "source": "Facebook · Complete Aesthetics Training Institute",
+      "read_more_link": "https://www.facebook.com/completeaestheticstraining/#:~:text=All%20trainings%20%26%20model%20treatments,Beauty%2C%20cosmetic%20%26%20personal%20care"
+    },
+    {
+      "position": 2,
+      "title": "Rn Injector Jobs in Portland, OR (NOW HIRING)",
+      "link": "https://www.ziprecruiter.com/Jobs/Rn-Injector/-in-Portland,OR",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.ziprecruiter.com/Jobs/Rn-Injector/-in-Portland,OR&ved=2ahUKEwjko6jt6Z6WAxU2BdsEHd7fA-g4WhAWegQIGhAB",
+      "displayed_link": "https://www.ziprecruiter.com › ... › Rn Injector Jobs",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAPFBMVEVHcEwAIyUAIyUBIyUAIyUAISUAGiMCJSUbYzcgbztH4mNF22EAAh4AESEqi0Q1rFBAzVwtlkg6vVYZWzR6wT5nAAAAA3RSTlMATNwp31ooAAAAwklEQVR4Aa3TQRKDIAwFUEWJKAmEcP-7Vh3itEFd9a-cPP8iAwzD6KbbuHG3-THj4PTTQ4vXiRsmtSW0LKrThbBuLSvcYTzzX8QLA1qklGNLTvSL3nPRZmLwBiUoVvHPGKRvVsXaI4uisMGZhPnUjVmo2xMxcIwcEM2erV23rbaWQQ-EOSOB75EolMycSyCySGmfryJryZzIYkQiLAUJMaJB5Ap7fS9BZYsLwvHHMQe7ih64HnRDN3_raRr3eqlfn8MHhzkTceQ2NrIAAAAASUVORK5CYII.png",
+      "snippet": "Aesthetics Injectables Registered Nurse Injector - Portland, Oregon Job#16827039 A growing boutique aesthetic and wellness practice in western Oregon is seeking ...",
+      "snippet_highlighted_words": [
+        "Nurse Injector",
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Aesthetics Injectables Registered Nurse Injector - Portland, Oregon Job#16827039 A growing boutique aesthetic and wellness practice in western Oregon is seeking ...",
+          "source_info_link": "https://www.ziprecruiter.com/Jobs/Rn-Injector/-in-Portland,OR",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAPFBMVEVHcEwAIyUAIyUBIyUAIyUAISUAGiMCJSUbYzcgbztH4mNF22EAAh4AESEqi0Q1rFBAzVwtlkg6vVYZWzR6wT5nAAAAA3RSTlMATNwp31ooAAAAwklEQVR4Aa3TQRKDIAwFUEWJKAmEcP-7Vh3itEFd9a-cPP8iAwzD6KbbuHG3-THj4PTTQ4vXiRsmtSW0LKrThbBuLSvcYTzzX8QLA1qklGNLTvSL3nPRZmLwBiUoVvHPGKRvVsXaI4uisMGZhPnUjVmo2xMxcIwcEM2erV23rbaWQQ-EOSOB75EolMycSyCySGmfryJryZzIYkQiLAUJMaJB5Ap7fS9BZYsLwvHHMQe7ih64HnRDN3_raRr3eqlfn8MHhzkTceQ2NrIAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.ziprecruiter.com/Jobs/Rn-Injector/-in-Portland,OR&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.ziprecruiter.com%2FJobs%2FRn-Injector%2F-in-Portland%2COR",
+      "source": "ZipRecruiter",
+      "read_more_link": "https://www.ziprecruiter.com/Jobs/Rn-Injector/-in-Portland,OR#:~:text=Aesthetics%20Injectables%20Registered%20Nurse%20Injector,is%20seeking%20an%20experienced%20Aesthetic"
+    },
+    {
+      "position": 3,
+      "title": "DO THIS & you'll become an aesthetic nurse in 2025| Become ...",
+      "link": "https://www.youtube.com/watch?v=U5z_lPbmKdE",
+      "displayed_link": "12.8K+ views · 1 year ago",
+      "thumbnail": "https://serpapi.com/searches/6a7e5c647bf2f995c9eb68b0/images/mxbdLAWNgEjvvt-AW_mMD5f3wSn1HD58Jp3v1BspO0A.jpeg",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "If you dream of become an aesthetic nurse or a cosmetic nurse injector in 2025, this video will offer you some straight forward yet, ...",
+      "duration": "15:05",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Is it really hard to get into?",
+          "link": "https://www.youtube.com/watch?v=U5z_lPbmKdE&t=0"
+        },
+        {
+          "time": "01:25",
+          "title": "What really is an aesthetic nurse?",
+          "link": "https://www.youtube.com/watch?v=U5z_lPbmKdE&t=85"
+        },
+        {
+          "time": "02:40",
+          "title": "How to become an aesthetic nurse?",
+          "link": "https://www.youtube.com/watch?v=U5z_lPbmKdE&t=160"
+        },
+        {
+          "time": "03:30",
+          "title": "How much experience is needed?",
+          "link": "https://www.youtube.com/watch?v=U5z_lPbmKdE&t=210"
+        },
+        {
+          "time": "04:26",
+          "title": "Stand out from the crowd..",
+          "link": "https://www.youtube.com/watch?v=U5z_lPbmKdE&t=266"
+        },
+        {
+          "time": "06:26",
+          "title": "THIS is where to find job postings",
+          "link": "https://www.youtube.com/watch?v=U5z_lPbmKdE&t=386"
+        },
+        {
+          "time": "07:23",
+          "title": "The most forgotten tip",
+          "link": "https://www.youtube.com/watch?v=U5z_lPbmKdE&t=443"
+        },
+        {
+          "time": "08:43",
+          "title": "Put THIS on your resume!",
+          "link": "https://www.youtube.com/watch?v=U5z_lPbmKdE&t=523"
+        },
+        {
+          "time": "10:30",
+          "title": "A high converting cover letter",
+          "link": "https://www.youtube.com/watch?v=U5z_lPbmKdE&t=630"
+        }
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "If you dream of become an aesthetic nurse or a cosmetic nurse injector in 2025, this video will offer you some straight forward yet, ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.youtube.com/watch?v=U5z_lPbmKdE&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DU5z_lPbmKdE",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTyDQvgB3rYOf_HKeCuumdOFbE1dpHZc9oGzA",
+      "source": "YouTube · Kieara Celina"
+    },
+    {
+      "position": 4,
+      "title": "Aesthetic Medicine | Regenerative Health Solutions | Portland ...",
+      "link": "https://www.regenerativehealthsolutions.com/aesthetic-medicine/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.regenerativehealthsolutions.com/aesthetic-medicine/&ved=2ahUKEwjko6jt6Z6WAxU2BdsEHd7fA-g4WhAWegQIHRAB",
+      "displayed_link": "https://www.regenerativehealthsolutions.com › aesthetic...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAolBMVEX____-___-9uz95c393cH_-fL___380Kf7qFj7kyv6kSf8rWL__e792LX7mzr7lDL7ljb6lzf6jyP92K3_zj__1mv_78L8voP7ljT7lTb9573_xSj_xS3_xCL_4pb_-OL7t3f7nUT_56v_xjT_xTH_0l7_3oj_2nv-79_7plL_0FL_8s37v4f_wQb_zkz94sj_67H8x5b906__9NT5jAX_35C5k404AAABYklEQVR4Aa2RV3bDIBAAF_UOWA0FcFNx7_b9rxZkHF70nYy6ZtsD-A-QZTuO7QJCCMCbGNcPwkgRxnai5IQ0izAhlBIyy4uy8n55r54xQhschrhhX1zIYr5AyNNyGRHKIhbXyyBarXnbdlz2lXb-jFKc-S4oLGcQrYJvFm-3DRuCdxZ82HejO3y6HkPKVsYlQggl1_rLzRiJHPjhcNpvRNud9TiXiOIdGK5rz1WpUrf0IxrepmtVilZWSLckUfrbeTDnrdRNa0xnuqVBSa7lTWXe39VM5qDKXt-faUTwEoFlgeHctfKg1yAihG19ZpvEg2xb4epiARtXNvPMQL1oxQY0TkgpwbEpOvC2lQ_9bseY0ia8eQiQOpNSFeU6ER2f0bjJUVq8qsWiGrhQDc_up8NlySJM1B5zqRCtcsUCDJa_m417rOlkn8AE-z6chOg6weX5ClMQQm716s_nfn7w4O98A3ubINdO7hJAAAAAAElFTkSuQmCC.png",
+      "date": "Aug 12, 2019",
+      "snippet": "I was honored that they were putting this trust into my hands and I became trained by some of the very best injectors in the industry. Because ...",
+      "snippet_highlighted_words": [
+        "injectors"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "I was honored that they were putting this trust into my hands and I became trained by some of the very best injectors in the industry. Because ...",
+          "source_info_link": "https://www.regenerativehealthsolutions.com/aesthetic-medicine/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAolBMVEX____-___-9uz95c393cH_-fL___380Kf7qFj7kyv6kSf8rWL__e792LX7mzr7lDL7ljb6lzf6jyP92K3_zj__1mv_78L8voP7ljT7lTb9573_xSj_xS3_xCL_4pb_-OL7t3f7nUT_56v_xjT_xTH_0l7_3oj_2nv-79_7plL_0FL_8s37v4f_wQb_zkz94sj_67H8x5b906__9NT5jAX_35C5k404AAABYklEQVR4Aa2RV3bDIBAAF_UOWA0FcFNx7_b9rxZkHF70nYy6ZtsD-A-QZTuO7QJCCMCbGNcPwkgRxnai5IQ0izAhlBIyy4uy8n55r54xQhschrhhX1zIYr5AyNNyGRHKIhbXyyBarXnbdlz2lXb-jFKc-S4oLGcQrYJvFm-3DRuCdxZ82HejO3y6HkPKVsYlQggl1_rLzRiJHPjhcNpvRNud9TiXiOIdGK5rz1WpUrf0IxrepmtVilZWSLckUfrbeTDnrdRNa0xnuqVBSa7lTWXe39VM5qDKXt-faUTwEoFlgeHctfKg1yAihG19ZpvEg2xb4epiARtXNvPMQL1oxQY0TkgpwbEpOvC2lQ_9bseY0ia8eQiQOpNSFeU6ER2f0bjJUVq8qsWiGrhQDc_up8NlySJM1B5zqRCtcsUCDJa_m417rOlkn8AE-z6chOg6weX5ClMQQm716s_nfn7w4O98A3ubINdO7hJAAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.regenerativehealthsolutions.com/aesthetic-medicine/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.regenerativehealthsolutions.com%2Faesthetic-medicine%2F",
+      "source": "regenerativehealthsolutions.com",
+      "read_more_link": "https://www.regenerativehealthsolutions.com/aesthetic-medicine/#:~:text=I%20was%20honored%20that%20they,injectors%20in%20the%20industry.%20Because"
+    },
+    {
+      "position": 5,
+      "title": "Leana Coulter RN, BSN (@leana.aesthetics)",
+      "link": "https://www.instagram.com/leana.aesthetics/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.instagram.com/leana.aesthetics/&ved=2ahUKEwjko6jt6Z6WAxU2BdsEHd7fA-g4WhAWegQIGxAB",
+      "displayed_link": "1.4K+ followers",
+      "favicon": "https://serpapi.com/searches/6a7e5c647bf2f995c9eb68b0/images/mxbdLAWNgEjvvt-AW_mMDwLIF-eSJKe7Lf0GLPBGXlo.png",
+      "snippet": "aesthetic nurse injector Portland, Oregon WW finalist: best medspa in PDX → specializing in facial balancing + natural results book here ⬇️⬇️.",
+      "snippet_highlighted_words": [
+        "nurse injector Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "aesthetic nurse injector Portland, Oregon WW finalist: best medspa in PDX → specializing in facial balancing + natural results book here ⬇️⬇️.",
+          "source_info_link": "https://www.instagram.com/leana.aesthetics/",
+          "icon": "https://serpapi.com/searches/6a7e5c647bf2f995c9eb68b0/images/mxbdLAWNgEjvvt-AW_mMDynlEoBZcH0mQNcclV6ezoAGtU0RhofCtyokub0MpYlB.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.instagram.com/leana.aesthetics/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.instagram.com%2Fleana.aesthetics%2F",
+      "source": "Instagram · leana.aesthetics",
+      "read_more_link": "https://www.instagram.com/leana.aesthetics/#:~:text=aesthetic%20nurse%20injector%20%F0%9F%92%89,book%20here%20%E2%AC%87%EF%B8%8F%E2%AC%87%EF%B8%8F"
+    },
+    {
+      "position": 6,
+      "title": "Home | NUEN AESTHETICS STUDIO",
+      "link": "https://www.nuenaestheticsstudio.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.nuenaestheticsstudio.com/&ved=2ahUKEwjko6jt6Z6WAxU2BdsEHd7fA-g4WhAWegQIHhAB",
+      "displayed_link": "https://www.nuenaestheticsstudio.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAS1BMVEXn39jq4tvp4dro4NmQi4fCvLarpaDe1s-8tbDb082Zk4_Sy8W2sKp7dnOyrKfMxb-JhIDt5d3IwbuinJePioV3c2-FgX2loJvz6-PayVflAAABBElEQVR4AcxPh4EEIQgE1EXFk8WN_Vf6ejk08KPkDP8WCISOkAb_iXkME4cYBv8OUvApk5QJ5JLcV9DJVK9BFp3xOxgtpioxlGDxZygBuf4ICd5jDoi6ewDvghC66zoNtbWkLQSN3JmG2Aqqjr1sTiHyzFpUslsWSex5DQ2UwHHzbQXeUlHa9TgWQ3_6hZEBsNpe61SiTKM-51Z5Py98tEA9CtaB6Kx_umlgDpHu-7pOAzQEjP-6hZNDAZUkICKYUrceMN9sSlG8zqa7eakZZ7sHsXpzl2b59Cbr2YPz6dk9gpkKeNi7Xy5w6JQ5G9zBfYeEY_LgxmwJXxsN-hsUwVw7UAAAiv0LzNj1paIAAAAASUVORK5CYII.png",
+      "snippet": "Nuen Aesthetics in Portland offers luxury facial treatments, facial massage, and personalized services by an expert esthetician.",
+      "snippet_highlighted_words": [
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Nuen Aesthetics in Portland offers luxury facial treatments, facial massage, and personalized services by an expert esthetician.",
+          "source_info_link": "https://www.nuenaestheticsstudio.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAS1BMVEXn39jq4tvp4dro4NmQi4fCvLarpaDe1s-8tbDb082Zk4_Sy8W2sKp7dnOyrKfMxb-JhIDt5d3IwbuinJePioV3c2-FgX2loJvz6-PayVflAAABBElEQVR4AcxPh4EEIQgE1EXFk8WN_Vf6ejk08KPkDP8WCISOkAb_iXkME4cYBv8OUvApk5QJ5JLcV9DJVK9BFp3xOxgtpioxlGDxZygBuf4ICd5jDoi6ewDvghC66zoNtbWkLQSN3JmG2Aqqjr1sTiHyzFpUslsWSex5DQ2UwHHzbQXeUlHa9TgWQ3_6hZEBsNpe61SiTKM-51Z5Py98tEA9CtaB6Kx_umlgDpHu-7pOAzQEjP-6hZNDAZUkICKYUrceMN9sSlG8zqa7eakZZ7sHsXpzl2b59Cbr2YPz6dk9gpkKeNi7Xy5w6JQ5G9zBfYeEY_LgxmwJXxsN-hsUwVw7UAAAiv0LzNj1paIAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.nuenaestheticsstudio.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.nuenaestheticsstudio.com%2F",
+      "source": "nuen aesthetics studio"
+    },
+    {
+      "position": 7,
+      "title": "YouTube",
+      "link": "https://www.youtube.com/watch?v=5FgVCW9A7_k",
+      "displayed_link": "70+ views · 1 year ago",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhZbl_26FchQjiWRszdjmgxb9_CnZtkHJ2iFRbzmNybIImYt9PfwLkSw&s",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "Share your videos with friends, family, and the world.",
+      "duration": "15:22",
+      "about_this_result": {
+        "source": {
+          "description": "Share your videos with friends, family, and the world.",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.youtube.com/watch?v=5FgVCW9A7_k&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D5FgVCW9A7_k",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcSI8iPQT4Vu9h00X1V881N66HdxXdaYIm3Y6A",
+      "source": "YouTube · Portland Plastic Surgery Group"
+    },
+    {
+      "position": 8,
+      "title": "Alchemy Aesthetics | Medical Aesthetics in Portland, OR | Skin ...",
+      "link": "https://www.alchemyaestheticspdx.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.alchemyaestheticspdx.com/&ved=2ahUKEwjko6jt6Z6WAxU2BdsEHd7fA-g4WhAWegQIHBAB",
+      "displayed_link": "https://www.alchemyaestheticspdx.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAPFBMVEVHcEwjHiAjHh8jHyAjHyAjHh8iHyAjHyAjHx8jHh8jHiAjHyAjHyAjHyAjHyAjHyAjHiAjHyAjHyAjHh8yAJuxAAAAFHRSTlMAGyJVNg4GmExAYCppgnLyzqfhuzf-10MAAAEOSURBVHgBddCFAaNAAADB4VzgIvRf6xvJe6aDXZ9sPhN8FJPPcsk-S9WfQovfdGR_iWOCHEcZVfRL2Is37Ui7t6l3el8gUqPgsh29c9zutzvyWg95VJcWFuF5e95P2Mc6cn-Xhn4Ux_O83Z9IIc5VHWEC65jW7XY-H1jbHEhrgNy1OW7P83lnz6NEZZVHB3tTO6ltlH3FHe2oIOa4xRJbhKXFhBweoKVy72dKDkKfW4W5Rt7QemjEFgvLrBm0c004di9te2-a7glba9XLbj6AvjpmKx4upTk6kJ_HwiitB5dzH0CpdYOyawvoZ3GZ956AfqURva0as7ceMYOXtfldHmM0l7mK_ys9Jh_k4JevTkYJsiXl-hMAAAAASUVORK5CYII.png",
+      "snippet": "Alchemy Aesthetics in Portland, OR offers advanced skincare, injectables, and rejuvenation treatments designed to enhance your natural beauty.",
+      "snippet_highlighted_words": [
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Alchemy Aesthetics in Portland, OR offers advanced skincare, injectables, and rejuvenation treatments designed to enhance your natural beauty.",
+          "source_info_link": "https://www.alchemyaestheticspdx.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAPFBMVEVHcEwjHiAjHh8jHyAjHyAjHh8iHyAjHyAjHx8jHh8jHiAjHyAjHyAjHyAjHyAjHyAjHiAjHyAjHyAjHh8yAJuxAAAAFHRSTlMAGyJVNg4GmExAYCppgnLyzqfhuzf-10MAAAEOSURBVHgBddCFAaNAAADB4VzgIvRf6xvJe6aDXZ9sPhN8FJPPcsk-S9WfQovfdGR_iWOCHEcZVfRL2Is37Ui7t6l3el8gUqPgsh29c9zutzvyWg95VJcWFuF5e95P2Mc6cn-Xhn4Ux_O83Z9IIc5VHWEC65jW7XY-H1jbHEhrgNy1OW7P83lnz6NEZZVHB3tTO6ltlH3FHe2oIOa4xRJbhKXFhBweoKVy72dKDkKfW4W5Rt7QemjEFgvLrBm0c004di9te2-a7glba9XLbj6AvjpmKx4upTk6kJ_HwiitB5dzH0CpdYOyawvoZ3GZ956AfqURva0as7ceMYOXtfldHmM0l7mK_ys9Jh_k4JevTkYJsiXl-hMAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.alchemyaestheticspdx.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.alchemyaestheticspdx.com%2F",
+      "source": "alchemyaestheticspdx.com"
+    },
+    {
+      "position": 9,
+      "title": "Award-Winning Med Spa in Portland | Yan Duan, FNP",
+      "link": "https://renewaestheticclinic.com/aesthetic-clinics/portland/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://renewaestheticclinic.com/aesthetic-clinics/portland/&ved=2ahUKEwjko6jt6Z6WAxU2BdsEHd7fA-g4WhAWegQIHxAB",
+      "displayed_link": "https://renewaestheticclinic.com › Our Clinics",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAP1BMVEVHcEzQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3j____Pl3Lgvajkx7XUpIXs2MzLj2basZj16-X79vMTVrVaAAAACnRSTlMAhhaF_GAX5zfCeXmY0AAAAORJREFUKJGFkwcOgzAMRUMbyLCzc_-z1qEZpkXtl7CEnvzxQoghvRklpTKbFp_alZ1S-wUdDJ34WExbaT-kF7tRp8cds_btrO6hOuvsLyEEiogDyn0mogMAT08JuFJ7NQ1m8IVwHlSLbcLiasJYy4SbMBP6AD6RcujQjFoJuuSgehdhQCUky6TcpmErGYypxkwsLrhsAbFExsh2FQQeU60xzRkZ1kpLjaxN--RDoK9GVk9bDBsf5BYLrsn3wQdPcthi73NnK8OmM777UL-W_fh_JreUHe_jeiqSn-bvoz69n1-_wwvcNxpmcQ4KgQAAAABJRU5ErkJggg.png",
+      "snippet": "The providers at Renew Aesthetic Clinic in Portland are known as specialists in noninvasive skin rejuvenation, body contouring, and cosmetic injectables.",
+      "snippet_highlighted_words": [
+        "Portland",
+        "cosmetic"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The providers at Renew Aesthetic Clinic in Portland are known as specialists in noninvasive skin rejuvenation, body contouring, and cosmetic injectables.",
+          "source_info_link": "https://renewaestheticclinic.com/aesthetic-clinics/portland/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAP1BMVEVHcEzQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3j____Pl3Lgvajkx7XUpIXs2MzLj2basZj16-X79vMTVrVaAAAACnRSTlMAhhaF_GAX5zfCeXmY0AAAAORJREFUKJGFkwcOgzAMRUMbyLCzc_-z1qEZpkXtl7CEnvzxQoghvRklpTKbFp_alZ1S-wUdDJ34WExbaT-kF7tRp8cds_btrO6hOuvsLyEEiogDyn0mogMAT08JuFJ7NQ1m8IVwHlSLbcLiasJYy4SbMBP6AD6RcujQjFoJuuSgehdhQCUky6TcpmErGYypxkwsLrhsAbFExsh2FQQeU60xzRkZ1kpLjaxN--RDoK9GVk9bDBsf5BYLrsn3wQdPcthi73NnK8OmM777UL-W_fh_JreUHe_jeiqSn-bvoz69n1-_wwvcNxpmcQ4KgQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://renewaestheticclinic.com/aesthetic-clinics/portland/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Frenewaestheticclinic.com%2Faesthetic-clinics%2Fportland%2F",
+      "source": "Renew Aesthetic",
+      "read_more_link": "https://renewaestheticclinic.com/aesthetic-clinics/portland/#:~:text=The%20providers%20at%20Renew%20Aesthetic,body%20contouring%2C%20and%20cosmetic%20injectables."
+    },
+    {
+      "position": 10,
+      "title": "How to Become a Nurse Injector Thinking about a career in ...",
+      "link": "https://www.instagram.com/reel/DOY_YRAEeUp/?hl=en",
+      "displayed_link": "40+ likes · 11 months ago",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqMTZmlvNeewvw3LhNY1y7ygwQZrzKaCrvhY1ggR6K0HH9iDOHrJBB5Q&s",
+      "favicon": "https://serpapi.com/searches/6a7e5c647bf2f995c9eb68b0/images/mxbdLAWNgEjvvt-AW_mMD4kCJy424FWG38TkI_krcIQ.png",
+      "snippet": "Business education on launching your injector career ... Hands on clinical practice with live models ... Mentorship to bridge the gap from training ...",
+      "duration": "0:51",
+      "about_this_result": {
+        "source": {
+          "description": "Business education on launching your injector career ... Hands on clinical practice with live models ... Mentorship to bridge the gap from training ...",
+          "icon": "https://serpapi.com/searches/6a7e5c647bf2f995c9eb68b0/images/mxbdLAWNgEjvvt-AW_mMD4DEaLaBBLPhE0ygld_8ZUYgUGpP4WJK9Hq8mm1JBDNh.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.instagram.com/reel/DOY_YRAEeUp/?hl=en&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.instagram.com%2Freel%2FDOY_YRAEeUp%2F%3Fhl%3Den",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcR1LKFX7AJhXEh93VjtJdw-ZOoxRLMon4sHqA",
+      "source": "Instagram · just_glo_network"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Nurse injector portland reviews",
+      "link": "https://www.google.com/search?sca_esv=5af3cc99ef743818&gl=us&hl=en&sxsrf=APpeQnuxrUFKA1yrV6vCsIksRRqANbSJDA:1786666090638&q=Nurse+injector+portland+reviews&sa=X&ved=2ahUKEwjko6jt6Z6WAxU2BdsEHd7fA-g4WhDVAnoECC4QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Nurse+injector+portland+reviews&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Aesthetic nurse injector portland",
+      "link": "https://www.google.com/search?sca_esv=5af3cc99ef743818&gl=us&hl=en&sxsrf=APpeQnuxrUFKA1yrV6vCsIksRRqANbSJDA:1786666090638&q=Aesthetic+nurse+injector+portland&sa=X&ved=2ahUKEwjko6jt6Z6WAxU2BdsEHd7fA-g4WhDVAnoECC8QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Aesthetic+nurse+injector+portland&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Aesthetic Nurse jobs",
+      "link": "https://www.google.com/search?sca_esv=5af3cc99ef743818&gl=us&hl=en&sxsrf=APpeQnuxrUFKA1yrV6vCsIksRRqANbSJDA:1786666090638&q=Aesthetic+Nurse+jobs&sa=X&ved=2ahUKEwjko6jt6Z6WAxU2BdsEHd7fA-g4WhDVAnoECDAQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Aesthetic+Nurse+jobs&start=90"
+    }
+  ],
+  "pagination": {
+    "current": 10,
+    "next": "https://www.google.com/search?q=nurse+injector+portland&oq=nurse+injector+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=100&sourceid=chrome&ie=UTF-8",
+    "previous": "https://www.google.com/search?q=nurse+injector+portland&oq=nurse+injector+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=80&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "8": "https://www.google.com/search?q=nurse+injector+portland&oq=nurse+injector+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=70&sourceid=chrome&ie=UTF-8",
+      "9": "https://www.google.com/search?q=nurse+injector+portland&oq=nurse+injector+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=80&sourceid=chrome&ie=UTF-8",
+      "11": "https://www.google.com/search?q=nurse+injector+portland&oq=nurse+injector+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=100&sourceid=chrome&ie=UTF-8",
+      "12": "https://www.google.com/search?q=nurse+injector+portland&oq=nurse+injector+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=110&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 10,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland&start=80",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland&start=80",
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland&start=100",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland&start=100",
+    "other_pages": {
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland&start=80",
+      "11": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland&start=100",
+      "12": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland&start=110"
+    }
+  }
+}

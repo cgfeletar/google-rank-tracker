@@ -1,0 +1,400 @@
+{
+  "search_metadata": {
+    "id": "6a7e5c8ea1de125cbd349b0e",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/0mjJ18TA4y2a_NrugrMmbQ/6a7e5c8ea1de125cbd349b0e.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/0mjJ18TA4y2a_NrugrMmbQ/6a7e5c8ea1de125cbd349b0e.json_with_pixel_position",
+    "created_at": "2026-08-14 00:08:46 UTC",
+    "processed_at": "2026-08-14 00:08:46 UTC",
+    "google_url": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=80&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/0mjJ18TA4y2a_NrugrMmbQ/6a7e5c8ea1de125cbd349b0e.html",
+    "total_time_taken": 2.3
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "medical weight loss beaverton",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 80,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "medical weight loss beaverton",
+    "total_results": 107,
+    "page_number": 9,
+    "time_taken_displayed": 0.43,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Emsculpt NEO Beaverton: Body Sculpting & Muscle Toning",
+      "link": "https://naturalfamilyhealthclinic.com/emsculpt-neo/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://naturalfamilyhealthclinic.com/emsculpt-neo/&ved=2ahUKEwjksvT-6Z6WAxXekJUCHbYjIgk4UBAWegQIFRAB",
+      "displayed_link": "https://naturalfamilyhealthclinic.com › emsculpt-neo",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAJ1BMVEVHcExfhXVfhXVehHRfhXVehHRehHRfhXVehHRehXRfhXVfhXVfhXU1hgefAAAADHRSTlMA6aQx00VhvRt4-pBM6LPAAAAAvklEQVQokX1SWRaEMAiDYjfk_ucdu9AWh2e-KgESQAAHMeDlxR9UaYgeVbBzElYkVE2MooAzkhtPixMyKoIEuMmkXTVwwyX7PZBX5Fosq6OdLhlYrN2DlKqebocUFUl_mq1dsaPcYkp7I9YlJEOmekrCaERTOvfPvW08xRia6feVytR-RjXn7EGcqwVGc8U0lzLtvm48Rk1kvSiGVYqt-z-CssEhoYTmh2ht1U3i_ME-Cl_FhOj-txOR8bM64w_eMw8chcAFKgAAAABJRU5ErkJggg.png",
+      "snippet": "Transform your body with Emsculpt NEO at Natural Family Health Clinic in Beaverton ... Medical Weight LossNew! Botanical Medicine · Essential Oils (CPTG) ...",
+      "snippet_highlighted_words": [
+        "Beaverton",
+        "Medical Weight Loss"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Transform your body with Emsculpt NEO at Natural Family Health Clinic in Beaverton ... Medical Weight LossNew! Botanical Medicine · Essential Oils (CPTG) ...",
+          "source_info_link": "https://naturalfamilyhealthclinic.com/emsculpt-neo/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAJ1BMVEVHcExfhXVfhXVehHRfhXVehHRehHRfhXVehHRehXRfhXVfhXVfhXU1hgefAAAADHRSTlMA6aQx00VhvRt4-pBM6LPAAAAAvklEQVQokX1SWRaEMAiDYjfk_ucdu9AWh2e-KgESQAAHMeDlxR9UaYgeVbBzElYkVE2MooAzkhtPixMyKoIEuMmkXTVwwyX7PZBX5Fosq6OdLhlYrN2DlKqebocUFUl_mq1dsaPcYkp7I9YlJEOmekrCaERTOvfPvW08xRia6feVytR-RjXn7EGcqwVGc8U0lzLtvm48Rk1kvSiGVYqt-z-CssEhoYTmh2ht1U3i_ME-Cl_FhOj-txOR8bM64w_eMw8chcAFKgAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://naturalfamilyhealthclinic.com/emsculpt-neo/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fnaturalfamilyhealthclinic.com%2Femsculpt-neo%2F",
+      "source": "Natural Family Health Clinic",
+      "read_more_link": "https://naturalfamilyhealthclinic.com/emsculpt-neo/#:~:text=Emsculpt%20NEO%3A%20Advanced%20Body%20Sculpting"
+    },
+    {
+      "position": 2,
+      "title": "Medical Weight Loss Services | Weight Loss in Portland",
+      "link": "https://bioloungepdx.com/pages/weight-loss",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://bioloungepdx.com/pages/weight-loss&ved=2ahUKEwjksvT-6Z6WAxXekJUCHbYjIgk4UBAWegQIFhAB",
+      "displayed_link": "https://bioloungepdx.com › pages › weight-loss",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAM1BMVEVHcEyOrYuProyOroyPrYyQsZCOrYuPrYyOrYuKa06DYkODYkKCYUGAXz-CYUGEYkOCYUGYdouvAAAAEXRSTlMANwMVSAtrVC8MXFmt9axYqZiQzuEAAADPSURBVHgBfZMFDsMwEATHe2CX-__PllyrPSnKhLOGQwqtsYHsc3fnjamIkQIxRWVQ6A6idwDvVCLtLTrCMqio-ZwpvMFC8X2uZcWHEGDZpzzFNaPn14FstkQJwFq6lpM9R_xciZHdWEgjcwgi4POOfhqEZ-NwPB3w9Jj__jA7nC-X68EMFs29D_HmeHlxm4uN7t52xbLs9XK5z2Ur1SAKH_P_XfmxE4QSPmr4auDFZAZ-N2WLmuyKpU1xq0y6s6xVLbBamlLGRlGzXdTb7fAERtAF0CIRaDQAAAAASUVORK5CYII.png",
+      "snippet": "Our weight loss program includes advanced medical therapies such as semaglutide (GLP-1) injections, nutrition counseling, hormone support, and cardiometabolic ...",
+      "snippet_highlighted_words": [
+        "weight loss",
+        "medical"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Our weight loss program includes advanced medical therapies such as semaglutide (GLP-1) injections, nutrition counseling, hormone support, and cardiometabolic ...",
+          "source_info_link": "https://bioloungepdx.com/pages/weight-loss",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAM1BMVEVHcEyOrYuProyOroyPrYyQsZCOrYuPrYyOrYuKa06DYkODYkKCYUGAXz-CYUGEYkOCYUGYdouvAAAAEXRSTlMANwMVSAtrVC8MXFmt9axYqZiQzuEAAADPSURBVHgBfZMFDsMwEATHe2CX-__PllyrPSnKhLOGQwqtsYHsc3fnjamIkQIxRWVQ6A6idwDvVCLtLTrCMqio-ZwpvMFC8X2uZcWHEGDZpzzFNaPn14FstkQJwFq6lpM9R_xciZHdWEgjcwgi4POOfhqEZ-NwPB3w9Jj__jA7nC-X68EMFs29D_HmeHlxm4uN7t52xbLs9XK5z2Ur1SAKH_P_XfmxE4QSPmr4auDFZAZ-N2WLmuyKpU1xq0y6s6xVLbBamlLGRlGzXdTb7fAERtAF0CIRaDQAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://bioloungepdx.com/pages/weight-loss&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fbioloungepdx.com%2Fpages%2Fweight-loss",
+      "source": "BioLounge",
+      "read_more_link": "https://bioloungepdx.com/pages/weight-loss#:~:text=Our%20weight%20loss%20program%20includes,and%20improve%20their%20overall%20well%2Dbeing."
+    },
+    {
+      "position": 3,
+      "title": "Local Resources",
+      "link": "https://beavertonfamilychiropractic.com/resources/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://beavertonfamilychiropractic.com/resources/&ved=2ahUKEwjksvT-6Z6WAxXekJUCHbYjIgk4UBAWegQIHhAB",
+      "displayed_link": "https://beavertonfamilychiropractic.com › resources",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAMFBMVEVHcEx7kqV7kqV7kqV7kqV7kqV7kqV7kqV6kaR7kqV7kqV6kaV7kqV7kaV7kqV7kqW_6XiZAAAAEHRSTlMAL7n_5INg9welSBGUHnHM3igmBAAAAPZJREFUeAFNygFEA2EAQOHvtsq61EIAGAGg0oiKUiDIKSGgkAYyAAUjADQmIJMWAlpGAFZIiI4k1BgCwJCoRBD-D_A8EI0XE6HdUlQbBUCuTDwHgLiNEwBEbZwLFPAicI8wuEYL4LbEELIpYLi22pRL9fcAnM3U35NDS4Abos26bJqZvwDrv6Dv1Nty8euuwnoVMl1c7T12yY2nGEwAGJj6D68AjSb5LY4B-ntkR_l-_pgugimesLCy3emAB9aIFwFcMkvfFoAx8SQNwZFP2AdgR6siXwDgxxoTAAxVfYomAYibDsQ9oTJzQotsCBU4EkrICKWMAH_UlzyB-mWgywAAAABJRU5ErkJggg.png",
+      "snippet": "Gyms / Fitness Centers · Massage Therapy · Physical Therapy · Medical Doctors · IV Therapy · Healthy Grocery Stores · Parks/Nature Trails/Bike Paths ...",
+      "snippet_highlighted_words": [
+        "Medical"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Gyms / Fitness Centers · Massage Therapy · Physical Therapy · Medical Doctors · IV Therapy · Healthy Grocery Stores · Parks/Nature Trails/Bike Paths ...",
+          "source_info_link": "https://beavertonfamilychiropractic.com/resources/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAMFBMVEVHcEx7kqV7kqV7kqV7kqV7kqV7kqV7kqV6kaR7kqV7kqV6kaV7kqV7kaV7kqV7kqW_6XiZAAAAEHRSTlMAL7n_5INg9welSBGUHnHM3igmBAAAAPZJREFUeAFNygFEA2EAQOHvtsq61EIAGAGg0oiKUiDIKSGgkAYyAAUjADQmIJMWAlpGAFZIiI4k1BgCwJCoRBD-D_A8EI0XE6HdUlQbBUCuTDwHgLiNEwBEbZwLFPAicI8wuEYL4LbEELIpYLi22pRL9fcAnM3U35NDS4Abos26bJqZvwDrv6Dv1Nty8euuwnoVMl1c7T12yY2nGEwAGJj6D68AjSb5LY4B-ntkR_l-_pgugimesLCy3emAB9aIFwFcMkvfFoAx8SQNwZFP2AdgR6siXwDgxxoTAAxVfYomAYibDsQ9oTJzQotsCBU4EkrICKWMAH_UlzyB-mWgywAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://beavertonfamilychiropractic.com/resources/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fbeavertonfamilychiropractic.com%2Fresources%2F",
+      "source": "Beaverton Family Chiropractic",
+      "read_more_link": "https://beavertonfamilychiropractic.com/resources/#:~:text=Gyms%20%2F%20Fitness%20Centers&text=Massage%20Therapy&text=Physical%20Therapy&text=Medical%20Doctors&text=IV%20Therapy&text=Healthy%20Grocery%20Stores&text=Parks%2FNature%20Trails%2FBike%20Paths"
+    },
+    {
+      "position": 4,
+      "title": "Team",
+      "link": "https://www.villagemovementhealth.com/doctors",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.villagemovementhealth.com/doctors&ved=2ahUKEwjksvT-6Z6WAxXekJUCHbYjIgk4UBAWegQIHBAB",
+      "displayed_link": "https://www.villagemovementhealth.com › doctors",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAnFBMVEX____2-P-ImP4wVv4dSv5fd_7O1f_k6P8ANv4AOP4MQf4APv4AJv6Uo_4TRP5mff4iTf5Pa_44W_7h5f92iv5MaP4AOv6Pn_4AMf78_P97kf-ir_9DY___7N___vf_hmr_QQD_8O3_VCL_1Mz_gWP_WSr_jnf_XjP_TAz_5-P_URz_Yjqjtf__x7T_aUP_1MT_dlb_uavY3f__n4v73xTbAAAAvUlEQVR4Ac3NRQ7DQBAAwQlnMUxmZvb__xaZJOPdfa0BWHub7W5_OM7b6YwwJpTNG-ZV9LhsnFyWjePrBG9n3uF9RI8nvN4tos_45vcJN8T5G70J-U3-Vfo9CyKTHhPjlTKQFRkG_SqrVARV01XD7OMW8bozWLahO67n93DXLL4FOQgrdJ0e7htEUWzXGCY9vJBmk6UNulkPj7RGcleMGo0cejFKMH5_CzC9QHcCCwYdD_wqbADAV_Uyh5X2B9U2EyM22XYGAAAAAElFTkSuQmCC.png",
+      "snippet": "We provide sports physical therapy, chiropractic care, massage therapy, personal training, and more for an active life: assessment, treatment, ...",
+      "about_this_result": {
+        "source": {
+          "description": "We provide sports physical therapy, chiropractic care, massage therapy, personal training, and more for an active life: assessment, treatment, ...",
+          "source_info_link": "https://www.villagemovementhealth.com/doctors",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAnFBMVEX____2-P-ImP4wVv4dSv5fd_7O1f_k6P8ANv4AOP4MQf4APv4AJv6Uo_4TRP5mff4iTf5Pa_44W_7h5f92iv5MaP4AOv6Pn_4AMf78_P97kf-ir_9DY___7N___vf_hmr_QQD_8O3_VCL_1Mz_gWP_WSr_jnf_XjP_TAz_5-P_URz_Yjqjtf__x7T_aUP_1MT_dlb_uavY3f__n4v73xTbAAAAvUlEQVR4Ac3NRQ7DQBAAwQlnMUxmZvb__xaZJOPdfa0BWHub7W5_OM7b6YwwJpTNG-ZV9LhsnFyWjePrBG9n3uF9RI8nvN4tos_45vcJN8T5G70J-U3-Vfo9CyKTHhPjlTKQFRkG_SqrVARV01XD7OMW8bozWLahO67n93DXLL4FOQgrdJ0e7htEUWzXGCY9vJBmk6UNulkPj7RGcleMGo0cejFKMH5_CzC9QHcCCwYdD_wqbADAV_Uyh5X2B9U2EyM22XYGAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.villagemovementhealth.com/doctors&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.villagemovementhealth.com%2Fdoctors",
+      "source": "Village Movement Health"
+    },
+    {
+      "position": 5,
+      "title": "True Health DPC Silverton Oregon",
+      "link": "https://truehealthdpc.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://truehealthdpc.com/&ved=2ahUKEwjksvT-6Z6WAxXekJUCHbYjIgk4UBAWegQIIRAB",
+      "displayed_link": "https://truehealthdpc.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAICAMAAACvWw2dAAAAb1BMVEVHcEw0n88ipOEontkqo9d2p3ZImn5WpFQzmcQ2ntEpn9c1ntEyndJptUVnuEJptkpisWNptkwtmtI2ntE0ndQ6n7mdsozC10mCxClGmkQxcVY1ndA2ntFruENptkpquEdDorRXs1FttjZQtUIum9BArEc-AAAAJXRSTlMAFEZRPp67VW2mYTAldkBgKY8alIcFVYc2Lqt8yJi7rFkWCpUMcmhOqQAAAIJJREFUeAGVjTUCwzAUQ2UIm-0wx77_FQtbl9JbPkrCdwhllOMDLMuLklesbhouZKG00dZa7Xzpy9ACvOuHcaKzmKtqCeu6bfu-WiuPsARfPx-g9hXUiZYTJ7ggJzFXe16te8bjQY2oBOcl-AxK2EwP1uIVV5-tS0mgTUiPpm0F_uEO1vYIBqxDIoEAAAAASUVORK5CYII.png",
+      "snippet": "Inflammation Reduction: Reduces harmful inflammation while supporting recovery ... Collaborative Care: Works closely with our medical and wellness team to deliver ...",
+      "snippet_highlighted_words": [
+        "Reduction",
+        "medical"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Inflammation Reduction: Reduces harmful inflammation while supporting recovery ... Collaborative Care: Works closely with our medical and wellness team to deliver ...",
+          "source_info_link": "https://truehealthdpc.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAICAMAAACvWw2dAAAAb1BMVEVHcEw0n88ipOEontkqo9d2p3ZImn5WpFQzmcQ2ntEpn9c1ntEyndJptUVnuEJptkpisWNptkwtmtI2ntE0ndQ6n7mdsozC10mCxClGmkQxcVY1ndA2ntFruENptkpquEdDorRXs1FttjZQtUIum9BArEc-AAAAJXRSTlMAFEZRPp67VW2mYTAldkBgKY8alIcFVYc2Lqt8yJi7rFkWCpUMcmhOqQAAAIJJREFUeAGVjTUCwzAUQ2UIm-0wx77_FQtbl9JbPkrCdwhllOMDLMuLklesbhouZKG00dZa7Xzpy9ACvOuHcaKzmKtqCeu6bfu-WiuPsARfPx-g9hXUiZYTJ7ggJzFXe16te8bjQY2oBOcl-AxK2EwP1uIVV5-tS0mgTUiPpm0F_uEO1vYIBqxDIoEAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://truehealthdpc.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ftruehealthdpc.com%2F",
+      "source": "True Health DPC Silverton Oregon",
+      "read_more_link": "https://truehealthdpc.com/#:~:text=Inflammation%20Reduction%3A%20Reduces%20harmful%20inflammation,while%20supporting%20recovery&text=Collaborative%20Care%3A%20Works%20closely%20with,to%20deliver%20seamless%2C%20results%2Ddriven%20experiences"
+    },
+    {
+      "position": 6,
+      "title": "Get Slim, Beaverton, OR 97005, US",
+      "link": "https://www.mapquest.com/us/oregon/get-slim-646103658",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.mapquest.com/us/oregon/get-slim-646103658&ved=2ahUKEwjksvT-6Z6WAxXekJUCHbYjIgk4UBAWegQIIxAB",
+      "displayed_link": "https://www.mapquest.com › ... › Beaverton, OR",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAMFBMVEVHcEw_t2BAt2BAt2A_t2A_t2A_t2A_t2D___81tVlXwHP0-_Z-zZKP0qCt3rnZ8N9tpnraAAAAB3RSTlMAzBILbdbiJwbOygAAAL9JREFUKJF9k0kWhCAMRBnNwHT_2zYICChNLfkvlViJQgwZCSCN2EllVCTVf7aj2sIjq1_sgknXQofn11m_WKZ640lMtDirMQsFl7hSq9Z-RBQR0dPoKx_kvQ8u09j65sx63f1eFWut6YXkEV3WDUMzFt00oWPmgKMpQIfsylsZKEFn0GypQuAUpyT6QA0C0YCmfUqvXCJ8QvjCGn6NLzlemFVz8LwUjpXeK1uYnNZ9Wvb5TM4Hdj7N81GLze_wA989DvysJNO8AAAAAElFTkSuQmCC.png",
+      "snippet": "Get Slim is a wellness center in Beaverton, OR, offering services to support individuals in their weight loss journey. With a focus on health and fitness, ...",
+      "snippet_highlighted_words": [
+        "Beaverton",
+        "weight loss"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Get Slim is a wellness center in Beaverton, OR, offering services to support individuals in their weight loss journey. With a focus on health and fitness, ...",
+          "source_info_link": "https://www.mapquest.com/us/oregon/get-slim-646103658",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAMFBMVEVHcEw_t2BAt2BAt2A_t2A_t2A_t2A_t2D___81tVlXwHP0-_Z-zZKP0qCt3rnZ8N9tpnraAAAAB3RSTlMAzBILbdbiJwbOygAAAL9JREFUKJF9k0kWhCAMRBnNwHT_2zYICChNLfkvlViJQgwZCSCN2EllVCTVf7aj2sIjq1_sgknXQofn11m_WKZ640lMtDirMQsFl7hSq9Z-RBQR0dPoKx_kvQ8u09j65sx63f1eFWut6YXkEV3WDUMzFt00oWPmgKMpQIfsylsZKEFn0GypQuAUpyT6QA0C0YCmfUqvXCJ8QvjCGn6NLzlemFVz8LwUjpXeK1uYnNZ9Wvb5TM4Hdj7N81GLze_wA989DvysJNO8AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.mapquest.com/us/oregon/get-slim-646103658&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.mapquest.com%2Fus%2Foregon%2Fget-slim-646103658",
+      "source": "MapQuest",
+      "read_more_link": "https://www.mapquest.com/us/oregon/get-slim-646103658#:~:text=Get%20Slim%20is%20a%20wellness,in%20their%20weight%20loss%20journey."
+    },
+    {
+      "position": 7,
+      "title": "Home | Maximal Wellness",
+      "link": "https://www.maximalwellness.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.maximalwellness.com/&ved=2ahUKEwjksvT-6Z6WAxXekJUCHbYjIgk4UBAWegQIIBAB",
+      "displayed_link": "https://www.maximalwellness.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAb1BMVEW_3__C4v-Pp7zE5f-uy-Wnw9rD5P-euc8AAABSYGx2ipyKobd4jJ6hvNajvtdvgpKGnLK31fNugI7G5_9aaXJfb31hcoCOpbtEUFl_lKabtc5qfIpNWmVmd4evzeaJoLBjdH-Tq78sNDsfJCxxhZAl5whyAAAAuklEQVR4AeUQhQGDMIxUUsHpkLQ4_P_i3HfC2rgn0V89iADuwsPw8jEuJEcArhABI0T18qIWxsZJmp0xL_KySo17ZR7qxrZdqUVN0iSeTP3mDHVmTU8UBhqHqZjr5uWMOAd0DvHM4QKOvw-LAGd2Jj8PCArhnVuy1DngCPz8n0XrZaUs5JZNvSlnS5Wf_cOLy8bW1NiKTaHYa7vUSyB8pJZ5aV2VLEpNfgy0VL5ib1e4fAQAvANC9EfvBBjZCs5sBoW_AAAAAElFTkSuQmCC.png",
+      "snippet": "... diet, common nutrient deficiencies to monitor, the importance of ... medical doctor(s). ~ See Our Virtual Standard Process Store HERE. Our Most ...",
+      "snippet_highlighted_words": [
+        "diet",
+        "medical"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "... diet, common nutrient deficiencies to monitor, the importance of ... medical doctor(s). ~ See Our Virtual Standard Process Store HERE. Our Most ...",
+          "source_info_link": "https://www.maximalwellness.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAb1BMVEW_3__C4v-Pp7zE5f-uy-Wnw9rD5P-euc8AAABSYGx2ipyKobd4jJ6hvNajvtdvgpKGnLK31fNugI7G5_9aaXJfb31hcoCOpbtEUFl_lKabtc5qfIpNWmVmd4evzeaJoLBjdH-Tq78sNDsfJCxxhZAl5whyAAAAuklEQVR4AeUQhQGDMIxUUsHpkLQ4_P_i3HfC2rgn0V89iADuwsPw8jEuJEcArhABI0T18qIWxsZJmp0xL_KySo17ZR7qxrZdqUVN0iSeTP3mDHVmTU8UBhqHqZjr5uWMOAd0DvHM4QKOvw-LAGd2Jj8PCArhnVuy1DngCPz8n0XrZaUs5JZNvSlnS5Wf_cOLy8bW1NiKTaHYa7vUSyB8pJZ5aV2VLEpNfgy0VL5ib1e4fAQAvANC9EfvBBjZCs5sBoW_AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.maximalwellness.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.maximalwellness.com%2F",
+      "source": "Maximal Wellness",
+      "read_more_link": "https://www.maximalwellness.com/#:~:text=diet%2C%20common%20nutrient%20deficiencies%20to,monitor%2C%20the%20importance%20of&text=medical%20doctor(s).,Our%20Most%20Popular%20Products"
+    },
+    {
+      "position": 8,
+      "title": "Oregon Medical Weight Loss | Lake Oswego, OR",
+      "link": "https://vantageregistry.com/clinic/oregon-medical-weight-loss-lake-oswego-or",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://vantageregistry.com/clinic/oregon-medical-weight-loss-lake-oswego-or&ved=2ahUKEwjksvT-6Z6WAxXekJUCHbYjIgk4UBAWegQIIhAB",
+      "displayed_link": "https://vantageregistry.com › Directory",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAtFBMVEX____05ufNh4yvJjH9-Pj79fbJgITu2Nrrz9HnycvQkJTYpanFc3jSl5u-XWPlvsBzfYUAAAAAABcAAAxGT1zMztHgy6e_kzfDlDDBkCTMrnbSr3DOqWTn1bm_wsUAABLW19nx5tXElTX69vAcKTsAACJmbHX59e3GmD7dxJqjpqsAABy8tKbEljfu4s6zN0BRRjLHmkPMpFmgAAAIHDGFeWXZvItYYG01Pkyws7fh5Onu2riFxD7lAAAAw0lEQVR4AWIYeMCIR46JmQWrOCsbUBc7B5DFyYUpywYzkpObSm5k5eFEE-HmRbABXI7DAQRBAAT7bGNt284_rjOnvs31hhDnfXzZ7vaH4wlnimZYjuYF_CFKexmAotIaBJohVN0wn6IFjbadrzAB4HqHEeAHN1GhmRCT97UINw6eC8SJqihpKmCU3dQvWyOHWNh2yQRnkMgHSa7CgNacgFFAUhvH7eMQb6saCJr9rn2_TUGyq7s0SdIQQmAnwnUMQw0AAJ1HEW8a_s0uAAAAAElFTkSuQmCC.png",
+      "snippet": "Oregon Medical Weight Loss is a weight loss & glp-1 clinics serving clients in Lake Oswego, OR.",
+      "snippet_highlighted_words": [
+        "Medical Weight Loss",
+        "weight loss"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Oregon Medical Weight Loss is a weight loss & glp-1 clinics serving clients in Lake Oswego, OR.",
+          "source_info_link": "https://vantageregistry.com/clinic/oregon-medical-weight-loss-lake-oswego-or",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAtFBMVEX____05ufNh4yvJjH9-Pj79fbJgITu2Nrrz9HnycvQkJTYpanFc3jSl5u-XWPlvsBzfYUAAAAAABcAAAxGT1zMztHgy6e_kzfDlDDBkCTMrnbSr3DOqWTn1bm_wsUAABLW19nx5tXElTX69vAcKTsAACJmbHX59e3GmD7dxJqjpqsAABy8tKbEljfu4s6zN0BRRjLHmkPMpFmgAAAIHDGFeWXZvItYYG01Pkyws7fh5Onu2riFxD7lAAAAw0lEQVR4AWIYeMCIR46JmQWrOCsbUBc7B5DFyYUpywYzkpObSm5k5eFEE-HmRbABXI7DAQRBAAT7bGNt284_rjOnvs31hhDnfXzZ7vaH4wlnimZYjuYF_CFKexmAotIaBJohVN0wn6IFjbadrzAB4HqHEeAHN1GhmRCT97UINw6eC8SJqihpKmCU3dQvWyOHWNh2yQRnkMgHSa7CgNacgFFAUhvH7eMQb6saCJr9rn2_TUGyq7s0SdIQQmAnwnUMQw0AAJ1HEW8a_s0uAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://vantageregistry.com/clinic/oregon-medical-weight-loss-lake-oswego-or&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fvantageregistry.com%2Fclinic%2Foregon-medical-weight-loss-lake-oswego-or",
+      "source": "vantageregistry.com"
+    },
+    {
+      "position": 9,
+      "title": "Find Medical Services in Beaverton, Oregon",
+      "link": "https://www.bpublic.com/oregon/beaverton/medical-services",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bpublic.com/oregon/beaverton/medical-services&ved=2ahUKEwjksvT-6Z6WAxXekJUCHbYjIgk4UBAWegQIHRAB",
+      "displayed_link": "https://www.bpublic.com › Oregon › Beaverton",
+      "favicon": "https://serpapi.com/searches/6a7e5c8ea1de125cbd349b0e/images/rjyxb8b0yASzdxzWESumqV1yzbatakyo2_TSs4rZUh8.png",
+      "snippet": "Medical Services Results - Beaverton, Oregon. Elite Testosterone Clinic - TRT, Weight Loss ...",
+      "snippet_highlighted_words": [
+        "Medical",
+        "Beaverton",
+        "Weight Loss"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Medical Services Results - Beaverton, Oregon. Elite Testosterone Clinic - TRT, Weight Loss ...",
+          "source_info_link": "https://www.bpublic.com/oregon/beaverton/medical-services",
+          "icon": "https://serpapi.com/searches/6a7e5c8ea1de125cbd349b0e/images/rjyxb8b0yASzdxzWESumqUxoKTQYWFE61LYgdQ2N3Ynh4fPzEyUyB2cK6xtHx404.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.bpublic.com/oregon/beaverton/medical-services&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.bpublic.com%2Foregon%2Fbeaverton%2Fmedical-services",
+      "source": "bPUBLIC",
+      "read_more_link": "https://www.bpublic.com/oregon/beaverton/medical-services#:~:text=Medical%20Services%20Results%20%2D%20Beaverton%2C,TRT%2C%20Weight%20Loss%2C%20Peptides%2C%20Botox"
+    },
+    {
+      "position": 10,
+      "title": "Practice, Beaverton, OR",
+      "link": "https://www.healthgrades.com/group-directory/or-oregon/beaverton/practice-x4bwlc",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.healthgrades.com/group-directory/or-oregon/beaverton/practice-x4bwlc&ved=2ahUKEwjksvT-6Z6WAxXekJUCHbYjIgk4UBAWegQIHxAB",
+      "displayed_link": "https://www.healthgrades.com › ... › OR › Beaverton",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAY1BMVEX____e3vuhofWQkPSwsPb19f79_f9aWu8AAOkAAOru7v3p6f06Ou0AAOuGhvMyMu2oqPYpKey8vPjk5Px_f_LU1Pqzs_dxcfGcnPV1dfG2tveYmPTIyPkYGOz39_7a2vtnZ_D1Hax-AAAAn0lEQVR4AcXNRxLDQAhE0VYGWzk7-_6nNKJwomavv5t6A2C3ojhJszDlBbEU2ys-ADimhiVXW1yrNVSIMbVqrZipWMfUi1U8KJZmouPUVTSrRdC4-io7Q_WbGH4MC_8bSGylXnGgj7HsbFZIJ1qhnb8q95iA6YIJ8FpW270r2VKnalzd7vBqRmZe-REwUzfn1JlTNguqWVDZLFT_zLBzLwfPD10NQqVjAAAAAElFTkSuQmCC.png",
+      "snippet": "Practice is a medical group practice located in Beaverton, OR that specializes in Internal Medicine and Family Medicine.",
+      "snippet_highlighted_words": [
+        "medical",
+        "Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Practice is a medical group practice located in Beaverton, OR that specializes in Internal Medicine and Family Medicine.",
+          "source_info_link": "https://www.healthgrades.com/group-directory/or-oregon/beaverton/practice-x4bwlc",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAY1BMVEX____e3vuhofWQkPSwsPb19f79_f9aWu8AAOkAAOru7v3p6f06Ou0AAOuGhvMyMu2oqPYpKey8vPjk5Px_f_LU1Pqzs_dxcfGcnPV1dfG2tveYmPTIyPkYGOz39_7a2vtnZ_D1Hax-AAAAn0lEQVR4AcXNRxLDQAhE0VYGWzk7-_6nNKJwomavv5t6A2C3ojhJszDlBbEU2ys-ADimhiVXW1yrNVSIMbVqrZipWMfUi1U8KJZmouPUVTSrRdC4-io7Q_WbGH4MC_8bSGylXnGgj7HsbFZIJ1qhnb8q95iA6YIJ8FpW270r2VKnalzd7vBqRmZe-REwUzfn1JlTNguqWVDZLFT_zLBzLwfPD10NQqVjAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.healthgrades.com/group-directory/or-oregon/beaverton/practice-x4bwlc&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.healthgrades.com%2Fgroup-directory%2For-oregon%2Fbeaverton%2Fpractice-x4bwlc",
+      "source": "Healthgrades"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Medi Weightloss beaverton reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsLcH8mdMjyjX6bhawiVllUudDUjg:1786666127554&q=Medi+Weightloss+beaverton+reviews&sa=X&ved=2ahUKEwjksvT-6Z6WAxXekJUCHbYjIgk4UBDVAnoECCQQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medi+Weightloss+beaverton+reviews&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Medi weight loss injections",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsLcH8mdMjyjX6bhawiVllUudDUjg:1786666127554&q=Medi+weight+loss+injections&sa=X&ved=2ahUKEwjksvT-6Z6WAxXekJUCHbYjIgk4UBDVAnoECDoQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medi+weight+loss+injections&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Medical weight loss programs",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsLcH8mdMjyjX6bhawiVllUudDUjg:1786666127554&q=Medical+weight+loss+programs&sa=X&ved=2ahUKEwjksvT-6Z6WAxXekJUCHbYjIgk4UBDVAnoECDsQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medical+weight+loss+programs&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "How much is Medi weight loss program",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsLcH8mdMjyjX6bhawiVllUudDUjg:1786666127554&q=How+much+is+Medi+weight+loss+program&sa=X&ved=2ahUKEwjksvT-6Z6WAxXekJUCHbYjIgk4UBDVAnoECDkQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=How+much+is+Medi+weight+loss+program&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Weight loss clinic tigard",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsLcH8mdMjyjX6bhawiVllUudDUjg:1786666127554&q=Weight+loss+clinic+tigard&sa=X&ved=2ahUKEwjksvT-6Z6WAxXekJUCHbYjIgk4UBDVAnoECDgQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Weight+loss+clinic+tigard&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Medi savvy weight loss reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsLcH8mdMjyjX6bhawiVllUudDUjg:1786666127554&q=Medi+savvy+weight+loss+reviews&sa=X&ved=2ahUKEwjksvT-6Z6WAxXekJUCHbYjIgk4UBDVAnoECDUQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medi+savvy+weight+loss+reviews&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Portland weight loss",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsLcH8mdMjyjX6bhawiVllUudDUjg:1786666127554&q=Portland+weight+loss&sa=X&ved=2ahUKEwjksvT-6Z6WAxXekJUCHbYjIgk4UBDVAnoECCwQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Portland+weight+loss&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Weight loss lake oswego",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsLcH8mdMjyjX6bhawiVllUudDUjg:1786666127554&q=Weight+loss+lake+oswego&sa=X&ved=2ahUKEwjksvT-6Z6WAxXekJUCHbYjIgk4UBDVAnoECCUQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Weight+loss+lake+oswego&start=80"
+    }
+  ],
+  "pagination": {
+    "current": 9,
+    "next": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=90&sourceid=chrome&ie=UTF-8",
+    "previous": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=70&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "7": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=60&sourceid=chrome&ie=UTF-8",
+      "8": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=70&sourceid=chrome&ie=UTF-8",
+      "10": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=90&sourceid=chrome&ie=UTF-8",
+      "11": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=100&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 9,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=70",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=70",
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=90",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=90",
+    "other_pages": {
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=70",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=90",
+      "11": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=100"
+    }
+  }
+}

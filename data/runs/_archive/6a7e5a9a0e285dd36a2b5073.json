@@ -1,0 +1,95 @@
+{
+  "search_metadata": {
+    "id": "6a7e5a9a0e285dd36a2b5073",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/EDGHx2ZHHGsdlO8adqfAuQ/6a7e5a9a0e285dd36a2b5073.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/EDGHx2ZHHGsdlO8adqfAuQ/6a7e5a9a0e285dd36a2b5073.json_with_pixel_position",
+    "created_at": "2026-08-14 00:00:26 UTC",
+    "processed_at": "2026-08-14 00:00:26 UTC",
+    "google_url": "https://www.google.com/search?q=med+spa+beaverton&oq=med+spa+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=90&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/EDGHx2ZHHGsdlO8adqfAuQ/6a7e5a9a0e285dd36a2b5073.html",
+    "total_time_taken": 4.98
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "med spa beaverton",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 90,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "med spa beaverton",
+    "total_results": 84,
+    "page_number": 10,
+    "time_taken_displayed": 0.4,
+    "organic_results_state": "Fully empty"
+  },
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Med spa beaverton reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvw3oli8n_SLB49iTd28MUiUjY_ig:1786665630027&q=Med+spa+beaverton+reviews&sa=X&ved=2ahUKEwjiq9aR6J6WAxUp8DgGHZITBLE4WhDVAnoECBsQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Med+spa+beaverton+reviews&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Med spa beaverton prices",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvw3oli8n_SLB49iTd28MUiUjY_ig:1786665630027&q=Med+spa+beaverton+prices&sa=X&ved=2ahUKEwjiq9aR6J6WAxUp8DgGHZITBLE4WhDVAnoECBcQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Med+spa+beaverton+prices&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Med spa beaverton services",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvw3oli8n_SLB49iTd28MUiUjY_ig:1786665630027&q=Med+spa+beaverton+services&sa=X&ved=2ahUKEwjiq9aR6J6WAxUp8DgGHZITBLE4WhDVAnoECBgQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Med+spa+beaverton+services&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Med spa beaverton groupon",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvw3oli8n_SLB49iTd28MUiUjY_ig:1786665630027&q=Med+spa+beaverton+groupon&sa=X&ved=2ahUKEwjiq9aR6J6WAxUp8DgGHZITBLE4WhDVAnoECBwQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Med+spa+beaverton+groupon&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Med spa near me",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvw3oli8n_SLB49iTd28MUiUjY_ig:1786665630027&q=Med+spa+near+me&sa=X&ved=2ahUKEwjiq9aR6J6WAxUp8DgGHZITBLE4WhDVAnoECBoQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Med+spa+near+me&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Plump med spa",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvw3oli8n_SLB49iTd28MUiUjY_ig:1786665630027&q=Plump+med+spa&sa=X&ved=2ahUKEwjiq9aR6J6WAxUp8DgGHZITBLE4WhDVAnoECBkQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Plump+med+spa&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Celebrity Med Spa",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvw3oli8n_SLB49iTd28MUiUjY_ig:1786665630027&q=Celebrity+Med+Spa&sa=X&ved=2ahUKEwjiq9aR6J6WAxUp8DgGHZITBLE4WhDVAnoECBYQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Celebrity+Med+Spa&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Le Spa Medical Spa",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvw3oli8n_SLB49iTd28MUiUjY_ig:1786665630027&q=Le+Spa+Medical+Spa&sa=X&ved=2ahUKEwjiq9aR6J6WAxUp8DgGHZITBLE4WhDVAnoECBUQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Le+Spa+Medical+Spa&start=90"
+    }
+  ],
+  "dmca_messages": {
+    "title": "Notices about Filtered Results",
+    "messages": [
+      {
+        "content": "In order to show you the most relevant results, we have omitted some entries very similar to the 84 already displayed.If you like, you can repeat the search with the omitted results included.",
+        "highlighted_words": [
+          {
+            "link": "https://www.google.com/search?q=med+spa+beaverton&sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvw3oli8n_SLB49iTd28MUiUjY_ig:1786665630027&filter=0",
+            "text": "repeat the search with the omitted results included"
+          }
+        ]
+      }
+    ]
+  }
+}

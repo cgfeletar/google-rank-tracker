@@ -1,0 +1,393 @@
+{
+  "search_metadata": {
+    "id": "6a7e5c325c9301928799f2c2",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/JFeIj13aUAb9Fc3gAeKu0g/6a7e5c325c9301928799f2c2.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/JFeIj13aUAb9Fc3gAeKu0g/6a7e5c325c9301928799f2c2.json_with_pixel_position",
+    "created_at": "2026-08-14 00:07:14 UTC",
+    "processed_at": "2026-08-14 00:07:14 UTC",
+    "google_url": "https://www.google.com/search?q=prp+facial+portland&oq=prp+facial+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=30&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/JFeIj13aUAb9Fc3gAeKu0g/6a7e5c325c9301928799f2c2.html",
+    "total_time_taken": 5.24
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "prp facial portland",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 30,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "prp facial portland",
+    "total_results": 119,
+    "page_number": 4,
+    "time_taken_displayed": 0.33,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "The Real Deal on PRF & PDRN Regenerative Skin ...",
+      "link": "https://www.aurapdx.com/post/the-real-deal-on-prf-pdrn-regenerative-skin-treatments-in-portland-oregon",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESngEB7keqTbpE2msvT-hRT-MDntRY5jViC-yuFJ-aLLgNnUEB3tXk460B3_MbRDFx-6Pmjfm5sxvBB-GgXudhJxcAV5M3OvR00o5PLy2LlVMeJwWaFXld0A5XadgUjRXTKb0QTaXoYbMfgu0jWovDcSsLp5vztw9TS_YMWyr5QIqyf2qBQEKTO9TUR5xRzf4NLt8eKxRf9HhMHFOIyNrtvQ==&ved=2ahUKEwinrLnU6Z6WAxWpyTgGHXbcLt04HhAWegQIFhAB&uoh=1",
+      "displayed_link": "https://www.aurapdx.com › post › the-real-deal-on-prf-...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA3ElEQVR4AWL4jwcMM8kHmwF00CEMAjEMBdB5L9B4j8JLJF7hvbjgkPMKe-IU8tzU1JKJJZU1VZfMLJmp-GwHCUDAVPzXbG0BnVohT9fk557L-MRhLRegJjYKewRgja6Y1LgHgjqGDcC6va3oW-8LWcfYs3HfUVIms6yoDeVogSXk1tbQCS8Hi9sOCMpGq4nwLTsNMLmPdb1UTHZmxLMgDNyzaSife6qGv0co4iqUfmGmMJbKXsonuhhpJnKUUpRE0ckb1lKVuCwZUYtmrt_PNum__h5I7wMTQzgNAQBzx97L4h964QAAAABJRU5ErkJggg.png",
+      "date": "Jul 31, 2025",
+      "snippet": "Discover how PRF and PDRN skin treatments in Portland, Oregon deliver real, natural rejuvenation—without fillers or false promises.",
+      "snippet_highlighted_words": [
+        "PRF and PDRN skin treatments in Portland, Oregon"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Discover how PRF and PDRN skin treatments in Portland, Oregon deliver real, natural rejuvenation—without fillers or false promises.",
+          "source_info_link": "https://www.aurapdx.com/post/the-real-deal-on-prf-pdrn-regenerative-skin-treatments-in-portland-oregon",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA3ElEQVR4AWL4jwcMM8kHmwF00CEMAjEMBdB5L9B4j8JLJF7hvbjgkPMKe-IU8tzU1JKJJZU1VZfMLJmp-GwHCUDAVPzXbG0BnVohT9fk557L-MRhLRegJjYKewRgja6Y1LgHgjqGDcC6va3oW-8LWcfYs3HfUVIms6yoDeVogSXk1tbQCS8Hi9sOCMpGq4nwLTsNMLmPdb1UTHZmxLMgDNyzaSife6qGv0co4iqUfmGmMJbKXsonuhhpJnKUUpRE0ckb1lKVuCwZUYtmrt_PNum__h5I7wMTQzgNAQBzx97L4h964QAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.aurapdx.com/post/the-real-deal-on-prf-pdrn-regenerative-skin-treatments-in-portland-oregon&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.aurapdx.com%2Fpost%2Fthe-real-deal-on-prf-pdrn-regenerative-skin-treatments-in-portland-oregon",
+      "source": "Aura Aesthetics"
+    },
+    {
+      "position": 2,
+      "title": "PRP Facial in Portland | Rejuvenate & Restore Skin",
+      "link": "https://cosmetiqmedicine.com/treatments/prp-rejuvenation/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAEScQHuR6pNrsyynD3Uw4yK0ai9mLjPWpTgRbmDF8fqor7VdBH1VdwZXEXqXeippXtOl0o4Cn_cQmMDrgZy61r9rhirFDi5RXHSlKRbZP6z9irmAHU2UxKB-NRb8Btjp8Kc3k_izecsfKPT2SyXOcbszCak&ved=2ahUKEwinrLnU6Z6WAxWpyTgGHXbcLt04HhAWegQIFBAB&uoh=1",
+      "displayed_link": "https://cosmetiqmedicine.com › Med Spa Services",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAACJ0lEQVR4AZXPA3AcQBQG4K1t27Zt27Zt24rtTGMbZyu2bfsQJ3-v4_Jy38wb7D6S_6nJpovkORQzoo64gKfbuIYrXVqAGWHuZ6QBX2YGA-gX6nxWHBP4cjv5XZjvuykeT3qMF9ieOskx2ULh6c6EQGskYnxuV8fQNVtFTnfTBabrGUKdMeBoTQFFY74t1-rwEYdrZDTNcPdwkiBxv8i1OplL-zoNrE-DIdIdB67GaIi1hoGnNx1srWkINpwIgfZ4CLXHgvlpCKjKXP73syUijy8byE8A-iayDZ4mM79E-WlvxLPDQ_HxzGBQNeaA8mU63p7oj1cnx4FptK4pgfY-LIGp-wDAJPI3GlemPLB7twVWzxaBa7YJfIstsHm1GHT9tc0U82O6RJVqRevrMDEjR2S5oohvMA8OL6bB4-taJEWyq4kqpaWlXcrKy-sKy2Ub7D5uzwphOUNCs4bQaktheWU1vbKyer-qBhOUUVHdjPkSn9eINB0PvuZo0G3v1MgacU75p6mqQR9lNFU3YL677pFihuN7UOzfQGx_orG8pvFNWVnZ_bac4VYla4jxMT4bEGW7BhG2m0CzfcivqWv9rGwwmqiiTOpQI6t35AdY1nkanAbN-goifW74ABhE1KHxYOc6juGqZrHJElCtz-0n6upNuvZx1jzYzLA605ISbLeEqCsl0n-80OFSA9viQH5WuNN4oq5Ips6USK6dRqSYfi87xGYM-Ycfs0dQwlKijpYAAAAASUVORK5CYII.png",
+      "snippet": "Platelet-Rich Plasma Injections. Platelet-Rich Plasma (PRP) is a safe, non-allergic treatment used to rejuvenate the skin in the face.",
+      "snippet_highlighted_words": [
+        "Platelet-Rich Plasma (PRP"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Platelet-Rich Plasma Injections. Platelet-Rich Plasma (PRP) is a safe, non-allergic treatment used to rejuvenate the skin in the face.",
+          "source_info_link": "https://cosmetiqmedicine.com/treatments/prp-rejuvenation/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAACJ0lEQVR4AZXPA3AcQBQG4K1t27Zt27Zt24rtTGMbZyu2bfsQJ3-v4_Jy38wb7D6S_6nJpovkORQzoo64gKfbuIYrXVqAGWHuZ6QBX2YGA-gX6nxWHBP4cjv5XZjvuykeT3qMF9ieOskx2ULh6c6EQGskYnxuV8fQNVtFTnfTBabrGUKdMeBoTQFFY74t1-rwEYdrZDTNcPdwkiBxv8i1OplL-zoNrE-DIdIdB67GaIi1hoGnNx1srWkINpwIgfZ4CLXHgvlpCKjKXP73syUijy8byE8A-iayDZ4mM79E-WlvxLPDQ_HxzGBQNeaA8mU63p7oj1cnx4FptK4pgfY-LIGp-wDAJPI3GlemPLB7twVWzxaBa7YJfIstsHm1GHT9tc0U82O6RJVqRevrMDEjR2S5oohvMA8OL6bB4-taJEWyq4kqpaWlXcrKy-sKy2Ub7D5uzwphOUNCs4bQaktheWU1vbKyer-qBhOUUVHdjPkSn9eINB0PvuZo0G3v1MgacU75p6mqQR9lNFU3YL677pFihuN7UOzfQGx_orG8pvFNWVnZ_bac4VYla4jxMT4bEGW7BhG2m0CzfcivqWv9rGwwmqiiTOpQI6t35AdY1nkanAbN-goifW74ABhE1KHxYOc6juGqZrHJElCtz-0n6upNuvZx1jzYzLA605ISbLeEqCsl0n-80OFSA9viQH5WuNN4oq5Ips6USK6dRqSYfi87xGYM-Ycfs0dQwlKijpYAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://cosmetiqmedicine.com/treatments/prp-rejuvenation/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcosmetiqmedicine.com%2Ftreatments%2Fprp-rejuvenation%2F",
+      "source": "Cosmetiq Medicine",
+      "read_more_link": "https://www.google.com/goto?url=CAESvgEB7keqTalpl-0N7q38o2-4rbF5R1rjJ4Zby8ZZA02bNoIWoEu1ajLlEitAk7YYeBzG2Ps5_kVMwfXYtr6ipF57oYbfVl9ZiPQaoyv30Ih7sEZtC2j4LJYiHU4sDVrHn9xSH45rNniHbw3hpDpZ8ZQIo1LM78I99_4ajKdDrAs9LDBkntRuSjzByu3mNUCEVePOlLpf2xlm0hcSZnG-B5mRIA7q9Xuq5y9ZMxU3TgRnX_J_ufJ-3LYRc_yilqqN"
+    },
+    {
+      "position": 3,
+      "title": "Platelet Rich Plasma – PRP Therapy",
+      "link": "https://santepdx.com/medical-aesthetics/prp-platelet-rich-plasma-therapy/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESgQEB7keqTYn5Vm7v2qS59C3IcaNqbMuPlGQnz6DiYV2U_zAxI8cT8UUY7SrLuQFOIh4D8MFwxcNVcrxyEkV6tzqUQ15NBy3b-pR9DMp-rh95hR3lo7LKGBOophsD98MOJmuFQdMih-jJSyZijO9kf4IYxyobHoDXw7k2io5qsTRjsrs=&ved=2ahUKEwinrLnU6Z6WAxWpyTgGHXbcLt04HhAWegQIIRAB&uoh=1",
+      "displayed_link": "https://santepdx.com › medical-aesthetics › prp-platelet-...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAALVBMVEVHcEwzMjEuLSwkIyI1NDMnJyUkJCIzMzEgHx4cGxqnp6dDQ0IaGhhvb28ZGBYsITZvAAAAD3RSTlMAFDxmLkpWIHOHCgueFbjhX73LAAABO0lEQVR4AVTPAUQDYQBA4Xd3d9td22ZbBqVcEgA3aRZwiKqGqwGQU7ESrGlaUX4iI-WQAggLCWYIVA4KtIFAYFOIAAAVdYr0AQ_w-CHxz_AEf7Rs9XTJ4df0MX2X5AUB9hyIncFWjYCYv3ZVW_FvFIDIodSh6XBbKjQAI2FaTUWYhpwUQUqvc924N3h-hAcUo6SIvsVmI34RsDSpM5rpLcRx04CLinMyroRtUiAPMBlehRr9bJa48h4rbQUOHpZ3dFN2n3h5T8PH51CrDvI6UEuoK0C5QY-F7Li5fU22SQNCpzUmqtldRJAj0YRKXMRKspcBDJ7Xuoa_EGrjA7qGF64IW1dDJqAuNrtsOORnLghYGN_7ulfWCeTuoKcBU1kIhO6T2_WviXcmwIKSPSjGXBUoDwfM4iixwA2lAQUIS1JqTCvWAAAAAElFTkSuQmCC.png",
+      "snippet": "Discover PRP Therapy (platelet-rich plasma) treatments at SANTÉ to help reverse the signs of aging, improve your skin, and treat hair loss.",
+      "snippet_highlighted_words": [
+        "PRP Therapy (platelet-rich plasma) treatments at SANTÉ"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Discover PRP Therapy (platelet-rich plasma) treatments at SANTÉ to help reverse the signs of aging, improve your skin, and treat hair loss.",
+          "source_info_link": "https://santepdx.com/medical-aesthetics/prp-platelet-rich-plasma-therapy/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAALVBMVEVHcEwzMjEuLSwkIyI1NDMnJyUkJCIzMzEgHx4cGxqnp6dDQ0IaGhhvb28ZGBYsITZvAAAAD3RSTlMAFDxmLkpWIHOHCgueFbjhX73LAAABO0lEQVR4AVTPAUQDYQBA4Xd3d9td22ZbBqVcEgA3aRZwiKqGqwGQU7ESrGlaUX4iI-WQAggLCWYIVA4KtIFAYFOIAAAVdYr0AQ_w-CHxz_AEf7Rs9XTJ4df0MX2X5AUB9hyIncFWjYCYv3ZVW_FvFIDIodSh6XBbKjQAI2FaTUWYhpwUQUqvc924N3h-hAcUo6SIvsVmI34RsDSpM5rpLcRx04CLinMyroRtUiAPMBlehRr9bJa48h4rbQUOHpZ3dFN2n3h5T8PH51CrDvI6UEuoK0C5QY-F7Li5fU22SQNCpzUmqtldRJAj0YRKXMRKspcBDJ7Xuoa_EGrjA7qGF64IW1dDJqAuNrtsOORnLghYGN_7ulfWCeTuoKcBU1kIhO6T2_WviXcmwIKSPSjGXBUoDwfM4iixwA2lAQUIS1JqTCvWAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://santepdx.com/medical-aesthetics/prp-platelet-rich-plasma-therapy/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fsantepdx.com%2Fmedical-aesthetics%2Fprp-platelet-rich-plasma-therapy%2F",
+      "source": "SANTÉ Aesthetics"
+    },
+    {
+      "position": 4,
+      "title": "Microneedling PRP Near Me | Vampire Facial® Alternative",
+      "link": "https://www.fullpotentialmen.com/aesthetics/prp-microneedling-facial/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESfQHuR6pNZxlESHqlWImYChA2-wP4x3Z61djWaTsLnvuCO-f0-VGcgtlgR--cxvXoPyu_Fhg3HLmdev8NDNF5peOqREtd1MVqNAVHlxvCNAHATXD6Fgbau4k1y9JMTwVfYn-mALgNdgqW54LfDqE-Ne1PMwxcUQP8NbtEoLWX&ved=2ahUKEwinrLnU6Z6WAxWpyTgGHXbcLt04HhAWegQIJBAB&uoh=1",
+      "displayed_link": "https://www.fullpotentialmen.com › aesthetics › prp-mi...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAVFBMVEVHcExBHTYrHzuoDwCoDwCnDwCnEACnEACnEACnEACnEACoDwCnEACnEACnEAAQIUMQIkMOIUQRIkMMIUQRIkMRIkMRIkMRIkMRIkMRIkOnDwCnEADWgE5-AAAAHHRSTlMABAgaVRF-dsCXZ0bXsSIrOhNBHGtXSYWSrzb4QzuWNQAAAP9JREFUeAGUkQWChCAAAAewpRXk3P__87Y7h2Zo-AkheY2qXqr6tWxoX8qq6wfG57LW9KbSzVNpatAd_VPZHtJgX0pB3b6SjeD5uuMxVZxxXhKQ4AIRP3kn5OQnAgHmlOUso2Be4pyLW7bBl0QhQ-Qoo0vkiKc4GT2LyLAs8TQzbyV_Oc9bGbw7zSTCHI4z4yKi938pQiYVX9ISMr74vJ0Zk8w-kUtGwMQkp0NFMAUBQkhECABqBapjuseO55dVqlIjlUKNdj-HZtymYS_HdUDJ2mIHawGsHhh7AxhUvQpFZZVat1VgHTd1Z_qB9tl_aHQz0I0dT7CMHYgN_6MeAAAlgg2mHq1SfgAAAABJRU5ErkJggg.png",
+      "snippet": "Microneedling with PRP in Portland & Seattle. Experience smoother, firmer, more radiant skin with our medical-grade Vampire Facial® alternative.",
+      "snippet_highlighted_words": [
+        "Microneedling with PRP in Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Microneedling with PRP in Portland & Seattle. Experience smoother, firmer, more radiant skin with our medical-grade Vampire Facial® alternative.",
+          "source_info_link": "https://www.fullpotentialmen.com/aesthetics/prp-microneedling-facial/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAVFBMVEVHcExBHTYrHzuoDwCoDwCnDwCnEACnEACnEACnEACnEACoDwCnEACnEACnEAAQIUMQIkMOIUQRIkMMIUQRIkMRIkMRIkMRIkMRIkMRIkOnDwCnEADWgE5-AAAAHHRSTlMABAgaVRF-dsCXZ0bXsSIrOhNBHGtXSYWSrzb4QzuWNQAAAP9JREFUeAGUkQWChCAAAAewpRXk3P__87Y7h2Zo-AkheY2qXqr6tWxoX8qq6wfG57LW9KbSzVNpatAd_VPZHtJgX0pB3b6SjeD5uuMxVZxxXhKQ4AIRP3kn5OQnAgHmlOUso2Be4pyLW7bBl0QhQ-Qoo0vkiKc4GT2LyLAs8TQzbyV_Oc9bGbw7zSTCHI4z4yKi938pQiYVX9ISMr74vJ0Zk8w-kUtGwMQkp0NFMAUBQkhECABqBapjuseO55dVqlIjlUKNdj-HZtymYS_HdUDJ2mIHawGsHhh7AxhUvQpFZZVat1VgHTd1Z_qB9tl_aHQz0I0dT7CMHYgN_6MeAAAlgg2mHq1SfgAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.fullpotentialmen.com/aesthetics/prp-microneedling-facial/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.fullpotentialmen.com%2Faesthetics%2Fprp-microneedling-facial%2F",
+      "source": "Full Potential HRT Clinic"
+    },
+    {
+      "position": 5,
+      "title": "Top PRP Injections Providers in Portland, OR",
+      "link": "https://www.realself.com/find/Oregon/Portland/PRP-Injections",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESdAHuR6pN6Szg5dNhO3DrP6UWvB_Le7MBwDhh105Dvet3R_HF7_K4e8WZFybdKM0XpQu9lt4FGQz8zJoD_JOaDlGSYNz0Eibgfc-FB61i4Qhb8zqS2UUVKDbttFdySlvFt_kUqx8_OBn6NaxKb4_NIb88xg00&ved=2ahUKEwinrLnU6Z6WAxWpyTgGHXbcLt04HhAWegQIHxAB&uoh=1",
+      "displayed_link": "https://www.realself.com › ... › Oregon › Portland",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAeGBg0Kytra2tFRUVfX195eXlTU1P____BwcGRkZH5-fmrq6vs7OxtOTfT09PS0tLmd3P_i4b_h4KlVlPPz89DYIn5AAAACnRSTlMAQKre9v_BwuD3RZH6pQAAAK9JREFUeAF9k0UChDAQBANL4-7-_2duJydsppBIxcUQz_8FuBH8fM84QnwSWhdBIGKbEPGML0vfxLKMTSLLxEDByTTLgLwAKav6IaumqdumqWyEdE9ZMLO1v54Fv2rmAwshrfCUJcoClG0BfEjLyHbHSpDorB4ECRTUwJS-ZDYXwEK5blv2lKxkmbHt-_GUlbMnbjW5fCkcWZ4zdutTQt0yfbPVY6IeMPVo6odauQ5_Ln4VrxseWq8AAAAASUVORK5CYII.png",
+      "snippet": "Looking for PRP Injections providers in Portland, OR? Compare top-rated doctors, real patient reviews, photos, and board certifications at RealSelf.",
+      "snippet_highlighted_words": [
+        "PRP Injections providers in Portland, OR"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Looking for PRP Injections providers in Portland, OR? Compare top-rated doctors, real patient reviews, photos, and board certifications at RealSelf.",
+          "source_info_link": "https://www.realself.com/find/Oregon/Portland/PRP-Injections",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAeGBg0Kytra2tFRUVfX195eXlTU1P____BwcGRkZH5-fmrq6vs7OxtOTfT09PS0tLmd3P_i4b_h4KlVlPPz89DYIn5AAAACnRSTlMAQKre9v_BwuD3RZH6pQAAAK9JREFUeAF9k0UChDAQBANL4-7-_2duJydsppBIxcUQz_8FuBH8fM84QnwSWhdBIGKbEPGML0vfxLKMTSLLxEDByTTLgLwAKav6IaumqdumqWyEdE9ZMLO1v54Fv2rmAwshrfCUJcoClG0BfEjLyHbHSpDorB4ECRTUwJS-ZDYXwEK5blv2lKxkmbHt-_GUlbMnbjW5fCkcWZ4zdutTQt0yfbPVY6IeMPVo6odauQ5_Ln4VrxseWq8AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.realself.com/find/Oregon/Portland/PRP-Injections&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.realself.com%2Ffind%2FOregon%2FPortland%2FPRP-Injections",
+      "source": "Realself"
+    },
+    {
+      "position": 6,
+      "title": "Platelet-Rich Plasma (PRP) for Portland, OR",
+      "link": "https://www.revianceportland.com/medical-spa/non-surgical-services/prp-platelet-rich-plasma/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESlAEB7keqTaTH7Sd-OkGUmphvXUTCgdd7i2zGH4Lpqd6WiCwmJBOS78XlXG4TBlPvGMxP7qkDJ_7xgxXJ4BeCqVgpubu2647m4Lyajcpyxpakd_uxl5dl8nTJsAXyvJwY2paBCaWe7VWkgDn3jGwtEEPsgU-k_igY_VRZwpp0pHUagb67IVWnKEWr6D1ATVCa8tN5xOQt&ved=2ahUKEwinrLnU6Z6WAxWpyTgGHXbcLt04HhAWegQIIxAB&uoh=1",
+      "displayed_link": "https://www.revianceportland.com › non-surgical-services",
+      "favicon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OkMBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3LTc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3NzU3Nzc3Nzc3Ny03Ny4tN__AABEIACAAIAMBIgACEQEDEQH_xAAWAAEBAQAAAAAAAAAAAAAAAAAFBgT_xAAuEAABAwMDAgQEBwAAAAAAAAABAgMEBQYRACExE1ESQWFxIoKy8AcUIzJCRIH_xAAXAQADAQAAAAAAAAAAAAAAAAABAgUD_8QAIBEAAQIGAwEAAAAAAAAAAAAAAQAhAgMRIlGBYXHBEv_aAAwDAQACEQMRAD8A02w807WYsWQwy8y-4EKDiMnfseRpC4J8WmVuTDZpEBTLKgPjQrxHYHnPrqetN3NzUwZ5kJ1ovp3F21IZ4Wn6E6oF49KQGlV58TtQpkCfbxrdFQpnpHEiOVFQT3wT2yD7alet66cptQFMsCf1tl1F8tR0n-Q8ICle3I99SXW9dGCrhLNAYjC1WgpSbspKVgpP5lOx01fFeVGu2cwunU19LK0AF6MCpQ8KTurnz1PWC6VXLBcfktMxI7ocdW88lCUgAkcnuPLW_wDEJ5AuSbOjiBMhvFCkPNupWf2gEHBzyD5aU0MzS0FRKbKavOG1W6NFueiZMRtkMvxh_Wx2HkBnB_w6g-trfQ7qcpyyw2pyJEfV-v0PiyOM-E7HS1Yo8GMy1IokulVRhY3AfQ04j5FHf720YbWKEQ-7gO1__9k.jpeg",
+      "snippet": "Réviance® Plastic Surgery & Aesthetic Center offers platelet-rich plasma (PRP) injections to treat thinning hair, bald patches, and aging skin for clients ...",
+      "snippet_highlighted_words": [
+        "offers platelet-rich plasma (PRP) injections"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Réviance® Plastic Surgery & Aesthetic Center offers platelet-rich plasma (PRP) injections to treat thinning hair, bald patches, and aging skin for clients ...",
+          "source_info_link": "https://www.revianceportland.com/medical-spa/non-surgical-services/prp-platelet-rich-plasma/",
+          "icon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OkMBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3LTc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3NzU3Nzc3Nzc3Ny03Ny4tN__AABEIACAAIAMBIgACEQEDEQH_xAAWAAEBAQAAAAAAAAAAAAAAAAAFBgT_xAAuEAABAwMDAgQEBwAAAAAAAAABAgMEBQYRACExE1ESQWFxIoKy8AcUIzJCRIH_xAAXAQADAQAAAAAAAAAAAAAAAAABAgUD_8QAIBEAAQIGAwEAAAAAAAAAAAAAAQAhAgMRIlGBYXHBEv_aAAwDAQACEQMRAD8A02w807WYsWQwy8y-4EKDiMnfseRpC4J8WmVuTDZpEBTLKgPjQrxHYHnPrqetN3NzUwZ5kJ1ovp3F21IZ4Wn6E6oF49KQGlV58TtQpkCfbxrdFQpnpHEiOVFQT3wT2yD7alet66cptQFMsCf1tl1F8tR0n-Q8ICle3I99SXW9dGCrhLNAYjC1WgpSbspKVgpP5lOx01fFeVGu2cwunU19LK0AF6MCpQ8KTurnz1PWC6VXLBcfktMxI7ocdW88lCUgAkcnuPLW_wDEJ5AuSbOjiBMhvFCkPNupWf2gEHBzyD5aU0MzS0FRKbKavOG1W6NFueiZMRtkMvxh_Wx2HkBnB_w6g-trfQ7qcpyyw2pyJEfV-v0PiyOM-E7HS1Yo8GMy1IokulVRhY3AfQ04j5FHf720YbWKEQ-7gO1__9k.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.revianceportland.com/medical-spa/non-surgical-services/prp-platelet-rich-plasma/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.revianceportland.com%2Fmedical-spa%2Fnon-surgical-services%2Fprp-platelet-rich-plasma%2F",
+      "source": "Réviance® Plastic Surgery & Aesthetic Center"
+    },
+    {
+      "position": 7,
+      "title": "REAL SKIN PDX - HYDRAFACIAL - MICRONEEDLING - PRP",
+      "link": "https://www.instagram.com/realskinpdx/?hl\\u003den",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESZAHuR6pNRX64FfFmeUToRwEacPXLiBJSweEwfjAafwLhvcFsgIsJobDqNu2fueSMiMnH2cjk5RSFCa8OqNnAmYmYu2qlbvJAjEiDtKynBkoyaIQ_ydcMbuQN1oxdI-iv0cvr74E=&ved=2ahUKEwinrLnU6Z6WAxWpyTgGHXbcLt04HhAWegQIJRAB&uoh=1",
+      "displayed_link": "720+ followers",
+      "favicon": "https://serpapi.com/searches/6a7e5c325c9301928799f2c2/images/-v8D4_KDvRQ-FP_SJIdXa5rzyjjwZZK1Y9_pHKrACko.png",
+      "snippet": "Portland Licensed Advanced Esthetician Certified Acne Expert✨ Hydrafacial, Peels, Microneedling, PRP @mariniskinsolutions @skinpen @mixiskincare.",
+      "snippet_highlighted_words": [
+        "Portland Licensed Advanced Esthetician"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Portland Licensed Advanced Esthetician Certified Acne Expert✨ Hydrafacial, Peels, Microneedling, PRP @mariniskinsolutions @skinpen @mixiskincare.",
+          "source_info_link": "https://www.instagram.com/realskinpdx/?hl=en",
+          "icon": "https://serpapi.com/searches/6a7e5c325c9301928799f2c2/images/-v8D4_KDvRQ-FP_SJIdXaySUFv37bEnKBV6U3eF6J_Jcet4Xzk_8rnsV1fzUunyh.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.instagram.com/realskinpdx/?hl=en&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.instagram.com%2Frealskinpdx%2F%3Fhl%3Den",
+      "source": "Instagram · realskinpdx",
+      "read_more_link": "https://www.google.com/goto?url=CAES0AEB7keqTedRiw8lns6MJ9lGK88H1XSQvSs9U1BqSXAi5bI3dMIMa9Et1TFAnjrjABWOSu3fNNgQ9pr67rq1q15Aswf64u3yldxJtzzWfUFhzqYQ_l_Jmu_-xx5eLxkvqyDZayeUEpJtnlUfDiCrwszYiGDKG_1IA3rX3QLz-g2a-SwYRFaiqLMRDTN1i3H2PcW8KX30He0mkX87Dc7Su5jfq22odNZI__7Z3Uy6FZiBuMNLKNiQPBAn7TYS1ER0lm0qmRhZk4Vs24MquGIsgv2D"
+    },
+    {
+      "position": 8,
+      "title": "PRP Treatment in Portland, ME | Skin & Hair Restoration",
+      "link": "https://www.portlandesthetic.com/services/prp",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESZQHuR6pNNYUXGFHS604e1zxqAUV7YI1Y2f3hKs9y8rYQf_9Ez-4P52Y_s3pb4IkRUxdKMJuczG5K5qzVvCDgILbSkJi8jOUQk_ij81NApXdcAUwPmFIG03W-jpEIOBk7sqG9l0zB&ved=2ahUKEwinrLnU6Z6WAxWpyTgGHXbcLt04HhAWegQIHRAB&uoh=1",
+      "displayed_link": "https://www.portlandesthetic.com › services › prp",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAALVBMVEVHcEyUeGWmh3GniHKqiXKmh3Kri3WoiXPKuq7CrZ-nhW3d1c26oZHq5-LSxbt8Co_HAAAACHRSTlMAIJPZ_6H_0poLbdQAAABwSURBVHgBY2BgEDJxVmQAAtY0IAgAMspAjHSwgIsLSEgsLaWjc1laIoNa2upTq6ekJTGYpcxesuZWWjKDW9brjo5daSlAxrslLsuADLO0s8vSXIBSQMWv1py5lgTUnjWv0-1IItRAtwCYFQhL4c4AAPzOLmFHUtGiAAAAAElFTkSuQmCC.png",
+      "snippet": "PRP treatment in Portland, ME uses your body's own growth factors to rejuvenate skin and restore hair. Natural, effective results with no harsh chemicals.",
+      "snippet_highlighted_words": [
+        "PRP treatment in Portland, ME"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "PRP treatment in Portland, ME uses your body's own growth factors to rejuvenate skin and restore hair. Natural, effective results with no harsh chemicals.",
+          "source_info_link": "https://www.portlandesthetic.com/services/prp",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAALVBMVEVHcEyUeGWmh3GniHKqiXKmh3Kri3WoiXPKuq7CrZ-nhW3d1c26oZHq5-LSxbt8Co_HAAAACHRSTlMAIJPZ_6H_0poLbdQAAABwSURBVHgBY2BgEDJxVmQAAtY0IAgAMspAjHSwgIsLSEgsLaWjc1laIoNa2upTq6ekJTGYpcxesuZWWjKDW9brjo5daSlAxrslLsuADLO0s8vSXIBSQMWv1py5lgTUnjWv0-1IItRAtwCYFQhL4c4AAPzOLmFHUtGiAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.portlandesthetic.com/services/prp&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.portlandesthetic.com%2Fservices%2Fprp",
+      "source": "portlandesthetic.com"
+    },
+    {
+      "position": 9,
+      "title": "PRP + PRF Skin Rejuvenation - FoRM Health PDX",
+      "link": "https://formhealthpdx.com/services/prp-skin-rejuvenation/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAEScQHuR6pNjH5Ys73fyPEGFTGBxyLz52Yx96J0zzFa28niETmSkLR14v2K_wCInygk7CA2HuDRhM3oH2BcDrqAdYMQD-Cg_4-eLJ6KF7bQq1DCLO3l6Vn2EM6p0gXcljVtaKA7deR05n2cGzjwAzpDOmWE&ved=2ahUKEwinrLnU6Z6WAxWpyTgGHXbcLt04HhAWegQIIBAB&uoh=1",
+      "displayed_link": "https://formhealthpdx.com › services › prp-skin-rejuvena...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAB7ElEQVR4AcXQAUScYRzH8TcSCM4GgETgRASEDAQHbwgomtEKDgzABlc2CwcVAMywTTvuiFpNJ9ZOi4zdOBHUrm3lHeY07-2374DzeJ-3zvvc9eMD8H7_z-tJulUdX-3iOAMZAtzpRrwXVSjCSjcOyEIWIdKdjKdwCcXYcBLT-VYOhVa_fuz7BBpQjEMX8TEowgGBJSjGeNJ4DypQlD_f388RqVvi6y5ePw3FOD2-qC1ExK8weOPQ-OPnKfiGUQJlKM7f83dTxEYMQ147I7YGGYKTr8WZuDhq6POSjNAwQijCKoFtyML3ko7IJmQRvtl6OUmoCRl2XMQnoGuUiM0jb0i7OGAADcjm3pPl3OtqcQ-BYdZzMSKLkMXZi6PCQ2KK8A39Lg7oRx0yZZ7m_8fPIItFV39hFoFh79WXYs6MGhoY8JJOlftp5A3zfLwEXWPCxQE7kKH5-Wh5kkAIWWy6iPuQxTaRVUs8xHDSeB9qkM3PT49mCAWQYa2t2Nvd_SGMtGpWHkxFRE1lYqPwDal24oO4glqVyrsLBE6hGNNe0hFbhyLUf3_MzsXEK-hJGh-HYiwROYAijLl4_SEUo3Hy4ZlPrGDIeS5GYAOKcYmU16nx8TRCyCLrdXpEVizxKnq7ccBdBJAh0_G4pFv1D7yMv_AMTdEOAAAAAElFTkSuQmCC.png",
+      "snippet": "Discover expert PRP skin rejuvenation and facial rejuvenation in Portland at Form Health. Refresh your skin with our advanced, natural treatments today.",
+      "snippet_highlighted_words": [
+        "PRP",
+        "facial",
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Discover expert PRP skin rejuvenation and facial rejuvenation in Portland at Form Health. Refresh your skin with our advanced, natural treatments today.",
+          "source_info_link": "https://formhealthpdx.com/services/prp-skin-rejuvenation/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAB7ElEQVR4AcXQAUScYRzH8TcSCM4GgETgRASEDAQHbwgomtEKDgzABlc2CwcVAMywTTvuiFpNJ9ZOi4zdOBHUrm3lHeY07-2374DzeJ-3zvvc9eMD8H7_z-tJulUdX-3iOAMZAtzpRrwXVSjCSjcOyEIWIdKdjKdwCcXYcBLT-VYOhVa_fuz7BBpQjEMX8TEowgGBJSjGeNJ4DypQlD_f388RqVvi6y5ePw3FOD2-qC1ExK8weOPQ-OPnKfiGUQJlKM7f83dTxEYMQ147I7YGGYKTr8WZuDhq6POSjNAwQijCKoFtyML3ko7IJmQRvtl6OUmoCRl2XMQnoGuUiM0jb0i7OGAADcjm3pPl3OtqcQ-BYdZzMSKLkMXZi6PCQ2KK8A39Lg7oRx0yZZ7m_8fPIItFV39hFoFh79WXYs6MGhoY8JJOlftp5A3zfLwEXWPCxQE7kKH5-Wh5kkAIWWy6iPuQxTaRVUs8xHDSeB9qkM3PT49mCAWQYa2t2Nvd_SGMtGpWHkxFRE1lYqPwDal24oO4glqVyrsLBE6hGNNe0hFbhyLUf3_MzsXEK-hJGh-HYiwROYAijLl4_SEUo3Hy4ZlPrGDIeS5GYAOKcYmU16nx8TRCyCLrdXpEVizxKnq7ccBdBJAh0_G4pFv1D7yMv_AMTdEOAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://formhealthpdx.com/services/prp-skin-rejuvenation/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fformhealthpdx.com%2Fservices%2Fprp-skin-rejuvenation%2F",
+      "source": "formhealthpdx.com"
+    },
+    {
+      "position": 10,
+      "title": "Platelet Rich Plasma Therapy Portland",
+      "link": "https://www.multnomahortho.com/platelet-rich-plasma-therapy-orthopedic-surgeon-portland-beaverton-gresham-oregon.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESrQEB7keqTbIEXX7ggwg8qE6AEAgTaRzy8sPdXbkaqCHsFmkC5-ZOSpFF0dngVERVNR-nzzHXtlZu_kFHO-12D2_0nQi6tsA6KtlDu5QjSd9-FlmgsE_iqx9Ls3SUYUrRoImrWcMEz3UJFCKwbNWpXfL8B8lZIXSpT4unzkWjT4IH4FpIqyPHImFhL0NvINCllwssWgTHbUMAxGUGOm29-tZBSrQ_djREonoB6nO6ug==&ved=2ahUKEwinrLnU6Z6WAxWpyTgGHXbcLt04HhAWegQIHhAB&uoh=1",
+      "displayed_link": "https://www.multnomahortho.com › platelet-rich-plasma-...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAATlBMVEUxNjlSVVf9_f2pqqswNjqKjI6Ul5lzdnj-_v729vZKTU87P0Lk5OS4urz___8xNTh8foHb3N3V1dWdn6FYXF9jZGdnamzr6-zBw8R_goMS4yGxAAAAjElEQVR4AU2NBwLDIAwDFWeJsJv9_4_WplPsA3wAOpF-AEaRSRfNTLoFPpARLRMT-1wkpQpLjgrcUhU4nw1UpsSHnpN0BrwzQCpggUmYvlmzSf5ANLD-gaZRyaeGahQ0CZ00vqmk-dy-1qbJ2OyBzMiHkFyBokDGDGBZT7mAVU5ZYQDwdwTG3W_4JT8BhjAI7wB8kzoAAAAASUVORK5CYII.png",
+      "snippet": "PRP injections can help alleviate painful symptoms, promote healing and delay joint replacement surgeries. Procedure. Your doctor will first draw about 10 ccs ...",
+      "snippet_highlighted_words": [
+        "PRP injections can help alleviate painful symptoms"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "PRP injections can help alleviate painful symptoms, promote healing and delay joint replacement surgeries. Procedure. Your doctor will first draw about 10 ccs ...",
+          "source_info_link": "https://www.multnomahortho.com/platelet-rich-plasma-therapy-orthopedic-surgeon-portland-beaverton-gresham-oregon.html",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAATlBMVEUxNjlSVVf9_f2pqqswNjqKjI6Ul5lzdnj-_v729vZKTU87P0Lk5OS4urz___8xNTh8foHb3N3V1dWdn6FYXF9jZGdnamzr6-zBw8R_goMS4yGxAAAAjElEQVR4AU2NBwLDIAwDFWeJsJv9_4_WplPsA3wAOpF-AEaRSRfNTLoFPpARLRMT-1wkpQpLjgrcUhU4nw1UpsSHnpN0BrwzQCpggUmYvlmzSf5ANLD-gaZRyaeGahQ0CZ00vqmk-dy-1qbJ2OyBzMiHkFyBokDGDGBZT7mAVU5ZYQDwdwTG3W_4JT8BhjAI7wB8kzoAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.multnomahortho.com/platelet-rich-plasma-therapy-orthopedic-surgeon-portland-beaverton-gresham-oregon.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.multnomahortho.com%2Fplatelet-rich-plasma-therapy-orthopedic-surgeon-portland-beaverton-gresham-oregon.html",
+      "source": "multnomahortho.com",
+      "read_more_link": "https://www.google.com/goto?url=CAESggIB7keqTXyP6vCE8S0P98MMsCe6o9za6hjSNzujrZQjCD1IoFgEG-o2Fv4u78W5Z-NOIeW1lo73vuSgdf5aCRNzsv0iaX6T7hKbXpodQJKAm4X9t6I4SdaOLbFVaqcW97VzFNTq0Kp3uFZPeSidKl50PMIOB2Mu5v-JIX-dwrTvWV5Ue68oDU9PbBPZszIFiPomXqHDto70g3ZUd38Xx3XpqB42Cl-vR5nIVY5gZPq7HNb-iOeGRW5FtafB0i-WopWaIT1V8zj0oAYvAjCTeexDWUcqdgGaBtJX6Q4-8CpBDpMxPaTA_1WMr4kUV9RPsoCmRNV834CBNN8dfd4suSIBp7U="
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Prp facial portland price",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntnxNvfBLPyro-u42MY1eX4IUSZNQ:1786666038512&q=Prp+facial+portland+price&sa=X&ved=2ahUKEwinrLnU6Z6WAxWpyTgGHXbcLt04HhDVAnoECBwQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Prp+facial+portland+price&start=30"
+    },
+    {
+      "block_position": 1,
+      "query": "Prp facial portland cost",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntnxNvfBLPyro-u42MY1eX4IUSZNQ:1786666038512&q=Prp+facial+portland+cost&sa=X&ved=2ahUKEwinrLnU6Z6WAxWpyTgGHXbcLt04HhDVAnoECDsQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Prp+facial+portland+cost&start=30"
+    },
+    {
+      "block_position": 1,
+      "query": "Prp facial portland reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntnxNvfBLPyro-u42MY1eX4IUSZNQ:1786666038512&q=Prp+facial+portland+reviews&sa=X&ved=2ahUKEwinrLnU6Z6WAxWpyTgGHXbcLt04HhDVAnoECDoQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Prp+facial+portland+reviews&start=30"
+    },
+    {
+      "block_position": 1,
+      "query": "Prp facial portland oregon cost",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntnxNvfBLPyro-u42MY1eX4IUSZNQ:1786666038512&q=Prp+facial+portland+oregon+cost&sa=X&ved=2ahUKEwinrLnU6Z6WAxWpyTgGHXbcLt04HhDVAnoECDYQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Prp+facial+portland+oregon+cost&start=30"
+    },
+    {
+      "block_position": 1,
+      "query": "PRP Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntnxNvfBLPyro-u42MY1eX4IUSZNQ:1786666038512&q=PRP+Portland&sa=X&ved=2ahUKEwinrLnU6Z6WAxWpyTgGHXbcLt04HhDVAnoECCwQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=PRP+Portland&start=30"
+    },
+    {
+      "block_position": 1,
+      "query": "Under eye PRP Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntnxNvfBLPyro-u42MY1eX4IUSZNQ:1786666038512&q=Under+eye+PRP+Portland&sa=X&ved=2ahUKEwinrLnU6Z6WAxWpyTgGHXbcLt04HhDVAnoECCcQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Under+eye+PRP+Portland&start=30"
+    },
+    {
+      "block_position": 1,
+      "query": "PRP microneedling Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntnxNvfBLPyro-u42MY1eX4IUSZNQ:1786666038512&q=PRP+microneedling+Portland&sa=X&ved=2ahUKEwinrLnU6Z6WAxWpyTgGHXbcLt04HhDVAnoECCYQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=PRP+microneedling+Portland&start=30"
+    },
+    {
+      "block_position": 1,
+      "query": "MOXI laser Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntnxNvfBLPyro-u42MY1eX4IUSZNQ:1786666038512&q=MOXI+laser+Portland&sa=X&ved=2ahUKEwinrLnU6Z6WAxWpyTgGHXbcLt04HhDVAnoECCIQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=MOXI+laser+Portland&start=30"
+    }
+  ],
+  "pagination": {
+    "current": 4,
+    "next": "https://www.google.com/search?q=prp+facial+portland&oq=prp+facial+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8",
+    "previous": "https://www.google.com/search?q=prp+facial+portland&oq=prp+facial+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=20&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "1": "https://www.google.com/search?q=prp+facial+portland&oq=prp+facial+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+      "2": "https://www.google.com/search?q=prp+facial+portland&oq=prp+facial+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+      "3": "https://www.google.com/search?q=prp+facial+portland&oq=prp+facial+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=20&sourceid=chrome&ie=UTF-8",
+      "5": "https://www.google.com/search?q=prp+facial+portland&oq=prp+facial+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 4,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=prp+facial+portland&start=20",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=prp+facial+portland&start=20",
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=prp+facial+portland&start=40",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=prp+facial+portland&start=40",
+    "other_pages": {
+      "1": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=prp+facial+portland&start=30",
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=prp+facial+portland&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=prp+facial+portland&start=20",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=prp+facial+portland&start=40"
+    }
+  }
+}

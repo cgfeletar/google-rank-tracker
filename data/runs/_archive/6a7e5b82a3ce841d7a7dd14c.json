@@ -1,0 +1,383 @@
+{
+  "search_metadata": {
+    "id": "6a7e5b82a3ce841d7a7dd14c",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/Hjodl6Ubn5LSxFiG9Hc0gQ/6a7e5b82a3ce841d7a7dd14c.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/Hjodl6Ubn5LSxFiG9Hc0gQ/6a7e5b82a3ce841d7a7dd14c.json_with_pixel_position",
+    "created_at": "2026-08-14 00:04:18 UTC",
+    "processed_at": "2026-08-14 00:04:18 UTC",
+    "google_url": "https://www.google.com/search?q=microneedling+portland&oq=microneedling+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=60&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/Hjodl6Ubn5LSxFiG9Hc0gQ/6a7e5b82a3ce841d7a7dd14c.html",
+    "total_time_taken": 3.31
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "microneedling portland",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 60,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "microneedling portland",
+    "total_results": 112,
+    "page_number": 7,
+    "time_taken_displayed": 0.65,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Morpheus8 in Portland, OR | RF Microneedling ...",
+      "link": "https://www.skinspirit.com/treatments/morpheus8-in-portland",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.skinspirit.com/treatments/morpheus8-in-portland&ved=2ahUKEwjWnvj_6J6WAxXeB9sEHVkCGs04PBAWegQIFBAB",
+      "displayed_link": "https://www.skinspirit.com › treatments › morpheus8-in...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEUQMSsBLCUMLykILicFLSYAKiRWZmInQDtAUk4uRUA8T0scODNLXFhFV1Nqd3Q0SUWgqKYAIRmZoZ96hoQAGhCOmJZSY2CHkpAAFQiTnJoAJyAZNjFteXaBjIpgbmsAKCERdRwuAAAAbUlEQVR4AWKgFIwCAMlRkYBQFISAGd63Y2Xr_S_m1u4OGiqE0AcEU0pCYQFf2a7gmqu6v_VVadTrAhEt_rBp5brPK_a9wDnj4SWEV-vZbJaiXosuhyhDJKA7_pA9HmNMLrSIMZif9-V7tASjAAAusg1TKnYpPAAAAABJRU5ErkJggg.png",
+      "snippet": "Morpheus8 combines the benefits of microneedling and radiofrequency technology, leaving skin looking remarkably tighter, smoother, and more lifted for our ...",
+      "snippet_highlighted_words": [
+        "microneedling"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Morpheus8 combines the benefits of microneedling and radiofrequency technology, leaving skin looking remarkably tighter, smoother, and more lifted for our ...",
+          "source_info_link": "https://www.skinspirit.com/treatments/morpheus8-in-portland",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEUQMSsBLCUMLykILicFLSYAKiRWZmInQDtAUk4uRUA8T0scODNLXFhFV1Nqd3Q0SUWgqKYAIRmZoZ96hoQAGhCOmJZSY2CHkpAAFQiTnJoAJyAZNjFteXaBjIpgbmsAKCERdRwuAAAAbUlEQVR4AWKgFIwCAMlRkYBQFISAGd63Y2Xr_S_m1u4OGiqE0AcEU0pCYQFf2a7gmqu6v_VVadTrAhEt_rBp5brPK_a9wDnj4SWEV-vZbJaiXosuhyhDJKA7_pA9HmNMLrSIMZif9-V7tASjAAAusg1TKnYpPAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.skinspirit.com/treatments/morpheus8-in-portland&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.skinspirit.com%2Ftreatments%2Fmorpheus8-in-portland",
+      "source": "SkinSpirit",
+      "read_more_link": "https://www.skinspirit.com/treatments/morpheus8-in-portland#:~:text=Morpheus8%20combines%20the%20benefits%20of,for%20our%20Portland%2C%20OR%20clients."
+    },
+    {
+      "position": 2,
+      "title": "Microneedling for Clackamas & Portland, OR",
+      "link": "https://www.revianceportland.com/medical-spa/skin-rejuvenation/microneedling/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.revianceportland.com/medical-spa/skin-rejuvenation/microneedling/&ved=2ahUKEwjWnvj_6J6WAxXeB9sEHVkCGs04PBAWegQIHRAB",
+      "displayed_link": "https://www.revianceportland.com › skin-rejuvenation",
+      "favicon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OkMBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3LTc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3NzU3Nzc3Nzc3Ny03Ny4tN__AABEIACAAIAMBIgACEQEDEQH_xAAWAAEBAQAAAAAAAAAAAAAAAAAFBgT_xAAuEAABAwMDAgQEBwAAAAAAAAABAgMEBQYRACExE1ESQWFxIoKy8AcUIzJCRIH_xAAXAQADAQAAAAAAAAAAAAAAAAABAgUD_8QAIBEAAQIGAwEAAAAAAAAAAAAAAQAhAgMRIlGBYXHBEv_aAAwDAQACEQMRAD8A02w807WYsWQwy8y-4EKDiMnfseRpC4J8WmVuTDZpEBTLKgPjQrxHYHnPrqetN3NzUwZ5kJ1ovp3F21IZ4Wn6E6oF49KQGlV58TtQpkCfbxrdFQpnpHEiOVFQT3wT2yD7alet66cptQFMsCf1tl1F8tR0n-Q8ICle3I99SXW9dGCrhLNAYjC1WgpSbspKVgpP5lOx01fFeVGu2cwunU19LK0AF6MCpQ8KTurnz1PWC6VXLBcfktMxI7ocdW88lCUgAkcnuPLW_wDEJ5AuSbOjiBMhvFCkPNupWf2gEHBzyD5aU0MzS0FRKbKavOG1W6NFueiZMRtkMvxh_Wx2HkBnB_w6g-trfQ7qcpyyw2pyJEfV-v0PiyOM-E7HS1Yo8GMy1IokulVRhY3AfQ04j5FHf720YbWKEQ-7gO1__9k.jpeg",
+      "snippet": "Microneedling is suitable for healthy patients with no active acne or lesions and can address a wide variety of skin concerns. Double board-certified facial ...",
+      "snippet_highlighted_words": [
+        "Microneedling"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Microneedling is suitable for healthy patients with no active acne or lesions and can address a wide variety of skin concerns. Double board-certified facial ...",
+          "source_info_link": "https://www.revianceportland.com/medical-spa/skin-rejuvenation/microneedling/",
+          "icon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OkMBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3LTc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3NzU3Nzc3Nzc3Ny03Ny4tN__AABEIACAAIAMBIgACEQEDEQH_xAAWAAEBAQAAAAAAAAAAAAAAAAAFBgT_xAAuEAABAwMDAgQEBwAAAAAAAAABAgMEBQYRACExE1ESQWFxIoKy8AcUIzJCRIH_xAAXAQADAQAAAAAAAAAAAAAAAAABAgUD_8QAIBEAAQIGAwEAAAAAAAAAAAAAAQAhAgMRIlGBYXHBEv_aAAwDAQACEQMRAD8A02w807WYsWQwy8y-4EKDiMnfseRpC4J8WmVuTDZpEBTLKgPjQrxHYHnPrqetN3NzUwZ5kJ1ovp3F21IZ4Wn6E6oF49KQGlV58TtQpkCfbxrdFQpnpHEiOVFQT3wT2yD7alet66cptQFMsCf1tl1F8tR0n-Q8ICle3I99SXW9dGCrhLNAYjC1WgpSbspKVgpP5lOx01fFeVGu2cwunU19LK0AF6MCpQ8KTurnz1PWC6VXLBcfktMxI7ocdW88lCUgAkcnuPLW_wDEJ5AuSbOjiBMhvFCkPNupWf2gEHBzyD5aU0MzS0FRKbKavOG1W6NFueiZMRtkMvxh_Wx2HkBnB_w6g-trfQ7qcpyyw2pyJEfV-v0PiyOM-E7HS1Yo8GMy1IokulVRhY3AfQ04j5FHf720YbWKEQ-7gO1__9k.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.revianceportland.com/medical-spa/skin-rejuvenation/microneedling/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.revianceportland.com%2Fmedical-spa%2Fskin-rejuvenation%2Fmicroneedling%2F",
+      "source": "Réviance® Plastic Surgery & Aesthetic Center",
+      "read_more_link": "https://www.revianceportland.com/medical-spa/skin-rejuvenation/microneedling/#:~:text=Microneedling%20is%20suitable%20for%20healthy,board%2Dcertified%20facial%20plastic%20surgeon%20Dr."
+    },
+    {
+      "position": 3,
+      "title": "Dermatologist Microneedling in Portland / Hillsboro",
+      "link": "https://www.centerdermlaser.com/cosmetic-dermatology/rejuvenation/microneedling/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.centerdermlaser.com/cosmetic-dermatology/rejuvenation/microneedling/&ved=2ahUKEwjWnvj_6J6WAxXeB9sEHVkCGs04PBAWegQIGBAB",
+      "displayed_link": "https://www.centerdermlaser.com › ... › Rejuvenation",
+      "snippet": "Explore the transformative power of microneedling. Our experienced professionals utilize this innovative procedure to reduce scars, wrinkles, and more.",
+      "snippet_highlighted_words": [
+        "microneedling"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Explore the transformative power of microneedling. Our experienced professionals utilize this innovative procedure to reduce scars, wrinkles, and more.",
+          "source_info_link": "https://www.centerdermlaser.com/cosmetic-dermatology/rejuvenation/microneedling/"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.centerdermlaser.com/cosmetic-dermatology/rejuvenation/microneedling/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.centerdermlaser.com%2Fcosmetic-dermatology%2Frejuvenation%2Fmicroneedling%2F",
+      "source": "Center for Dermatology & Laser Surgery"
+    },
+    {
+      "position": 4,
+      "title": "Microneedling | Portland, OR",
+      "link": "https://www.venyamed.com/microneedling/portland-or",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.venyamed.com/microneedling/portland-or&ved=2ahUKEwjWnvj_6J6WAxXeB9sEHVkCGs04PBAWegQIGxAB",
+      "displayed_link": "https://www.venyamed.com › microneedling › portland...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAk1BMVEVHcEzazJvv56rv6K3fyY7NtXrYxYfk05fDrG65nFPJsmjUwnrh1rK_pVo2NCyfdS-ogze3mEyXbSeacykeHx7s5tq8oVqzl04XGBgeHx_QvXkfHx8cHR3t56ru5qsgISEkJCIYGBnYyIMfHx_DqmEgICAcHBwYGRkVFhYeHh7i1JYeHx_z7rXSu3m2lk2ykUfGrGiYQi7nAAAAMXRSTlMAFTxzaEo1HQcvoX4JlgIRykneNj4EWaQiBe02K0uiRlgKz2TZpxUbVnXRUCeTeZhdRuocUgAAAOZJREFUeAFioBwAWqUHbIeBAICir1ZqZRrb2P_mvv8UwVFvMPYMhqPxZDKdzWlYLFdDAJTBQOHJfL2eIymPpZvtbs-Th9Lt4QjACeksYztZ1iy9XNkAqqBpcwNNsNFpYZhgCTTamAbYODptXAU8LFr5gOfoga7CJow4xZojC2-AremR42lREnpqrOqqLEwBTwfQI6IMHAfJzEHwSySvSxkh6Y0FpTLmNOdcTHm0aS6GRLdCyxLaKQxPJwdi4ZEBizVsNhshxNef78AB8R0D2Jd02yyqDT3Kcs6vuULTpf6-mLOBwjt8AswDEDBN0meXAAAAAElFTkSuQmCC.png",
+      "snippet": "Experience rejuvenating microneedling services at Venya Medical Spa in Portland, OR, for smoother, healthier skin.",
+      "snippet_highlighted_words": [
+        "microneedling",
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Experience rejuvenating microneedling services at Venya Medical Spa in Portland, OR, for smoother, healthier skin.",
+          "source_info_link": "https://www.venyamed.com/microneedling/portland-or",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAk1BMVEVHcEzazJvv56rv6K3fyY7NtXrYxYfk05fDrG65nFPJsmjUwnrh1rK_pVo2NCyfdS-ogze3mEyXbSeacykeHx7s5tq8oVqzl04XGBgeHx_QvXkfHx8cHR3t56ru5qsgISEkJCIYGBnYyIMfHx_DqmEgICAcHBwYGRkVFhYeHh7i1JYeHx_z7rXSu3m2lk2ykUfGrGiYQi7nAAAAMXRSTlMAFTxzaEo1HQcvoX4JlgIRykneNj4EWaQiBe02K0uiRlgKz2TZpxUbVnXRUCeTeZhdRuocUgAAAOZJREFUeAFioBwAWqUHbIeBAICir1ZqZRrb2P_mvv8UwVFvMPYMhqPxZDKdzWlYLFdDAJTBQOHJfL2eIymPpZvtbs-Th9Lt4QjACeksYztZ1iy9XNkAqqBpcwNNsNFpYZhgCTTamAbYODptXAU8LFr5gOfoga7CJow4xZojC2-AremR42lREnpqrOqqLEwBTwfQI6IMHAfJzEHwSySvSxkh6Y0FpTLmNOdcTHm0aS6GRLdCyxLaKQxPJwdi4ZEBizVsNhshxNef78AB8R0D2Jd02yyqDT3Kcs6vuULTpf6-mLOBwjt8AswDEDBN0meXAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.venyamed.com/microneedling/portland-or&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.venyamed.com%2Fmicroneedling%2Fportland-or",
+      "source": "Venya Medical Spa"
+    },
+    {
+      "position": 5,
+      "title": "MicroGLO™ Microneedling in Portland, OR - Style Aesthetics",
+      "link": "https://styleaesthetics.com/microglo-microneedling",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://styleaesthetics.com/microglo-microneedling&ved=2ahUKEwjWnvj_6J6WAxXeB9sEHVkCGs04PBAWegQIFxAB",
+      "displayed_link": "https://styleaesthetics.com › microglo-microneedling",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABsAAAAcCAMAAACnDzTfAAAAM1BMVEVHcEwzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzOy3qQoAAAAEXRSTlMAT3ibqWIV4f-7jjLT9iDqBhxjf88AAACWSURBVHgBrZJFAgQhDATRpAn6_8-uC3qbviAFcXWRtLHOWU8L8IwgxhjLkInAxe8-wvco5d6QSd3BsupVcndAHFhMPSsj092hGnWUhzqL7Zk16DPUoDN0WZ2Vw5kR_IEUbRhlcy8MBNFpseorgm7v3kyJVZifx8lo4D7HKXLqAp38Wfc1LuClHnDvAap-U2YvzokndY3uYNwDwe31tLIAAAAASUVORK5CYII.png",
+      "snippet": "MicroGLO™ Needling is one of our most effective proprietary treatments for improving skin tone, texture, and radiance by harnessing your body's natural ...",
+      "about_this_result": {
+        "source": {
+          "description": "MicroGLO™ Needling is one of our most effective proprietary treatments for improving skin tone, texture, and radiance by harnessing your body's natural ...",
+          "source_info_link": "https://styleaesthetics.com/microglo-microneedling",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABsAAAAcCAMAAACnDzTfAAAAM1BMVEVHcEwzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzOy3qQoAAAAEXRSTlMAT3ibqWIV4f-7jjLT9iDqBhxjf88AAACWSURBVHgBrZJFAgQhDATRpAn6_8-uC3qbviAFcXWRtLHOWU8L8IwgxhjLkInAxe8-wvco5d6QSd3BsupVcndAHFhMPSsj092hGnWUhzqL7Zk16DPUoDN0WZ2Vw5kR_IEUbRhlcy8MBNFpseorgm7v3kyJVZifx8lo4D7HKXLqAp38Wfc1LuClHnDvAap-U2YvzokndY3uYNwDwe31tLIAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://styleaesthetics.com/microglo-microneedling&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fstyleaesthetics.com%2Fmicroglo-microneedling",
+      "source": "styleaesthetics.com"
+    },
+    {
+      "position": 6,
+      "title": "Microneedling",
+      "link": "https://aiofportland.com/client-services/medical-spa-services/microneedling-2/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://aiofportland.com/client-services/medical-spa-services/microneedling-2/&ved=2ahUKEwjWnvj_6J6WAxXeB9sEHVkCGs04PBAWegQIHBAB",
+      "displayed_link": "https://aiofportland.com › ... › Medical Spa Services",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAdVBMVEVHcEz________________________________________________________________________9_Pv-_vz7-vf18u3y7ubh4N_49vPu6uPl28na2tni18PV1NLr49Xt5dnJycjPzs3o38_o5-avrq29vLvaTAjVAAAAEnRSTlMAOrzd8IxS6qBt069-E8rCIyTMcEsFAAABaUlEQVQokXWSiXLCMAxEOQKBcLVr-Uhwbsj_f2JXSUqhpZpkNPazLNu7i8VzbNLt4p_YwBbIPt6hI-RauzLH7g_aA30PRnMV7F-RQc_JKa410uUDbROutzBzwJYeq9OIlikKdgLMVKjJc2KjcCelA6wx-s0JqK9IFTr_XWaE2UwD6ZNn2IIstCi0B6TWyoN33NSi6sTY7t5V9xBjhGnWMzQQd4sIt9iGW6d1Yke44ja8Yle0AwuHyrdVDCDMCC-EMQyxlW4I91BVsb1zdV6cCc-FBTsi8kx2AIKeTuGFMGv4OHkgFgXMRqHzK8I1oRXDpoUPtzwEKzp0_qCw5kJxrq2qEDyvUbhcBN4pTGuVg1fB9DjzC3mnuia9YJ7nY8gD5iNUAVUvO_2aAFfKbrZO6V8lyzkxC35aUUALmbQWrm2Q_NiQglPAuZJdzC8Xjd5RB9Fmr2h0hHbqWX98Z9zPDN5M1nkX2_QVfQFYECy81wamMwAAAABJRU5ErkJggg.png",
+      "snippet": "Microneedling creates micro punctures in the skin that induces the skin's ... 2245 SE Powell Blvd Portland, OR 97202 · (503) 238-1793. Search for: Search ...",
+      "snippet_highlighted_words": [
+        "Microneedling",
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Microneedling creates micro punctures in the skin that induces the skin's ... 2245 SE Powell Blvd Portland, OR 97202 · (503) 238-1793. Search for: Search ...",
+          "source_info_link": "https://aiofportland.com/client-services/medical-spa-services/microneedling-2/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAdVBMVEVHcEz________________________________________________________________________9_Pv-_vz7-vf18u3y7ubh4N_49vPu6uPl28na2tni18PV1NLr49Xt5dnJycjPzs3o38_o5-avrq29vLvaTAjVAAAAEnRSTlMAOrzd8IxS6qBt069-E8rCIyTMcEsFAAABaUlEQVQokXWSiXLCMAxEOQKBcLVr-Uhwbsj_f2JXSUqhpZpkNPazLNu7i8VzbNLt4p_YwBbIPt6hI-RauzLH7g_aA30PRnMV7F-RQc_JKa410uUDbROutzBzwJYeq9OIlikKdgLMVKjJc2KjcCelA6wx-s0JqK9IFTr_XWaE2UwD6ZNn2IIstCi0B6TWyoN33NSi6sTY7t5V9xBjhGnWMzQQd4sIt9iGW6d1Yke44ja8Yle0AwuHyrdVDCDMCC-EMQyxlW4I91BVsb1zdV6cCc-FBTsi8kx2AIKeTuGFMGv4OHkgFgXMRqHzK8I1oRXDpoUPtzwEKzp0_qCw5kJxrq2qEDyvUbhcBN4pTGuVg1fB9DjzC3mnuia9YJ7nY8gD5iNUAVUvO_2aAFfKbrZO6V8lyzkxC35aUUALmbQWrm2Q_NiQglPAuZJdzC8Xjd5RB9Fmr2h0hHbqWX98Z9zPDN5M1nkX2_QVfQFYECy81wamMwAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://aiofportland.com/client-services/medical-spa-services/microneedling-2/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Faiofportland.com%2Fclient-services%2Fmedical-spa-services%2Fmicroneedling-2%2F",
+      "source": "Aesthetics Institute",
+      "read_more_link": "https://aiofportland.com/client-services/medical-spa-services/microneedling-2/#:~:text=2245%20SE%20Powell%20Blvd%20Portland%2C,(503)%20238%2D1793"
+    },
+    {
+      "position": 7,
+      "title": "SkinPen® Microneedling Treatments in Portland, Oregon",
+      "link": "https://www.komalaestheticsandwellness.com/microneedling/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.komalaestheticsandwellness.com/microneedling/&ved=2ahUKEwjWnvj_6J6WAxXeB9sEHVkCGs04PBAWegQIGhAB",
+      "displayed_link": "https://www.komalaestheticsandwellness.com › microne...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAKlBMVEVHcEx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7VyyPaT2qAAAADnRSTlMAOAUsEUaKVXH-mKm-38BIJsMAAADGSURBVHgBTc-BRsRgAADg77ZdubtiCQisEg34JQiIFIAJeo0gGlAEPUA7uxWhB0igBwiXQIB7mwzZD_gAH2yxGwCcIzkASHJQAdauKtKbW8Bje4r2LYCk7mCpAqNJg_TOfsQLRuC47PlKWkDec4YkQOj5Afk_pyGmezHXl2LupF8Rn99thIEtfgd2mFTkkJcLZE8EOCobqKu0GApm85GIVg8gO1mAsgPqDmSrOdhswXjaNgHZzzVcOvx--cQZjAuAvW3SHPgDHyArau0tkrsAAAAASUVORK5CYII.png",
+      "snippet": "Experience radiant skin with Microneedling Treatment at KOMAL Aesthetics in Portland, OR! Boost collagen production for firmer, smoother skin. contact us ...",
+      "snippet_highlighted_words": [
+        "Microneedling",
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Experience radiant skin with Microneedling Treatment at KOMAL Aesthetics in Portland, OR! Boost collagen production for firmer, smoother skin. contact us ...",
+          "source_info_link": "https://www.komalaestheticsandwellness.com/microneedling/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAKlBMVEVHcEx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7VyyPaT2qAAAADnRSTlMAOAUsEUaKVXH-mKm-38BIJsMAAADGSURBVHgBTc-BRsRgAADg77ZdubtiCQisEg34JQiIFIAJeo0gGlAEPUA7uxWhB0igBwiXQIB7mwzZD_gAH2yxGwCcIzkASHJQAdauKtKbW8Bje4r2LYCk7mCpAqNJg_TOfsQLRuC47PlKWkDec4YkQOj5Afk_pyGmezHXl2LupF8Rn99thIEtfgd2mFTkkJcLZE8EOCobqKu0GApm85GIVg8gO1mAsgPqDmSrOdhswXjaNgHZzzVcOvx--cQZjAuAvW3SHPgDHyArau0tkrsAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.komalaestheticsandwellness.com/microneedling/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.komalaestheticsandwellness.com%2Fmicroneedling%2F",
+      "source": "Komal Aesthetics & Wellness"
+    },
+    {
+      "position": 8,
+      "title": "RF Microneedling in Portland",
+      "link": "https://www.lisagskincare.com/rf-microneedling",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.lisagskincare.com/rf-microneedling&ved=2ahUKEwjWnvj_6J6WAxXeB9sEHVkCGs04PBAWegQIGRAB",
+      "displayed_link": "https://www.lisagskincare.com › rf-microneedling",
+      "snippet": "RF Skin Tightening primarily used to treat skin laxity through facial tightening, but the treatment also improves skin tone and texture.",
+      "about_this_result": {
+        "source": {
+          "description": "RF Skin Tightening primarily used to treat skin laxity through facial tightening, but the treatment also improves skin tone and texture.",
+          "source_info_link": "https://www.lisagskincare.com/rf-microneedling"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.lisagskincare.com/rf-microneedling&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.lisagskincare.com%2Frf-microneedling",
+      "source": "Lisa G Skincare"
+    },
+    {
+      "position": 9,
+      "title": "Unlocking the Secrets of Microneedling in Portland",
+      "link": "https://medspaofportland.com/unlocking-the-secrets-of-microneedling-in-medspa_city-does-it-really-work/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://medspaofportland.com/unlocking-the-secrets-of-microneedling-in-medspa_city-does-it-really-work/&ved=2ahUKEwjWnvj_6J6WAxXeB9sEHVkCGs04PBAWegQIHhAB",
+      "displayed_link": "https://medspaofportland.com › unlocking-the-secrets-o...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAqFBMVEUpMDoVHywIFiUnLjgkLDYaIy8QGykgKDO7vL_i4-RESVHq6-ygoqbGx8lUWWDW19j___-wsrWPkpbMzc99gIX09fZMUVgAABgzOkMADR_a29wAAA-nqaw7Qkt_gocAAABiZmwoJiooISEoIyUpLTUpLTY1ndo3rvMsVXEpKjEqO0ozj8c2pecuYoQ5u_8rRVo4uP8vZ406wf8ygbInFAYwcJooHhwxgLHwSPN3AAABI0lEQVR4AcRNxYHEQAzzcGBADnPSf5OHy_BeM0r0MRFS_UQtDZEyUlp3u8tyUqSL0httfF6GKK5LmeAFyQC2uoSvajTmZpm35DqU3GftYM3IGNRlOfnSz6GueWwXS6QcGnddLg1WdOln6X_pRmy3y7Fs6z1xX-dSK7mh09cljxvimFh2SB1VYEuXZc7CHU5OmTBxAuAl3cuJRFsanKB3otR37UNxwCAMzChA9OKe_Scr7nx77nL3-2EYMFlM2s_mNcc450zAZBKpZrM_k1grY5R1FFHpdTAqGrgk0wCZF5hmaAxQk792ttpjHwCRWUz9UZAzqdO0al5pv5JKFUTn01gFUtttbKr9cgJxlgmXYuivO3cHHPOem_7yKCGniQnCgP4JIzorIRAdoDoWAAAAAElFTkSuQmCC.png",
+      "date": "Aug 13, 2024",
+      "snippet": "These needles create tiny punctures in the top layer of the skin, which triggers the body's natural healing process, stimulating collagen and ...",
+      "about_this_result": {
+        "source": {
+          "description": "These needles create tiny punctures in the top layer of the skin, which triggers the body's natural healing process, stimulating collagen and ...",
+          "source_info_link": "https://medspaofportland.com/unlocking-the-secrets-of-microneedling-in-medspa_city-does-it-really-work/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAqFBMVEUpMDoVHywIFiUnLjgkLDYaIy8QGykgKDO7vL_i4-RESVHq6-ygoqbGx8lUWWDW19j___-wsrWPkpbMzc99gIX09fZMUVgAABgzOkMADR_a29wAAA-nqaw7Qkt_gocAAABiZmwoJiooISEoIyUpLTUpLTY1ndo3rvMsVXEpKjEqO0ozj8c2pecuYoQ5u_8rRVo4uP8vZ406wf8ygbInFAYwcJooHhwxgLHwSPN3AAABI0lEQVR4AcRNxYHEQAzzcGBADnPSf5OHy_BeM0r0MRFS_UQtDZEyUlp3u8tyUqSL0httfF6GKK5LmeAFyQC2uoSvajTmZpm35DqU3GftYM3IGNRlOfnSz6GueWwXS6QcGnddLg1WdOln6X_pRmy3y7Fs6z1xX-dSK7mh09cljxvimFh2SB1VYEuXZc7CHU5OmTBxAuAl3cuJRFsanKB3otR37UNxwCAMzChA9OKe_Scr7nx77nL3-2EYMFlM2s_mNcc450zAZBKpZrM_k1grY5R1FFHpdTAqGrgk0wCZF5hmaAxQk792ttpjHwCRWUz9UZAzqdO0al5pv5JKFUTn01gFUtttbKr9cgJxlgmXYuivO3cHHPOem_7yKCGniQnCgP4JIzorIRAdoDoWAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://medspaofportland.com/unlocking-the-secrets-of-microneedling-in-medspa_city-does-it-really-work/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fmedspaofportland.com%2Funlocking-the-secrets-of-microneedling-in-medspa_city-does-it-really-work%2F",
+      "source": "Medspa of Portland",
+      "read_more_link": "https://medspaofportland.com/unlocking-the-secrets-of-microneedling-in-medspa_city-does-it-really-work/#:~:text=These%20needles%20create%20tiny%20punctures,stimulating%20collagen%20and%20elastin%20production."
+    },
+    {
+      "position": 10,
+      "title": "Microneedling for Wrinkles, Scars & More - Portland",
+      "link": "https://www.skinwiserx.com/microneedling",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.skinwiserx.com/microneedling&ved=2ahUKEwjWnvj_6J6WAxXeB9sEHVkCGs04PBAWegQIHxAB",
+      "displayed_link": "https://www.skinwiserx.com › microneedling",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAeCAMAAAB61OwbAAAAUVBMVEVHcEzlx3blx3blx3blx3blx3blx3blx3blx3blx3blxGnm0Zvm2bjl4djn5-jp6_Ho7frz8_TNzc6ztLVvcHR5en2Gh4qBgoWam538_f1cXmJRXUZtAAAACnRSTlMAS6H_ymqILhTqzAhTowAAAYZJREFUeAF9kdHWthAQhTFSCZCU7v9C_2Hqz3oPvr2Kg_3YexaMMS44-1McQIqJcz4pIaQUauLzgmJsWeYGzCu80l0AqxRCKSWk6oD8b-Oy0f6oly_isTdjrXPOGkoCTJoJIN_4Vxb0toEmgGZA3wX3ylsbgt80VSyy-RDQ_wiPf0BCITAN52P0A-VArwtjPcCEfi7tlhBKwQjO5l5gfTu_53zsPpKPn9EgqGHrviv5PPJlY_fLHhGQTHQgEHCc55lLI-p-79FqWJ8RfE_d76MgcWF9PDMCOCVbBwCHuM9y5BSrzTnVHwCJikjGIosNVwxY8QGkWFPJx5HqdafqzAvQkKTqL0z3-ared4AuerjAGK97T7eLrl2UZAoaYcNAuFLKVZ230B5jhrGDiJTP6PtFwsyo4zcixf5W2MCeCO3HDIt-2CiA3hvhkfCPr1jTooiw4Xvp0PJBzowIQYRBh2TN5w8ZGjZjUWYD_flETJIQTWvbFPlfyAofA6uYF_YrruTaJQX_3H_tZyPwaQBpoQAAAABJRU5ErkJggg.png",
+      "snippet": "Experience microneedling with PRP, a powerful treatment for smoother, younger-looking skin. Schedule your consultation today at our Portland, Oregon clinic!",
+      "snippet_highlighted_words": [
+        "microneedling",
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Experience microneedling with PRP, a powerful treatment for smoother, younger-looking skin. Schedule your consultation today at our Portland, Oregon clinic!",
+          "source_info_link": "https://www.skinwiserx.com/microneedling",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAeCAMAAAB61OwbAAAAUVBMVEVHcEzlx3blx3blx3blx3blx3blx3blx3blx3blx3blxGnm0Zvm2bjl4djn5-jp6_Ho7frz8_TNzc6ztLVvcHR5en2Gh4qBgoWam538_f1cXmJRXUZtAAAACnRSTlMAS6H_ymqILhTqzAhTowAAAYZJREFUeAF9kdHWthAQhTFSCZCU7v9C_2Hqz3oPvr2Kg_3YexaMMS44-1McQIqJcz4pIaQUauLzgmJsWeYGzCu80l0AqxRCKSWk6oD8b-Oy0f6oly_isTdjrXPOGkoCTJoJIN_4Vxb0toEmgGZA3wX3ylsbgt80VSyy-RDQ_wiPf0BCITAN52P0A-VArwtjPcCEfi7tlhBKwQjO5l5gfTu_53zsPpKPn9EgqGHrviv5PPJlY_fLHhGQTHQgEHCc55lLI-p-79FqWJ8RfE_d76MgcWF9PDMCOCVbBwCHuM9y5BSrzTnVHwCJikjGIosNVwxY8QGkWFPJx5HqdafqzAvQkKTqL0z3-ared4AuerjAGK97T7eLrl2UZAoaYcNAuFLKVZ230B5jhrGDiJTP6PtFwsyo4zcixf5W2MCeCO3HDIt-2CiA3hvhkfCPr1jTooiw4Xvp0PJBzowIQYRBh2TN5w8ZGjZjUWYD_flETJIQTWvbFPlfyAofA6uYF_YrruTaJQX_3H_tZyPwaQBpoQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.skinwiserx.com/microneedling&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.skinwiserx.com%2Fmicroneedling",
+      "source": "Skinwise Rx"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Microneedling portland price",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsEQBzKEU6B0Y0hMdnI4NVJS3Pq9g:1786665861264&q=Microneedling+portland+price&sa=X&ved=2ahUKEwjWnvj_6J6WAxXeB9sEHVkCGs04PBDVAnoECD8QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Microneedling+portland+price&start=60"
+    },
+    {
+      "block_position": 1,
+      "query": "Microneedling Portland reddit",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsEQBzKEU6B0Y0hMdnI4NVJS3Pq9g:1786665861264&q=Microneedling+Portland+reddit&sa=X&ved=2ahUKEwjWnvj_6J6WAxXeB9sEHVkCGs04PBDVAnoECEQQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Microneedling+Portland+reddit&start=60"
+    },
+    {
+      "block_position": 1,
+      "query": "Microneedling portland reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsEQBzKEU6B0Y0hMdnI4NVJS3Pq9g:1786665861264&q=Microneedling+portland+reviews&sa=X&ved=2ahUKEwjWnvj_6J6WAxXeB9sEHVkCGs04PBDVAnoECEIQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Microneedling+portland+reviews&start=60"
+    },
+    {
+      "block_position": 1,
+      "query": "Best microneedling portland reddit",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsEQBzKEU6B0Y0hMdnI4NVJS3Pq9g:1786665861264&q=Best+microneedling+portland+reddit&sa=X&ved=2ahUKEwjWnvj_6J6WAxXeB9sEHVkCGs04PBDVAnoECEMQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Best+microneedling+portland+reddit&start=60"
+    },
+    {
+      "block_position": 1,
+      "query": "RF microneedling Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsEQBzKEU6B0Y0hMdnI4NVJS3Pq9g:1786665861264&q=RF+microneedling+Portland&sa=X&ved=2ahUKEwjWnvj_6J6WAxXeB9sEHVkCGs04PBDVAnoECEEQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=RF+microneedling+Portland&start=60"
+    },
+    {
+      "block_position": 1,
+      "query": "PRP microneedling Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsEQBzKEU6B0Y0hMdnI4NVJS3Pq9g:1786665861264&q=PRP+microneedling+Portland&sa=X&ved=2ahUKEwjWnvj_6J6WAxXeB9sEHVkCGs04PBDVAnoECEAQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=PRP+microneedling+Portland&start=60"
+    },
+    {
+      "block_position": 1,
+      "query": "Microneedling near me",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsEQBzKEU6B0Y0hMdnI4NVJS3Pq9g:1786665861264&q=Microneedling+near+me&sa=X&ved=2ahUKEwjWnvj_6J6WAxXeB9sEHVkCGs04PBDVAnoECD4QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Microneedling+near+me&start=60"
+    },
+    {
+      "block_position": 1,
+      "query": "Microneedling before and after",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsEQBzKEU6B0Y0hMdnI4NVJS3Pq9g:1786665861264&q=Microneedling+before+and+after&sa=X&ved=2ahUKEwjWnvj_6J6WAxXeB9sEHVkCGs04PBDVAnoECD0QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Microneedling+before+and+after&start=60"
+    }
+  ],
+  "pagination": {
+    "current": 7,
+    "next": "https://www.google.com/search?q=microneedling+portland&oq=microneedling+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=70&sourceid=chrome&ie=UTF-8",
+    "previous": "https://www.google.com/search?q=microneedling+portland&oq=microneedling+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=50&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "5": "https://www.google.com/search?q=microneedling+portland&oq=microneedling+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8",
+      "6": "https://www.google.com/search?q=microneedling+portland&oq=microneedling+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=50&sourceid=chrome&ie=UTF-8",
+      "8": "https://www.google.com/search?q=microneedling+portland&oq=microneedling+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=70&sourceid=chrome&ie=UTF-8",
+      "9": "https://www.google.com/search?q=microneedling+portland&oq=microneedling+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=80&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 7,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=microneedling+portland&start=50",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=microneedling+portland&start=50",
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=microneedling+portland&start=70",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=microneedling+portland&start=70",
+    "other_pages": {
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=microneedling+portland&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=microneedling+portland&start=50",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=microneedling+portland&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=microneedling+portland&start=80"
+    }
+  }
+}

@@ -1,0 +1,410 @@
+{
+  "search_metadata": {
+    "id": "6a7e56b902706a1559bd00e4",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/9ttbKxI577Fh3ka86O3kQw/6a7e56b902706a1559bd00e4.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/9ttbKxI577Fh3ka86O3kQw/6a7e56b902706a1559bd00e4.json_with_pixel_position",
+    "created_at": "2026-08-13 23:43:53 UTC",
+    "processed_at": "2026-08-13 23:43:53 UTC",
+    "google_url": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=20&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/9ttbKxI577Fh3ka86O3kQw/6a7e56b902706a1559bd00e4.html",
+    "total_time_taken": 2
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "medical weight loss beaverton",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 20,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "medical weight loss beaverton",
+    "total_results": 107,
+    "page_number": 3,
+    "time_taken_displayed": 0.32,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Medi-Weightloss",
+      "link": "https://business.beaverton.org/business-directory/details/medi-weightloss-4114463",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://business.beaverton.org/business-directory/details/medi-weightloss-4114463&ved=2ahUKEwj7xIG35J6WAxWnjokEHSdWOqk4FBAWegQIFBAB",
+      "displayed_link": "https://business.beaverton.org › business-directory › details",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAACJ0lEQVR4AdXWA6wYQRCA4dq2bdu2HbVxbTNWbYV1UNu2bdu22-lfv3fZ2cPzJV-4M7O3jhUjviU9JQGaYCJ24R4-4Tve4BKWYwDyhWfhjBiLpxCPvmMnGizuIYELx8UgvIGEwSpk8ls8LbZCwsl9lPVaPAPOQcLZS5R1K54IRyAunmEdpmMC5uAYvkEs7iGjrQNTIRbb0QhxlfhsGI0PEMXK9b3FGFzG8gdv0AFep7EILkMU9U1BqyAGr1A-wC7KjBsQgx2modP-vlUYzpCKynQcczbspe3hcDjIEiGFQ1xno0UQgxqRdc6fU7ZaHB85CmE3Tvq0gGB5CXHY5aN4STyCBBFLWYDLPBavgOeQgBaTRL6aDgwPxWvgdRgvqgQkkscQh-MuxQviHSSgtUj4N9l-iMNnpLR0IAeO4zIA7-tgPRKGTDYFYtDJ525KiIcQi01I5AxsBDG4jAQ-OlANnyCKLUhsCoyP-xCDUR6LV3ZZkNuQxJZguOV918nDmf8KotiJpG5_kBR3LJ0YjYSGuPJ4AVHsRjKvc9gM3yGKK-iCVH_al3U5hPYiud97YTTExRecwVuIYj9SLO4u5JTeWGGwBBmcHYiD2ZAwOIAUf_KNgCgu_G1n6sQofIf4dAgp_-Tp7_JAzek2HU21hak4HGJ9dLX8wEuU8LomkmI47kMsjoQo3t7yxPuAWm51tcOqEabgAB7j6x97kTpE25n4YvAe7WJFt-8HZp_oQjO73hAAAAAASUVORK5CYII.png",
+      "snippet": "4655 SW Griffith Dr., Suite 120 , Beaverton , OR , 97005 · (971) 478-2922 · Send Email · https://mediweightloss.com/weight-loss-clinic/beaverton. Membership ...",
+      "snippet_highlighted_words": [
+        "4655 SW Griffith Dr., Suite 120 , Beaverton , OR , 97005"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "4655 SW Griffith Dr., Suite 120 , Beaverton , OR , 97005 · (971) 478-2922 · Send Email · https://mediweightloss.com/weight-loss-clinic/beaverton. Membership ...",
+          "source_info_link": "https://business.beaverton.org/business-directory/details/medi-weightloss-4114463",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAACJ0lEQVR4AdXWA6wYQRCA4dq2bdu2HbVxbTNWbYV1UNu2bdu22-lfv3fZ2cPzJV-4M7O3jhUjviU9JQGaYCJ24R4-4Tve4BKWYwDyhWfhjBiLpxCPvmMnGizuIYELx8UgvIGEwSpk8ls8LbZCwsl9lPVaPAPOQcLZS5R1K54IRyAunmEdpmMC5uAYvkEs7iGjrQNTIRbb0QhxlfhsGI0PEMXK9b3FGFzG8gdv0AFep7EILkMU9U1BqyAGr1A-wC7KjBsQgx2modP-vlUYzpCKynQcczbspe3hcDjIEiGFQ1xno0UQgxqRdc6fU7ZaHB85CmE3Tvq0gGB5CXHY5aN4STyCBBFLWYDLPBavgOeQgBaTRL6aDgwPxWvgdRgvqgQkkscQh-MuxQviHSSgtUj4N9l-iMNnpLR0IAeO4zIA7-tgPRKGTDYFYtDJ525KiIcQi01I5AxsBDG4jAQ-OlANnyCKLUhsCoyP-xCDUR6LV3ZZkNuQxJZguOV918nDmf8KotiJpG5_kBR3LJ0YjYSGuPJ4AVHsRjKvc9gM3yGKK-iCVH_al3U5hPYiud97YTTExRecwVuIYj9SLO4u5JTeWGGwBBmcHYiD2ZAwOIAUf_KNgCgu_G1n6sQofIf4dAgp_-Tp7_JAzek2HU21hak4HGJ9dLX8wEuU8LomkmI47kMsjoQo3t7yxPuAWm51tcOqEabgAB7j6x97kTpE25n4YvAe7WJFt-8HZp_oQjO73hAAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://business.beaverton.org/business-directory/details/medi-weightloss-4114463&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fbusiness.beaverton.org%2Fbusiness-directory%2Fdetails%2Fmedi-weightloss-4114463",
+      "source": "Beaverton Area Chamber of Commerce",
+      "read_more_link": "https://business.beaverton.org/business-directory/details/medi-weightloss-4114463#:~:text=4655%20SW%20Griffith%20Dr.%2C%20Suite,Membership%20Type"
+    },
+    {
+      "position": 2,
+      "title": "20 Best Bariatric Doctors Near Beaverton, OR",
+      "link": "https://www.healthgrades.com/bariatric-medicine-directory/or-oregon/beaverton",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.healthgrades.com/bariatric-medicine-directory/or-oregon/beaverton&ved=2ahUKEwj7xIG35J6WAxWnjokEHSdWOqk4FBAWegQIFxAB",
+      "displayed_link": "https://www.healthgrades.com › ... › Oregon (OR)",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAY1BMVEX____e3vuhofWQkPSwsPb19f79_f9aWu8AAOkAAOru7v3p6f06Ou0AAOuGhvMyMu2oqPYpKey8vPjk5Px_f_LU1Pqzs_dxcfGcnPV1dfG2tveYmPTIyPkYGOz39_7a2vtnZ_D1Hax-AAAAn0lEQVR4AcXNRxLDQAhE0VYGWzk7-_6nNKJwomavv5t6A2C3ojhJszDlBbEU2ys-ADimhiVXW1yrNVSIMbVqrZipWMfUi1U8KJZmouPUVTSrRdC4-io7Q_WbGH4MC_8bSGylXnGgj7HsbFZIJ1qhnb8q95iA6YIJ8FpW270r2VKnalzd7vBqRmZe-REwUzfn1JlTNguqWVDZLFT_zLBzLwfPD10NQqVjAAAAAElFTkSuQmCC.png",
+      "snippet": "A bariatric medicine doctor specializes in treating obesity and obesity-related diseases and conditions. Bariatricians provide medical, nonsurgical weight ...",
+      "snippet_highlighted_words": [
+        "specializes in treating obesity"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A bariatric medicine doctor specializes in treating obesity and obesity-related diseases and conditions. Bariatricians provide medical, nonsurgical weight ...",
+          "source_info_link": "https://www.healthgrades.com/bariatric-medicine-directory/or-oregon/beaverton",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAY1BMVEX____e3vuhofWQkPSwsPb19f79_f9aWu8AAOkAAOru7v3p6f06Ou0AAOuGhvMyMu2oqPYpKey8vPjk5Px_f_LU1Pqzs_dxcfGcnPV1dfG2tveYmPTIyPkYGOz39_7a2vtnZ_D1Hax-AAAAn0lEQVR4AcXNRxLDQAhE0VYGWzk7-_6nNKJwomavv5t6A2C3ojhJszDlBbEU2ys-ADimhiVXW1yrNVSIMbVqrZipWMfUi1U8KJZmouPUVTSrRdC4-io7Q_WbGH4MC_8bSGylXnGgj7HsbFZIJ1qhnb8q95iA6YIJ8FpW270r2VKnalzd7vBqRmZe-REwUzfn1JlTNguqWVDZLFT_zLBzLwfPD10NQqVjAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.healthgrades.com/bariatric-medicine-directory/or-oregon/beaverton&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.healthgrades.com%2Fbariatric-medicine-directory%2For-oregon%2Fbeaverton",
+      "source": "Healthgrades",
+      "read_more_link": "https://www.healthgrades.com/bariatric-medicine-directory/or-oregon/beaverton#:~:text=A%20bariatric%20medicine%20doctor%20specializes,provide%20medical%2C%20nonsurgical%20weight%20management."
+    },
+    {
+      "position": 3,
+      "title": "Medically supervised weight-loss clinic opens first area ...",
+      "link": "https://valleytimes.news/2025/10/17/medically-supervised-weight-loss-clinic-opens-first-area-location-in-beaverton/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://valleytimes.news/2025/10/17/medically-supervised-weight-loss-clinic-opens-first-area-location-in-beaverton/&ved=2ahUKEwj7xIG35J6WAxWnjokEHSdWOqk4FBAWegQIHxAB",
+      "displayed_link": "https://valleytimes.news › 2025/10/17 › medically-supe...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAclBMVEXYGiTVAAD65OX99PX____bNj387-8AAAAjIyMTExNhYWGdnZ0oKCjBwcEICAgbGxtra2vV1dVTU1Pi4uLr6-uGhobIyMh_f3_ExMSXl5dNTU2oqKiPj4_09PQyMjJAQECwsLDWAAbwt7nxvsDaLDTqlZghpRSFAAAAm0lEQVR4AdXRRQLCMBQE0JQOTN3d9f5HxB3-HmYTefEopYk52kYXgq3SdhDyq0jDtACbDl3T83zH88zgjqEfxUCSMgvpZjmLLIjuiJIAUEWICdQEmuqBCTOgpQvghG8H6oJH5weeOvpAwJZFy0xAVMFASDiwynHJ8IEgQ5xjV8zjN6wb3Cpl-sC_-mwdMo4Tpu-ZF6W0VRu_Rx0AoNcW5CkjkvMAAAAASUVORK5CYII.png",
+      "date": "Oct 17, 2025",
+      "snippet": "The medically supervised weight-loss clinic is located at 4655 S.W. Griffith Drive, Suite 120. “Obesity is still a significant issue, despite ...",
+      "snippet_highlighted_words": [
+        "4655 S.W. Griffith Drive, Suite 120"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The medically supervised weight-loss clinic is located at 4655 S.W. Griffith Drive, Suite 120. “Obesity is still a significant issue, despite ...",
+          "source_info_link": "https://valleytimes.news/2025/10/17/medically-supervised-weight-loss-clinic-opens-first-area-location-in-beaverton/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAclBMVEXYGiTVAAD65OX99PX____bNj387-8AAAAjIyMTExNhYWGdnZ0oKCjBwcEICAgbGxtra2vV1dVTU1Pi4uLr6-uGhobIyMh_f3_ExMSXl5dNTU2oqKiPj4_09PQyMjJAQECwsLDWAAbwt7nxvsDaLDTqlZghpRSFAAAAm0lEQVR4AdXRRQLCMBQE0JQOTN3d9f5HxB3-HmYTefEopYk52kYXgq3SdhDyq0jDtACbDl3T83zH88zgjqEfxUCSMgvpZjmLLIjuiJIAUEWICdQEmuqBCTOgpQvghG8H6oJH5weeOvpAwJZFy0xAVMFASDiwynHJ8IEgQ5xjV8zjN6wb3Cpl-sC_-mwdMo4Tpu-ZF6W0VRu_Rx0AoNcW5CkjkvMAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://valleytimes.news/2025/10/17/medically-supervised-weight-loss-clinic-opens-first-area-location-in-beaverton/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fvalleytimes.news%2F2025%2F10%2F17%2Fmedically-supervised-weight-loss-clinic-opens-first-area-location-in-beaverton%2F",
+      "source": "valleytimes.news",
+      "read_more_link": "https://valleytimes.news/2025/10/17/medically-supervised-weight-loss-clinic-opens-first-area-location-in-beaverton/#:~:text=The%20medically%20supervised%20weight%2Dloss%20clinic,franchisee%2C%20said%20in%20a%20statement."
+    },
+    {
+      "position": 4,
+      "title": "Primary Care Doctor's Office in Beaverton, OR Cedar Hills",
+      "link": "https://www.onemedical.com/locations/pdx/cedar-hills/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.onemedical.com/locations/pdx/cedar-hills/&ved=2ahUKEwj7xIG35J6WAxWnjokEHSdWOqk4FBAWegQIIBAB",
+      "displayed_link": "https://www.onemedical.com › locations › pdx › cedar-...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAMFBMVEVHcEwAVFAAVFAAVVAAVFAAVFAAVFAAVVEAVFAAVFAAVFAAVVEAVFAAVFAAaFoAVFBgz877AAAAD3RSTlMAnEwjNazzF9TkiQ1hdwFR_mBvAAAAsElEQVQoka1RWQ5DIQgUfO7b_W9bAW1NqiZNOj8ahm0GpRZkA4_ao5rWkfdkboy0JUHIfeN4IzVz_rAR2s65A9mL9ZH6GRpns4RPHd8HaTj7AhzItBAnOi9eibpCySKFav1QbPkNajVBFLe4kB_7pEcfxqdohjzgn-3GV6lA5UKbvoBEZh4VpAJ5nAkhDlU6Av7PrAucsaEcuBTa28kvFJG-P-lwaC_hWnmdWWnbuEZeVRcK8rfTGEMAAAAASUVORK5CYII.png",
+      "snippet": "Board-certified primary care doctors in Beaverton, OR offering membership-based primary care & unrushed appointments. Now accepting new patients.",
+      "snippet_highlighted_words": [
+        "Board-certified primary care doctors in Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Board-certified primary care doctors in Beaverton, OR offering membership-based primary care & unrushed appointments. Now accepting new patients.",
+          "source_info_link": "https://www.onemedical.com/locations/pdx/cedar-hills/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAMFBMVEVHcEwAVFAAVFAAVVAAVFAAVFAAVFAAVVEAVFAAVFAAVFAAVVEAVFAAVFAAaFoAVFBgz877AAAAD3RSTlMAnEwjNazzF9TkiQ1hdwFR_mBvAAAAsElEQVQoka1RWQ5DIQgUfO7b_W9bAW1NqiZNOj8ahm0GpRZkA4_ao5rWkfdkboy0JUHIfeN4IzVz_rAR2s65A9mL9ZH6GRpns4RPHd8HaTj7AhzItBAnOi9eibpCySKFav1QbPkNajVBFLe4kB_7pEcfxqdohjzgn-3GV6lA5UKbvoBEZh4VpAJ5nAkhDlU6Av7PrAucsaEcuBTa28kvFJG-P-lwaC_hWnmdWWnbuEZeVRcK8rfTGEMAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.onemedical.com/locations/pdx/cedar-hills/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.onemedical.com%2Flocations%2Fpdx%2Fcedar-hills%2F",
+      "source": "One Medical"
+    },
+    {
+      "position": 5,
+      "title": "Weight Management",
+      "link": "https://www.smgoregon.com/specialty/weight-management/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.smgoregon.com/specialty/weight-management/&ved=2ahUKEwj7xIG35J6WAxWnjokEHSdWOqk4FBAWegQIHRAB",
+      "displayed_link": "https://www.smgoregon.com › Specialties",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAOVBMVEX____31dvupbDmfY7UAADWABP75-zngpHXACXYACjvq7byvsfYADD0xs7pjpveQVvXAC3XABvrk6FsFoDmAAAAlklEQVR4AbVSBQKAIAycuEmX__-r3Z1Hsw74HwkDYMk2LUUCIEzXlAyACwkgBa8fMyjUI1GjmsmhIetaorNkcCaryQgfamLwwpCGGawwwdTE6hB25ifnzgdjIkA0JnjH-eBzgkKIikY5QE4VtXpiHy8jWSNWtIoamwcxeItDtYcOHYZynITj9B0n_qhkx8U-apNZg_2OErXWCUXN68xgAAAAAElFTkSuQmCC.png",
+      "snippet": "We are committed to guiding you through a comprehensive, lifestyle-oriented weight management program uniquely designed to fully optimize your overall health ...",
+      "snippet_highlighted_words": [
+        "comprehensive, lifestyle-oriented weight management program"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "We are committed to guiding you through a comprehensive, lifestyle-oriented weight management program uniquely designed to fully optimize your overall health ...",
+          "source_info_link": "https://www.smgoregon.com/specialty/weight-management/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAOVBMVEX____31dvupbDmfY7UAADWABP75-zngpHXACXYACjvq7byvsfYADD0xs7pjpveQVvXAC3XABvrk6FsFoDmAAAAlklEQVR4AbVSBQKAIAycuEmX__-r3Z1Hsw74HwkDYMk2LUUCIEzXlAyACwkgBa8fMyjUI1GjmsmhIetaorNkcCaryQgfamLwwpCGGawwwdTE6hB25ifnzgdjIkA0JnjH-eBzgkKIikY5QE4VtXpiHy8jWSNWtIoamwcxeItDtYcOHYZynITj9B0n_qhkx8U-apNZg_2OErXWCUXN68xgAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.smgoregon.com/specialty/weight-management/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.smgoregon.com%2Fspecialty%2Fweight-management%2F",
+      "source": "Summit Health Oregon",
+      "read_more_link": "https://www.smgoregon.com/specialty/weight-management/#:~:text=We%20are%20committed%20to%20guiding,improve%20your%20quality%20of%20life."
+    },
+    {
+      "position": 6,
+      "title": "Pacific Medical Group Beaverton",
+      "link": "https://pacificmedicalgroup.com/clinic/pacific-medical-group-beaverton/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://pacificmedicalgroup.com/clinic/pacific-medical-group-beaverton/&ved=2ahUKEwj7xIG35J6WAxWnjokEHSdWOqk4FBAWegQIIRAB",
+      "displayed_link": "https://pacificmedicalgroup.com › clinic › pacific-medi...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd-UAAABPklEQVR4AWJwL_AhGt8546v2_3zQbiD-D8W7FxxzlQG0WoegC0NBHMd7-5fX-QvrPdox2AeGVfOMynoWtPcOt2a1w5rVbjOc94MJj2O8e4cXvsWNfXi394aeZ3gxXgrXwkF58DNDdBQKYmwa0T3umz8naI_TaB87UhukaPBkoaHgjA6_vsfyxeu0klqk4J1EC-jWBc5AL5HEWWdjQ-2kC0C9u_Wqc2hSSF7rGf1wW_cSZ03fj8MXY6OVG1sIKwZIFuhcHRcigGxEDqw1QK4BWwdINSDFjtMeaSqAfS2GDWGBuEcfCxtzvz91LNTBTyj_7XX430oXqZOaAnjW45N6rMr1LZ1BVo1Sp1eINIC8YAJSaIj-TwP0baDHaHA0QI4GOwNETSSYKsBUC0aM9Yl7osHGGGcYqEc7Su-50YOhD15P8JwexAczAAAAAElFTkSuQmCC.png",
+      "snippet": "Most insurance plans are accepted at Pacific Medical Group's Beaverton clinic and our providers are affiliated with both Legacy Meridian Park and Providence St.",
+      "snippet_highlighted_words": [
+        "Most insurance plans are accepted at Pacific Medical Group's Beaverton clinic"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Most insurance plans are accepted at Pacific Medical Group's Beaverton clinic and our providers are affiliated with both Legacy Meridian Park and Providence St.",
+          "source_info_link": "https://pacificmedicalgroup.com/clinic/pacific-medical-group-beaverton/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd-UAAABPklEQVR4AWJwL_AhGt8546v2_3zQbiD-D8W7FxxzlQG0WoegC0NBHMd7-5fX-QvrPdox2AeGVfOMynoWtPcOt2a1w5rVbjOc94MJj2O8e4cXvsWNfXi394aeZ3gxXgrXwkF58DNDdBQKYmwa0T3umz8naI_TaB87UhukaPBkoaHgjA6_vsfyxeu0klqk4J1EC-jWBc5AL5HEWWdjQ-2kC0C9u_Wqc2hSSF7rGf1wW_cSZ03fj8MXY6OVG1sIKwZIFuhcHRcigGxEDqw1QK4BWwdINSDFjtMeaSqAfS2GDWGBuEcfCxtzvz91LNTBTyj_7XX430oXqZOaAnjW45N6rMr1LZ1BVo1Sp1eINIC8YAJSaIj-TwP0baDHaHA0QI4GOwNETSSYKsBUC0aM9Yl7osHGGGcYqEc7Su-50YOhD15P8JwexAczAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://pacificmedicalgroup.com/clinic/pacific-medical-group-beaverton/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fpacificmedicalgroup.com%2Fclinic%2Fpacific-medical-group-beaverton%2F",
+      "source": "Pacific Medical Group",
+      "read_more_link": "https://pacificmedicalgroup.com/clinic/pacific-medical-group-beaverton/#:~:text=Most%20insurance%20plans%20are%20accepted,Meridian%20Park%20and%20Providence%20St."
+    },
+    {
+      "position": 7,
+      "title": "Nutritionists and Dietitians in Beaverton, OR",
+      "link": "https://www.healthprofs.com/us/nutritionists-dietitians/or/beaverton",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.healthprofs.com/us/nutritionists-dietitians/or/beaverton&ved=2ahUKEwj7xIG35J6WAxWnjokEHSdWOqk4FBAWegQIHhAB",
+      "displayed_link": "https://www.healthprofs.com › ... › Washington County",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVjtEheskFSrjFZsDpcsT5VrzWZy4v____T6M2x16e_3rdXrzeCwW_y-PG42q693bT4-_fj8OCu1aI-pwns9epwuVhotk7c7NdGqhyOx36p053n8uSJxHij0JZ5vWSNznwPAAAAiklEQVR4AdXPRQLEIAwAwEBD0brr_5-5de9pPTiDwj8GoRYAUuw6lDLcm82FhZIrbTjnjsuu0OvQDzgP8QaDSPKY3SFNOKcHZHrG9ISZMWrEvDgd28eAjuLcxT0GZSkG7ELo41coCwesEtLZ7WsB7pG9HFWH1QnrTCKxswbbTCEc1cK-IgBd53fjAewVCOlphB2BAAAAAElFTkSuQmCC.png",
+      "snippet": "Bailie is a Registered Dietitian with experience in weight loss, eating disorders and performance nutrition. She believes food is medicine and ...",
+      "snippet_highlighted_words": [
+        "Registered Dietitian with experience in weight loss"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Bailie is a Registered Dietitian with experience in weight loss, eating disorders and performance nutrition. She believes food is medicine and ...",
+          "source_info_link": "https://www.healthprofs.com/us/nutritionists-dietitians/or/beaverton",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVjtEheskFSrjFZsDpcsT5VrzWZy4v____T6M2x16e_3rdXrzeCwW_y-PG42q693bT4-_fj8OCu1aI-pwns9epwuVhotk7c7NdGqhyOx36p053n8uSJxHij0JZ5vWSNznwPAAAAiklEQVR4AdXPRQLEIAwAwEBD0brr_5-5de9pPTiDwj8GoRYAUuw6lDLcm82FhZIrbTjnjsuu0OvQDzgP8QaDSPKY3SFNOKcHZHrG9ISZMWrEvDgd28eAjuLcxT0GZSkG7ELo41coCwesEtLZ7WsB7pG9HFWH1QnrTCKxswbbTCEc1cK-IgBd53fjAewVCOlphB2BAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.healthprofs.com/us/nutritionists-dietitians/or/beaverton&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.healthprofs.com%2Fus%2Fnutritionists-dietitians%2For%2Fbeaverton",
+      "source": "HealthProfs.com",
+      "read_more_link": "https://www.healthprofs.com/us/nutritionists-dietitians/or/beaverton#:~:text=Bailie%20is%20a%20Registered%20Dietitian,working%20together%20towards%20your%20goals."
+    },
+    {
+      "position": 8,
+      "title": "Weight Loss Center in Lake Oswego, OR",
+      "link": "https://www.emetabolic.com/locations/centers/lake-oswego/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.emetabolic.com/locations/centers/lake-oswego/&ved=2ahUKEwj7xIG35J6WAxWnjokEHSdWOqk4FBAWegQIHBAB",
+      "displayed_link": "https://www.emetabolic.com › locations › centers › lake...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAOVBMVEVHcEz000v000v000v000v000v000v000v000v000v000v000v000v000v000v000v000v000v000uGfU4TAAAAE3RSTlMACJzLEqz422yMY_8juhnrN1B9_3vzzAAAAPRJREFUeAF1kgeCgCAMBBchiRBa-P9jz3I1eqvUSaHhl8IWE_5RImb5j-6ci27vrLbYQWO-QuMCVF7vUU-nEOmNhRwrEOi5YJFlJKdni7aT_oFRD7EBnfWQhzsNpYSl3JZ4GEKJapXH6ogeGmAiRwRgiocNQNarWewh2-Vy1x7GUUIXrcGisIeYFLehuTV7LmgiLFZVSqjiYQYCqUoHyvBwVMCGLiCReiixossZfRvsYTDK84B7K8ktqGk9XPRQ7OhuQfkr2Z26_YGTJV3LvBdd4OJuHfVa0Hq8zzq0lXlAI2aD04zKwipDxfBQMhqqo5VfMT8AMYMLzTzy2SYAAAAASUVORK5CYII.png",
+      "snippet": "Here at the medical weight loss clinic Tigard, our mission is to help you achieve a healthier lifestyle following one of our personalized weight loss programs.",
+      "snippet_highlighted_words": [
+        "Here at the medical weight loss clinic Tigard"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Here at the medical weight loss clinic Tigard, our mission is to help you achieve a healthier lifestyle following one of our personalized weight loss programs.",
+          "source_info_link": "https://www.emetabolic.com/locations/centers/lake-oswego/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAOVBMVEVHcEz000v000v000v000v000v000v000v000v000v000v000v000v000v000v000v000v000v000uGfU4TAAAAE3RSTlMACJzLEqz422yMY_8juhnrN1B9_3vzzAAAAPRJREFUeAF1kgeCgCAMBBchiRBa-P9jz3I1eqvUSaHhl8IWE_5RImb5j-6ci27vrLbYQWO-QuMCVF7vUU-nEOmNhRwrEOi5YJFlJKdni7aT_oFRD7EBnfWQhzsNpYSl3JZ4GEKJapXH6ogeGmAiRwRgiocNQNarWewh2-Vy1x7GUUIXrcGisIeYFLehuTV7LmgiLFZVSqjiYQYCqUoHyvBwVMCGLiCReiixossZfRvsYTDK84B7K8ktqGk9XPRQ7OhuQfkr2Z26_YGTJV3LvBdd4OJuHfVa0Hq8zzq0lXlAI2aD04zKwipDxfBQMhqqo5VfMT8AMYMLzTzy2SYAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.emetabolic.com/locations/centers/lake-oswego/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.emetabolic.com%2Flocations%2Fcenters%2Flake-oswego%2F",
+      "source": "Metabolic Research Center",
+      "read_more_link": "https://www.emetabolic.com/locations/centers/lake-oswego/#:~:text=I'm%20Ready%20to%20Lose%20Weight!"
+    },
+    {
+      "position": 9,
+      "title": "Health Plus – Take Control of Your Life",
+      "link": "https://healthplustoday.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://healthplustoday.com/&ved=2ahUKEwj7xIG35J6WAxWnjokEHSdWOqk4FBAWegQIIxAB",
+      "displayed_link": "https://healthplustoday.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAMFBMVEVHcEzVaXUwi-MvgtbrWlT_X1Uzi-L_X1Uzi-KEeK00HuL_X1Uzi-MIHkY0i-EziuJw7X-NAAAACnRSTlMAEyb1-DXDwH05T3Hs6gAAAI9JREFUKJGtk8EOAyEIRFFX3A0U_v9v16JN0xTopRMv5mUmiiPAW-VEPAu4qk2EuVUXorBMjB4rssRecJ0-W15u3U7NYOBUFY2cvPUJi-lqW9faG-qDTMdj61j70Scj8iFRhxHDARRDymEamx4ovUo-hB_j-9OraPTY5nRjXwVTt7n4TBVxq2mlVglK_f0dbuqeEFgsGUo1AAAAAElFTkSuQmCC.png",
+      "snippet": "HEALTH PLUS is an independent wellness clinic that specializes in medical weight management and disease reversal. We have helped thousands of people through the ...",
+      "snippet_highlighted_words": [
+        "HEALTH PLUS is an independent wellness clinic that specializes in medical weight management"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "HEALTH PLUS is an independent wellness clinic that specializes in medical weight management and disease reversal. We have helped thousands of people through the ...",
+          "source_info_link": "https://healthplustoday.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAMFBMVEVHcEzVaXUwi-MvgtbrWlT_X1Uzi-L_X1Uzi-KEeK00HuL_X1Uzi-MIHkY0i-EziuJw7X-NAAAACnRSTlMAEyb1-DXDwH05T3Hs6gAAAI9JREFUKJGtk8EOAyEIRFFX3A0U_v9v16JN0xTopRMv5mUmiiPAW-VEPAu4qk2EuVUXorBMjB4rssRecJ0-W15u3U7NYOBUFY2cvPUJi-lqW9faG-qDTMdj61j70Scj8iFRhxHDARRDymEamx4ovUo-hB_j-9OraPTY5nRjXwVTt7n4TBVxq2mlVglK_f0dbuqeEFgsGUo1AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://healthplustoday.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fhealthplustoday.com%2F",
+      "source": "healthplustoday.com",
+      "read_more_link": "https://healthplustoday.com/#:~:text=HEALTH%20PLUS%20is%20an%20independent,challenging%20process%20of%20weight%20loss."
+    },
+    {
+      "position": 10,
+      "title": "Treatment options for obesity care | UW Medicine",
+      "link": "https://www.youtube.com/watch?v=7G4PnlzmvqQ",
+      "displayed_link": "720+ views · 3 years ago",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlYbzH7TSmXnYfjJpjUIO0Y4NrMFcqUVBEFbBJyqIXePa4NghXQ4eeHg&s",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "0:03 Trustworthy voices to listen to ; 0:31 What to know about weight loss medications ; 0:47 Metabolic/bariatric surgery ; 1:31 How obesity ...",
+      "duration": "2:05",
+      "key_moments": [
+        {
+          "time": "00:03",
+          "title": "Trustworthy voices to listen to",
+          "link": "https://www.youtube.com/watch?v=7G4PnlzmvqQ&t=3"
+        },
+        {
+          "time": "00:31",
+          "title": "What to know about weight loss medications",
+          "link": "https://www.youtube.com/watch?v=7G4PnlzmvqQ&t=31"
+        },
+        {
+          "time": "00:47",
+          "title": "Metabolic/bariatric surgery",
+          "link": "https://www.youtube.com/watch?v=7G4PnlzmvqQ&t=47"
+        },
+        {
+          "time": "01:31",
+          "title": "How obesity treatment is evolving",
+          "link": "https://www.youtube.com/watch?v=7G4PnlzmvqQ&t=91"
+        }
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "0:03 Trustworthy voices to listen to ; 0:31 What to know about weight loss medications ; 0:47 Metabolic/bariatric surgery ; 1:31 How obesity ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.youtube.com/watch?v=7G4PnlzmvqQ&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D7G4PnlzmvqQ",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRkgkJ-pjxah_1FeY5nuDTjL0NK-Hmq7CU7rg",
+      "source": "YouTube · UW Medicine"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Medi Weightloss beaverton reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsVeIwPFXNPjLuUg0tnWn0di6cveQ:1786664634583&q=Medi+Weightloss+beaverton+reviews&sa=X&ved=2ahUKEwj7xIG35J6WAxWnjokEHSdWOqk4FBDVAnoECBsQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medi+Weightloss+beaverton+reviews&start=20"
+    },
+    {
+      "block_position": 1,
+      "query": "Medi weight loss injections",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsVeIwPFXNPjLuUg0tnWn0di6cveQ:1786664634583&q=Medi+weight+loss+injections&sa=X&ved=2ahUKEwj7xIG35J6WAxWnjokEHSdWOqk4FBDVAnoECDgQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medi+weight+loss+injections&start=20"
+    },
+    {
+      "block_position": 1,
+      "query": "Medical weight loss programs",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsVeIwPFXNPjLuUg0tnWn0di6cveQ:1786664634583&q=Medical+weight+loss+programs&sa=X&ved=2ahUKEwj7xIG35J6WAxWnjokEHSdWOqk4FBDVAnoECDQQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medical+weight+loss+programs&start=20"
+    },
+    {
+      "block_position": 1,
+      "query": "How much is Medi weight loss program",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsVeIwPFXNPjLuUg0tnWn0di6cveQ:1786664634583&q=How+much+is+Medi+weight+loss+program&sa=X&ved=2ahUKEwj7xIG35J6WAxWnjokEHSdWOqk4FBDVAnoECC4QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=How+much+is+Medi+weight+loss+program&start=20"
+    },
+    {
+      "block_position": 1,
+      "query": "Weight loss clinic tigard",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsVeIwPFXNPjLuUg0tnWn0di6cveQ:1786664634583&q=Weight+loss+clinic+tigard&sa=X&ved=2ahUKEwj7xIG35J6WAxWnjokEHSdWOqk4FBDVAnoECCcQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Weight+loss+clinic+tigard&start=20"
+    },
+    {
+      "block_position": 1,
+      "query": "Medi savvy weight loss reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsVeIwPFXNPjLuUg0tnWn0di6cveQ:1786664634583&q=Medi+savvy+weight+loss+reviews&sa=X&ved=2ahUKEwj7xIG35J6WAxWnjokEHSdWOqk4FBDVAnoECCYQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medi+savvy+weight+loss+reviews&start=20"
+    },
+    {
+      "block_position": 1,
+      "query": "Portland weight loss",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsVeIwPFXNPjLuUg0tnWn0di6cveQ:1786664634583&q=Portland+weight+loss&sa=X&ved=2ahUKEwj7xIG35J6WAxWnjokEHSdWOqk4FBDVAnoECCQQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Portland+weight+loss&start=20"
+    },
+    {
+      "block_position": 1,
+      "query": "Weight loss lake oswego",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsVeIwPFXNPjLuUg0tnWn0di6cveQ:1786664634583&q=Weight+loss+lake+oswego&sa=X&ved=2ahUKEwj7xIG35J6WAxWnjokEHSdWOqk4FBDVAnoECCIQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Weight+loss+lake+oswego&start=20"
+    }
+  ],
+  "pagination": {
+    "current": 3,
+    "next": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=30&sourceid=chrome&ie=UTF-8",
+    "previous": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "1": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+      "2": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+      "4": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=30&sourceid=chrome&ie=UTF-8",
+      "5": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 3,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=10",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=10",
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=30",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=30",
+    "other_pages": {
+      "1": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=20",
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=10",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=40"
+    }
+  }
+}

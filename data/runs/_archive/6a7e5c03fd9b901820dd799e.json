@@ -1,0 +1,387 @@
+{
+  "search_metadata": {
+    "id": "6a7e5c03fd9b901820dd799e",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/531Qj-gH_hyf98B7VzKnhg/6a7e5c03fd9b901820dd799e.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/531Qj-gH_hyf98B7VzKnhg/6a7e5c03fd9b901820dd799e.json_with_pixel_position",
+    "created_at": "2026-08-14 00:06:27 UTC",
+    "processed_at": "2026-08-14 00:06:27 UTC",
+    "google_url": "https://www.google.com/search?q=broadband+light+portland&oq=broadband+light+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=50&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/531Qj-gH_hyf98B7VzKnhg/6a7e5c03fd9b901820dd799e.html",
+    "total_time_taken": 5.61
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "broadband light portland",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 50,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "broadband light portland",
+    "total_results": 126,
+    "page_number": 6,
+    "time_taken_displayed": 0.35,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Vbeam Laser Treatment",
+      "link": "https://vidaskincare.com/vbeam/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESVwHuR6pNW3o7SeJoydwS5nuv8XqBhwkpJzOTQXT9x1OgTcBSOa3xwGmNfry9jqD-55ZGd0TLRXM6ULoaB5aFj8csOYQ-eOEQLHhy4Y2TWtiNSu3mfTI6Tg==&ved=2ahUKEwi84qy-6Z6WAxXhnWoFHU10LWk4MhAWegQIFRAB&uoh=1",
+      "displayed_link": "https://vidaskincare.com › vbeam",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAApVBMVEVHcEzDoVnDo1rYunG_oVLDoVvDo1nFplvJqWHiw3XSs2i8nVHAn1jColrEpVvXuXHJqmDgw3nev3HStGi_oFPixHW9nVHfwXPKq1_VtmrIqF7gwXPCoVfkxXfWuGvKrGDTs2jQsWXGqV3StGfRs2bs49Hdv3HdwHHcyqrWt2zkvXPWuGvkxnfbvXDfwXPPr2XFplzKrWDUtGn____ixHbAnFf59e8SrDf3AAAAKnRSTlMA6w9Vb_0-g_7OZ03DtDK_GqfV1FxonYXKdyiY2eXM3-SkBkW2ye83-vkSjZf2AAABnUlEQVQokW3S53KrMBAFYGEwCs2I3psxdjKAabHf_9Gyq6CM7_jqJ9-gsucQItbJdmVCmK1R8rYOcz-sJ1KN39O7qoC9xRZA8x_w4-bMECUf0SJBbR12M-apvx8kwKOCaDj39UPa0UQsFIF1MAA-9l8p4hDVv3hPRo7izApx1AHhTK3haPy-QW7PF8Qm6yVjGW8roprqPrx9XtYxS67DOLEvwKQBdIKin2aTWIhwYnCdYvlhLOmyOrI73AEfAsf6pM_0s3OkKk36cUd1x3Wx_Oe2bZ3_Me0YwoWo7RZFeWnMT7DtmccXW9M0u1F5HHoSRYmuKx3iFlIaOY6TJYyQs1l5paa5XmXJaF34si3N4xKxVJlkP5_dUYFXiwuFHN2IZdNRfSixstRtexW3zT3PdW4ZDEH1YAi3ah0LOULMIeVEZy2Oz5NxfNcWx2cfZKrssbwOPvP44EXYKo-svOx56hzzHUOO8gpIAeOM55m-hB1YfzU5FYhn0ZOpDwgW7MgLFhJbhI2LYa6AefpeTVHqnpL_I6H94MEG0D4mPv0AVghMbQV3ttQAAAAASUVORK5CYII.png",
+      "snippet": "Our Tigard clinic stands out as one of the select few facilities in the Portland metro area equipped to offer the revolutionary Vbeam® laser treatment.",
+      "snippet_highlighted_words": [
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Our Tigard clinic stands out as one of the select few facilities in the Portland metro area equipped to offer the revolutionary Vbeam® laser treatment.",
+          "source_info_link": "https://vidaskincare.com/vbeam/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAApVBMVEVHcEzDoVnDo1rYunG_oVLDoVvDo1nFplvJqWHiw3XSs2i8nVHAn1jColrEpVvXuXHJqmDgw3nev3HStGi_oFPixHW9nVHfwXPKq1_VtmrIqF7gwXPCoVfkxXfWuGvKrGDTs2jQsWXGqV3StGfRs2bs49Hdv3HdwHHcyqrWt2zkvXPWuGvkxnfbvXDfwXPPr2XFplzKrWDUtGn____ixHbAnFf59e8SrDf3AAAAKnRSTlMA6w9Vb_0-g_7OZ03DtDK_GqfV1FxonYXKdyiY2eXM3-SkBkW2ye83-vkSjZf2AAABnUlEQVQokW3S53KrMBAFYGEwCs2I3psxdjKAabHf_9Gyq6CM7_jqJ9-gsucQItbJdmVCmK1R8rYOcz-sJ1KN39O7qoC9xRZA8x_w4-bMECUf0SJBbR12M-apvx8kwKOCaDj39UPa0UQsFIF1MAA-9l8p4hDVv3hPRo7izApx1AHhTK3haPy-QW7PF8Qm6yVjGW8roprqPrx9XtYxS67DOLEvwKQBdIKin2aTWIhwYnCdYvlhLOmyOrI73AEfAsf6pM_0s3OkKk36cUd1x3Wx_Oe2bZ3_Me0YwoWo7RZFeWnMT7DtmccXW9M0u1F5HHoSRYmuKx3iFlIaOY6TJYyQs1l5paa5XmXJaF34si3N4xKxVJlkP5_dUYFXiwuFHN2IZdNRfSixstRtexW3zT3PdW4ZDEH1YAi3ah0LOULMIeVEZy2Oz5NxfNcWx2cfZKrssbwOPvP44EXYKo-svOx56hzzHUOO8gpIAeOM55m-hB1YfzU5FYhn0ZOpDwgW7MgLFhJbhI2LYa6AefpeTVHqnpL_I6H94MEG0D4mPv0AVghMbQV3ttQAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://vidaskincare.com/vbeam/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fvidaskincare.com%2Fvbeam%2F",
+      "source": "VIDA Aesthetic Medicine",
+      "read_more_link": "https://www.google.com/goto?url=CAESvAEB7keqTSU9Nno2miQnlYl9M5OpZfAJbr84b_fPUjEopyNW390lrvIZHg1Kkh8t0m7Ea4KdVJilB6BSFrwn8eeRb_YyFVz4G_2HKpXLFKJfPGIZfhfj6IW413Zf8hnWB447H-5sMzYr8X05L4nmZE1gthdrOJUQPTdUgQAHGdmg0aTZcyq1IbKqz0m0UnNFL8w4EzK6lXxY75Df-cw-6iVig9758RvAlboJ9DfB_bg34277YCg36mjG9u9qpw=="
+    },
+    {
+      "position": 2,
+      "title": "IPL (Intense Pulsed Light) - Dermatology Associates",
+      "link": "https://da-pdx.com/cosmetic/laser-and-light-treatments/ipl-intense-pulsed-light/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESiAEB7keqTY8FG7wAZd6vZo4JHDM6A9xe9AT2946oDTY9dgQLdjV9_dN2KEpjLIFFJYpyAkZFtcKlcWpesMnP3tqpU7-6jVJig_uBi2NyxOKxIZeWch8HwsyLgIx7TOcuD47z-jvqRQYfBy18WTBueWRciLT7h0KU8D2YP-Ol3wrGrPB3jdgrPBBy&ved=2ahUKEwi84qy-6Z6WAxXhnWoFHU10LWk4MhAWegQIFBAB&uoh=1",
+      "displayed_link": "https://da-pdx.com › ... › Laser and Light Treatments",
+      "favicon": "https://serpapi.com/searches/6a7e5c03fd9b901820dd799e/images/fcrnDOn2TNJPteI0qRGhlD7i85dNzYpOYrSBpkORIuU.png",
+      "snippet": "IPL (Intense Pulsed Light) · Stay connected with Portland's top Dermatologists with exclusive offers, promotions, and updates about special events through our ...",
+      "snippet_highlighted_words": [
+        "Light",
+        "Portland's"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "IPL (Intense Pulsed Light) · Stay connected with Portland's top Dermatologists with exclusive offers, promotions, and updates about special events through our ...",
+          "source_info_link": "https://da-pdx.com/cosmetic/laser-and-light-treatments/ipl-intense-pulsed-light/",
+          "icon": "https://serpapi.com/searches/6a7e5c03fd9b901820dd799e/images/fcrnDOn2TNJPteI0qRGhlNgs2ihWLnXRYMKaAej-ELLbB8Uc-Dvie8Lc-lIRAcCB.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://da-pdx.com/cosmetic/laser-and-light-treatments/ipl-intense-pulsed-light/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fda-pdx.com%2Fcosmetic%2Flaser-and-light-treatments%2Fipl-intense-pulsed-light%2F",
+      "source": "da-pdx.com",
+      "read_more_link": "https://www.google.com/goto?url=CAESigIB7keqTR_i9-Jmm8zDQlFmjlAzpl7VkEslDmFVLGf_H1CvoW9qUEqmPi7RghyCSoJywpz7PfUlsqXvtsAHn6qEXAo8IvKvVsoxaVeChHcjGAKkakW8Z4RTVyEMxtPsB6zTk7FPTSvWfIwUrOE7_DtiZyaJDL8MP--Vp3N7wogUmXliECOReovtw9-JPHklhh2Cbxjb2aLo8EPKQhvmYHctELJ4r3MVIKyrPaHZpzRtarWVF2YWZCR2jEHm2I32tIHVKUP-mKidSE4sVnjUV7_6glPE_Ew8q6eQirckFwhQ4pe9rJW4abJ64jYQNmUWUmCzuftAUAM6WziFBEw_95HPQFnOYEgcdgNDMw=="
+    },
+    {
+      "position": 3,
+      "title": "MOXI Resurfacing Laser in Portland | Skin Renewal ...",
+      "link": "https://www.apresplasticsurgery.com/portland-med-spa/laser-and-light-skin-resurfacing/moxi/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESkwEB7keqTYLYTL-eNkqEh9_Xw3XTsnci1kyRDIT8raHw25S0YIp4wQl5NjLLAhlGYK38vqYaTxFl9KO4eDoeNqL6E0tf0zO24_X8YPCksLLoEtGSawxow6c4Jxu8ZP4IJ-27jaAldrIaLQbmxEAU7mPm_aSGhvwpU4R4DBX9a_nI7MQpFySsv6HmYnOQ9F13JaGR-XE=&ved=2ahUKEwi84qy-6Z6WAxXhnWoFHU10LWk4MhAWegQIJhAB&uoh=1",
+      "displayed_link": "https://www.apresplasticsurgery.com › portland-med-spa",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAP1BMVEVHcEwFBQUHBwcJCQkLCwsNDQ0ICAgFBQUaGhoREREWFhYBAQFDQ0OXl5dlZWUvLy9UVFSFhYW6urpzc3Pp6ensbgioAAAAC3RSTlMAIrv7________vD94NfcAAAFwSURBVHgBLZMBjsMwCASdFhbTTZy4vv-_9RbVW1kiDGNRKWnteL3NzRHR093N0vRk79chVrVgBFLRAGAGz7SjfQRTB4CL9exuEWHp8Wrd07x-0sXICEYmEHi3dM1WMnW8UIRbXR1NgrzSTDglKA6IRdv7bDOtRvb2Mk0UVrrtGbNi6jWgxgBBklYyitV0C0EDacbzGvfNRPW9_laLlEd_yPsi53dQQWbRRk_ImTe_ZGhkzHUzIJgtCI5Jfv86IwIkz-_f9URdC810Qg7rAHeXft5e14Z58vfMfp7kszrvp6vvMhHPZKx7cp3Pw3l2zvthmBXktQbnWFxrnrxG51iLaRDUjX3wIXX85Fwn1xhMoEUEFbCKnSpggoiooBq_SolqwGVWb1sGFJUVVRRUsO_LckyBcN9whx4ULGbuWZCblwWLoiots72L7gQisqB5SuzttZfZe8EBwaL9044ourGb7XV_L3V9Dhs6Ae9FC36O9g9SChiWJh8BVQAAAABJRU5ErkJggg.png",
+      "snippet": "BBL® HEROic™ helps reduce uneven pigmentation and visible redness, as well as supports collagen stimulation. MOXI® enhances these results by using a non- ...",
+      "about_this_result": {
+        "source": {
+          "description": "BBL® HEROic™ helps reduce uneven pigmentation and visible redness, as well as supports collagen stimulation. MOXI® enhances these results by using a non- ...",
+          "source_info_link": "https://www.apresplasticsurgery.com/portland-med-spa/laser-and-light-skin-resurfacing/moxi/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAP1BMVEVHcEwFBQUHBwcJCQkLCwsNDQ0ICAgFBQUaGhoREREWFhYBAQFDQ0OXl5dlZWUvLy9UVFSFhYW6urpzc3Pp6ensbgioAAAAC3RSTlMAIrv7________vD94NfcAAAFwSURBVHgBLZMBjsMwCASdFhbTTZy4vv-_9RbVW1kiDGNRKWnteL3NzRHR093N0vRk79chVrVgBFLRAGAGz7SjfQRTB4CL9exuEWHp8Wrd07x-0sXICEYmEHi3dM1WMnW8UIRbXR1NgrzSTDglKA6IRdv7bDOtRvb2Mk0UVrrtGbNi6jWgxgBBklYyitV0C0EDacbzGvfNRPW9_laLlEd_yPsi53dQQWbRRk_ImTe_ZGhkzHUzIJgtCI5Jfv86IwIkz-_f9URdC810Qg7rAHeXft5e14Z58vfMfp7kszrvp6vvMhHPZKx7cp3Pw3l2zvthmBXktQbnWFxrnrxG51iLaRDUjX3wIXX85Fwn1xhMoEUEFbCKnSpggoiooBq_SolqwGVWb1sGFJUVVRRUsO_LckyBcN9whx4ULGbuWZCblwWLoiots72L7gQisqB5SuzttZfZe8EBwaL9044ourGb7XV_L3V9Dhs6Ae9FC36O9g9SChiWJh8BVQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.apresplasticsurgery.com/portland-med-spa/laser-and-light-skin-resurfacing/moxi/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.apresplasticsurgery.com%2Fportland-med-spa%2Flaser-and-light-skin-resurfacing%2Fmoxi%2F",
+      "source": "Après Plastic Surgery",
+      "read_more_link": "https://www.google.com/goto?url=CAES9wEB7keqTdfejn0dMHnm7Po6Uiw1gMVGjtq1WgATPk1sjH3doHnT2gvVHKXkJja7INRVBf1D0FR0CMpXWQ6x5tNLIVtz8_pKUxjaJe4GPsM59Lr0VLhuSc8SzLczr2lsa5qc5s6EgfDsi1MoaSb3yccICkhEctCphso0k09QeJJgIwDPp47Ugcakmh-9uV0_LWHetjOyC4FPQSpkfEEuRtZvRDZM2rVl0byY9mBjRDFx1d1dXhqmrvDYzWcL2WM16iSqTglbrCPcy-zjvTc5Ok33s4z3WMp3xTQFT2kFisPLKKx4czeUqVQyhHgsSb-9-WvAvVouCxFU"
+    },
+    {
+      "position": 4,
+      "title": "Cosmetic Dermatology | Janet Roberts MD | Portland, OR",
+      "link": "https://janetroberts5bb.dr-leonardo.com/cosmetic-dermatology.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESeQHuR6pNF6IQdPD0mjard8iym6Kg76JhTlzFmr09DqK2DVACG3_lmVWo7QwSeHUuxNW1p7dWfitWAqKL0189ZE39rJoEjZytQaiI9RYyCTz4g8RYwopR4fH9qbE-ayIeqGDkUA3ZMH_jG-FnnEruxGlCmH-43zvcwmQ=&ved=2ahUKEwi84qy-6Z6WAxXhnWoFHU10LWk4MhAWegQIJRAB&uoh=1",
+      "displayed_link": "https://janetroberts5bb.dr-leonardo.com › cosmetic-derm...",
+      "snippet": "Blu-U Light Treatments; Laser Treatments. Photodynamic Therapy/Blue Light. Photodynamic therapy (PDT) is a treatment for mild or serious conditions of the skin ...",
+      "snippet_highlighted_words": [
+        "Light",
+        "Light"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Blu-U Light Treatments; Laser Treatments. Photodynamic Therapy/Blue Light. Photodynamic therapy (PDT) is a treatment for mild or serious conditions of the skin ...",
+          "source_info_link": "https://janetroberts5bb.dr-leonardo.com/cosmetic-dermatology.html"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://janetroberts5bb.dr-leonardo.com/cosmetic-dermatology.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fjanetroberts5bb.dr-leonardo.com%2Fcosmetic-dermatology.html",
+      "source": "Dr Leonardo",
+      "read_more_link": "https://www.google.com/goto?url=CAESxAEB7keqTfKOSWeArpMto7R5xwAeYx5VzJ1vPAup5JWy10Nt4EqstW6HTTf9y5-a6qEn9S7PEMkLpPGyuycIukzS2G82t1l-0PNKertTw903BMJG0d3cTM8A-8-hC7DoTvR3JOLWJYkISOc8eBzGHMFfP82ZaLledhEb4Qzn4hNWyUPgqVo8p2zHm-F24R3UrO5yY2npAbOb-z35CxtPnG0QWw2u51fRnbxYatVYdy8pZZUo1GQJi0ZEKdXyX5b3QYvuRcTY"
+    },
+    {
+      "position": 5,
+      "title": "Luxe Laser: Laser Hair Removal in Portland",
+      "link": "https://luxelaserpdx.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESUQHuR6pNyhxfznCjk15S2f_-xzaZCuCMDjkgqJcP0aRMTZOB-AdhFDzqDmFZir1N4syYeTKeBC9ffNfGmvE2oEk561RGxtIEhuOvb4JzKnPvAA==&ved=2ahUKEwi84qy-6Z6WAxXhnWoFHU10LWk4MhAWegQIHxAB&uoh=1",
+      "displayed_link": "https://luxelaserpdx.com",
+      "favicon": "https://serpapi.com/searches/6a7e5c03fd9b901820dd799e/images/fcrnDOn2TNJPteI0qRGhlE5gLI3MdbClMw1qTKHO3-s.png",
+      "snippet": "Luxe Laser is Portland's favorite boutique medspa. We offer state-of-the-art aesthetic skin care treatments, with the most advanced laser hair removal ...",
+      "snippet_highlighted_words": [
+        "Portland's"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Luxe Laser is Portland's favorite boutique medspa. We offer state-of-the-art aesthetic skin care treatments, with the most advanced laser hair removal ...",
+          "source_info_link": "https://luxelaserpdx.com/",
+          "icon": "https://serpapi.com/searches/6a7e5c03fd9b901820dd799e/images/fcrnDOn2TNJPteI0qRGhlEgDTm0Ne9UL9FyXv-BiBGWeqwY-ltHtBuh7Uw7mXKhQ.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://luxelaserpdx.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fluxelaserpdx.com%2F",
+      "source": "Luxe Laser, Portland OR"
+    },
+    {
+      "position": 6,
+      "title": "Laser Skin Resurfacing Portland, OR",
+      "link": "https://www.portlandfacedoctor.com/non-surgical/lasers-and-light/laser-skin-resurfacing/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESkAEB7keqTdds8X4ZfARW8UhbjSLdRStmCvCisKfISGBiUTVtXnqSbb7aMERL3ybxCzOYQtL-tiHg5D-wgykwdhN5wzZeheTxWf_SMzlXMeqW6J_IQfS7_4rJYiXjZ7_3SB_RmmLxC3qI1J2cySZ-5eUXGjRbAoyf-8GXzo3icD_u5KpqTQmLYGu0YKKh5CWl52I=&ved=2ahUKEwi84qy-6Z6WAxXhnWoFHU10LWk4MhAWegQIJxAB&uoh=1",
+      "displayed_link": "https://www.portlandfacedoctor.com › lasers-and-light",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAZlBMVEW3lUq3lUm0kD-zjjmxizK2k0W-n1_by67w6t_____7-ve7m1i6mVLq4NHj1sHm28nMtYquhiTRvJWzjjrWxKP39O60jz21kkPKsoPIr36xizHUwZ7z7ubf0bjt5tne0LfDp27EqXJu6TsWAAABQUlEQVR4AY2QBaLlMAgAkVSoe55U73_JDfX9PvUOkAD8DSQ2bAwTflIe-0EoIlEYxPxBU5LKRiaSx3R3XMhBKRIGVX1zzenyshWJq6Y7nH3IyfMVijSvd2E3h3i51nAvMnScw0aX3RKtFZdJmAy0yctl7D3do7Auw6JztjjdaABYi7_Qe1b2v6qpOWIbAsq0Lo-HeyE4jI4DkIZV9psLnVOLFLmP-n9pnVFL0IpMtMl63JvYJ1KJtCXBJmnaN7qBICIaOKm0T5WzB1dmXrvH09NQE2ln-qZXN6ydsAtQ6L3GbuiEejeDpbHb3E0rWaeJKn1XhpFTPqJj1yR0xnBH7DJDNrmPsGNnKcrM1cuHIBtz4HyxcGLjKJSVwpjXnPqnQ61smkiUkoo8YO9yCpJ5DmPfD0PRESJ8AD2qmYk8-Bv_ADQrFd3SDuRSAAAAAElFTkSuQmCC.png",
+      "snippet": "Laser skin resurfacing offers a powerful, non-surgical way to reduce visible signs of aging, sun damage, and uneven texture. At Portland ... Broadband Light (BBL) ...",
+      "snippet_highlighted_words": [
+        "Portland",
+        "Broadband Light"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Laser skin resurfacing offers a powerful, non-surgical way to reduce visible signs of aging, sun damage, and uneven texture. At Portland ... Broadband Light (BBL) ...",
+          "source_info_link": "https://www.portlandfacedoctor.com/non-surgical/lasers-and-light/laser-skin-resurfacing/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAZlBMVEW3lUq3lUm0kD-zjjmxizK2k0W-n1_by67w6t_____7-ve7m1i6mVLq4NHj1sHm28nMtYquhiTRvJWzjjrWxKP39O60jz21kkPKsoPIr36xizHUwZ7z7ubf0bjt5tne0LfDp27EqXJu6TsWAAABQUlEQVR4AY2QBaLlMAgAkVSoe55U73_JDfX9PvUOkAD8DSQ2bAwTflIe-0EoIlEYxPxBU5LKRiaSx3R3XMhBKRIGVX1zzenyshWJq6Y7nH3IyfMVijSvd2E3h3i51nAvMnScw0aX3RKtFZdJmAy0yctl7D3do7Auw6JztjjdaABYi7_Qe1b2v6qpOWIbAsq0Lo-HeyE4jI4DkIZV9psLnVOLFLmP-n9pnVFL0IpMtMl63JvYJ1KJtCXBJmnaN7qBICIaOKm0T5WzB1dmXrvH09NQE2ln-qZXN6ydsAtQ6L3GbuiEejeDpbHb3E0rWaeJKn1XhpFTPqJj1yR0xnBH7DJDNrmPsGNnKcrM1cuHIBtz4HyxcGLjKJSVwpjXnPqnQ61smkiUkoo8YO9yCpJ5DmPfD0PRESJ8AD2qmYk8-Bv_ADQrFd3SDuRSAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.portlandfacedoctor.com/non-surgical/lasers-and-light/laser-skin-resurfacing/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.portlandfacedoctor.com%2Fnon-surgical%2Flasers-and-light%2Flaser-skin-resurfacing%2F",
+      "source": "Portland Face Doctor",
+      "read_more_link": "https://www.google.com/goto?url=CAESqwEB7keqTY4q3bLqnnCJ5BL7ZaP-iUgFMfoSj0ylqL8R6QGMUdqEbnFB0VHfhj5HqwjSVtGs29pT9B2e6dXRiYbWWHrNfFUjc3GSiVK3G2pPAVQswJOWyhHzVnrUpU2oxWdXnuWxmIqxE3eK2idGGi-hVEukmmrykg6HajcVKPsx_kail30hYURYTZBWZBjiAeLm7GW2g3ZfZY-AvMoc5iDmruqxscbRYcFqzs4="
+    },
+    {
+      "position": 7,
+      "title": "MOXI Laser Treatment in Portland",
+      "link": "https://knottstdermatology.com/the-moxi-laser/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESZgHuR6pN1jEQAUhSzrexZVziyGtxmKku2Ev5MLcF6N_BKMkXU2sxHph_WOL9TcuGreha8JuDHc3k4497VrWsLpTolKXxsazOiee0dsr5A2YfnxvYK2boiI8tPqXRQq_WqkDaQA4fFw==&ved=2ahUKEwi84qy-6Z6WAxXhnWoFHU10LWk4MhAWegQIIRAB&uoh=1",
+      "displayed_link": "https://knottstdermatology.com › the-moxi-laser",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAKlBMVEVHcExXZDxXZDxXZDtXZDxXZDxXZDxXZDxXYztXZDxXZDtXZDxWZDxXZDzBMv3gAAAADXRSTlMAfR2fLWyySOTKiVYMbWNd-QAAALRJREFUKJHVkQsOAyEIRAHF_9z_ugXWavcIJTGgD5RBor-yyqrKShS-xhmnNIgy0ZIGyCKSgl6XM1iK9MEeD5TIL_zclXo4aFyCFE73Q-3JnXxhmt8uGiR8PrDU0-IA9Gwc9rv10osNdiD_0GQUvGGj8qbLcb9vvmlUz9PtpVvujOOt81Ds2pjNhodiq8KgOz6X4NT6c6tY9ivetiVPdQE2qG6qRdgTJYvY2kFENjnmO7F_sQ_8TQXYJ7E3sQAAAABJRU5ErkJggg.png",
+      "snippet": "For patients seeking enhanced results, dermatologists often recommend BBL MOXI treatment. This combination approach pairs MOXI laser technology with Broadband ...",
+      "snippet_highlighted_words": [
+        "Broadband"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "For patients seeking enhanced results, dermatologists often recommend BBL MOXI treatment. This combination approach pairs MOXI laser technology with Broadband ...",
+          "source_info_link": "https://knottstdermatology.com/the-moxi-laser/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAKlBMVEVHcExXZDxXZDxXZDtXZDxXZDxXZDxXZDxXYztXZDxXZDtXZDxWZDxXZDzBMv3gAAAADXRSTlMAfR2fLWyySOTKiVYMbWNd-QAAALRJREFUKJHVkQsOAyEIRAHF_9z_ugXWavcIJTGgD5RBor-yyqrKShS-xhmnNIgy0ZIGyCKSgl6XM1iK9MEeD5TIL_zclXo4aFyCFE73Q-3JnXxhmt8uGiR8PrDU0-IA9Gwc9rv10osNdiD_0GQUvGGj8qbLcb9vvmlUz9PtpVvujOOt81Ds2pjNhodiq8KgOz6X4NT6c6tY9ivetiVPdQE2qG6qRdgTJYvY2kFENjnmO7F_sQ_8TQXYJ7E3sQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://knottstdermatology.com/the-moxi-laser/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fknottstdermatology.com%2Fthe-moxi-laser%2F",
+      "source": "Knott Street Dermatology",
+      "read_more_link": "https://www.google.com/goto?url=CAES1AEB7keqTWkSL4OHT9zUYjvUgXIYJ93F4EdAOej8QCafpBVCN-afgKBd4q1_fzInDPK1J920L2xKUPRtALldsrs87bQRLL-txnAkcleZfhRvOiDPoEDjKEoOwG2DLQPYNBUYVPA_V2UvrVO5kncqLF8FP8WPqma3gVWBCY3kBqx3P67hCwIaHlt-iUrXTCZ18wiG-Yjd5yrJInUno1R0j-ra82ab6mA3pK8Jhcnk4Hx4CyXNoFhy1whLKNEPEGrbgv7BvwA1ZHJgWVl4jdafweTVB9UoIQ=="
+    },
+    {
+      "position": 8,
+      "title": "Red Light Therapy in Portland: 9 Top-Rated Providers",
+      "link": "https://auravenu.com/treatments/led-therapy/portland/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESbQHuR6pNJVRsnp9K-OdlryzAsuQMBAZebuBro5-AifYSImMt63Qpvb-v8kHmtucnIOf3GMsgW44QwROrR1bFmPoOUvscRm_cg0B7xdtNGAw6mT_jjoKqDx_RWLkK4HFZKVzFLyPAsXMPTOO4AB0=&ved=2ahUKEwi84qy-6Z6WAxXhnWoFHU10LWk4MhAWegQIJBAB&uoh=1",
+      "displayed_link": "https://auravenu.com › Red Light Therapy › Oregon",
+      "favicon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84NzQtLjoBCgoKDQwNGg8PGjclHyU3Lzc3Nzc3NzU3Kzc3LjcrNys3NzQ1NTcrNTc3NS43LTc1Ny0rNS03LTctLS0tNS0rK__AABEIABwAHAMBIgACEQEDEQH_xAAZAAACAwEAAAAAAAAAAAAAAAAEBQECBwP_xAAkEAACAQMDAwUAAAAAAAAAAAABAgMABBESITEFFEEGEyJhgf_EABcBAAMBAAAAAAAAAAAAAAAAAAABAwL_xAAXEQEBAQEAAAAAAAAAAAAAAAABABEC_9oADAMBAAIRAxEAPwDYxXK-uksrSS4kBIQcDk1WeaVPjBbmVvOWCgfpoCTqETzxx9Qje10aiVkGQxIwMEbHYmpddZaCbROssSyIcqwBFWpV6flbt2tjusJwjE7spO23NNafLpskxq0PZxzqZmuhFl3yNDFtvHIFEVNOJe1pcr1jvIRD7TR6JFZyGb74pjUVNAZC7f_Z.jpeg",
+      "snippet": "It is painless and needs no downtime, and a typical session runs 15 to 30 minutes, which is why many med spas offer it on its own or as an add-on to facials and ...",
+      "about_this_result": {
+        "source": {
+          "description": "It is painless and needs no downtime, and a typical session runs 15 to 30 minutes, which is why many med spas offer it on its own or as an add-on to facials and ...",
+          "source_info_link": "https://auravenu.com/treatments/led-therapy/portland/",
+          "icon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84NzQtLjoBCgoKDQwNGg8PGjclHyU3Lzc3Nzc3NzU3Kzc3LjcrNys3NzQ1NTcrNTc3NS43LTc1Ny0rNS03LTctLS0tNS0rK__AABEIABwAHAMBIgACEQEDEQH_xAAZAAACAwEAAAAAAAAAAAAAAAAEBQECBwP_xAAkEAACAQMDAwUAAAAAAAAAAAABAgMABBESITEFFEEGEyJhgf_EABcBAAMBAAAAAAAAAAAAAAAAAAABAwL_xAAXEQEBAQEAAAAAAAAAAAAAAAABABEC_9oADAMBAAIRAxEAPwDYxXK-uksrSS4kBIQcDk1WeaVPjBbmVvOWCgfpoCTqETzxx9Qje10aiVkGQxIwMEbHYmpddZaCbROssSyIcqwBFWpV6flbt2tjusJwjE7spO23NNafLpskxq0PZxzqZmuhFl3yNDFtvHIFEVNOJe1pcr1jvIRD7TR6JFZyGb74pjUVNAZC7f_Z.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://auravenu.com/treatments/led-therapy/portland/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fauravenu.com%2Ftreatments%2Fled-therapy%2Fportland%2F",
+      "source": "auravenu.com",
+      "read_more_link": "https://www.google.com/goto?url=CAESxgEB7keqTT0QYGubY2doWZnrcxsUpA6-h_-uy3a2r9fxrUweDtBU8s8Q0ZGNhE7iIWA8uMmHlDcY7v5XXahaZm3yO90R3LLQisL19w9GN2iBANXLxY0V0xXjHMzlmnjcNL8SpUQqJC0iieAiIxYoyii2m8mc0ac9rfqlNf3tp_XlF1UofXeOu9dQQua-49oAO7HWE0P5Rue76HAxOUfy9i23gc39vonVjyagUyjaavBMYI6RN-EQLnD9sNoQRetU3EtqqowMLAI="
+    },
+    {
+      "position": 9,
+      "title": "Cutera Laser Vein Therapy Portland, Oregon",
+      "link": "https://www.bridgetownaesthetics.com/plastic-surgery-portland/skin/cutera-laser-vein-therapy/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESlQEB7keqTeVmrbheYp5ckmg6EcSKnjmMnELpWa0uUCj3zkfDrHuE_nVTsVw9GigJjJvbI68v2lya5py4dK_PX6mpKcmzwT0mf7pEVtpiPx-mpC35pc2mBVyATLJ5ijgXdoSLEoYkRtTD0J-CzzCvy6pYZCpS6KHoqVek4tMTH4026x39h9PjTEA5sRIzJXgLR5-OFGr6tA==&ved=2ahUKEwi84qy-6Z6WAxXhnWoFHU10LWk4MhAWegQIIBAB&uoh=1",
+      "displayed_link": "https://www.bridgetownaesthetics.com › Services › Skin",
+      "snippet": "Bridgetown Aesthetics is Top Rated in Cosmetic Surgery in Portland, Oregon specializing in Cutera Laser Vein Therapy. Click to learn more.",
+      "snippet_highlighted_words": [
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Bridgetown Aesthetics is Top Rated in Cosmetic Surgery in Portland, Oregon specializing in Cutera Laser Vein Therapy. Click to learn more.",
+          "source_info_link": "https://www.bridgetownaesthetics.com/plastic-surgery-portland/skin/cutera-laser-vein-therapy/"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.bridgetownaesthetics.com/plastic-surgery-portland/skin/cutera-laser-vein-therapy/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.bridgetownaesthetics.com%2Fplastic-surgery-portland%2Fskin%2Fcutera-laser-vein-therapy%2F",
+      "source": "Bridgetown Aesthetics"
+    },
+    {
+      "position": 10,
+      "title": "Oregon Medical & Laser — Aesthetics & Dermacare, Portland",
+      "link": "https://www.oregonmedicallaser.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESWwHuR6pNzviJUoTN3jke5HosaZn2i8bDyEdbQC_qxGjqsAPCZVgFguEVliv2FuXZoDfSo6nEsFrjoEhjSLwRv46eRfjlrgK1r05K3EwIBJAXEVmcVferrys4ANY=&ved=2ahUKEwi84qy-6Z6WAxXhnWoFHU10LWk4MhAWegQIIhAB&uoh=1",
+      "displayed_link": "https://www.oregonmedicallaser.com",
+      "favicon": "https://serpapi.com/searches/6a7e5c03fd9b901820dd799e/images/fcrnDOn2TNJPteI0qRGhlHLbRgdO3EZLHbA4amIpdF4.png",
+      "snippet": "Physician-led medical aesthetics, laser treatments, and metabolic care in NW Portland. Northwest Nurtured. Expertly Treated. Free consultations, open 7 ...",
+      "snippet_highlighted_words": [
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Physician-led medical aesthetics, laser treatments, and metabolic care in NW Portland. Northwest Nurtured. Expertly Treated. Free consultations, open 7 ...",
+          "source_info_link": "https://www.oregonmedicallaser.com/",
+          "icon": "https://serpapi.com/searches/6a7e5c03fd9b901820dd799e/images/fcrnDOn2TNJPteI0qRGhlIfbURAsZZbUPqx0yhhmg56kMRk_4s10eUcubVvvmEiX.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.oregonmedicallaser.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.oregonmedicallaser.com%2F",
+      "source": "Oregon Medical & Laser"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Broadband light portland reddit",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsM1Q5m79qwnvZHB6AG0YdyOoJBxA:1786665992151&q=Broadband+light+portland+reddit&sa=X&ved=2ahUKEwi84qy-6Z6WAxXhnWoFHU10LWk4MhDVAnoECBsQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Broadband+light+portland+reddit&start=50"
+    },
+    {
+      "block_position": 1,
+      "query": "Broadband light portland price",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsM1Q5m79qwnvZHB6AG0YdyOoJBxA:1786665992151&q=Broadband+light+portland+price&sa=X&ved=2ahUKEwi84qy-6Z6WAxXhnWoFHU10LWk4MhDVAnoECCoQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Broadband+light+portland+price&start=50"
+    },
+    {
+      "block_position": 1,
+      "query": "Broadband light portland reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsM1Q5m79qwnvZHB6AG0YdyOoJBxA:1786665992151&q=Broadband+light+portland+reviews&sa=X&ved=2ahUKEwi84qy-6Z6WAxXhnWoFHU10LWk4MhDVAnoECCkQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Broadband+light+portland+reviews&start=50"
+    },
+    {
+      "block_position": 1,
+      "query": "Broadband light portland cost",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsM1Q5m79qwnvZHB6AG0YdyOoJBxA:1786665992151&q=Broadband+light+portland+cost&sa=X&ved=2ahUKEwi84qy-6Z6WAxXhnWoFHU10LWk4MhDVAnoECCgQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Broadband+light+portland+cost&start=50"
+    },
+    {
+      "block_position": 1,
+      "query": "Best broadband light portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsM1Q5m79qwnvZHB6AG0YdyOoJBxA:1786665992151&q=Best+broadband+light+portland&sa=X&ved=2ahUKEwi84qy-6Z6WAxXhnWoFHU10LWk4MhDVAnoECCMQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Best+broadband+light+portland&start=50"
+    },
+    {
+      "block_position": 1,
+      "query": "BBL laser Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsM1Q5m79qwnvZHB6AG0YdyOoJBxA:1786665992151&q=BBL+laser+Portland&sa=X&ved=2ahUKEwi84qy-6Z6WAxXhnWoFHU10LWk4MhDVAnoECB4QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=BBL+laser+Portland&start=50"
+    },
+    {
+      "block_position": 1,
+      "query": "Moxi broadband light portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsM1Q5m79qwnvZHB6AG0YdyOoJBxA:1786665992151&q=Moxi+broadband+light+portland&sa=X&ved=2ahUKEwi84qy-6Z6WAxXhnWoFHU10LWk4MhDVAnoECB0QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Moxi+broadband+light+portland&start=50"
+    },
+    {
+      "block_position": 1,
+      "query": "Halo laser Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsM1Q5m79qwnvZHB6AG0YdyOoJBxA:1786665992151&q=Halo+laser+Portland&sa=X&ved=2ahUKEwi84qy-6Z6WAxXhnWoFHU10LWk4MhDVAnoECBwQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Halo+laser+Portland&start=50"
+    }
+  ],
+  "pagination": {
+    "current": 6,
+    "next": "https://www.google.com/search?q=broadband+light+portland&oq=broadband+light+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=60&sourceid=chrome&ie=UTF-8",
+    "previous": "https://www.google.com/search?q=broadband+light+portland&oq=broadband+light+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "4": "https://www.google.com/search?q=broadband+light+portland&oq=broadband+light+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=30&sourceid=chrome&ie=UTF-8",
+      "5": "https://www.google.com/search?q=broadband+light+portland&oq=broadband+light+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8",
+      "7": "https://www.google.com/search?q=broadband+light+portland&oq=broadband+light+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=60&sourceid=chrome&ie=UTF-8",
+      "8": "https://www.google.com/search?q=broadband+light+portland&oq=broadband+light+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=70&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 6,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=broadband+light+portland&start=40",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=broadband+light+portland&start=40",
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=broadband+light+portland&start=60",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=broadband+light+portland&start=60",
+    "other_pages": {
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=broadband+light+portland&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=broadband+light+portland&start=40",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=broadband+light+portland&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=broadband+light+portland&start=70"
+    }
+  }
+}

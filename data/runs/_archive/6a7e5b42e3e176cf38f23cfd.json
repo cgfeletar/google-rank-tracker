@@ -1,0 +1,465 @@
+{
+  "search_metadata": {
+    "id": "6a7e5b42e3e176cf38f23cfd",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/DzroSvcDw4LLqnKSK8NW7g/6a7e5b42e3e176cf38f23cfd.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/DzroSvcDw4LLqnKSK8NW7g/6a7e5b42e3e176cf38f23cfd.json_with_pixel_position",
+    "created_at": "2026-08-14 00:03:14 UTC",
+    "processed_at": "2026-08-14 00:03:14 UTC",
+    "google_url": "https://www.google.com/search?q=dermal+filler+beaverton&oq=dermal+filler+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=70&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/DzroSvcDw4LLqnKSK8NW7g/6a7e5b42e3e176cf38f23cfd.html",
+    "total_time_taken": 10.89
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "dermal filler beaverton",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 70,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "dermal filler beaverton",
+    "total_results": 172,
+    "page_number": 8,
+    "time_taken_displayed": 0.36,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Wrinkle Treatment Beaverton, OR",
+      "link": "https://celebritymedspa.com/wrinkle-reduction/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://celebritymedspa.com/wrinkle-reduction/&ved=2ahUKEwjZq4_k6J6WAxUIla8BHVUMPLM4RhAWegQIFBAB",
+      "displayed_link": "https://celebritymedspa.com › wrinkle-reduction",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAMFBMVEWPOIOPOIOPOIOMMICJKHzCmrzVu9GjYpm4ibCyf6rLqsaVRImqcKGaUI_j0eCFGXhq-HI3AAAAAnRSTlP5_AfmKfsAAABwSURBVHgBY0ADQkpIQACVq0BPrrKzkhEQGkO5rukuTcYtKjOMlUFclRV7OlevfbVrzsudRiDue9t3y1alp55MygJz031TY9LTTtbEPwLrNXvxe_f1LdXVTsFgroqz5ZoZU2KOFhtB7UWxCAYGlIsKAJpLRkQq4SKrAAAAAElFTkSuQmCC.png",
+      "snippet": "Need wrinkle treatment in Beaverton? Restore elasticity and revitalize the skin. Call today to schedule an appointment (503) 430-0944.",
+      "snippet_highlighted_words": [
+        "Beaverton",
+        "skin"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Need wrinkle treatment in Beaverton? Restore elasticity and revitalize the skin. Call today to schedule an appointment (503) 430-0944.",
+          "source_info_link": "https://celebritymedspa.com/wrinkle-reduction/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAMFBMVEWPOIOPOIOPOIOMMICJKHzCmrzVu9GjYpm4ibCyf6rLqsaVRImqcKGaUI_j0eCFGXhq-HI3AAAAAnRSTlP5_AfmKfsAAABwSURBVHgBY0ADQkpIQACVq0BPrrKzkhEQGkO5rukuTcYtKjOMlUFclRV7OlevfbVrzsudRiDue9t3y1alp55MygJz031TY9LTTtbEPwLrNXvxe_f1LdXVTsFgroqz5ZoZU2KOFhtB7UWxCAYGlIsKAJpLRkQq4SKrAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://celebritymedspa.com/wrinkle-reduction/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcelebritymedspa.com%2Fwrinkle-reduction%2F",
+      "source": "Celebrity Med Spa"
+    },
+    {
+      "position": 2,
+      "title": "Custom Facial Beaverton OR",
+      "link": "https://www.lespamedicalspa.com/services/custom-facial",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.lespamedicalspa.com/services/custom-facial&ved=2ahUKEwjZq4_k6J6WAxUIla8BHVUMPLM4RhAWegQIFRAB",
+      "displayed_link": "https://www.lespamedicalspa.com › services › custom-f...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAANlBMVEX8-_v8-_v8_Pz-_f_7-fbn06vu4cfjzJ3____q2rr08e3fxYvz69zXtmrh4eHU09OysrLGxsaQGnknAAAAAnRSTlMl46djrh0AAACtSURBVHgBzZNXAgMhCEQTRnBEtt3_stE1vX3v2H1g93Q6yw-d_7BO5Y-OCgEZQtcrTGoYbVPt9SeIzOK7UXWAUfAMlTZKoBf-8ASoaEWIeDZPQIJgQJiasrGWCd2KRs3UQIdJqdkQtWSIOxk2lWqtNTydrkZN0hsaPuUwS2NO99n3tNdILRwb73BZ12XZlnXzedlWh-rTVkCyp2a_Z9We4LsCx73sP_r_qP99hwtaEwn5aMXB0wAAAABJRU5ErkJggg.png",
+      "snippet": "Radiant, Youthful Skin at Le Spa Medical Spa in Beaverton, OR. Book ... BotoxDermal FillersHydraFacialLaser GenesisRF MicroneedlingAviClearCoolSculpting ...",
+      "snippet_highlighted_words": [
+        "Beaverton",
+        "Dermal Fillers"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Radiant, Youthful Skin at Le Spa Medical Spa in Beaverton, OR. Book ... BotoxDermal FillersHydraFacialLaser GenesisRF MicroneedlingAviClearCoolSculpting ...",
+          "source_info_link": "https://www.lespamedicalspa.com/services/custom-facial",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAANlBMVEX8-_v8-_v8_Pz-_f_7-fbn06vu4cfjzJ3____q2rr08e3fxYvz69zXtmrh4eHU09OysrLGxsaQGnknAAAAAnRSTlMl46djrh0AAACtSURBVHgBzZNXAgMhCEQTRnBEtt3_stE1vX3v2H1g93Q6yw-d_7BO5Y-OCgEZQtcrTGoYbVPt9SeIzOK7UXWAUfAMlTZKoBf-8ASoaEWIeDZPQIJgQJiasrGWCd2KRs3UQIdJqdkQtWSIOxk2lWqtNTydrkZN0hsaPuUwS2NO99n3tNdILRwb73BZ12XZlnXzedlWh-rTVkCyp2a_Z9We4LsCx73sP_r_qP99hwtaEwn5aMXB0wAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.lespamedicalspa.com/services/custom-facial&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.lespamedicalspa.com%2Fservices%2Fcustom-facial",
+      "source": "Le Spa Medical Spa",
+      "read_more_link": "https://www.lespamedicalspa.com/services/custom-facial#:~:text=BotoxDermal%20FillersHydraFacialLaser%20GenesisRF%20MicroneedlingAviClearCoolSculpting"
+    },
+    {
+      "position": 3,
+      "title": "Fresh Faces RX Med Spa | Portland & Lake Oswego -",
+      "link": "https://freshfacesrx.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://freshfacesrx.com/&ved=2ahUKEwjZq4_k6J6WAxUIla8BHVUMPLM4RhAWegQIHxAB",
+      "displayed_link": "https://freshfacesrx.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAJ1BMVEVHcEy_qny_q3y_qny_qny_q3y_q3y_qny_q3y_q3y_qXy_qny_q3xQHUNAAAAADHRSTlMAS5EZbeqoXNS6Dy1j2Hk4AAAAl0lEQVQokX2R2RJDIQhDFVFc-P_vrb2LUoHmxRnPJBIMQWpQcEXM4DHkqWKzyJdMb-JH0YD1heyG2sFtQ20VjIc3zlfnKv7Cn1hVpgqoBsLN5AYTAlAPWRgjAF4jl_umrS0g3GeVhufVfcGBCjtqeFZUfYbF8J3XSM6rTHdDTes2TuUDJvdT1OZT9tkUrPJdsSmC1goK9AHUxBFtOVjf1QAAAABJRU5ErkJggg.png",
+      "snippet": "Fresh Faces RX is proud to be ranked in the Top-1% of med spas nationally by Allergan and led be an Allergan Medical Institute trainer. Our Top 500 status ...",
+      "about_this_result": {
+        "source": {
+          "description": "Fresh Faces RX is proud to be ranked in the Top-1% of med spas nationally by Allergan and led be an Allergan Medical Institute trainer. Our Top 500 status ...",
+          "source_info_link": "https://freshfacesrx.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAJ1BMVEVHcEy_qny_q3y_qny_qny_q3y_q3y_qny_q3y_q3y_qXy_qny_q3xQHUNAAAAADHRSTlMAS5EZbeqoXNS6Dy1j2Hk4AAAAl0lEQVQokX2R2RJDIQhDFVFc-P_vrb2LUoHmxRnPJBIMQWpQcEXM4DHkqWKzyJdMb-JH0YD1heyG2sFtQ20VjIc3zlfnKv7Cn1hVpgqoBsLN5AYTAlAPWRgjAF4jl_umrS0g3GeVhufVfcGBCjtqeFZUfYbF8J3XSM6rTHdDTes2TuUDJvdT1OZT9tkUrPJdsSmC1goK9AHUxBFtOVjf1QAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://freshfacesrx.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ffreshfacesrx.com%2F",
+      "source": "Fresh Faces RX",
+      "read_more_link": "https://freshfacesrx.com/#:~:text=Fresh%20Faces%20RX%20is%20proud,Allergan's%20premier%20products%20and%20trainings."
+    },
+    {
+      "position": 4,
+      "title": "Facial Fillers | Komal Aesthetics | Portland, Oregon ...",
+      "link": "https://www.komalaestheticsandwellness.com/fillers/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.komalaestheticsandwellness.com/fillers/&ved=2ahUKEwjZq4_k6J6WAxUIla8BHVUMPLM4RhAWegQIJBAB",
+      "displayed_link": "https://www.komalaestheticsandwellness.com › fillers",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAKlBMVEVHcEx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7VyyPaT2qAAAADnRSTlMAOAUsEUaKVXH-mKm-38BIJsMAAADGSURBVHgBTc-BRsRgAADg77ZdubtiCQisEg34JQiIFIAJeo0gGlAEPUA7uxWhB0igBwiXQIB7mwzZD_gAH2yxGwCcIzkASHJQAdauKtKbW8Bje4r2LYCk7mCpAqNJg_TOfsQLRuC47PlKWkDec4YkQOj5Afk_pyGmezHXl2LupF8Rn99thIEtfgd2mFTkkJcLZE8EOCobqKu0GApm85GIVg8gO1mAsgPqDmSrOdhswXjaNgHZzzVcOvx--cQZjAuAvW3SHPgDHyArau0tkrsAAAAASUVORK5CYII.png",
+      "snippet": "Every face ages differently. That's why we offer a full range of premium dermal fillers, allowing us to customize treatment based on your anatomy, skin quality, ...",
+      "snippet_highlighted_words": [
+        "dermal fillers"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Every face ages differently. That's why we offer a full range of premium dermal fillers, allowing us to customize treatment based on your anatomy, skin quality, ...",
+          "source_info_link": "https://www.komalaestheticsandwellness.com/fillers/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAKlBMVEVHcEx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7VyyPaT2qAAAADnRSTlMAOAUsEUaKVXH-mKm-38BIJsMAAADGSURBVHgBTc-BRsRgAADg77ZdubtiCQisEg34JQiIFIAJeo0gGlAEPUA7uxWhB0igBwiXQIB7mwzZD_gAH2yxGwCcIzkASHJQAdauKtKbW8Bje4r2LYCk7mCpAqNJg_TOfsQLRuC47PlKWkDec4YkQOj5Afk_pyGmezHXl2LupF8Rn99thIEtfgd2mFTkkJcLZE8EOCobqKu0GApm85GIVg8gO1mAsgPqDmSrOdhswXjaNgHZzzVcOvx--cQZjAuAvW3SHPgDHyArau0tkrsAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.komalaestheticsandwellness.com/fillers/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.komalaestheticsandwellness.com%2Ffillers%2F",
+      "source": "Komal Aesthetics & Wellness",
+      "read_more_link": "https://www.komalaestheticsandwellness.com/fillers/#:~:text=Every%20face%20ages%20differently.%20That's,skin%20quality%2C%20and%20aesthetic%20goals."
+    },
+    {
+      "position": 5,
+      "title": "Foxy Allure Aesthetics - Beaverton, OR",
+      "link": "https://www.medicalspalocator.com/med-spa/foxy-allure-aesthetics-beaverton-or",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.medicalspalocator.com/med-spa/foxy-allure-aesthetics-beaverton-or&ved=2ahUKEwjZq4_k6J6WAxUIla8BHVUMPLM4RhAWegQIIBAB",
+      "displayed_link": "https://www.medicalspalocator.com › Beaverton",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABo0lEQVR4Ac3XAWcCcRgG8Au2PkGxJoCyDgj6BgnM1AAEkAB9g4umJIDtU1T6HAWmL5A7LBLchUqePea10Wr_3urmHn6Q3t435727v6XMDdn0TA59CEc-s-U7V88Dteid1oQj1vKdltRcnHt6JZ-g5EvtPZ2VJ5oRLjST31KlQVvClWypoWmOcJiHeNT_c5Wt9DiYO3IJIfMoRb_yRtDI5_OoVqvQD8Fee8lQQNAYjUZYLBZIJpPaAVaUpe-8EDSKxSJ2ux0Y9Ho9Ta1gT8ktTTXF8Xgc4_EYkARBANu2tQNMpbeVo42muFarYT_D4RCxWEwzwEZ6WxVN80QiAdd1sR9eDpRKJc0AxN6Moynqdrs4lslkAl4ezQBNsuanFuRyOfi-j79Sr9c1A8xVA_T7fZjieR64lqoBmpq1M0S7lg5ZFcXaGaJey4p5DWXttBkMBieuoeFGlE6nsVwucU7K5bL5RmS6FRcKha_Va7fbKp1Ox_SgYs-fZGlF-CcBZQyP4zCx14GkyCOEzKVUJF_JIvFSGv5refQPJhE6mkXicBr68fwTVWYuwEfZOWcAAAAASUVORK5CYII.png",
+      "snippet": "Foxy Allure Aesthetics is a medical spa serving Beaverton, OR. Its menu spans 4+ services including Botox, Dermal Fillers, Microneedling. Operating hours and ...",
+      "snippet_highlighted_words": [
+        "Beaverton",
+        "Dermal Fillers"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Foxy Allure Aesthetics is a medical spa serving Beaverton, OR. Its menu spans 4+ services including Botox, Dermal Fillers, Microneedling. Operating hours and ...",
+          "source_info_link": "https://www.medicalspalocator.com/med-spa/foxy-allure-aesthetics-beaverton-or",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABo0lEQVR4Ac3XAWcCcRgG8Au2PkGxJoCyDgj6BgnM1AAEkAB9g4umJIDtU1T6HAWmL5A7LBLchUqePea10Wr_3urmHn6Q3t435727v6XMDdn0TA59CEc-s-U7V88Dteid1oQj1vKdltRcnHt6JZ-g5EvtPZ2VJ5oRLjST31KlQVvClWypoWmOcJiHeNT_c5Wt9DiYO3IJIfMoRb_yRtDI5_OoVqvQD8Fee8lQQNAYjUZYLBZIJpPaAVaUpe-8EDSKxSJ2ux0Y9Ho9Ta1gT8ktTTXF8Xgc4_EYkARBANu2tQNMpbeVo42muFarYT_D4RCxWEwzwEZ6WxVN80QiAdd1sR9eDpRKJc0AxN6Moynqdrs4lslkAl4ezQBNsuanFuRyOfi-j79Sr9c1A8xVA_T7fZjieR64lqoBmpq1M0S7lg5ZFcXaGaJey4p5DWXttBkMBieuoeFGlE6nsVwucU7K5bL5RmS6FRcKha_Va7fbKp1Ox_SgYs-fZGlF-CcBZQyP4zCx14GkyCOEzKVUJF_JIvFSGv5refQPJhE6mkXicBr68fwTVWYuwEfZOWcAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.medicalspalocator.com/med-spa/foxy-allure-aesthetics-beaverton-or&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.medicalspalocator.com%2Fmed-spa%2Ffoxy-allure-aesthetics-beaverton-or",
+      "source": "Medical Spa Locator",
+      "read_more_link": "https://www.medicalspalocator.com/med-spa/foxy-allure-aesthetics-beaverton-or#:~:text=Foxy%20Allure%20Aesthetics%20is%20a,and%20directions%20are%20listed%20below."
+    },
+    {
+      "position": 6,
+      "title": "Dermaplaning & Microdermabrasion in Beaverton — B. Clear",
+      "link": "https://www.bclearaesthetics.com/microdermabrasion-beaverton",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bclearaesthetics.com/microdermabrasion-beaverton&ved=2ahUKEwjZq4_k6J6WAxUIla8BHVUMPLM4RhAWegQIIhAB",
+      "displayed_link": "https://www.bclearaesthetics.com › microdermabrasion-b...",
+      "snippet": "Advanced skin treatments, such as dermaplaning and microdermabrasion, are available in Beaverton. B. Clear is here to provide treatments you won't receive ...",
+      "snippet_highlighted_words": [
+        "skin",
+        "Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Advanced skin treatments, such as dermaplaning and microdermabrasion, are available in Beaverton. B. Clear is here to provide treatments you won't receive ...",
+          "source_info_link": "https://www.bclearaesthetics.com/microdermabrasion-beaverton"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.bclearaesthetics.com/microdermabrasion-beaverton&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.bclearaesthetics.com%2Fmicrodermabrasion-beaverton",
+      "source": "bclearaesthetics.com"
+    },
+    {
+      "position": 7,
+      "title": "Injectables in Portland, OR | Plump Med Spa",
+      "link": "https://www.plumpmedspa.com/injectables-1",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.plumpmedspa.com/injectables-1&ved=2ahUKEwjZq4_k6J6WAxUIla8BHVUMPLM4RhAWegQIIRAB",
+      "displayed_link": "https://www.plumpmedspa.com › injectables-1",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAJ1BMVEVHcEwYEhAWEQ8GBQUKCgkICAcJCAgNDAoAAAAKCggKCgkJCQgPDAsvJNINAAAADXRSTlMABwmR5trEQf9pr7cnvrNUPQAAAHlJREFUeAFjoBYQVFJSUkTiM7sAgWtyAUKgAwzaCtAEOjrRBToKEAJuaalAgQCEwAIGhtKOjnaEwAYGBp6OjmYUAYaMjm5UgRUdbagCO-AqEGag2HIUxRavVVvh7sB0KcIv-Hzbgh4eCdAQQwgAKeoKsM-cWUBJtAIA0nRMHL7AyroAAAAASUVORK5CYII.png",
+      "snippet": "Expert injectables at Plump Med Spa in Portland. Specializing in lip filler, facial balancing, tox, and non-surgical rhinoplasty with natural, ...",
+      "snippet_highlighted_words": [
+        "filler"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Expert injectables at Plump Med Spa in Portland. Specializing in lip filler, facial balancing, tox, and non-surgical rhinoplasty with natural, ...",
+          "source_info_link": "https://www.plumpmedspa.com/injectables-1",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAJ1BMVEVHcEwYEhAWEQ8GBQUKCgkICAcJCAgNDAoAAAAKCggKCgkJCQgPDAsvJNINAAAADXRSTlMABwmR5trEQf9pr7cnvrNUPQAAAHlJREFUeAFjoBYQVFJSUkTiM7sAgWtyAUKgAwzaCtAEOjrRBToKEAJuaalAgQCEwAIGhtKOjnaEwAYGBp6OjmYUAYaMjm5UgRUdbagCO-AqEGag2HIUxRavVVvh7sB0KcIv-Hzbgh4eCdAQQwgAKeoKsM-cWUBJtAIA0nRMHL7AyroAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.plumpmedspa.com/injectables-1&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.plumpmedspa.com%2Finjectables-1",
+      "source": "plump medspa"
+    },
+    {
+      "position": 8,
+      "title": "Look 10 Years Younger With Dermal Filler | Before & After ...",
+      "link": "https://www.youtube.com/watch?v=ER70rX5QvG8",
+      "displayed_link": "79.1K+ views · 3 years ago",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8xXU6Wrs9L9WGbx4kQzFgTX3O5Rejd1y0WSg7I52DuTFX81Jy3LI79g&s",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "... DERMAL FILLER: - Cheek Filler - Contouring - Tear Trough Filler - Chin Filler - Jaw Filler - Lip Filler ANTI-WRINKLE: - 3 areas of wrinkles ...",
+      "duration": "12:27",
+      "key_moments": [
+        {
+          "time": "00:02",
+          "title": "Introduction",
+          "link": "https://www.youtube.com/watch?v=ER70rX5QvG8&t=2"
+        },
+        {
+          "time": "00:38",
+          "title": "Meet Em",
+          "link": "https://www.youtube.com/watch?v=ER70rX5QvG8&t=38"
+        },
+        {
+          "time": "02:00",
+          "title": "Consultation with Dr. Rupert",
+          "link": "https://www.youtube.com/watch?v=ER70rX5QvG8&t=120"
+        },
+        {
+          "time": "02:25",
+          "title": "Em discusses her top 3 concerns",
+          "link": "https://www.youtube.com/watch?v=ER70rX5QvG8&t=145"
+        },
+        {
+          "time": "02:45",
+          "title": "Dr. Rupert explains the ageing process and how he will tackle it",
+          "link": "https://www.youtube.com/watch?v=ER70rX5QvG8&t=165"
+        },
+        {
+          "time": "03:30",
+          "title": "Skincare consultation with Clare",
+          "link": "https://www.youtube.com/watch?v=ER70rX5QvG8&t=210"
+        },
+        {
+          "time": "05:35",
+          "title": "Rupert discusses treatment plan",
+          "link": "https://www.youtube.com/watch?v=ER70rX5QvG8&t=335"
+        },
+        {
+          "time": "06:04",
+          "title": "Anti-wrinkle Injections",
+          "link": "https://www.youtube.com/watch?v=ER70rX5QvG8&t=364"
+        },
+        {
+          "time": "06:12",
+          "title": "Cheek Filler",
+          "link": "https://www.youtube.com/watch?v=ER70rX5QvG8&t=372"
+        },
+        {
+          "time": "06:20",
+          "title": "Contouring",
+          "link": "https://www.youtube.com/watch?v=ER70rX5QvG8&t=380"
+        },
+        {
+          "time": "06:28",
+          "title": "Temple filler",
+          "link": "https://www.youtube.com/watch?v=ER70rX5QvG8&t=388"
+        },
+        {
+          "time": "06:32",
+          "title": "Jaw Filler",
+          "link": "https://www.youtube.com/watch?v=ER70rX5QvG8&t=392"
+        },
+        {
+          "time": "06:40",
+          "title": "Tear Trough Filler",
+          "link": "https://www.youtube.com/watch?v=ER70rX5QvG8&t=400"
+        },
+        {
+          "time": "06:46",
+          "title": "Chin Filler",
+          "link": "https://www.youtube.com/watch?v=ER70rX5QvG8&t=406"
+        },
+        {
+          "time": "06:50",
+          "title": "Lip Filler",
+          "link": "https://www.youtube.com/watch?v=ER70rX5QvG8&t=410"
+        },
+        {
+          "time": "07:08",
+          "title": "Em's big reveal",
+          "link": "https://www.youtube.com/watch?v=ER70rX5QvG8&t=428"
+        },
+        {
+          "time": "08:22",
+          "title": "Em visits 6 weeks later!",
+          "link": "https://www.youtube.com/watch?v=ER70rX5QvG8&t=502"
+        },
+        {
+          "time": "10:47",
+          "title": "Before & Afters.",
+          "link": "https://www.youtube.com/watch?v=ER70rX5QvG8&t=647"
+        }
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "... DERMAL FILLER: - Cheek Filler - Contouring - Tear Trough Filler - Chin Filler - Jaw Filler - Lip Filler ANTI-WRINKLE: - 3 areas of wrinkles ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.youtube.com/watch?v=ER70rX5QvG8&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DER70rX5QvG8",
+      "source": "YouTube · VIVA Skin Clinics"
+    },
+    {
+      "position": 9,
+      "title": "Lip Filler Half syringe Special 💉 💋 **Only $299 (Restrictions ...",
+      "link": "https://www.instagram.com/reel/CygLK0WLvZL/",
+      "displayed_link": "30+ likes · 2 years ago",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQw59TAYJvE261FKE0MWZ1yogVvD3dPJydMntikYD8fVAKzQlaHCdZP7g&s",
+      "favicon": "https://serpapi.com/searches/6a7e5b42e3e176cf38f23cfd/images/ua22TiPBksLoUt7jMCGgFTqhqUH7HW_DZHbh6r9Ny_U.png",
+      "snippet": "☀️ This summer, treat yourself to a refreshed, confident look with our limited-time Botox® and Dermal Filler Special at The Road to Zero ...",
+      "duration": "0:05",
+      "about_this_result": {
+        "source": {
+          "description": "☀️ This summer, treat yourself to a refreshed, confident look with our limited-time Botox® and Dermal Filler Special at The Road to Zero ...",
+          "icon": "https://serpapi.com/searches/6a7e5b42e3e176cf38f23cfd/images/ua22TiPBksLoUt7jMCGgFfeWhdQUfQO8pbnj0eQHTKXtDgQ9ub6HAdN1PG1GOwck.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.instagram.com/reel/CygLK0WLvZL/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.instagram.com%2Freel%2FCygLK0WLvZL%2F",
+      "source": "Instagram · elanvital.idaho"
+    },
+    {
+      "position": 10,
+      "title": "Injectables Botox and Dermal Fillers",
+      "link": "https://renewaestheticclinic.com/treatments/injectables/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://renewaestheticclinic.com/treatments/injectables/&ved=2ahUKEwjZq4_k6J6WAxUIla8BHVUMPLM4RhAWegQIIxAB",
+      "displayed_link": "https://renewaestheticclinic.com › treatments › injectables",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAP1BMVEVHcEzQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3j____Pl3Lgvajkx7XUpIXs2MzLj2basZj16-X79vMTVrVaAAAACnRSTlMAhhaF_GAX5zfCeXmY0AAAAORJREFUKJGFkwcOgzAMRUMbyLCzc_-z1qEZpkXtl7CEnvzxQoghvRklpTKbFp_alZ1S-wUdDJ34WExbaT-kF7tRp8cds_btrO6hOuvsLyEEiogDyn0mogMAT08JuFJ7NQ1m8IVwHlSLbcLiasJYy4SbMBP6AD6RcujQjFoJuuSgehdhQCUky6TcpmErGYypxkwsLrhsAbFExsh2FQQeU60xzRkZ1kpLjaxN--RDoK9GVk9bDBsf5BYLrsn3wQdPcthi73NnK8OmM777UL-W_fh_JreUHe_jeiqSn-bvoz69n1-_wwvcNxpmcQ4KgQAAAABJRU5ErkJggg.png",
+      "snippet": "FDA-approved Hyaluronic Acid dermal fillers are essential tools in medical aesthetics for well-trained, skilled, and artistic medical injectors. HA dermal ...",
+      "snippet_highlighted_words": [
+        "dermal fillers"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "FDA-approved Hyaluronic Acid dermal fillers are essential tools in medical aesthetics for well-trained, skilled, and artistic medical injectors. HA dermal ...",
+          "source_info_link": "https://renewaestheticclinic.com/treatments/injectables/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAP1BMVEVHcEzQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3j____Pl3Lgvajkx7XUpIXs2MzLj2basZj16-X79vMTVrVaAAAACnRSTlMAhhaF_GAX5zfCeXmY0AAAAORJREFUKJGFkwcOgzAMRUMbyLCzc_-z1qEZpkXtl7CEnvzxQoghvRklpTKbFp_alZ1S-wUdDJ34WExbaT-kF7tRp8cds_btrO6hOuvsLyEEiogDyn0mogMAT08JuFJ7NQ1m8IVwHlSLbcLiasJYy4SbMBP6AD6RcujQjFoJuuSgehdhQCUky6TcpmErGYypxkwsLrhsAbFExsh2FQQeU60xzRkZ1kpLjaxN--RDoK9GVk9bDBsf5BYLrsn3wQdPcthi73NnK8OmM777UL-W_fh_JreUHe_jeiqSn-bvoz69n1-_wwvcNxpmcQ4KgQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://renewaestheticclinic.com/treatments/injectables/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Frenewaestheticclinic.com%2Ftreatments%2Finjectables%2F",
+      "source": "Renew Aesthetic",
+      "read_more_link": "https://renewaestheticclinic.com/treatments/injectables/#:~:text=FDA%2Dapproved%20Hyaluronic%20Acid%20dermal%20fillers,artistic%20medical%20injectors.%20HA%20dermal"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Dermal filler beaverton reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsXgQqQYi7Wa_jW6wViyfE-M5IuxA:1786665802925&q=Dermal+filler+beaverton+reviews&sa=X&ved=2ahUKEwjZq4_k6J6WAxUIla8BHVUMPLM4RhDVAnoECBwQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Dermal+filler+beaverton+reviews&start=70"
+    },
+    {
+      "block_position": 1,
+      "query": "Dermal filler beaverton price",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsXgQqQYi7Wa_jW6wViyfE-M5IuxA:1786665802925&q=Dermal+filler+beaverton+price&sa=X&ved=2ahUKEwjZq4_k6J6WAxUIla8BHVUMPLM4RhDVAnoECDcQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Dermal+filler+beaverton+price&start=70"
+    },
+    {
+      "block_position": 1,
+      "query": "Dermal filler beaverton cost",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsXgQqQYi7Wa_jW6wViyfE-M5IuxA:1786665802925&q=Dermal+filler+beaverton+cost&sa=X&ved=2ahUKEwjZq4_k6J6WAxUIla8BHVUMPLM4RhDVAnoECDAQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Dermal+filler+beaverton+cost&start=70"
+    },
+    {
+      "block_position": 1,
+      "query": "Best dermal filler beaverton",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsXgQqQYi7Wa_jW6wViyfE-M5IuxA:1786665802925&q=Best+dermal+filler+beaverton&sa=X&ved=2ahUKEwjZq4_k6J6WAxUIla8BHVUMPLM4RhDVAnoECCsQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Best+dermal+filler+beaverton&start=70"
+    },
+    {
+      "block_position": 1,
+      "query": "Lip filler Beaverton",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsXgQqQYi7Wa_jW6wViyfE-M5IuxA:1786665802925&q=Lip+filler+Beaverton&sa=X&ved=2ahUKEwjZq4_k6J6WAxUIla8BHVUMPLM4RhDVAnoECCcQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Lip+filler+Beaverton&start=70"
+    },
+    {
+      "block_position": 1,
+      "query": "Plump medspa",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsXgQqQYi7Wa_jW6wViyfE-M5IuxA:1786665802925&q=Plump+medspa&sa=X&ved=2ahUKEwjZq4_k6J6WAxUIla8BHVUMPLM4RhDVAnoECCYQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Plump+medspa&start=70"
+    },
+    {
+      "block_position": 1,
+      "query": "Plump Med Spa Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsXgQqQYi7Wa_jW6wViyfE-M5IuxA:1786665802925&q=Plump+Med+Spa+Portland&sa=X&ved=2ahUKEwjZq4_k6J6WAxUIla8BHVUMPLM4RhDVAnoECCUQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Plump+Med+Spa+Portland&start=70"
+    },
+    {
+      "block_position": 1,
+      "query": "SERVICES offered by Plump medspa",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsXgQqQYi7Wa_jW6wViyfE-M5IuxA:1786665802925&q=SERVICES+offered+by+Plump+medspa&sa=X&ved=2ahUKEwjZq4_k6J6WAxUIla8BHVUMPLM4RhDVAnoECB4QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=SERVICES+offered+by+Plump+medspa&start=70"
+    }
+  ],
+  "pagination": {
+    "current": 8,
+    "next": "https://www.google.com/search?q=dermal+filler+beaverton&oq=dermal+filler+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=80&sourceid=chrome&ie=UTF-8",
+    "previous": "https://www.google.com/search?q=dermal+filler+beaverton&oq=dermal+filler+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=60&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "6": "https://www.google.com/search?q=dermal+filler+beaverton&oq=dermal+filler+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=50&sourceid=chrome&ie=UTF-8",
+      "7": "https://www.google.com/search?q=dermal+filler+beaverton&oq=dermal+filler+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=60&sourceid=chrome&ie=UTF-8",
+      "9": "https://www.google.com/search?q=dermal+filler+beaverton&oq=dermal+filler+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=80&sourceid=chrome&ie=UTF-8",
+      "10": "https://www.google.com/search?q=dermal+filler+beaverton&oq=dermal+filler+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=90&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 8,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=dermal+filler+beaverton&start=60",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=dermal+filler+beaverton&start=60",
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=dermal+filler+beaverton&start=80",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=dermal+filler+beaverton&start=80",
+    "other_pages": {
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=dermal+filler+beaverton&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=dermal+filler+beaverton&start=60",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=dermal+filler+beaverton&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=dermal+filler+beaverton&start=90"
+    }
+  }
+}

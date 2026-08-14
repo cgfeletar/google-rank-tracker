@@ -1,0 +1,81 @@
+{
+  "search_metadata": {
+    "id": "6a7e5c497bf2f9a31b39953a",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/Gn-Ng4mj-jqAKRNpubqmXQ/6a7e5c497bf2f9a31b39953a.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/Gn-Ng4mj-jqAKRNpubqmXQ/6a7e5c497bf2f9a31b39953a.json_with_pixel_position",
+    "created_at": "2026-08-14 00:07:37 UTC",
+    "processed_at": "2026-08-14 00:07:37 UTC",
+    "google_url": "https://www.google.com/search?q=prp+facial+portland&oq=prp+facial+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=80&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/Gn-Ng4mj-jqAKRNpubqmXQ/6a7e5c497bf2f9a31b39953a.html",
+    "total_time_taken": 1.99
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "prp facial portland",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 80,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "prp facial portland",
+    "total_results": 75,
+    "page_number": 9,
+    "time_taken_displayed": 0.4,
+    "organic_results_state": "Fully empty"
+  },
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Prp facial portland price",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntOBO50TfjuKKLGdb6KkFxEzWVWFw:1786666058417&q=Prp+facial+portland+price&sa=X&ved=2ahUKEwjT4_jd6Z6WAxX0lJUCHYnOK9Y4UBDVAnoECBYQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Prp+facial+portland+price&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Prp facial portland cost",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntOBO50TfjuKKLGdb6KkFxEzWVWFw:1786666058417&q=Prp+facial+portland+cost&sa=X&ved=2ahUKEwjT4_jd6Z6WAxX0lJUCHYnOK9Y4UBDVAnoECB0QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Prp+facial+portland+cost&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Prp facial portland reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntOBO50TfjuKKLGdb6KkFxEzWVWFw:1786666058417&q=Prp+facial+portland+reviews&sa=X&ved=2ahUKEwjT4_jd6Z6WAxX0lJUCHYnOK9Y4UBDVAnoECBsQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Prp+facial+portland+reviews&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Prp facial portland oregon cost",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntOBO50TfjuKKLGdb6KkFxEzWVWFw:1786666058417&q=Prp+facial+portland+oregon+cost&sa=X&ved=2ahUKEwjT4_jd6Z6WAxX0lJUCHYnOK9Y4UBDVAnoECBoQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Prp+facial+portland+oregon+cost&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "PRP Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntOBO50TfjuKKLGdb6KkFxEzWVWFw:1786666058417&q=PRP+Portland&sa=X&ved=2ahUKEwjT4_jd6Z6WAxX0lJUCHYnOK9Y4UBDVAnoECBwQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=PRP+Portland&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Under eye PRP Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntOBO50TfjuKKLGdb6KkFxEzWVWFw:1786666058417&q=Under+eye+PRP+Portland&sa=X&ved=2ahUKEwjT4_jd6Z6WAxX0lJUCHYnOK9Y4UBDVAnoECBkQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Under+eye+PRP+Portland&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "PRP microneedling Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntOBO50TfjuKKLGdb6KkFxEzWVWFw:1786666058417&q=PRP+microneedling+Portland&sa=X&ved=2ahUKEwjT4_jd6Z6WAxX0lJUCHYnOK9Y4UBDVAnoECBgQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=PRP+microneedling+Portland&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "MOXI laser Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntOBO50TfjuKKLGdb6KkFxEzWVWFw:1786666058417&q=MOXI+laser+Portland&sa=X&ved=2ahUKEwjT4_jd6Z6WAxX0lJUCHYnOK9Y4UBDVAnoECBcQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=MOXI+laser+Portland&start=80"
+    }
+  ]
+}

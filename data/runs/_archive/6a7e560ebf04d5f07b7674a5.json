@@ -1,0 +1,519 @@
+{
+  "search_metadata": {
+    "id": "6a7e560ebf04d5f07b7674a5",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/leiBQGWKf_Il69Vm3sZwVA/6a7e560ebf04d5f07b7674a5.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/leiBQGWKf_Il69Vm3sZwVA/6a7e560ebf04d5f07b7674a5.json_with_pixel_position",
+    "created_at": "2026-08-13 23:41:02 UTC",
+    "processed_at": "2026-08-13 23:41:02 UTC",
+    "google_url": "https://www.google.com/search?q=med+spa+beaverton&oq=med+spa+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/leiBQGWKf_Il69Vm3sZwVA/6a7e560ebf04d5f07b7674a5.html",
+    "total_time_taken": 1.07
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "med spa beaverton",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 0,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "med spa beaverton",
+    "total_results": 94,
+    "time_taken_displayed": 0.26,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "local_map": {
+    "image": "https://www.google.com/maps/vt/data=il93smektC8G9Tn1zFjacQW_IFnXhsVV5AymQBIrjzewfLryRMXPDuBjG4O-xn1z1GmsTvyv_WqJefIeNi0JWPHnfrbMhd7JIUIWYHm-CtdrvGzV2ilrHGiII10CCvFblmxtdaH25yHDMgfxd_hgYYvitjl6mUTa8muZ0pmD6E21dLyLGQ2fxb1SR9JkX08m4EPFCaQPETYvev5PColS-9OhxmKUWw04khuQrOgeZZLQ4pNJFskreFFaTMxUhQgfyyd713OzKVhqoTsQ_dtQNk_l6i0qbcDCB1JVULIV9eF8gVZvLZxxRzw5ga7MT6ggvTPzSzTrfnnBQze2lygd4Co1X55dHvyqQzJQ69dLOity8EkIoaxacQ3PFJwSJYSOHIpbqt4200_4nhQ-4VAiB1sAoLFTe5CjlaEudF6Nr8WHtlx_RZqPlmme9SBxH_O70E0xeJy3wFhNYn2RJFhs68AZjE992UchG22EZZf5qEsTtLglvf94b-o2SC32TAWoM9vFx39F1vsZVQGoozyUZJf7I-5ejLR0tuvpTEmF8TQ1YlVcDOod5K34tVXOXal9ND9hezNMYVAvU94n5T0boLdHEETdxF2x0fh7-efErhgcgAOk-vI-TmBh4rpA_V3fpXQDzLLS1tX_yoox9OVzHDmr8P3TXHer6mzcFPWAq0DteFy6hUASx98BtXraQCGYjmxh3_3Q2vPSWTuKYYXMAKlyJRebCbUgzU59yB5V28Chpjy0drQ9U9BIqDt8HEUw_uKGKkbzq7VItg_FIvoyPmEjEsbSQLUY7w_XpAC6K0Dsj0muBWGSZWJbxYdS1cWKPR45yxz0qPGdSe_kw1rEhpqTUiHEXJqv0AdT09pT7h8zqHqyuibSOHAV2iepxfoYO9vgmeuyGutljTRGLKFx1yOJXRowxWUQQHz-wo_IqmCYCzrAcunA4iFMNTdrTIb-PhP7vTvqBhUPmxtOP-RMVB-ETKXglyAumOSY7IbnFi_uffoaqvZ2wGlel-zdChEmhYCPrBwnJd0jFNztKtvNyaWggFnl9JX5X_hFYyNYwQ_B5KyE2PZFdWdRPrQaWq6Xt79u32puy1VJhoJZm5k0yRjcQkAYrl1lcT97EsWdeWcgasvo58Uc9TuigtI4KyRs0uW3qLcNSeH2m-TucvWFCgKDVn629GcQVLPqPBKcw8KYrXLrV1PyfJUXzPxNm_TGxHLMYhcsLwufU0ZK0oY66O1dhzipM3WTTJtfAr1943h1XATzmcFzXQfE0Do06n6tDnab9I0mqI7k2C73v38nOaIT5bi9XusrILZJwzpw0TeEpPHEbv2SSjM8CX_22ob8WpEA7GwHeGXl-VOr3AUBMaNWXhVnjVH9sPzPYmMzYpChcruM5c19m9DJoSuhLLQfUjKJCYvp29CcKNAWEncLdVRagVccFvxGzt4QRxm_gk4Ci29vxIO13bPiMBV0Zojf7E2NE4kB0ccIJUiEOxL-Oq5DHvSU6z7MhaePwPaNyIKv4RI0wN3SwcHYAeRP8QcVq8CrMPjBlnn1B-NzjYRwHbj8kaoSaTmS4fexcke-3bg1_UROmN-vW94sfVZhNYJE4EOXQKGRgFdITfkt6W8GWfSfaYfEZHoIYRkW-TzdJre_lkTz4B-LiojFCD6D86DCTjlK5q6BcPuI09qPNWDu7J-dHmzrSRiq1Dhv_7GtWSDlDEqghAbrbJ9ZguUdcp2cdCo65W2MWkmTsdiBBfOB--SuA8KLyU8IUXVuEosIRB9qm86XqwxfLQiM2A9W_WjG9mq7DlyWRW-KSr6g7KCj76yPTy9Uemp6luAp1KP3dO2nzy-WWgnkMokqmqqu6Ps6Eqfs7MrDprmP0ryOEl-jhQ7O_YXoqGpW3bnySnDbcEXj-hZM6AQH4hFGdIMa8eVrRgvOHObJjEocC-cYbhoUTxWV3shJ-e7ZvUFg0Gu_5KLtieqfH1spJuho1Eu4u1Z9DYN7ZVfAUiU27TvyUY1Wc0M7J3yoxNLXqFgOvNig9Tq24lhS4Y-DAo1q8B37-l-YDxKAft1FtrrCinKSRxVvqfXcLeoRlhzBaYwMCF5R2J0M2EbsN2APcUKlnkE3DiPGFbgT2R7_OJ7UaFvog4eBzJbSNsSPbmQm3YFFVGoPKzecUfzZhEWkqktOcgeu8jqB1k1BNeArg_WwVaissef33HMlwpI5vT2hJ3lXTN5XXTiW98QFQAZtNQG5LrGCw5JRuI97rf9Fo4F3vfdoTle4IRgOhEdeKhW2uZ56nlQRdR-zUruPDQLbkeoWgEUv072B0D8qPt6xiPCBl80eLGSJO8Q9TrTRgfEef5GcvvK0XZ1-XVpgvx3VnkbpTL76qTmDl1v2MC9Tw3N1Dta7NwdwGIE6sqX_szxdVIhtWxABDI7CNnEYKh81RnWkD4yZehIR1-11yAqVb773DArF8_N3PGwcCc17CmX_yOBcuKa95kM0OPBM0KUeKim-h3N9G4t9QyI3zAZmm4oOwWsfjMaMRJBp8iYiS5xcNqEDd_LAKdixJxwzLh3rFknTXmfHsjiR3oo9fof9wk679jeQUuDRkXPPwJXiy12HcXylCpPVlVL6_bs",
+    "gps_coordinates": {
+      "latitude": 45.48613195107752,
+      "longitude": -122.82199859619139
+    }
+  },
+  "local_results": {
+    "places": [
+      {
+        "position": 1,
+        "rating": 4.9,
+        "reviews": 153,
+        "reviews_original": "(153)",
+        "description": "Onsite services",
+        "links": {
+          "website": "https://lespamedicalspa.com/",
+          "directions": "https://www.google.com/maps/dir//Le+Spa+Medical+Spa,+4150+SW+110th+Ave,+Beaverton,+OR+97005/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x54950d6c31731517:0xfb82274f87343f48?sa=X&ved=2ahUKEwjb8KHl456WAxX01xoGHUxkK3EQ48ADegQIFhAA&hl=en&gl=us"
+        },
+        "place_id": "18123091073016545096",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=18123091073016545096&q=med+spa+beaverton&start=0",
+        "provider_id": "/g/11pdfx7vcj",
+        "gps_coordinates": {
+          "latitude": 45.489941,
+          "longitude": -122.789736
+        },
+        "title": "Le Spa Medical Spa",
+        "type": "Medical spa",
+        "years_in_business": "3+ years in business",
+        "address": "Beaverton, OR",
+        "phone": "(503) 567-1032",
+        "hours": "Closes soon · 5 PM"
+      },
+      {
+        "position": 2,
+        "rating": 4.8,
+        "reviews": 135,
+        "reviews_original": "(135)",
+        "description": "Onsite services",
+        "links": {
+          "website": "http://www.sunsetmedspa.com/",
+          "directions": "https://www.google.com/maps/dir//Sunset+MedSpa,+17200+NW+Corridor+Ct+%23105,+Beaverton,+OR+97006/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x54950f47747ba345:0xa3b2321af06cd4e6?sa=X&ved=2ahUKEwjb8KHl456WAxX01xoGHUxkK3EQ48ADegQIGBAA&hl=en&gl=us"
+        },
+        "place_id": "11795545465320953062",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=11795545465320953062&q=med+spa+beaverton&start=0",
+        "provider_id": "/g/1tdcg21r",
+        "gps_coordinates": {
+          "latitude": 45.534828,
+          "longitude": -122.854208
+        },
+        "title": "Sunset MedSpa",
+        "type": "Medical spa",
+        "years_in_business": "20+ years in business",
+        "address": "Beaverton, OR",
+        "phone": "(503) 617-6995",
+        "hours": "Open · Closes 6 PM"
+      },
+      {
+        "position": 3,
+        "rating": 5,
+        "reviews": 529,
+        "reviews_original": "(529)",
+        "description": "Onsite services",
+        "links": {
+          "website": "http://www.plumpmedspa.com/",
+          "directions": "https://www.google.com/maps/dir//Plump+Medspa,+2725+SW+Cedar+Hills+Blvd+%23115,+Beaverton,+OR+97005/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x54957507649f2d3f:0xa3fa461cae55e908?sa=X&ved=2ahUKEwjb8KHl456WAxX01xoGHUxkK3EQ48ADegQIFxAA&hl=en&gl=us"
+        },
+        "place_id": "11815833661357811976",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=11815833661357811976&q=med+spa+beaverton&start=0",
+        "provider_id": "/g/11km2xg410",
+        "gps_coordinates": {
+          "latitude": 45.500296,
+          "longitude": -122.808413
+        },
+        "title": "Plump Medspa",
+        "type": "Medical spa",
+        "years_in_business": "5+ years in business",
+        "address": "Beaverton, OR",
+        "phone": "(503) 805-5979",
+        "hours": "Closes soon · 5 PM"
+      }
+    ],
+    "more_locations_link": "https://www.google.com/search?q=med+spa+beaverton&sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntGPISHDDXV1GUqKqyimSGLewtHXw:1786664463146&udm=1&lsack=D1Z-aputCPSv6-APzMitiQc&sa=X&ved=2ahUKEwjb8KHl456WAxX01xoGHUxkK3EQjGp6BAggEAA"
+  },
+  "related_questions": [
+    {
+      "question": "How much does a typical med spa visit cost?",
+      "type": "ai_overview",
+      "page_token": "9ThaG3icHdBdboIwAADg7DI-KgV108QsY1LE2ZoirdCXpbYqQgtMmfy87S471U6zZUf4vq9vfSnyn4d7WtfVbT4aNU0zPJflWR-HsjQjcesKOZJC64OQ-Xz6OAXPJ7nwPgP39SNwCa0qtgytnb12SPTSIxt-Uk_XwgSTg0-dpIBbCrF7ZLN0x5SjYNAhvc7o_jahTrqJ7KQ_rEinDEhwhkEEq-vWZ6eocMeo53cSKco7YDEqe-bz68HoXmQqEPAJ7PdrwQAPiXV2SFx2xG7fEqbqY8aDXY9fZa7H2Gq3EZzhMOITarUoBthg7U53OchQrlbMU6mEkFPDQ7ZMM2bfbGSljpcqD7GyTmIXKA-TP4m9oZAcc1ApX4dJW14IDXuZaUPNDMYAYrFvp6gIAww9C0G33_qgEdF6zGMFVDM4yfvCGfx_Lt5Ppp5X1_L8C1c5gbU",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=9ThaG3icHdBdboIwAADg7DI-KgV108QsY1LE2ZoirdCXpbYqQgtMmfy87S471U6zZUf4vq9vfSnyn4d7WtfVbT4aNU0zPJflWR-HsjQjcesKOZJC64OQ-Xz6OAXPJ7nwPgP39SNwCa0qtgytnb12SPTSIxt-Uk_XwgSTg0-dpIBbCrF7ZLN0x5SjYNAhvc7o_jahTrqJ7KQ_rEinDEhwhkEEq-vWZ6eocMeo53cSKco7YDEqe-bz68HoXmQqEPAJ7PdrwQAPiXV2SFx2xG7fEqbqY8aDXY9fZa7H2Gq3EZzhMOITarUoBthg7U53OchQrlbMU6mEkFPDQ7ZMM2bfbGSljpcqD7GyTmIXKA-TP4m9oZAcc1ApX4dJW14IDXuZaUPNDMYAYrFvp6gIAww9C0G33_qgEdF6zGMFVDM4yfvCGfx_Lt5Ppp5X1_L8C1c5gbU",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS2RWaG9VM0psVXpKR2QyVlRNemhOWDBwdk5raEtWbk5oTjIxTFltSjNWVmhUY1daM1JXTmpUWFJTWmtnMVprOURObTVsZVhoVVkxSnhiMnBqYWtOSmNrTmhVMXBHVTJjeVIxUk5WbVY1TldSMmRFVjBVVTF6Ym1wa2R4SVhSREZhTFdGd2RYUkRVRk4yTmkxQlVIcE5hWFJwVVdNYUlrRkVjM0k1WmxKMlYzZ3hiV3RaYTBac1l6TnRkelJ4V21kMVlVOTVNbnBWYVdjIiwiZmN2IjoiMyIsImVpIjoiRDFaLWFwdXRDUFN2Ni1BUHpNaXRpUWMiLCJxYyI6IkNoRnRaV1FnYzNCaElHSmxZWFpsY25SdmJoQUFHQUY5dEJrbFB3IiwicXVlc3Rpb24iOiJIb3cgbXVjaCBkb2VzIGEgdHlwaWNhbCBtZWQgc3BhIHZpc2l0IGNvc3Q/IiwibGsiOiJHaXBvYjNjZ2JYVmphQ0JrYjJWeklHRWdkSGx3YVdOaGJDQnRaV1FnYzNCaElIWnBjMmwwSUdOdmMzUSIsImJzIjoiYzVYUU1RLUNNQkNHNGJoMmNpWUd2MWxaUkhjR0Z4ZWppWU9EVTRYVE5rSkw2Q0hoMzBzSkpBd091al9mbTh1Sm0xZ2ZiSU9pVGhVeVN3NFMzSlk2bFRrS3l1QktpYmQybXBGYXgwa2NCU3YxTXhjWHNia3F5ZEFPckFoM2N1eFp6ejNWQm1kYmNTNU5GdUZVMGRPYUpBNkR4UWg3VkE0Q3RnZmlKYmJUYUtZZkQ2cklwTDdQRFpIcGJ2STdQNUZqSllsM1FkejhQUk43c1p5OEI2MnR3YnBFMXptT1lRU2gtazZHeUh6MkFRIiwiaWQiOiJmY19EMVotYXB1dENQU3Y2LUFQek1pdGlRY182In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS2RWaG9VM0psVXpKR2QyVlRNemhOWDBwdk5raEtWbk5oTjIxTFltSjNWVmhUY1daM1JXTmpUWFJTWmtnMVprOURObTVsZVhoVVkxSnhiMnBqYWtOSmNrTmhVMXBHVTJjeVIxUk5WbVY1TldSMmRFVjBVVTF6Ym1wa2R4SVhSREZhTFdGd2RYUkRVRk4yTmkxQlVIcE5hWFJwVVdNYUlrRkVjM0k1WmxKMlYzZ3hiV3RaYTBac1l6TnRkelJ4V21kMVlVOTVNbnBWYVdjIiwiZmN2IjoiMyIsImVpIjoiRDFaLWFwdXRDUFN2Ni1BUHpNaXRpUWMiLCJxYyI6IkNoRnRaV1FnYzNCaElHSmxZWFpsY25SdmJoQUFHQUY5dEJrbFB3IiwicXVlc3Rpb24iOiJIb3cgbXVjaCBkb2VzIGEgdHlwaWNhbCBtZWQgc3BhIHZpc2l0IGNvc3Q%2FIiwibGsiOiJHaXBvYjNjZ2JYVmphQ0JrYjJWeklHRWdkSGx3YVdOaGJDQnRaV1FnYzNCaElIWnBjMmwwSUdOdmMzUSIsImJzIjoiYzVYUU1RLUNNQkNHNGJoMmNpWUd2MWxaUkhjR0Z4ZWppWU9EVTRYVE5rSkw2Q0hoMzBzSkpBd091al9mbTh1Sm0xZ2ZiSU9pVGhVeVN3NFMzSlk2bFRrS3l1QktpYmQybXBGYXgwa2NCU3YxTXhjWHNia3F5ZEFPckFoM2N1eFp6ejNWQm1kYmNTNU5GdUZVMGRPYUpBNkR4UWg3VkE0Q3RnZmlKYmJUYUtZZkQ2cklwTDdQRFpIcGJ2STdQNUZqSllsM1FkejhQUk43c1p5OEI2MnR3YnBFMXptT1lRU2gtazZHeUh6MkFRIiwiaWQiOiJmY19EMVotYXB1dENQU3Y2LUFQek1pdGlRY182In0%3D"
+    },
+    {
+      "question": "What is the best medical spa in Portland, Oregon?",
+      "type": "ai_overview",
+      "page_token": "Gf-aeHicHdBLcpswAIDh6WWyjJEIbusZTycEyQwJcgQSD20yQsImlnjEZgx41yv0DD1VT9NMVv_2m__3X_vemX_f_jTjOFw2q9U0TffHvj_a-l717Upelk6tlLS2ksps1t_X4NdBbdFV-U9n5VM-DFmQOCnXfhWKKTEIyLaxqdsg4niEnhqHWfTAQjOTTsG8eASy8_meiUBAfNJdc06d6DkNHj0J-SJNA7Rjr1XrBYyZJYPjouB8ka4-FADzGOEHUSQd7cisdpHhaDy_cNzu84Gyz2aZ_0EcdJMt9jhsnnITuzIUqXazhe1KUDk_96VBU4aPID6J1xh6M4NqeSmiD2rAK-ECZNy71UzktLVRDHBEQg0IHkTlZkHh2gQ1GsVZP5aFDzQilLsl_DTQ2oBB72xSzv075clNnWzLwQ-Y73RUY_LMQwNjjiaNGqfG0ToPEjcPxMDp3UFdt-7d1-vt26EdN8O5P_4H99OKNw",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=Gf-aeHicHdBLcpswAIDh6WWyjJEIbusZTycEyQwJcgQSD20yQsImlnjEZgx41yv0DD1VT9NMVv_2m__3X_vemX_f_jTjOFw2q9U0TffHvj_a-l717Upelk6tlLS2ksps1t_X4NdBbdFV-U9n5VM-DFmQOCnXfhWKKTEIyLaxqdsg4niEnhqHWfTAQjOTTsG8eASy8_meiUBAfNJdc06d6DkNHj0J-SJNA7Rjr1XrBYyZJYPjouB8ka4-FADzGOEHUSQd7cisdpHhaDy_cNzu84Gyz2aZ_0EcdJMt9jhsnnITuzIUqXazhe1KUDk_96VBU4aPID6J1xh6M4NqeSmiD2rAK-ECZNy71UzktLVRDHBEQg0IHkTlZkHh2gQ1GsVZP5aFDzQilLsl_DTQ2oBB72xSzv075clNnWzLwQ-Y73RUY_LMQwNjjiaNGqfG0ToPEjcPxMDp3UFdt-7d1-vt26EdN8O5P_4H99OKNw",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS2RWaG9VM0psVXpKR2QyVlRNemhOWDBwdk5raEtWbk5oTjIxTFltSjNWVmhUY1daM1JXTmpUWFJTWmtnMVprOURObTVsZVhoVVkxSnhiMnBqYWtOSmNrTmhVMXBHVTJjeVIxUk5WbVY1TldSMmRFVjBVVTF6Ym1wa2R4SVhSREZhTFdGd2RYUkRVRk4yTmkxQlVIcE5hWFJwVVdNYUlrRkVjM0k1WmxKMlYzZ3hiV3RaYTBac1l6TnRkelJ4V21kMVlVOTVNbnBWYVdjIiwiZmN2IjoiMyIsImVpIjoiRDFaLWFwdXRDUFN2Ni1BUHpNaXRpUWMiLCJxYyI6IkNoRnRaV1FnYzNCaElHSmxZWFpsY25SdmJoQUFHQUY5dEJrbFB3IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBiZXN0IG1lZGljYWwgc3BhIGluIFBvcnRsYW5kLCBPcmVnb24/IiwibGsiOiJHaHhpWlhOMElHMWxaQ0J6Y0dFZ2NHOXlkR3hoYm1RZ2IzSmxaMjl1IiwiYnMiOiJjNVhRTVEtQ01CQ0c0YmgyY2lZR3YxbFpSSGNHRnhlamlZT0RVNFhUTmtKTDZDSGgzMHNKSkF3T3VqX2ZtOHVKbTFnZmJJT2lUaFV5U3c0UzNKWTZsVGtLeXVCS2liZDJtcEZheDBrY0JTdjFNeGNYc2JrcXlkQU9yQWgzY3V4Wnp6M1ZCbWRiY1M1TkZ1RlUwZE9hSkE2RHhRaDdWQTRDdGdmaUpiYlRhS1lmRDZySXBMN1BEWkhwYnZJN1A1RmpKWWwzUWR6OFBSTjdzWnk4QjYydHdicEUxem1PWVFTaC1rNkd5SHoyQVEiLCJpZCI6ImZjX0QxWi1hcHV0Q1BTdjYtQVB6TWl0aVFjXzYifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS2RWaG9VM0psVXpKR2QyVlRNemhOWDBwdk5raEtWbk5oTjIxTFltSjNWVmhUY1daM1JXTmpUWFJTWmtnMVprOURObTVsZVhoVVkxSnhiMnBqYWtOSmNrTmhVMXBHVTJjeVIxUk5WbVY1TldSMmRFVjBVVTF6Ym1wa2R4SVhSREZhTFdGd2RYUkRVRk4yTmkxQlVIcE5hWFJwVVdNYUlrRkVjM0k1WmxKMlYzZ3hiV3RaYTBac1l6TnRkelJ4V21kMVlVOTVNbnBWYVdjIiwiZmN2IjoiMyIsImVpIjoiRDFaLWFwdXRDUFN2Ni1BUHpNaXRpUWMiLCJxYyI6IkNoRnRaV1FnYzNCaElHSmxZWFpsY25SdmJoQUFHQUY5dEJrbFB3IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBiZXN0IG1lZGljYWwgc3BhIGluIFBvcnRsYW5kLCBPcmVnb24%2FIiwibGsiOiJHaHhpWlhOMElHMWxaQ0J6Y0dFZ2NHOXlkR3hoYm1RZ2IzSmxaMjl1IiwiYnMiOiJjNVhRTVEtQ01CQ0c0YmgyY2lZR3YxbFpSSGNHRnhlamlZT0RVNFhUTmtKTDZDSGgzMHNKSkF3T3VqX2ZtOHVKbTFnZmJJT2lUaFV5U3c0UzNKWTZsVGtLeXVCS2liZDJtcEZheDBrY0JTdjFNeGNYc2JrcXlkQU9yQWgzY3V4Wnp6M1ZCbWRiY1M1TkZ1RlUwZE9hSkE2RHhRaDdWQTRDdGdmaUpiYlRhS1lmRDZySXBMN1BEWkhwYnZJN1A1RmpKWWwzUWR6OFBSTjdzWnk4QjYydHdicEUxem1PWVFTaC1rNkd5SHoyQVEiLCJpZCI6ImZjX0QxWi1hcHV0Q1BTdjYtQVB6TWl0aVFjXzYifQ%3D%3D"
+    },
+    {
+      "question": "What is the difference between a spa and a med spa?",
+      "type": "ai_overview",
+      "page_token": "A3FPMHicHdBfbpswHABg7TJ9bGIo2RIpmkoxyWigs-Of-fNSgU3igAOE0gJ-2xV2hp1qp-m0G3z6fv3Rl6b---W3GobubbNYjON4f27bsy7vRXtd5G9zIxYi17rIRb1ZfV2h7yexxR_CfeqFS6DruEeXRwjqbEkxcP-Fcd8hMMXlnt6Yrw-hzuAQ8_dId_soDibqBaYwLtBGJxHuFDO6yRklRaVuUZU5gFQf7v0-w3oOPRUIJJb5LrqFyI-EHTyntkpCvL68eHgWjSJck4cjkilvsAn9LgVbj9JS72UjLwUMDsRDyvZkSgyNy6R1hPVtljV_zuMfM3DtsMolEsIRYjVxC6ySYySY7-ZMpQzxoNBnw9A6z6__XIz2WEkc8nZIExdJHBGwU-sAPilr1MmdpunUXghQIyp9BZP9FBVdMZuOR08eePL4ICCiR8R30l8bqSUFcncSH1v77v_19vV0HTZd354_AZ-Ijlw",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=A3FPMHicHdBfbpswHABg7TJ9bGIo2RIpmkoxyWigs-Of-fNSgU3igAOE0gJ-2xV2hp1qp-m0G3z6fv3Rl6b---W3GobubbNYjON4f27bsy7vRXtd5G9zIxYi17rIRb1ZfV2h7yexxR_CfeqFS6DruEeXRwjqbEkxcP-Fcd8hMMXlnt6Yrw-hzuAQ8_dId_soDibqBaYwLtBGJxHuFDO6yRklRaVuUZU5gFQf7v0-w3oOPRUIJJb5LrqFyI-EHTyntkpCvL68eHgWjSJck4cjkilvsAn9LgVbj9JS72UjLwUMDsRDyvZkSgyNy6R1hPVtljV_zuMfM3DtsMolEsIRYjVxC6ySYySY7-ZMpQzxoNBnw9A6z6__XIz2WEkc8nZIExdJHBGwU-sAPilr1MmdpunUXghQIyp9BZP9FBVdMZuOR08eePL4ICCiR8R30l8bqSUFcncSH1v77v_19vV0HTZd354_AZ-Ijlw",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS2RWaG9VM0psVXpKR2QyVlRNemhOWDBwdk5raEtWbk5oTjIxTFltSjNWVmhUY1daM1JXTmpUWFJTWmtnMVprOURObTVsZVhoVVkxSnhiMnBqYWtOSmNrTmhVMXBHVTJjeVIxUk5WbVY1TldSMmRFVjBVVTF6Ym1wa2R4SVhSREZhTFdGd2RYUkRVRk4yTmkxQlVIcE5hWFJwVVdNYUlrRkVjM0k1WmxKMlYzZ3hiV3RaYTBac1l6TnRkelJ4V21kMVlVOTVNbnBWYVdjIiwiZmN2IjoiMyIsImVpIjoiRDFaLWFwdXRDUFN2Ni1BUHpNaXRpUWMiLCJxYyI6IkNoRnRaV1FnYzNCaElHSmxZWFpsY25SdmJoQUFHQUY5dEJrbFB3IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBkaWZmZXJlbmNlIGJldHdlZW4gYSBzcGEgYW5kIGEgbWVkIHNwYT8iLCJsayI6ImM1TXlLczlJTEZISUxGWW95VWhWU01sTVMwc3RTczFMVGxWSVNpMHBUMDNOVTBoVUtDNUlWRWpNU3dHeWNsTlRRRHdBIiwiYnMiOiJjNVhRTVEtQ01CQ0c0YmgyY2lZR3YxbFpSSGNHRnhlamlZT0RVNFhUTmtKTDZDSGgzMHNKSkF3T3VqX2ZtOHVKbTFnZmJJT2lUaFV5U3c0UzNKWTZsVGtLeXVCS2liZDJtcEZheDBrY0JTdjFNeGNYc2JrcXlkQU9yQWgzY3V4Wnp6M1ZCbWRiY1M1TkZ1RlUwZE9hSkE2RHhRaDdWQTRDdGdmaUpiYlRhS1lmRDZySXBMN1BEWkhwYnZJN1A1RmpKWWwzUWR6OFBSTjdzWnk4QjYydHdicEUxem1PWVFTaC1rNkd5SHoyQVEiLCJpZCI6ImZjX0QxWi1hcHV0Q1BTdjYtQVB6TWl0aVFjXzYifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS2RWaG9VM0psVXpKR2QyVlRNemhOWDBwdk5raEtWbk5oTjIxTFltSjNWVmhUY1daM1JXTmpUWFJTWmtnMVprOURObTVsZVhoVVkxSnhiMnBqYWtOSmNrTmhVMXBHVTJjeVIxUk5WbVY1TldSMmRFVjBVVTF6Ym1wa2R4SVhSREZhTFdGd2RYUkRVRk4yTmkxQlVIcE5hWFJwVVdNYUlrRkVjM0k1WmxKMlYzZ3hiV3RaYTBac1l6TnRkelJ4V21kMVlVOTVNbnBWYVdjIiwiZmN2IjoiMyIsImVpIjoiRDFaLWFwdXRDUFN2Ni1BUHpNaXRpUWMiLCJxYyI6IkNoRnRaV1FnYzNCaElHSmxZWFpsY25SdmJoQUFHQUY5dEJrbFB3IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBkaWZmZXJlbmNlIGJldHdlZW4gYSBzcGEgYW5kIGEgbWVkIHNwYT8iLCJsayI6ImM1TXlLczlJTEZISUxGWW95VWhWU01sTVMwc3RTczFMVGxWSVNpMHBUMDNOVTBoVUtDNUlWRWpNU3dHeWNsTlRRRHdBIiwiYnMiOiJjNVhRTVEtQ01CQ0c0YmgyY2lZR3YxbFpSSGNHRnhlamlZT0RVNFhUTmtKTDZDSGgzMHNKSkF3T3VqX2ZtOHVKbTFnZmJJT2lUaFV5U3c0UzNKWTZsVGtLeXVCS2liZDJtcEZheDBrY0JTdjFNeGNYc2JrcXlkQU9yQWgzY3V4Wnp6M1ZCbWRiY1M1TkZ1RlUwZE9hSkE2RHhRaDdWQTRDdGdmaUpiYlRhS1lmRDZySXBMN1BEWkhwYnZJN1A1RmpKWWwzUWR6OFBSTjdzWnk4QjYydHdicEUxem1PWVFTaC1rNkd5SHoyQVEiLCJpZCI6ImZjX0QxWi1hcHV0Q1BTdjYtQVB6TWl0aVFjXzYifQ%3D%3D"
+    },
+    {
+      "question": "How much do you tip at Med spa?",
+      "type": "ai_overview",
+      "page_token": "t0jIdnicHdBRboIwGADg7DI-TgrTqYlZRFFBZbbQv5aXhRYVbZFuoiBvu8tOtdMs2XeE7_tHny7q9-meV5W5jrrduq6fj2V51PtnWRbd9Pq4yK5MtRapVKP-ax-9HeTYu_nu9NN3MTUGZsSKbFoTZJzYMf39JQjjNlCYNrFoeW-9I0xalZ-xIQovpE7seUB2PgIbVpEOShmTWxSrHgPvZT_zHKEHbbR0EzGfOGlL_IgOqhS511DhloHByTzbJnEYc8t3CPgPsghBLBTCSiEo0BJr1yTetdowHWGW26KgVbbLA6kaSltScEtzQHCKKLllqndPaDZdsx7iqplyIFxYOfHyzNtAWfGdizIvxNTh9prO8V4hky004U15wpS08qwLCvk78xocwqAVdrOKFkNXQNhICBA7w3YTT2yMOwd5Hzud_8_xx6GoRuarPP4BaeaCbg",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=t0jIdnicHdBRboIwGADg7DI-TgrTqYlZRFFBZbbQv5aXhRYVbZFuoiBvu8tOtdMs2XeE7_tHny7q9-meV5W5jrrduq6fj2V51PtnWRbd9Pq4yK5MtRapVKP-ax-9HeTYu_nu9NN3MTUGZsSKbFoTZJzYMf39JQjjNlCYNrFoeW-9I0xalZ-xIQovpE7seUB2PgIbVpEOShmTWxSrHgPvZT_zHKEHbbR0EzGfOGlL_IgOqhS511DhloHByTzbJnEYc8t3CPgPsghBLBTCSiEo0BJr1yTetdowHWGW26KgVbbLA6kaSltScEtzQHCKKLllqndPaDZdsx7iqplyIFxYOfHyzNtAWfGdizIvxNTh9prO8V4hky004U15wpS08qwLCvk78xocwqAVdrOKFkNXQNhICBA7w3YTT2yMOwd5Hzud_8_xx6GoRuarPP4BaeaCbg",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS2RWaG9VM0psVXpKR2QyVlRNemhOWDBwdk5raEtWbk5oTjIxTFltSjNWVmhUY1daM1JXTmpUWFJTWmtnMVprOURObTVsZVhoVVkxSnhiMnBqYWtOSmNrTmhVMXBHVTJjeVIxUk5WbVY1TldSMmRFVjBVVTF6Ym1wa2R4SVhSREZhTFdGd2RYUkRVRk4yTmkxQlVIcE5hWFJwVVdNYUlrRkVjM0k1WmxKMlYzZ3hiV3RaYTBac1l6TnRkelJ4V21kMVlVOTVNbnBWYVdjIiwiZmN2IjoiMyIsImVpIjoiRDFaLWFwdXRDUFN2Ni1BUHpNaXRpUWMiLCJxYyI6IkNoRnRaV1FnYzNCaElHSmxZWFpsY25SdmJoQUFHQUY5dEJrbFB3IiwicXVlc3Rpb24iOiJIb3cgbXVjaCBkbyB5b3UgdGlwIGF0IE1lZCBzcGE/IiwibGsiOiJHaDVvYjNjZ2JYVmphQ0JrYnlCNWIzVWdkR2x3SUdGMElHMWxaQ0J6Y0dFIiwiYnMiOiJjNVhRTVEtQ01CQ0c0YmgyY2lZR3YxbFpSSGNHRnhlamlZT0RVNFhUTmtKTDZDSGgzMHNKSkF3T3VqX2ZtOHVKbTFnZmJJT2lUaFV5U3c0UzNKWTZsVGtLeXVCS2liZDJtcEZheDBrY0JTdjFNeGNYc2JrcXlkQU9yQWgzY3V4Wnp6M1ZCbWRiY1M1TkZ1RlUwZE9hSkE2RHhRaDdWQTRDdGdmaUpiYlRhS1lmRDZySXBMN1BEWkhwYnZJN1A1RmpKWWwzUWR6OFBSTjdzWnk4QjYydHdicEUxem1PWVFTaC1rNkd5SHoyQVEiLCJpZCI6ImZjX0QxWi1hcHV0Q1BTdjYtQVB6TWl0aVFjXzYifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS2RWaG9VM0psVXpKR2QyVlRNemhOWDBwdk5raEtWbk5oTjIxTFltSjNWVmhUY1daM1JXTmpUWFJTWmtnMVprOURObTVsZVhoVVkxSnhiMnBqYWtOSmNrTmhVMXBHVTJjeVIxUk5WbVY1TldSMmRFVjBVVTF6Ym1wa2R4SVhSREZhTFdGd2RYUkRVRk4yTmkxQlVIcE5hWFJwVVdNYUlrRkVjM0k1WmxKMlYzZ3hiV3RaYTBac1l6TnRkelJ4V21kMVlVOTVNbnBWYVdjIiwiZmN2IjoiMyIsImVpIjoiRDFaLWFwdXRDUFN2Ni1BUHpNaXRpUWMiLCJxYyI6IkNoRnRaV1FnYzNCaElHSmxZWFpsY25SdmJoQUFHQUY5dEJrbFB3IiwicXVlc3Rpb24iOiJIb3cgbXVjaCBkbyB5b3UgdGlwIGF0IE1lZCBzcGE%2FIiwibGsiOiJHaDVvYjNjZ2JYVmphQ0JrYnlCNWIzVWdkR2x3SUdGMElHMWxaQ0J6Y0dFIiwiYnMiOiJjNVhRTVEtQ01CQ0c0YmgyY2lZR3YxbFpSSGNHRnhlamlZT0RVNFhUTmtKTDZDSGgzMHNKSkF3T3VqX2ZtOHVKbTFnZmJJT2lUaFV5U3c0UzNKWTZsVGtLeXVCS2liZDJtcEZheDBrY0JTdjFNeGNYc2JrcXlkQU9yQWgzY3V4Wnp6M1ZCbWRiY1M1TkZ1RlUwZE9hSkE2RHhRaDdWQTRDdGdmaUpiYlRhS1lmRDZySXBMN1BEWkhwYnZJN1A1RmpKWWwzUWR6OFBSTjdzWnk4QjYydHdicEUxem1PWVFTaC1rNkd5SHoyQVEiLCJpZCI6ImZjX0QxWi1hcHV0Q1BTdjYtQVB6TWl0aVFjXzYifQ%3D%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Le Spa Medical Spa: Medical Spa in Beaverton, OR | Botox ...",
+      "link": "https://www.lespamedicalspa.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.lespamedicalspa.com/&ved=2ahUKEwjb8KHl456WAxX01xoGHUxkK3EQFnoECC0QAQ",
+      "displayed_link": "https://www.lespamedicalspa.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAANlBMVEX8-_v8-_v8_Pz-_f_7-fbn06vu4cfjzJ3____q2rr08e3fxYvz69zXtmrh4eHU09OysrLGxsaQGnknAAAAAnRSTlMl46djrh0AAACtSURBVHgBzZNXAgMhCEQTRnBEtt3_stE1vX3v2H1g93Q6yw-d_7BO5Y-OCgEZQtcrTGoYbVPt9SeIzOK7UXWAUfAMlTZKoBf-8ASoaEWIeDZPQIJgQJiasrGWCd2KRs3UQIdJqdkQtWSIOxk2lWqtNTydrkZN0hsaPuUwS2NO99n3tNdILRwb73BZ12XZlnXzedlWh-rTVkCyp2a_Z9We4LsCx73sP_r_qP99hwtaEwn5aMXB0wAAAABJRU5ErkJggg.png",
+      "snippet": "Le Spa Medical Spa in Beaverton, OR — natural Botox from $199, HydraFacial from $169, laser treatments & body contouring. All injectables performed by ...",
+      "snippet_highlighted_words": [
+        "Le Spa Medical Spa in Beaverton, OR"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Microneedling",
+            "link": "https://www.lespamedicalspa.com/services/microneedling"
+          },
+          {
+            "title": "HydraGlow Facial",
+            "link": "https://www.lespamedicalspa.com/services/hydrafacial"
+          },
+          {
+            "title": "IPL Photofacial",
+            "link": "https://www.lespamedicalspa.com/services/ipl-photofacial"
+          },
+          {
+            "title": "Laser Genesis Therapy",
+            "link": "https://www.lespamedicalspa.com/services/laser-genesis-therapy"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Le Spa Medical Spa in Beaverton, OR — natural Botox from $199, HydraFacial from $169, laser treatments & body contouring. All injectables performed by ...",
+          "source_info_link": "https://www.lespamedicalspa.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAANlBMVEX8-_v8-_v8_Pz-_f_7-fbn06vu4cfjzJ3____q2rr08e3fxYvz69zXtmrh4eHU09OysrLGxsaQGnknAAAAAnRSTlMl46djrh0AAACtSURBVHgBzZNXAgMhCEQTRnBEtt3_stE1vX3v2H1g93Q6yw-d_7BO5Y-OCgEZQtcrTGoYbVPt9SeIzOK7UXWAUfAMlTZKoBf-8ASoaEWIeDZPQIJgQJiasrGWCd2KRs3UQIdJqdkQtWSIOxk2lWqtNTydrkZN0hsaPuUwS2NO99n3tNdILRwb73BZ12XZlnXzedlWh-rTVkCyp2a_Z9We4LsCx73sP_r_qP99hwtaEwn5aMXB0wAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.lespamedicalspa.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.lespamedicalspa.com%2F",
+      "source": "Le Spa Medical Spa"
+    },
+    {
+      "position": 2,
+      "title": "Celebrity Med Spa: Laser Medical Spa Beaverton, OR",
+      "link": "https://celebritymedspa.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://celebritymedspa.com/&ved=2ahUKEwjb8KHl456WAxX01xoGHUxkK3EQFnoECCkQAQ",
+      "displayed_link": "https://celebritymedspa.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAMFBMVEWPOIOPOIOPOIOMMICJKHzCmrzVu9GjYpm4ibCyf6rLqsaVRImqcKGaUI_j0eCFGXhq-HI3AAAAAnRSTlP5_AfmKfsAAABwSURBVHgBY0ADQkpIQACVq0BPrrKzkhEQGkO5rukuTcYtKjOMlUFclRV7OlevfbVrzsudRiDue9t3y1alp55MygJz031TY9LTTtbEPwLrNXvxe_f1LdXVTsFgroqz5ZoZU2KOFhtB7UWxCAYGlIsKAJpLRkQq4SKrAAAAAElFTkSuQmCC.png",
+      "snippet": "Celebrity Med Spa is a boutique laser Beaverton medical spa dedicated to the health and wellbeing of your skin. Call (503) 430-0944.",
+      "snippet_highlighted_words": [
+        "boutique laser Beaverton medical spa"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Celebrity Med Spa is a boutique laser Beaverton medical spa dedicated to the health and wellbeing of your skin. Call (503) 430-0944.",
+          "source_info_link": "https://celebritymedspa.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAMFBMVEWPOIOPOIOPOIOMMICJKHzCmrzVu9GjYpm4ibCyf6rLqsaVRImqcKGaUI_j0eCFGXhq-HI3AAAAAnRSTlP5_AfmKfsAAABwSURBVHgBY0ADQkpIQACVq0BPrrKzkhEQGkO5rukuTcYtKjOMlUFclRV7OlevfbVrzsudRiDue9t3y1alp55MygJz031TY9LTTtbEPwLrNXvxe_f1LdXVTsFgroqz5ZoZU2KOFhtB7UWxCAYGlIsKAJpLRkQq4SKrAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://celebritymedspa.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcelebritymedspa.com%2F",
+      "source": "Celebrity Med Spa"
+    },
+    {
+      "position": 3,
+      "title": "THE BEST 10 Medical Spas in BEAVERTON, OR",
+      "link": "https://www.yelp.com/search?cflt=medicalspa&find_loc=Beaverton%2C+OR",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.yelp.com/search%3Fcflt%3Dmedicalspa%26find_loc%3DBeaverton%252C%2BOR&ved=2ahUKEwjb8KHl456WAxX01xoGHUxkK3EQFnoECCcQAQ",
+      "displayed_link": "https://www.yelp.com › Health & Medical › Medical Spas",
+      "favicon": "https://serpapi.com/searches/6a7e560ebf04d5f07b7674a5/images/U6V4RUNZvGV-ZufOyCFLuUwL3OAEIxVrkWvG8tULq3U.png",
+      "snippet": "Best Medical Spas in Beaverton, OR - Last Updated August 2026 - Renew Aesthetic & Laser Clinic, Le Spa Medical Spa, Celebrity Med Spa, Skin by Lovely ...",
+      "snippet_highlighted_words": [
+        "Renew Aesthetic & Laser Clinic"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Best Medical Spas in Beaverton, OR - Last Updated August 2026 - Renew Aesthetic & Laser Clinic, Le Spa Medical Spa, Celebrity Med Spa, Skin by Lovely ...",
+          "source_info_link": "https://www.yelp.com/search?cflt=medicalspa&find_loc=Beaverton%2C+OR",
+          "icon": "https://serpapi.com/searches/6a7e560ebf04d5f07b7674a5/images/U6V4RUNZvGV-ZufOyCFLuX9BzOsxiMH2Sz5H9zsWIBn6ATG-eKMRkoWqn5VVGxIb.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.yelp.com/search?cflt=medicalspa&find_loc=Beaverton%2C+OR&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.yelp.com%2Fsearch%3Fcflt%3Dmedicalspa%26find_loc%3DBeaverton%252C%2BOR",
+      "source": "Yelp"
+    },
+    {
+      "position": 4,
+      "title": "Award-Winning Med Spa in Beaverton | Yan Duan, FNP",
+      "link": "https://renewaestheticclinic.com/aesthetic-clinics/beaverton/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://renewaestheticclinic.com/aesthetic-clinics/beaverton/&ved=2ahUKEwjb8KHl456WAxX01xoGHUxkK3EQFnoECCoQAQ",
+      "displayed_link": "https://renewaestheticclinic.com › Our Clinics",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAP1BMVEVHcEzQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3j____Pl3Lgvajkx7XUpIXs2MzLj2basZj16-X79vMTVrVaAAAACnRSTlMAhhaF_GAX5zfCeXmY0AAAAORJREFUKJGFkwcOgzAMRUMbyLCzc_-z1qEZpkXtl7CEnvzxQoghvRklpTKbFp_alZ1S-wUdDJ34WExbaT-kF7tRp8cds_btrO6hOuvsLyEEiogDyn0mogMAT08JuFJ7NQ1m8IVwHlSLbcLiasJYy4SbMBP6AD6RcujQjFoJuuSgehdhQCUky6TcpmErGYypxkwsLrhsAbFExsh2FQQeU60xzRkZ1kpLjaxN--RDoK9GVk9bDBsf5BYLrsn3wQdPcthi73NnK8OmM777UL-W_fh_JreUHe_jeiqSn-bvoz69n1-_wwvcNxpmcQ4KgQAAAABJRU5ErkJggg.png",
+      "snippet": "Visit our award-winning med spa in Beaverton for nonsurgical, anti-aging services. ly located at 10029 SW Nimbus Ave #110, Beaverton, OR 97008.",
+      "snippet_highlighted_words": [
+        "med spa",
+        "Beaverton",
+        "Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Visit our award-winning med spa in Beaverton for nonsurgical, anti-aging services. ly located at 10029 SW Nimbus Ave #110, Beaverton, OR 97008.",
+          "source_info_link": "https://renewaestheticclinic.com/aesthetic-clinics/beaverton/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAP1BMVEVHcEzQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3j____Pl3Lgvajkx7XUpIXs2MzLj2basZj16-X79vMTVrVaAAAACnRSTlMAhhaF_GAX5zfCeXmY0AAAAORJREFUKJGFkwcOgzAMRUMbyLCzc_-z1qEZpkXtl7CEnvzxQoghvRklpTKbFp_alZ1S-wUdDJ34WExbaT-kF7tRp8cds_btrO6hOuvsLyEEiogDyn0mogMAT08JuFJ7NQ1m8IVwHlSLbcLiasJYy4SbMBP6AD6RcujQjFoJuuSgehdhQCUky6TcpmErGYypxkwsLrhsAbFExsh2FQQeU60xzRkZ1kpLjaxN--RDoK9GVk9bDBsf5BYLrsn3wQdPcthi73NnK8OmM777UL-W_fh_JreUHe_jeiqSn-bvoz69n1-_wwvcNxpmcQ4KgQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://renewaestheticclinic.com/aesthetic-clinics/beaverton/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Frenewaestheticclinic.com%2Faesthetic-clinics%2Fbeaverton%2F",
+      "source": "Renew Aesthetic"
+    },
+    {
+      "position": 5,
+      "title": "PLUMP MEDSPA | Filler & Neurotoxin Treatments in ...",
+      "link": "https://www.plumpmedspa.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.plumpmedspa.com/&ved=2ahUKEwjb8KHl456WAxX01xoGHUxkK3EQFnoECC4QAQ",
+      "displayed_link": "https://www.plumpmedspa.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAJ1BMVEVHcEwYEhAWEQ8GBQUKCgkICAcJCAgNDAoAAAAKCggKCgkJCQgPDAsvJNINAAAADXRSTlMABwmR5trEQf9pr7cnvrNUPQAAAHlJREFUeAFjoBYQVFJSUkTiM7sAgWtyAUKgAwzaCtAEOjrRBToKEAJuaalAgQCEwAIGhtKOjnaEwAYGBp6OjmYUAYaMjm5UgRUdbagCO-AqEGag2HIUxRavVVvh7sB0KcIv-Hzbgh4eCdAQQwgAKeoKsM-cWUBJtAIA0nRMHL7AyroAAAAASUVORK5CYII.png",
+      "snippet": "Injectable treatments in Beaverton, OR. Lip filler, facial balancing, and wrinkle-relaxing neurotoxin treatments. 2725 SW Cedar Hills Blvd Ste 115 Beaverton, ...",
+      "snippet_highlighted_words": [
+        "2725 SW Cedar Hills Blvd Ste 115 Beaverton"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Hydrafacial",
+            "link": "https://www.plumpmedspa.com/hydrafacial"
+          },
+          {
+            "title": "Consultations",
+            "link": "https://www.plumpmedspa.com/consultations"
+          },
+          {
+            "title": "Dermal Filler",
+            "link": "https://www.plumpmedspa.com/dermal-filler"
+          },
+          {
+            "title": "Wrinkle Relaxers",
+            "link": "https://www.plumpmedspa.com/neurotoxin"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Injectable treatments in Beaverton, OR. Lip filler, facial balancing, and wrinkle-relaxing neurotoxin treatments. 2725 SW Cedar Hills Blvd Ste 115 Beaverton, ...",
+          "source_info_link": "https://www.plumpmedspa.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAJ1BMVEVHcEwYEhAWEQ8GBQUKCgkICAcJCAgNDAoAAAAKCggKCgkJCQgPDAsvJNINAAAADXRSTlMABwmR5trEQf9pr7cnvrNUPQAAAHlJREFUeAFjoBYQVFJSUkTiM7sAgWtyAUKgAwzaCtAEOjrRBToKEAJuaalAgQCEwAIGhtKOjnaEwAYGBp6OjmYUAYaMjm5UgRUdbagCO-AqEGag2HIUxRavVVvh7sB0KcIv-Hzbgh4eCdAQQwgAKeoKsM-cWUBJtAIA0nRMHL7AyroAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.plumpmedspa.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.plumpmedspa.com%2F",
+      "source": "plump medspa"
+    },
+    {
+      "position": 6,
+      "title": "Sunset Medspa: Home",
+      "link": "https://www.sunsetmedspa.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.sunsetmedspa.com/&ved=2ahUKEwjb8KHl456WAxX01xoGHUxkK3EQFnoECCgQAQ",
+      "displayed_link": "https://www.sunsetmedspa.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAP1BMVEVHcEywwZO-yYm_yIWzw5a5xYe0xJeyxKGpvI-0wo23xJCqvZOww6Cnu5OovJekuZOjuJKkuZSmupa5y62ovZoyA0Z_AAAAFXRSTlMAVZOpR_4xJf_SaLgYx5fv_9aFCzmMVktCAAAAYElEQVR4AeyMgwEAMRAEP7av_1bfdgGZOIum8heECcH0VsJshl8kIZVGFCFKkUEnzUrj5Izz9iiGmHIfzCYOhCUrSr_5IBYb-FHOFFD2w29xhxqeTQrB5Slgu5Hv_VEAAErfA3slIdv8AAAAAElFTkSuQmCC.png",
+      "snippet": "Sunset Medspa is a luxury medspa in the heart of Beaverton offering. Contact (503) 617-6995. NW Corridor Ct, Ste 105 Beaverton, OR 97006 Book Now Hours Wed - ...",
+      "snippet_highlighted_words": [
+        "Medspa",
+        "medspa",
+        "Beaverton",
+        "Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Sunset Medspa is a luxury medspa in the heart of Beaverton offering. Contact (503) 617-6995. NW Corridor Ct, Ste 105 Beaverton, OR 97006 Book Now Hours Wed - ...",
+          "source_info_link": "https://www.sunsetmedspa.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAP1BMVEVHcEywwZO-yYm_yIWzw5a5xYe0xJeyxKGpvI-0wo23xJCqvZOww6Cnu5OovJekuZOjuJKkuZSmupa5y62ovZoyA0Z_AAAAFXRSTlMAVZOpR_4xJf_SaLgYx5fv_9aFCzmMVktCAAAAYElEQVR4AeyMgwEAMRAEP7av_1bfdgGZOIum8heECcH0VsJshl8kIZVGFCFKkUEnzUrj5Izz9iiGmHIfzCYOhCUrSr_5IBYb-FHOFFD2w29xhxqeTQrB5Slgu5Hv_VEAAErfA3slIdv8AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.sunsetmedspa.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.sunsetmedspa.com%2F",
+      "source": "Sunset Medspa"
+    },
+    {
+      "position": 7,
+      "title": "LaserAway - Beaverton | Beyond a Med Spa",
+      "link": "https://www.laseraway.com/locations/or/beaverton/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.laseraway.com/locations/or/beaverton/&ved=2ahUKEwjb8KHl456WAxX01xoGHUxkK3EQFnoECFAQAQ",
+      "displayed_link": "https://www.laseraway.com › locations › beaverton",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAaVBMVEVHcEzv7_Dt7e3Kysr5-fn29vf5-fr6-vvk5OXq6urw8PD09PTx8fHV1dX19fX09PT09PT____8_Pz29vZnZ2mOjpCpqarf39_o6Oju7u5wcHKIiIrV1dZ6eny2trfHx8iampu_v8B_f4HRWUyVAAAAEXRSTlMAc1oP08Xm8i9MhaKGFrCXmG57WJUAAAETSURBVCiRdZPpcoQgEIRREXSvZAZUDo-N7_-QQUBWSKV_TfnVDE0zEnKqq1qGyNtbR0r1LUIU0jpDz1dCXu2lu2NQiPeJcXEooxjpk8G0L_uc94ow-eVKK205mXqfzgsOcighVA628A9kzg3mcBrHNZY9qeADUQOodd0i_PJTTzjnjikJ97cHVMuUJ0F8bvNiBrEtRvkxKYgAj4BQh5CUFQny8garPE_mwdBFuMt3MnQrO9_S6FDdQwj-7j_h0yxlrNyb0wKKRVrfwBtC6vxIgFEGSw8Skz8lXHTKeEusCYvwYaPVMBljtrQKfcpEKKVBK60UVmkv8_05lJibTHPEenJVddlO_mj-7Pw35e53oPc6oV9f7it5gDVtmQAAAABJRU5ErkJggg.png",
+      "snippet": "We set a new standard for med spas in Beaverton, OR, offering advanced laser hair removal, tattoo removal, thermage, laser facials. Mon: 10:00 AM – 8:00 PM. ...",
+      "snippet_highlighted_words": [
+        "advanced laser hair removal, tattoo removal, thermage, laser facials"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "We set a new standard for med spas in Beaverton, OR, offering advanced laser hair removal, tattoo removal, thermage, laser facials. Mon: 10:00 AM – 8:00 PM. ...",
+          "source_info_link": "https://www.laseraway.com/locations/or/beaverton/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAaVBMVEVHcEzv7_Dt7e3Kysr5-fn29vf5-fr6-vvk5OXq6urw8PD09PTx8fHV1dX19fX09PT09PT____8_Pz29vZnZ2mOjpCpqarf39_o6Oju7u5wcHKIiIrV1dZ6eny2trfHx8iampu_v8B_f4HRWUyVAAAAEXRSTlMAc1oP08Xm8i9MhaKGFrCXmG57WJUAAAETSURBVCiRdZPpcoQgEIRREXSvZAZUDo-N7_-QQUBWSKV_TfnVDE0zEnKqq1qGyNtbR0r1LUIU0jpDz1dCXu2lu2NQiPeJcXEooxjpk8G0L_uc94ow-eVKK205mXqfzgsOcighVA628A9kzg3mcBrHNZY9qeADUQOodd0i_PJTTzjnjikJ97cHVMuUJ0F8bvNiBrEtRvkxKYgAj4BQh5CUFQny8garPE_mwdBFuMt3MnQrO9_S6FDdQwj-7j_h0yxlrNyb0wKKRVrfwBtC6vxIgFEGSw8Skz8lXHTKeEusCYvwYaPVMBljtrQKfcpEKKVBK60UVmkv8_05lJibTHPEenJVddlO_mj-7Pw35e53oPc6oV9f7it5gDVtmQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.laseraway.com/locations/or/beaverton/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.laseraway.com%2Flocations%2For%2Fbeaverton%2F",
+      "source": "LaserAway"
+    },
+    {
+      "position": 8,
+      "title": "CELEBRITY MED SPA - Updated August 2026",
+      "link": "https://www.yelp.com/biz/celebrity-med-spa-beaverton-3",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.yelp.com/biz/celebrity-med-spa-beaverton-3&ved=2ahUKEwjb8KHl456WAxX01xoGHUxkK3EQFnoECCQQAQ",
+      "displayed_link": "https://www.yelp.com › ... › Medical Spas",
+      "favicon": "https://serpapi.com/searches/6a7e560ebf04d5f07b7674a5/images/U6V4RUNZvGV-ZufOyCFLuVrzjpt1syaM8Mh4a3D8JhE.png",
+      "snippet": "12325 SW Horizon Blvd. Ste 35. Beaverton, OR 97007. Directions ; (503) 430-0944. Call Now ; Visit Website. https://celebritymedspa.com.",
+      "snippet_highlighted_words": [
+        "Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "12325 SW Horizon Blvd. Ste 35. Beaverton, OR 97007. Directions ; (503) 430-0944. Call Now ; Visit Website. https://celebritymedspa.com.",
+          "source_info_link": "https://www.yelp.com/biz/celebrity-med-spa-beaverton-3",
+          "icon": "https://serpapi.com/searches/6a7e560ebf04d5f07b7674a5/images/U6V4RUNZvGV-ZufOyCFLuScDl6eAJ7ruBpbbF7PAAzdIzE4DGYqPxr6yZiIHOHDe.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.yelp.com/biz/celebrity-med-spa-beaverton-3&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.yelp.com%2Fbiz%2Fcelebrity-med-spa-beaverton-3",
+      "source": "Yelp",
+      "read_more_link": "https://www.yelp.com/biz/celebrity-med-spa-beaverton-3#:~:text=12325%20SW%20Horizon%20Blvd,Directions&text=(503)%20430%2D0944,Call%20Now&text=Visit%20Website,https%3A%2F%2Fcelebritymedspa.com"
+    },
+    {
+      "position": 9,
+      "title": "Le Spa Medical Spa (@lespamedicalspa) · Beaverton, OR",
+      "link": "https://www.instagram.com/lespamedicalspa/?hl=en",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.instagram.com/lespamedicalspa/%3Fhl%3Den&ved=2ahUKEwjb8KHl456WAxX01xoGHUxkK3EQFnoECCsQAQ",
+      "displayed_link": "3.9K+ followers",
+      "favicon": "https://serpapi.com/searches/6a7e560ebf04d5f07b7674a5/images/U6V4RUNZvGV-ZufOyCFLub0km8YN2iMdU7KPck0HRR0.png",
+      "snippet": "WE'RE HIRING! ✨ Le Spa Medical Spa is looking for an experienced Advanced Aesthetician to join our growing team in Beaverton, Oregon.",
+      "snippet_highlighted_words": [
+        "Le Spa Medical Spa is looking for an experienced Advanced Aesthetician"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "WE'RE HIRING! ✨ Le Spa Medical Spa is looking for an experienced Advanced Aesthetician to join our growing team in Beaverton, Oregon.",
+          "source_info_link": "https://www.instagram.com/lespamedicalspa/?hl=en",
+          "icon": "https://serpapi.com/searches/6a7e560ebf04d5f07b7674a5/images/U6V4RUNZvGV-ZufOyCFLue_0ud2GzbEaABW2qC7McFAaA8iKb5G3ngl-qNBhm9XN.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.instagram.com/lespamedicalspa/?hl=en&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.instagram.com%2Flespamedicalspa%2F%3Fhl%3Den",
+      "source": "Instagram · lespamedicalspa"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Med spa beaverton reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntGPISHDDXV1GUqKqyimSGLewtHXw:1786664463146&q=Med+spa+beaverton+reviews&sa=X&ved=2ahUKEwjb8KHl456WAxX01xoGHUxkK3EQ1QJ6BAhMEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Med+spa+beaverton+reviews&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Med spa beaverton prices",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntGPISHDDXV1GUqKqyimSGLewtHXw:1786664463146&q=Med+spa+beaverton+prices&sa=X&ved=2ahUKEwjb8KHl456WAxX01xoGHUxkK3EQ1QJ6BAhPEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Med+spa+beaverton+prices&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Med spa beaverton services",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntGPISHDDXV1GUqKqyimSGLewtHXw:1786664463146&q=Med+spa+beaverton+services&sa=X&ved=2ahUKEwjb8KHl456WAxX01xoGHUxkK3EQ1QJ6BAhJEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Med+spa+beaverton+services&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Med spa beaverton groupon",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntGPISHDDXV1GUqKqyimSGLewtHXw:1786664463146&q=Med+spa+beaverton+groupon&sa=X&ved=2ahUKEwjb8KHl456WAxX01xoGHUxkK3EQ1QJ6BAhNEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Med+spa+beaverton+groupon&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Med spa near me",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntGPISHDDXV1GUqKqyimSGLewtHXw:1786664463146&q=Med+spa+near+me&sa=X&ved=2ahUKEwjb8KHl456WAxX01xoGHUxkK3EQ1QJ6BAhOEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Med+spa+near+me&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Plump med spa",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntGPISHDDXV1GUqKqyimSGLewtHXw:1786664463146&q=Plump+med+spa&sa=X&ved=2ahUKEwjb8KHl456WAxX01xoGHUxkK3EQ1QJ6BAhLEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Plump+med+spa&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Celebrity Med Spa",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntGPISHDDXV1GUqKqyimSGLewtHXw:1786664463146&q=Celebrity+Med+Spa&sa=X&ved=2ahUKEwjb8KHl456WAxX01xoGHUxkK3EQ1QJ6BAhKEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Celebrity+Med+Spa&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Le Spa Medical Spa",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntGPISHDDXV1GUqKqyimSGLewtHXw:1786664463146&q=Le+Spa+Medical+Spa&sa=X&ved=2ahUKEwjb8KHl456WAxX01xoGHUxkK3EQ1QJ6BAhIEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Le+Spa+Medical+Spa&start=0"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=med+spa+beaverton&oq=med+spa+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=med+spa+beaverton&oq=med+spa+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+      "3": "https://www.google.com/search?q=med+spa+beaverton&oq=med+spa+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=20&sourceid=chrome&ie=UTF-8",
+      "4": "https://www.google.com/search?q=med+spa+beaverton&oq=med+spa+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=30&sourceid=chrome&ie=UTF-8",
+      "5": "https://www.google.com/search?q=med+spa+beaverton&oq=med+spa+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=med+spa+beaverton&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=med+spa+beaverton&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=med+spa+beaverton&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=med+spa+beaverton&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=med+spa+beaverton&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=med+spa+beaverton&start=40"
+    }
+  }
+}

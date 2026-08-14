@@ -1,0 +1,479 @@
+{
+  "search_metadata": {
+    "id": "6a7e5652de1f33d73663d793",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/joQY0wKWJNk7KSYftZVMoQ/6a7e5652de1f33d73663d793.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/joQY0wKWJNk7KSYftZVMoQ/6a7e5652de1f33d73663d793.json_with_pixel_position",
+    "created_at": "2026-08-13 23:42:10 UTC",
+    "processed_at": "2026-08-13 23:42:10 UTC",
+    "google_url": "https://www.google.com/search?q=sculptra+portland&oq=sculptra+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/joQY0wKWJNk7KSYftZVMoQ/6a7e5652de1f33d73663d793.html",
+    "total_time_taken": 2.26
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "sculptra portland",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 0,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "sculptra portland",
+    "total_results": 122,
+    "time_taken_displayed": 0.28,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "local_map": {
+    "image": "https://www.google.com/maps/vt/data=3M21bODuGYfnaZn5kaItTFzHaPAbiXBDYiEOYX6Ti8ipO-ETpDVBpSKlDUPflgnsbJxknx2XVBBiiijB2iyflghFD12XQ2PV_UwrIJ80pwxr_ntPpYeExCSnNuvCFBrJ0SW2jzKzwmoql8E_Bi1GeDCTkDG9ot9JUjDczLTyiiGXjbUBDBPmfK3qVaAUv7blz84ZSTtqrRnLjL71qoGVlDqZ5y7CPnCoa-v0Wrf7tT_4z0Frmu4mTgIeuA13_UAqv-3RarVtLCp8n8bsXB0DRvY3ntCWa8KStqf2fj6qtOsYCjgmq3_EUDH6WCBAtNS59tNvA590f3SlLeISAOR4VqYO1YKSr830P0PMWn0rbKPc5B7GPyqRtTIh9dI6RxR7i5B2NbaNl9qoWDJEktu0cuImsDlc9enntwPFNmOIch-02mvBCh6980P6E-2YEq6836PuIEdM42T2phemsDGiXsvc__VNVKi29_7Om_L-FpDSL_VaVU7cznphFe2aJOim2m-QYLVCSH5uoFXDVr22jTLoV62lSiXt2DPsDCElXSrGj8XpBpPliE6KiBsKYEOk0bmtVWBcHVdbpdQKCLmIgyWFXWqpZJmOvf8iuqIsorJLGqKo-FvI_EA5OkB2o-RmDsNjfKVfAbktYeGdnsDDPGwkyfhPcUkBdUf5hX9F4-5EzwyQBKqGfY1bL24IyhAvltVAfZ2xG4uEF4tmZnW5kr36-0jyOv2EO8sjGIWzWucKfb4FmF_qTFGXE9CQF8W1DUJQn4bGdmnb-9frtdFdNlf2GRjvbWDAqy9xX5BynbqSU3D2M5TWcPn8i1pxi-QogHGUDizMVvknkcrVEi3Z3FdlU7xfihI_R-6D7YQDsCDkuR1on14g26-RWt59siXd1sT87msW3tS-L1X9k4dH5qtyGOO27WgIeLhtvrg6NP4dljWzGda2ucoGcOu-0A0J8PMjQI2LBubHCldC50Mwdu68QAPY5PC8LCCnsFimgAfb3GShvRT7JeK7sUX7erP_yMdX3KsfF4_sGkKiaXs5i4h7ky8m1BQJJ_B1CxG90aOOVTuCpKjIstAGUy1lxg8lAz6XkJy6XIsD2EdgqIqOqYyHTkNV56p903T3MFhwD9V8qewwwAO80J57lwgNjud0f8YPhD_nPDEAJGO-HfCCooDevkBVSrWxuwgg0pfHb_pA1bRWwZA4ZuB2QeYol93Cx3MAuOg1GnrAOjMmax6hmcEWU2btHkra8o9yCpqv-enQ6_tstD2mc9MZ4KNedDHc-tgT2EDDekjl5KyyiJtuy3r6cf2OzJUqgxjSnafLGmHF8ZbZuxEe62Ph9b0RitdgNL4lYMx9NATUrSGDuRsqpAyiKwOCftzzr1Gkn2qXpzUHOLk4-KqZl-JVB6frYX81XV08QBNUE4FZNtbJW6JvHqNhFZskE888hibdR7l_jlEG7DCu5sG2yauq51sUbolHK6aMPVTrAmmCwI9t8YTKrV_7zv6lz5hy7dTQANoJ9rKXi7yCyygNGLHawOSNWoztvNTiE3_TFG6Y6Yler8BWiYVPaouAnSyn4u1cNJuPeyMVz9Fy3TZmUAdzhmXDOX9olzq_5X_Xt0_P5OaE5qj6VJ4Sn2cL1MQDTFHuqTppGKBbwltPhwdSLwz2_dCI96jdLETcoa_JXhJNkFWKrGyHpliWnT4LIDoEaEw9ey5Vu-gKh7GLg0_r_4qdWAzBXDhUbBVmsKdAB2G43dDsRzDAF8WRbQyHbYEDl0xXwRIP951CCeoRCw_jfzGYJoEKxWWdrIsKSc5T5-8Wvri0A17xVCA19Q0hPA2oIIGEYgyyBo94K9sSbEloNXdrwi9igibpCEpEwfJcu0WODDL7Xchxao5SoxSGeoMMkX6h5njkjN9qjDU3MpHZE2UIekTVcIgV1XZjcS3eozFj89ovEvVmflOJJqK7CH4XyPiSVfCUQh1JtY9VWfoih-T4-Gh6crREf97OEd1KtqkZ0kGu59bUz95xRSB9gUxdDK7l8kG6Ep7zeIuxM2PRrcbYUpe-1Lmv6bD6zzxidQgejokTsBmqxi0m_PwNsukB5bNDyJlc7zU_7eHJC1eilHEACaJqrxVRB0EhIU7DKtFA_ayMAixj57HxfwXuusZoniShfweA6G4or_OA4rpH6f1m1UIC0aLUPh3JARq3oVwBPU5iDv6GZWhmyzHPDt6GbGVVRLqpLszCmBnOyMs3QZEKrCWr5mHO8mB5BuA",
+    "gps_coordinates": {
+      "latitude": 45.527937593665776,
+      "longitude": -122.67917633056639
+    }
+  },
+  "local_results": {
+    "places": [
+      {
+        "position": 1,
+        "rating": 4.9,
+        "reviews": 638,
+        "reviews_original": "(638)",
+        "description": "\"My results look so natural, yet stunning.\"",
+        "links": {
+          "website": "https://www.skinbylovely.com/",
+          "directions": "https://www.google.com/maps/dir//Skin+by+Lovely,+2055+NW+Savier+St+Suite+300,+Portland,+OR+97209/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x54950a0289ef05e5:0x41d057fb4df88810?sa=X&ved=2ahUKEwjV-ouG5J6WAxXE_8kDHTvVBwcQ48ADegQIGBAA&hl=en&gl=us",
+          "schedule": "https://booking.skinbylovely.com/webstoreNew/services/93987313-a323-496b-961c-a2c0b2718679?merchantId=93987313-a323-496b-961c-a2c0b2718679&booking_source=booknow&booking_medium=google&rwg_token=AE37R_ijwAXV4oh5uOOSQN200PsPBMp3-gNbBv3NRagSliMVDnYoxnppuoMsEjVckwyl_5Zh2Q7NZebNnjd14KZ00ndre5DhwA%3D%3D&source=cat"
+        },
+        "place_id": "4742387144477673488",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=4742387144477673488&q=sculptra+portland&start=0",
+        "provider_id": "/g/1q63cm5bq",
+        "gps_coordinates": {
+          "latitude": 45.53529,
+          "longitude": -122.69409
+        },
+        "title": "Skin by Lovely",
+        "type": "Skin care clinic",
+        "address": "Portland, OR",
+        "phone": "(971) 303-8060",
+        "hours": "Closes soon · 5 PM"
+      },
+      {
+        "position": 2,
+        "rating": 5,
+        "reviews": 109,
+        "reviews_original": "(109)",
+        "links": {
+          "website": "https://elevatedwithelana.com/?utm_source=Google&utm_medium=GBP&utm_campaign=website_clicks",
+          "directions": "https://www.google.com/maps/dir//Elevated+Aesthetics+with+Elana,+107+SE+Washington+St+%23145,+Portland,+OR+97214/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x5495a1188cfd1a4f:0x4d60ff035f919f4d?sa=X&ved=2ahUKEwjV-ouG5J6WAxXE_8kDHTvVBwcQ48ADegQIFxAA&hl=en&gl=us"
+        },
+        "place_id": "5575736728638037837",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=5575736728638037837&q=sculptra+portland&start=0",
+        "provider_id": "/g/11y73mmwxr",
+        "gps_coordinates": {
+          "latitude": 45.519026,
+          "longitude": -122.664296
+        },
+        "title": "Elevated Aesthetics with Elana",
+        "type": "Medical spa",
+        "address": "Portland, OR",
+        "phone": "(971) 266-3205",
+        "hours": "Open · Closes 6 PM",
+        "extensions": [
+          "Provides: Sculptra treatments"
+        ]
+      },
+      {
+        "position": 3,
+        "rating": 4.9,
+        "reviews": 49,
+        "reviews_original": "(49)",
+        "links": {
+          "website": "https://www.mdbeautylab.com/?utm_source=GMBlisting&utm_medium=organic&utm_campaign=gmb",
+          "directions": "https://www.google.com/maps/dir//MD+Beauty+Lab,+1200+NW+Naito+Pkwy+Unit+330,+Portland,+OR+97209/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x5495a7f1e2e3a979:0x2e7618fa216b6ea1?sa=X&ved=2ahUKEwjV-ouG5J6WAxXE_8kDHTvVBwcQ48ADegQIFhAA&hl=en&gl=us"
+        },
+        "place_id": "3347890835578121889",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=3347890835578121889&q=sculptra+portland&start=0",
+        "provider_id": "/g/11vf2l7tb7",
+        "gps_coordinates": {
+          "latitude": 45.531201,
+          "longitude": -122.676198
+        },
+        "title": "MD Beauty Lab",
+        "type": "Skin care clinic",
+        "address": "Portland, OR",
+        "phone": "(503) 855-6001",
+        "hours": "Closes soon · 5 PM",
+        "extensions": [
+          "Provides: Sculptra treatments"
+        ]
+      }
+    ],
+    "more_locations_link": "https://www.google.com/search?q=sculptra+portland&sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnu4GXmw0Ncl0Ov7v7ns59xzcn7y9A:1786664532012&udm=1&lsack=U1Z-apWFPMT_p84Pu6qfOA&sa=X&ved=2ahUKEwjV-ouG5J6WAxXE_8kDHTvVBwcQjGp6BAggEAA"
+  },
+  "related_questions": [
+    {
+      "question": "How much should I pay for Sculptra?",
+      "type": "ai_overview",
+      "page_token": "3cQQO3icHdBRbtowGABg7TI8FjsBpiChCUPikmFn-XGc4JcpdoBATGJGWqBvvUtP1dO02gk-6Xv_sMe2-fzR133vrtPh8Ha7PR267mB3T6Y7D8vrozVDU1qrS9NMJz8n-NfezMKXkCwuK5JmzskloI2oilS6e3lEfiIIbMJ-qXB90TiwTMw9hSrB6JgrL15xoV7WWRQxG5_KiHTQykhmPTM4OIlwhYBW6xIbH_xmJCmstYw3srU8RbAUErZldh3lC_yqveAP2Pld-ZVTz4AYdeO8JWIr6kLgOdZIxnlkrxwB083924SL8ca1DvtCZ27BMfN47n7ziPnrfOTt5BznWT1JKG_DWkkmu35bkAIs4TIKbskS0kqou2oCQo8xgWf-SHIFWVh7VduMNE4f8o2hDQWSeXbFTkDNuaZJ4WCwN68zf_B_c_Z3f-6n7l93-AIkrn5b",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=3cQQO3icHdBRbtowGABg7TI8FjsBpiChCUPikmFn-XGc4JcpdoBATGJGWqBvvUtP1dO02gk-6Xv_sMe2-fzR133vrtPh8Ha7PR267mB3T6Y7D8vrozVDU1qrS9NMJz8n-NfezMKXkCwuK5JmzskloI2oilS6e3lEfiIIbMJ-qXB90TiwTMw9hSrB6JgrL15xoV7WWRQxG5_KiHTQykhmPTM4OIlwhYBW6xIbH_xmJCmstYw3srU8RbAUErZldh3lC_yqveAP2Pld-ZVTz4AYdeO8JWIr6kLgOdZIxnlkrxwB083924SL8ca1DvtCZ27BMfN47n7ziPnrfOTt5BznWT1JKG_DWkkmu35bkAIs4TIKbskS0kqou2oCQo8xgWf-SHIFWVh7VduMNE4f8o2hDQWSeXbFTkDNuaZJ4WCwN68zf_B_c_Z3f-6n7l93-AIkrn5b",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJTbWxVTkhSSllrcHRla2h1YlRScFZsWldYMkpOYlV4alkyMUhTRVUxVkdneFlTMWhZbVpNTUUxM2JXVndZMjgwYlZScE1XTjZYMFkxZEUxU09VZERaM0V6V0ZSTGJUZzBZalJuTTFsUWNsaENRelJpUjBSd01EUnFlbGxsYTFkRVFSSVdWVEZhTFdGd1YwWlFUVlJmY0RnMFVIVTJjV1pQUVJvaVFVUnpjamxtVVVGYVdHbzRhM3BJU0RReWVsQjBUblJNZHpOd2EwcEtkbU0yWnciLCJmY3YiOiIzIiwiZWkiOiJVMVotYXBXRlBNVF9wODRQdTZxZk9BIiwicWMiOiJDaEZ6WTNWc2NIUnlZU0J3YjNKMGJHRnVaQkFBR0FGOWFXWXBQdyIsInF1ZXN0aW9uIjoiSG93IG11Y2ggc2hvdWxkIEkgcGF5IGZvciBTY3VscHRyYT8iLCJsayI6IkdpSm9iM2NnYlhWamFDQnphRzkxYkdRZ2FTQndZWGtnWm05eUlITmpkV3h3ZEhKaCIsImJzIjoiYzNXT093dkNNQUNFY2Mza0tQSEItUmgxS1hTVVRvTFYwY0U1dEdrVGFKdVNCNkhfM2xTMEZrVnV2SV92amx6SjlxdzhhcGNKR0tGY2xTTkZ5em9VU3VPV3VhcTFtaVhSam03RUZ5WUh6THd3Y2lIN3UyQVcwc0FLanZnUUF1MHFEbFpZcnVHTWJNcVJsZEpaakQ1UHhrc3JQcTRqV2FSbVlPR1ZEbTF2clZYRHV5UmEwbm1ZTVg5NmNpTHI4WlZjLWNiSW5FTVZvMzNRbFFfUUxfTFdUaWNQIiwiaWQiOiJmY19VMVotYXBXRlBNVF9wODRQdTZxZk9BXzYifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJTbWxVTkhSSllrcHRla2h1YlRScFZsWldYMkpOYlV4alkyMUhTRVUxVkdneFlTMWhZbVpNTUUxM2JXVndZMjgwYlZScE1XTjZYMFkxZEUxU09VZERaM0V6V0ZSTGJUZzBZalJuTTFsUWNsaENRelJpUjBSd01EUnFlbGxsYTFkRVFSSVdWVEZhTFdGd1YwWlFUVlJmY0RnMFVIVTJjV1pQUVJvaVFVUnpjamxtVVVGYVdHbzRhM3BJU0RReWVsQjBUblJNZHpOd2EwcEtkbU0yWnciLCJmY3YiOiIzIiwiZWkiOiJVMVotYXBXRlBNVF9wODRQdTZxZk9BIiwicWMiOiJDaEZ6WTNWc2NIUnlZU0J3YjNKMGJHRnVaQkFBR0FGOWFXWXBQdyIsInF1ZXN0aW9uIjoiSG93IG11Y2ggc2hvdWxkIEkgcGF5IGZvciBTY3VscHRyYT8iLCJsayI6IkdpSm9iM2NnYlhWamFDQnphRzkxYkdRZ2FTQndZWGtnWm05eUlITmpkV3h3ZEhKaCIsImJzIjoiYzNXT093dkNNQUNFY2Mza0tQSEItUmgxS1hTVVRvTFYwY0U1dEdrVGFKdVNCNkhfM2xTMEZrVnV2SV92amx6SjlxdzhhcGNKR0tGY2xTTkZ5em9VU3VPV3VhcTFtaVhSam03RUZ5WUh6THd3Y2lIN3UyQVcwc0FLanZnUUF1MHFEbFpZcnVHTWJNcVJsZEpaakQ1UHhrc3JQcTRqV2FSbVlPR1ZEbTF2clZYRHV5UmEwbm1ZTVg5NmNpTHI4WlZjLWNiSW5FTVZvMzNRbFFfUUxfTFdUaWNQIiwiaWQiOiJmY19VMVotYXBXRlBNVF9wODRQdTZxZk9BXzYifQ%3D%3D"
+    },
+    {
+      "question": "What is the 5-5-5 rule after using Sculptra?",
+      "type": "ai_overview",
+      "page_token": "0yyjFHicHdBLUsIwAADQ8TIspaEUKTOMYyUUqoQhza_ZOG0iv6QfbbSUnXfxVJ5Gxwu8xfv6tqfK_Ny4o3NNOxsOu667PdT1wb7eqroc5m1fqaHKrS1yZWaTuwm436s5_IDR49s62tGmYQvskZjhLUNn5Sdnbal7ZqgjAp0KgxCmSUbPuM9FIwqyDDIPSVbV44JNr6iSPI8bTOEh0DCwJAV9Stj7ZiHfchCOmQnXiuCYsvAiRpZJQQNlLkTZpEMceZzrJxS3Xro0jonjBFsd4FLGuAyFjGGfmXakIF7pHhwzgvvCSqj51Ge8iYWvUwITP_PlSfjS2wHjdtXDKKNhBY-SbVjtMhEJbCPElmG3XeCdJvIiTRjFpyTCK9RvuUw1gNditQZ8Zdmf5yQFlkJgN7z18rJJtyKJBnv1OfcH_5vzl33pZs17ffgF7QmBVA",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=0yyjFHicHdBLUsIwAADQ8TIspaEUKTOMYyUUqoQhza_ZOG0iv6QfbbSUnXfxVJ5Gxwu8xfv6tqfK_Ny4o3NNOxsOu667PdT1wb7eqroc5m1fqaHKrS1yZWaTuwm436s5_IDR49s62tGmYQvskZjhLUNn5Sdnbal7ZqgjAp0KgxCmSUbPuM9FIwqyDDIPSVbV44JNr6iSPI8bTOEh0DCwJAV9Stj7ZiHfchCOmQnXiuCYsvAiRpZJQQNlLkTZpEMceZzrJxS3Xro0jonjBFsd4FLGuAyFjGGfmXakIF7pHhwzgvvCSqj51Ge8iYWvUwITP_PlSfjS2wHjdtXDKKNhBY-SbVjtMhEJbCPElmG3XeCdJvIiTRjFpyTCK9RvuUw1gNditQZ8Zdmf5yQFlkJgN7z18rJJtyKJBnv1OfcH_5vzl33pZs17ffgF7QmBVA",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJTbWxVTkhSSllrcHRla2h1YlRScFZsWldYMkpOYlV4alkyMUhTRVUxVkdneFlTMWhZbVpNTUUxM2JXVndZMjgwYlZScE1XTjZYMFkxZEUxU09VZERaM0V6V0ZSTGJUZzBZalJuTTFsUWNsaENRelJpUjBSd01EUnFlbGxsYTFkRVFSSVdWVEZhTFdGd1YwWlFUVlJmY0RnMFVIVTJjV1pQUVJvaVFVUnpjamxtVVVGYVdHbzRhM3BJU0RReWVsQjBUblJNZHpOd2EwcEtkbU0yWnciLCJmY3YiOiIzIiwiZWkiOiJVMVotYXBXRlBNVF9wODRQdTZxZk9BIiwicWMiOiJDaEZ6WTNWc2NIUnlZU0J3YjNKMGJHRnVaQkFBR0FGOWFXWXBQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgNS01LTUgcnVsZSBhZnRlciB1c2luZyBTY3VscHRyYT8iLCJsayI6ImM1T1NNRlVBd2FMU25GU0Y4c3lTRElYaTVOS2NncEtpUkFBIiwiYnMiOiJjM1dPT3d2Q01BQ0VjYzNrS1BIQi1SaDFLWFNVVG9MVjBjRTV0R2tUYUp1U0I2SF8zbFMwRmtWdXZJX3ZqbHpKOXF3OGFwY0pHS0ZjbFNORnl6b1VTdU9XdWFxMW1pWFJqbTdFRnlZSHpMd3djaUg3dTJBVzBzQUtqdmdRQXUwcURsWllydUdNYk1xUmxkSlpqRDVQeGtzclBxNGpXYVJtWU9HVkRtMXZyVlhEdXlSYTBubVlNWDk2Y2lMcjhaVmMtY2JJbkVNVm8zM1FsUV9RTF9MV1RpY1AiLCJpZCI6ImZjX1UxWi1hcFdGUE1UX3A4NFB1NnFmT0FfNiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJTbWxVTkhSSllrcHRla2h1YlRScFZsWldYMkpOYlV4alkyMUhTRVUxVkdneFlTMWhZbVpNTUUxM2JXVndZMjgwYlZScE1XTjZYMFkxZEUxU09VZERaM0V6V0ZSTGJUZzBZalJuTTFsUWNsaENRelJpUjBSd01EUnFlbGxsYTFkRVFSSVdWVEZhTFdGd1YwWlFUVlJmY0RnMFVIVTJjV1pQUVJvaVFVUnpjamxtVVVGYVdHbzRhM3BJU0RReWVsQjBUblJNZHpOd2EwcEtkbU0yWnciLCJmY3YiOiIzIiwiZWkiOiJVMVotYXBXRlBNVF9wODRQdTZxZk9BIiwicWMiOiJDaEZ6WTNWc2NIUnlZU0J3YjNKMGJHRnVaQkFBR0FGOWFXWXBQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgNS01LTUgcnVsZSBhZnRlciB1c2luZyBTY3VscHRyYT8iLCJsayI6ImM1T1NNRlVBd2FMU25GU0Y4c3lTRElYaTVOS2NncEtpUkFBIiwiYnMiOiJjM1dPT3d2Q01BQ0VjYzNrS1BIQi1SaDFLWFNVVG9MVjBjRTV0R2tUYUp1U0I2SF8zbFMwRmtWdXZJX3ZqbHpKOXF3OGFwY0pHS0ZjbFNORnl6b1VTdU9XdWFxMW1pWFJqbTdFRnlZSHpMd3djaUg3dTJBVzBzQUtqdmdRQXUwcURsWllydUdNYk1xUmxkSlpqRDVQeGtzclBxNGpXYVJtWU9HVkRtMXZyVlhEdXlSYTBubVlNWDk2Y2lMcjhaVmMtY2JJbkVNVm8zM1FsUV9RTF9MV1RpY1AiLCJpZCI6ImZjX1UxWi1hcFdGUE1UX3A4NFB1NnFmT0FfNiJ9"
+    },
+    {
+      "question": "Is Sculptra worth the money?",
+      "type": "ai_overview",
+      "page_token": "04Vq83icHdDBboIwHIDx7GU8ChV1m4lZhrYIExYK_xa5LFhUkFKawUS57V32VHuamV2_5Hf5vn9kqarfB150nW4XhtH3_fjUNCd5GIumNrL2poQhMin3magW88c5ejmKJW5be9X0dghaszU1o8nTFYYU7U2WgGI-3aTRlntf-4nUgDzGSPCZSaoolytIaBnWdJcyv_fNbsoQyQDAyk2CaYXW21j6Ea-GHDPJlPYCVJRM2W-7ijbRYF8jk_EcFz0MNBADvdBzXlKzuOXOrqP1c5uCJuAwdVCiT6ziPeau5VdpEZ5zlk4I-IlNfWgjIuHKS1QIkjuAESTW6zQgNgoUqWMTZ25FsLDcWSrDe3NnYhNknHv07tcUk0s4yCSSMMmYtmJHjI7isrRG_8OWH8e6W-jP5vQHO7d4PQ",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=04Vq83icHdDBboIwHIDx7GU8ChV1m4lZhrYIExYK_xa5LFhUkFKawUS57V32VHuamV2_5Hf5vn9kqarfB150nW4XhtH3_fjUNCd5GIumNrL2poQhMin3magW88c5ejmKJW5be9X0dghaszU1o8nTFYYU7U2WgGI-3aTRlntf-4nUgDzGSPCZSaoolytIaBnWdJcyv_fNbsoQyQDAyk2CaYXW21j6Ea-GHDPJlPYCVJRM2W-7ijbRYF8jk_EcFz0MNBADvdBzXlKzuOXOrqP1c5uCJuAwdVCiT6ziPeau5VdpEZ5zlk4I-IlNfWgjIuHKS1QIkjuAESTW6zQgNgoUqWMTZ25FsLDcWSrDe3NnYhNknHv07tcUk0s4yCSSMMmYtmJHjI7isrRG_8OWH8e6W-jP5vQHO7d4PQ",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJTbWxVTkhSSllrcHRla2h1YlRScFZsWldYMkpOYlV4alkyMUhTRVUxVkdneFlTMWhZbVpNTUUxM2JXVndZMjgwYlZScE1XTjZYMFkxZEUxU09VZERaM0V6V0ZSTGJUZzBZalJuTTFsUWNsaENRelJpUjBSd01EUnFlbGxsYTFkRVFSSVdWVEZhTFdGd1YwWlFUVlJmY0RnMFVIVTJjV1pQUVJvaVFVUnpjamxtVVVGYVdHbzRhM3BJU0RReWVsQjBUblJNZHpOd2EwcEtkbU0yWnciLCJmY3YiOiIzIiwiZWkiOiJVMVotYXBXRlBNVF9wODRQdTZxZk9BIiwicWMiOiJDaEZ6WTNWc2NIUnlZU0J3YjNKMGJHRnVaQkFBR0FGOWFXWXBQdyIsInF1ZXN0aW9uIjoiSXMgU2N1bHB0cmEgd29ydGggdGhlIG1vbmV5PyIsImxrIjoiR2h0cGN5QnpZM1ZzY0hSeVlTQjNiM0owYUNCMGFHVWdiVzl1WlhrIiwiYnMiOiJjM1dPT3d2Q01BQ0VjYzNrS1BIQi1SaDFLWFNVVG9MVjBjRTV0R2tUYUp1U0I2SF8zbFMwRmtWdXZJX3ZqbHpKOXF3OGFwY0pHS0ZjbFNORnl6b1VTdU9XdWFxMW1pWFJqbTdFRnlZSHpMd3djaUg3dTJBVzBzQUtqdmdRQXUwcURsWllydUdNYk1xUmxkSlpqRDVQeGtzclBxNGpXYVJtWU9HVkRtMXZyVlhEdXlSYTBubVlNWDk2Y2lMcjhaVmMtY2JJbkVNVm8zM1FsUV9RTF9MV1RpY1AiLCJpZCI6ImZjX1UxWi1hcFdGUE1UX3A4NFB1NnFmT0FfNiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJTbWxVTkhSSllrcHRla2h1YlRScFZsWldYMkpOYlV4alkyMUhTRVUxVkdneFlTMWhZbVpNTUUxM2JXVndZMjgwYlZScE1XTjZYMFkxZEUxU09VZERaM0V6V0ZSTGJUZzBZalJuTTFsUWNsaENRelJpUjBSd01EUnFlbGxsYTFkRVFSSVdWVEZhTFdGd1YwWlFUVlJmY0RnMFVIVTJjV1pQUVJvaVFVUnpjamxtVVVGYVdHbzRhM3BJU0RReWVsQjBUblJNZHpOd2EwcEtkbU0yWnciLCJmY3YiOiIzIiwiZWkiOiJVMVotYXBXRlBNVF9wODRQdTZxZk9BIiwicWMiOiJDaEZ6WTNWc2NIUnlZU0J3YjNKMGJHRnVaQkFBR0FGOWFXWXBQdyIsInF1ZXN0aW9uIjoiSXMgU2N1bHB0cmEgd29ydGggdGhlIG1vbmV5PyIsImxrIjoiR2h0cGN5QnpZM1ZzY0hSeVlTQjNiM0owYUNCMGFHVWdiVzl1WlhrIiwiYnMiOiJjM1dPT3d2Q01BQ0VjYzNrS1BIQi1SaDFLWFNVVG9MVjBjRTV0R2tUYUp1U0I2SF8zbFMwRmtWdXZJX3ZqbHpKOXF3OGFwY0pHS0ZjbFNORnl6b1VTdU9XdWFxMW1pWFJqbTdFRnlZSHpMd3djaUg3dTJBVzBzQUtqdmdRQXUwcURsWllydUdNYk1xUmxkSlpqRDVQeGtzclBxNGpXYVJtWU9HVkRtMXZyVlhEdXlSYTBubVlNWDk2Y2lMcjhaVmMtY2JJbkVNVm8zM1FsUV9RTF9MV1RpY1AiLCJpZCI6ImZjX1UxWi1hcFdGUE1UX3A4NFB1NnFmT0FfNiJ9"
+    },
+    {
+      "question": "What is the downside of Sculptra?",
+      "type": "ai_overview",
+      "page_token": "jTqGh3icHdBfboIwHADg7DI-aoHppolZwgQRQ00rLaUvC7b-5QdF7YbwtrvsVDvNkn1H-L5_4FyXv0_2ZG1zn41GbdsOj8YcYT9UphoV965WI1UA7ApVziYvE-ftoObBZ-C_X1c-YU3DFxRtBb8y4VsWxeEWTEtAOxsWr4n76u28HBXpCsk-afOsueXldClZeNtxSAizDa7oYxeGqYx4R3q-UDWulStN6oCrl_hCy_Ba9KxLsjgXPU3SHm8VOoEU8iScI5KBHfNedZTrDJfBM0ZjwpA0ew4ezjCwWmNcxYl2SUv7-JDC1FJHZ4zLWLEcMZdZHoUXKuBCRAwcWRqcJE-4sbnwBQUf83DabhaU6FQ-ZDn1l-fYpxHuNpnccubUhfuwKeh-E2GrkJ5kSzC00mta0oA6vjc4qK-5N_jfnH8cKjtrbub4B9IDgxE",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=jTqGh3icHdBfboIwHADg7DI-aoHppolZwgQRQ00rLaUvC7b-5QdF7YbwtrvsVDvNkn1H-L5_4FyXv0_2ZG1zn41GbdsOj8YcYT9UphoV965WI1UA7ApVziYvE-ftoObBZ-C_X1c-YU3DFxRtBb8y4VsWxeEWTEtAOxsWr4n76u28HBXpCsk-afOsueXldClZeNtxSAizDa7oYxeGqYx4R3q-UDWulStN6oCrl_hCy_Ba9KxLsjgXPU3SHm8VOoEU8iScI5KBHfNedZTrDJfBM0ZjwpA0ew4ezjCwWmNcxYl2SUv7-JDC1FJHZ4zLWLEcMZdZHoUXKuBCRAwcWRqcJE-4sbnwBQUf83DabhaU6FQ-ZDn1l-fYpxHuNpnccubUhfuwKeh-E2GrkJ5kSzC00mta0oA6vjc4qK-5N_jfnH8cKjtrbub4B9IDgxE",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJTbWxVTkhSSllrcHRla2h1YlRScFZsWldYMkpOYlV4alkyMUhTRVUxVkdneFlTMWhZbVpNTUUxM2JXVndZMjgwYlZScE1XTjZYMFkxZEUxU09VZERaM0V6V0ZSTGJUZzBZalJuTTFsUWNsaENRelJpUjBSd01EUnFlbGxsYTFkRVFSSVdWVEZhTFdGd1YwWlFUVlJmY0RnMFVIVTJjV1pQUVJvaVFVUnpjamxtVVVGYVdHbzRhM3BJU0RReWVsQjBUblJNZHpOd2EwcEtkbU0yWnciLCJmY3YiOiIzIiwiZWkiOiJVMVotYXBXRlBNVF9wODRQdTZxZk9BIiwicWMiOiJDaEZ6WTNWc2NIUnlZU0J3YjNKMGJHRnVaQkFBR0FGOWFXWXBQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgZG93bnNpZGUgb2YgU2N1bHB0cmE/IiwibGsiOiJHaDUzYUdGMGN5QjBhR1VnWkc5M2JuTnBaR1VnYjJZZ2MyTjFiSEIwY21FIiwiYnMiOiJjM1dPT3d2Q01BQ0VjYzNrS1BIQi1SaDFLWFNVVG9MVjBjRTV0R2tUYUp1U0I2SF8zbFMwRmtWdXZJX3ZqbHpKOXF3OGFwY0pHS0ZjbFNORnl6b1VTdU9XdWFxMW1pWFJqbTdFRnlZSHpMd3djaUg3dTJBVzBzQUtqdmdRQXUwcURsWllydUdNYk1xUmxkSlpqRDVQeGtzclBxNGpXYVJtWU9HVkRtMXZyVlhEdXlSYTBubVlNWDk2Y2lMcjhaVmMtY2JJbkVNVm8zM1FsUV9RTF9MV1RpY1AiLCJpZCI6ImZjX1UxWi1hcFdGUE1UX3A4NFB1NnFmT0FfNiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJTbWxVTkhSSllrcHRla2h1YlRScFZsWldYMkpOYlV4alkyMUhTRVUxVkdneFlTMWhZbVpNTUUxM2JXVndZMjgwYlZScE1XTjZYMFkxZEUxU09VZERaM0V6V0ZSTGJUZzBZalJuTTFsUWNsaENRelJpUjBSd01EUnFlbGxsYTFkRVFSSVdWVEZhTFdGd1YwWlFUVlJmY0RnMFVIVTJjV1pQUVJvaVFVUnpjamxtVVVGYVdHbzRhM3BJU0RReWVsQjBUblJNZHpOd2EwcEtkbU0yWnciLCJmY3YiOiIzIiwiZWkiOiJVMVotYXBXRlBNVF9wODRQdTZxZk9BIiwicWMiOiJDaEZ6WTNWc2NIUnlZU0J3YjNKMGJHRnVaQkFBR0FGOWFXWXBQdyIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgZG93bnNpZGUgb2YgU2N1bHB0cmE%2FIiwibGsiOiJHaDUzYUdGMGN5QjBhR1VnWkc5M2JuTnBaR1VnYjJZZ2MyTjFiSEIwY21FIiwiYnMiOiJjM1dPT3d2Q01BQ0VjYzNrS1BIQi1SaDFLWFNVVG9MVjBjRTV0R2tUYUp1U0I2SF8zbFMwRmtWdXZJX3ZqbHpKOXF3OGFwY0pHS0ZjbFNORnl6b1VTdU9XdWFxMW1pWFJqbTdFRnlZSHpMd3djaUg3dTJBVzBzQUtqdmdRQXUwcURsWllydUdNYk1xUmxkSlpqRDVQeGtzclBxNGpXYVJtWU9HVkRtMXZyVlhEdXlSYTBubVlNWDk2Y2lMcjhaVmMtY2JJbkVNVm8zM1FsUV9RTF9MV1RpY1AiLCJpZCI6ImZjX1UxWi1hcFdGUE1UX3A4NFB1NnFmT0FfNiJ9"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "SCULPTRA® Aesthetic in Portland, OR",
+      "link": "https://www.portlandplasticsurgerygroup.com/mdbeautylab/sculptra-aesthetic/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.portlandplasticsurgerygroup.com/mdbeautylab/sculptra-aesthetic/&ved=2ahUKEwjV-ouG5J6WAxXE_8kDHTvVBwcQFnoECCYQAQ",
+      "displayed_link": "https://www.portlandplasticsurgerygroup.com › sculptra-...",
+      "thumbnail": "https://serpapi.com/searches/6a7e5652de1f33d73663d793/images/qjZRDLNkVFwCgjmnfwHUkpuB3ScVx4op21MqZyeCAMI.jpeg",
+      "snippet": "Sculptra Aesthetic is an injectable product that works by stimulating new collagen growth in the deep layers of the skin, resulting in long-lasting improvements",
+      "snippet_highlighted_words": [
+        "Sculptra Aesthetic is an injectable product"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Sculptra Aesthetic is an injectable product that works by stimulating new collagen growth in the deep layers of the skin, resulting in long-lasting improvements",
+          "source_info_link": "https://www.portlandplasticsurgerygroup.com/mdbeautylab/sculptra-aesthetic/"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.portlandplasticsurgerygroup.com/mdbeautylab/sculptra-aesthetic/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.portlandplasticsurgerygroup.com%2Fmdbeautylab%2Fsculptra-aesthetic%2F",
+      "source": "Portland Plastic Surgery Group"
+    },
+    {
+      "position": 2,
+      "title": "Sculptra - Portland Med Spa",
+      "link": "https://freshfacesrx.com/sculptra/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://freshfacesrx.com/sculptra/&ved=2ahUKEwjV-ouG5J6WAxXE_8kDHTvVBwcQFnoECCMQAQ",
+      "displayed_link": "https://freshfacesrx.com › sculptra",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAJ1BMVEVHcEy_qny_q3y_qny_qny_q3y_q3y_qny_q3y_q3y_qXy_qny_q3xQHUNAAAAADHRSTlMAS5EZbeqoXNS6Dy1j2Hk4AAAAl0lEQVQokX2R2RJDIQhDFVFc-P_vrb2LUoHmxRnPJBIMQWpQcEXM4DHkqWKzyJdMb-JH0YD1heyG2sFtQ20VjIc3zlfnKv7Cn1hVpgqoBsLN5AYTAlAPWRgjAF4jl_umrS0g3GeVhufVfcGBCjtqeFZUfYbF8J3XSM6rTHdDTes2TuUDJvdT1OZT9tkUrPJdsSmC1goK9AHUxBFtOVjf1QAAAABJRU5ErkJggg.png",
+      "snippet": "Sculptra® is an injectable biostimulator made with poly-L-lactic acid (PLLA), which acts to stimulate collagen synthesis in the skin.",
+      "snippet_highlighted_words": [
+        "Sculptra® is an injectable biostimulator"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Sculptra® is an injectable biostimulator made with poly-L-lactic acid (PLLA), which acts to stimulate collagen synthesis in the skin.",
+          "source_info_link": "https://freshfacesrx.com/sculptra/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAJ1BMVEVHcEy_qny_q3y_qny_qny_q3y_q3y_qny_q3y_q3y_qXy_qny_q3xQHUNAAAAADHRSTlMAS5EZbeqoXNS6Dy1j2Hk4AAAAl0lEQVQokX2R2RJDIQhDFVFc-P_vrb2LUoHmxRnPJBIMQWpQcEXM4DHkqWKzyJdMb-JH0YD1heyG2sFtQ20VjIc3zlfnKv7Cn1hVpgqoBsLN5AYTAlAPWRgjAF4jl_umrS0g3GeVhufVfcGBCjtqeFZUfYbF8J3XSM6rTHdDTes2TuUDJvdT1OZT9tkUrPJdsSmC1goK9AHUxBFtOVjf1QAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://freshfacesrx.com/sculptra/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ffreshfacesrx.com%2Fsculptra%2F",
+      "source": "Fresh Faces RX"
+    },
+    {
+      "position": 3,
+      "title": "Sculptra® Collagen-Building Treatment in Portland ...",
+      "link": "https://www.skinbylovely.com/services/sculptra/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.skinbylovely.com/services/sculptra/&ved=2ahUKEwjV-ouG5J6WAxXE_8kDHTvVBwcQFnoECCoQAQ",
+      "displayed_link": "https://www.skinbylovely.com › Services",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbn0WWrCslIk11U-72epMTwtcYsvXWnnfBkBsrZh2X68YMI4RYQkDH&usqp=CAE&s",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEX____49PTq3N7iz9Lw5uj9_Pzy6uv38vKyeoK6ipG8jZS5h4_FnaPZwMP07e6-kZi3g4vdx8rIo6jNrLDRs7fEm6Hj0dP8wbDeAAAAe0lEQVR4Ad3MhQECMAwEwK-7y_6j4k4GgKs3gv_CGB64kApM69ufsc674GPK0KWGWpt8Su_OHzlXRzjeisKzXM_RY_y4qsQrXa7ho4IPsl-jYeKIaNz1l8pS_TrGasI3CiK4KEHYwU1QdPU1g-J9MKCIWkCLQYGkEn7XAYQHBWN-ng3vAAAAAElFTkSuQmCC.png",
+      "snippet": "Sculptra® at Skin by Lovely rebuilds your own collagen for gradual, natural-looking firmness that lasts up to two years. Schedule Now 877.568.3594",
+      "snippet_highlighted_words": [
+        "rebuilds your own collagen for gradual, natural-looking firmness"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Sculptra® at Skin by Lovely rebuilds your own collagen for gradual, natural-looking firmness that lasts up to two years. Schedule Now 877.568.3594",
+          "source_info_link": "https://www.skinbylovely.com/services/sculptra/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEX____49PTq3N7iz9Lw5uj9_Pzy6uv38vKyeoK6ipG8jZS5h4_FnaPZwMP07e6-kZi3g4vdx8rIo6jNrLDRs7fEm6Hj0dP8wbDeAAAAe0lEQVR4Ad3MhQECMAwEwK-7y_6j4k4GgKs3gv_CGB64kApM69ufsc674GPK0KWGWpt8Su_OHzlXRzjeisKzXM_RY_y4qsQrXa7ho4IPsl-jYeKIaNz1l8pS_TrGasI3CiK4KEHYwU1QdPU1g-J9MKCIWkCLQYGkEn7XAYQHBWN-ng3vAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.skinbylovely.com/services/sculptra/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.skinbylovely.com%2Fservices%2Fsculptra%2F",
+      "source": "Skin by Lovely"
+    },
+    {
+      "position": 4,
+      "title": "Sculptra in Portland, OR",
+      "link": "https://www.aurapdx.com/sculptra",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.aurapdx.com/sculptra&ved=2ahUKEwjV-ouG5J6WAxXE_8kDHTvVBwcQFnoECCsQAQ",
+      "displayed_link": "https://www.aurapdx.com › sculptra",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz9NhPvU2iL8LJXbk7k1mtVCUy7RtEwjeUK_vx6wbLawW0JtjHW1rk&usqp=CAE&s",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA3ElEQVR4AWL4jwcMM8kHmwF00CEMAjEMBdB5L9B4j8JLJF7hvbjgkPMKe-IU8tzU1JKJJZU1VZfMLJmp-GwHCUDAVPzXbG0BnVohT9fk557L-MRhLRegJjYKewRgja6Y1LgHgjqGDcC6va3oW-8LWcfYs3HfUVIms6yoDeVogSXk1tbQCS8Hi9sOCMpGq4nwLTsNMLmPdb1UTHZmxLMgDNyzaSife6qGv0co4iqUfmGmMJbKXsonuhhpJnKUUpRE0ckb1lKVuCwZUYtmrt_PNum__h5I7wMTQzgNAQBzx97L4h964QAAAABJRU5ErkJggg.png",
+      "snippet": "Sculptra in Portland at Aura Aesthetics gradually restores collagen, smooths wrinkles, and rejuvenates your skin. Book your consultation today.",
+      "snippet_highlighted_words": [
+        "Sculptra in Portland at Aura Aesthetics"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Sculptra in Portland at Aura Aesthetics gradually restores collagen, smooths wrinkles, and rejuvenates your skin. Book your consultation today.",
+          "source_info_link": "https://www.aurapdx.com/sculptra",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA3ElEQVR4AWL4jwcMM8kHmwF00CEMAjEMBdB5L9B4j8JLJF7hvbjgkPMKe-IU8tzU1JKJJZU1VZfMLJmp-GwHCUDAVPzXbG0BnVohT9fk557L-MRhLRegJjYKewRgja6Y1LgHgjqGDcC6va3oW-8LWcfYs3HfUVIms6yoDeVogSXk1tbQCS8Hi9sOCMpGq4nwLTsNMLmPdb1UTHZmxLMgDNyzaSife6qGv0co4iqUfmGmMJbKXsonuhhpJnKUUpRE0ckb1lKVuCwZUYtmrt_PNum__h5I7wMTQzgNAQBzx97L4h964QAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.aurapdx.com/sculptra&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.aurapdx.com%2Fsculptra",
+      "source": "Aura Aesthetics"
+    },
+    {
+      "position": 5,
+      "title": "Sculptra Treatments in Portland, Falmouth & Waterville",
+      "link": "https://www.cecofne.com/sculptra/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.cecofne.com/sculptra/&ved=2ahUKEwjV-ouG5J6WAxXE_8kDHTvVBwcQFnoECCQQAQ",
+      "displayed_link": "https://www.cecofne.com › sculptra",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAZlBMVEVNZ9NKZdJpftlHY9KvuelBXtFFYdKmsed0httbcta9xexEYNLN0_FeddaXpOOFlN9letjW2_M4WNC1vus9W9AhSc3m6vhXb9W5wuwyVM_c4PV4idvj5vdTbNT-__-NnOFvg9qhreUqJJQbAAAAnElEQVR4AaVTxQHDMBCrjGFmzv5DFt-W2-a-x4Lb7wFfXkhfhdK8wNiAb0EYxXyETPS1AqSeFTLL-KOxynkBirLiR-paNbyiqTN-JtquB8v35WA4n8nIb6imEHTCvDSuFD58144TsK6NAXQi4Jq9lVag6VJHgdytzoektDGhScZaO2HUCcBZ8knpOA0tiGvuKvSeATLzeS7EX7Z-ALs5BYRYLgIWAAAAAElFTkSuQmCC.png",
+      "snippet": "Sculptra collagen stimulator treatments in Portland, Sculptra uses poly-L-lactic acid (PLLA) to stimulate your body's own collagen production,",
+      "snippet_highlighted_words": [
+        "Sculptra collagen stimulator treatments in Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Sculptra collagen stimulator treatments in Portland, Sculptra uses poly-L-lactic acid (PLLA) to stimulate your body's own collagen production,",
+          "source_info_link": "https://www.cecofne.com/sculptra/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAZlBMVEVNZ9NKZdJpftlHY9KvuelBXtFFYdKmsed0httbcta9xexEYNLN0_FeddaXpOOFlN9letjW2_M4WNC1vus9W9AhSc3m6vhXb9W5wuwyVM_c4PV4idvj5vdTbNT-__-NnOFvg9qhreUqJJQbAAAAnElEQVR4AaVTxQHDMBCrjGFmzv5DFt-W2-a-x4Lb7wFfXkhfhdK8wNiAb0EYxXyETPS1AqSeFTLL-KOxynkBirLiR-paNbyiqTN-JtquB8v35WA4n8nIb6imEHTCvDSuFD58144TsK6NAXQi4Jq9lVag6VJHgdytzoektDGhScZaO2HUCcBZ8knpOA0tiGvuKvSeATLzeS7EX7Z-ALs5BYRYLgIWAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.cecofne.com/sculptra/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.cecofne.com%2Fsculptra%2F",
+      "source": "Cosmetic Enhancement Center of New England"
+    },
+    {
+      "position": 6,
+      "title": "Sculptra Aesthetic in Portland, OR",
+      "link": "https://www.drheatherfriedman.com/blog/sculptra-aesthetic-in-portland-or",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.drheatherfriedman.com/blog/sculptra-aesthetic-in-portland-or&ved=2ahUKEwjV-ouG5J6WAxXE_8kDHTvVBwcQFnoECCkQAQ",
+      "displayed_link": "https://www.drheatherfriedman.com › blog › sculptra-a...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAAAAABWESUoAAAA_0lEQVR4AazSIQzDIBAF0O-rJ-fmVeVUzVxNFT5TtSj0VN10FT5BNqmdQuJq8KYzJJgmJCykWQoTYIYidy8_BwBfWP8D5p0HK2Cz4DZdVQ5oeOgcYHxBdga4_hkVV6pToIjDdvQtCEvB8BqGKIA9GpWCZoU7-uYyknQG0_ZTFMD7yqZAgsRz36B8CkaYqGJwxLkd1LO3x1NQyO-JXtABuMpS4LHXtjvuHdBSRjvUiw_A4Eq9hwhtjvHMvddyEkKG1AAUWLi9U8M69KvD8_eq53rfSiFt4PQXuC0ucNbmvxyd6jxo5DkPsFQFoEtAXQpgJgXQic_wK9hWQv28SQAAALYmpbZ0fxJpAAAAAElFTkSuQmCC.png",
+      "date": "Feb 14, 2024",
+      "snippet": "Discover the power of Sculptra aesthetic, a bioregenerative treatment aimed at preserving youthful facial structure.",
+      "snippet_highlighted_words": [
+        "Sculptra aesthetic"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Discover the power of Sculptra aesthetic, a bioregenerative treatment aimed at preserving youthful facial structure.",
+          "source_info_link": "https://www.drheatherfriedman.com/blog/sculptra-aesthetic-in-portland-or",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAAAAABWESUoAAAA_0lEQVR4AazSIQzDIBAF0O-rJ-fmVeVUzVxNFT5TtSj0VN10FT5BNqmdQuJq8KYzJJgmJCykWQoTYIYidy8_BwBfWP8D5p0HK2Cz4DZdVQ5oeOgcYHxBdga4_hkVV6pToIjDdvQtCEvB8BqGKIA9GpWCZoU7-uYyknQG0_ZTFMD7yqZAgsRz36B8CkaYqGJwxLkd1LO3x1NQyO-JXtABuMpS4LHXtjvuHdBSRjvUiw_A4Eq9hwhtjvHMvddyEkKG1AAUWLi9U8M69KvD8_eq53rfSiFt4PQXuC0ucNbmvxyd6jxo5DkPsFQFoEtAXQpgJgXQic_wK9hWQv28SQAAALYmpbZ0fxJpAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.drheatherfriedman.com/blog/sculptra-aesthetic-in-portland-or&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.drheatherfriedman.com%2Fblog%2Fsculptra-aesthetic-in-portland-or",
+      "source": "Dr. Heather Friedman"
+    },
+    {
+      "position": 7,
+      "title": "TOP 10 BEST Sculptra in Portland, OR - Updated 2026",
+      "link": "https://www.yelp.com/search?find_desc=Sculptra&find_loc=Portland%2C+OR",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.yelp.com/search%3Ffind_desc%3DSculptra%26find_loc%3DPortland%252C%2BOR&ved=2ahUKEwjV-ouG5J6WAxXE_8kDHTvVBwcQFnoECFEQAQ",
+      "displayed_link": "https://www.yelp.com › Health & Medical",
+      "favicon": "https://serpapi.com/searches/6a7e5652de1f33d73663d793/images/qjZRDLNkVFwCgjmnfwHUksdHZCo26YXKEjh5UXsoZ2s.png",
+      "snippet": "Top 10 Best Sculptra Near Portland, Oregon · Milan Laser Hair Removal · Portland Plastic Surgery Group · LaserAway · Renew Aesthetic & Laser Clinic · Evolve ...",
+      "snippet_highlighted_words": [
+        "Milan Laser Hair Removal"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Top 10 Best Sculptra Near Portland, Oregon · Milan Laser Hair Removal · Portland Plastic Surgery Group · LaserAway · Renew Aesthetic & Laser Clinic · Evolve ...",
+          "source_info_link": "https://www.yelp.com/search?find_desc=Sculptra&find_loc=Portland%2C+OR",
+          "icon": "https://serpapi.com/searches/6a7e5652de1f33d73663d793/images/qjZRDLNkVFwCgjmnfwHUkvgE7DQ49i_e_L3jTnTw3V8EQaOLZuihYxb-kN5h_-_l.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.yelp.com/search?find_desc=Sculptra&find_loc=Portland%2C+OR&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.yelp.com%2Fsearch%3Ffind_desc%3DSculptra%26find_loc%3DPortland%252C%2BOR",
+      "source": "Yelp",
+      "read_more_link": "https://www.yelp.com/search?find_desc=Sculptra&find_loc=Portland,+OR#:~:text=Top%2010%20Best%20Sculptra%20Near,Portland%2C%20Oregon&text=Milan%20Laser%20Hair%20Removal&text=Portland%20Plastic%20Surgery%20Group&text=LaserAway&text=Renew%20Aesthetic%20%26%20Laser%20Clinic&text=Evolve%20Aesthetics%20%26%20Wellness"
+    },
+    {
+      "position": 8,
+      "title": "Sculptra Butt Lift in Portland, OR",
+      "link": "https://www.thriveportland.com/sculptra-butt-lift-portland-or/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.thriveportland.com/sculptra-butt-lift-portland-or/&ved=2ahUKEwjV-ouG5J6WAxXE_8kDHTvVBwcQFnoECCcQAQ",
+      "displayed_link": "https://www.thriveportland.com › Blog",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAqFBMVEX_______3-___y6NrawojYtnPTsG3XuX3hy6H8-fT__v_9_Pnt38b59u7KnTvMnj_LmS348eHv4sz-__vy8OHLmjPXvYL39uzPmjDTtHXv6tnRqVrHljPUrmPZtn7dyZrInjfKn0DNpUvn3cDs5s3o1rzHlR_InSzRplLm1rPRqmLcvorewZPdyqHJpVDLoEjHoDvVwH3l2bfFlR3Rs2zRmT_Hp0zx6Mn_rcQSAAAB50lEQVR4AW2S52KCMBRGv1wHBEhuFGMcoASQ4epu3__Jund7snN-3YEvBEBvxz8MhqPxOAglfhFRnChKNJvxBJMpUhGJTylmyth57BZLrNZZjgFSfLLZqsLrMq1kvdB6DL_DO0TLJpStZztEWrJ_ll1T0but8ryXe9-yR50VtjwgyMcOACjCCymozhvXN8cZKAUAEREIJ3--2Lr182_gwgTJMkBelpcDAgg7yzpAZ01PUlFgsm2smbWCQKpi9p7Tk70wK8LWejNLrLcHkgS6ihPLtkduiw1Jqxchci68qyoA3RzVhWlqcSyMuG7OFQ5NmyvFISAubKCwmlYx4jp2M5Cqaof6InuR3uYKalXHECp1CpjVqxiJt1sA65d8mpsd9WWTJje3NTaNvYpntgcwVwPDRYhbw0sow-0Oa767j64TApQombU4ZWwfgIPlzCXWZ8PIAQKJ8XqELjMhxTIdW3uS7FlL8SJPmvVWcrDCwYVT9PsRdcWFnoAAgEAQwGTZqN68tQl9VnswCq7l6N7eMdXW8n6L4eYqwjvDJnTtBRcHijV7naNrpvTeXSmGR6k583KaVgvmMc4JffarwEuD3TrpA9SdyeEIAl_E_Qz1hTVLmSZT_EIQuTAIgvm1IIFfUCTo_SY-5RNfwys3orQCagAAAABJRU5ErkJggg.png",
+      "date": "Dec 13, 2024",
+      "snippet": "The Sculptra butt lift is a non-invasive procedure that uses injectable fillers to enhance the overall shape and size of the natural buttocks. ...",
+      "snippet_highlighted_words": [
+        "non-invasive procedure that uses injectable fillers"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The Sculptra butt lift is a non-invasive procedure that uses injectable fillers to enhance the overall shape and size of the natural buttocks. ...",
+          "source_info_link": "https://www.thriveportland.com/sculptra-butt-lift-portland-or/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAqFBMVEX_______3-___y6NrawojYtnPTsG3XuX3hy6H8-fT__v_9_Pnt38b59u7KnTvMnj_LmS348eHv4sz-__vy8OHLmjPXvYL39uzPmjDTtHXv6tnRqVrHljPUrmPZtn7dyZrInjfKn0DNpUvn3cDs5s3o1rzHlR_InSzRplLm1rPRqmLcvorewZPdyqHJpVDLoEjHoDvVwH3l2bfFlR3Rs2zRmT_Hp0zx6Mn_rcQSAAAB50lEQVR4AW2S52KCMBRGv1wHBEhuFGMcoASQ4epu3__Jund7snN-3YEvBEBvxz8MhqPxOAglfhFRnChKNJvxBJMpUhGJTylmyth57BZLrNZZjgFSfLLZqsLrMq1kvdB6DL_DO0TLJpStZztEWrJ_ll1T0but8ryXe9-yR50VtjwgyMcOACjCCymozhvXN8cZKAUAEREIJ3--2Lr182_gwgTJMkBelpcDAgg7yzpAZ01PUlFgsm2smbWCQKpi9p7Tk70wK8LWejNLrLcHkgS6ihPLtkduiw1Jqxchci68qyoA3RzVhWlqcSyMuG7OFQ5NmyvFISAubKCwmlYx4jp2M5Cqaof6InuR3uYKalXHECp1CpjVqxiJt1sA65d8mpsd9WWTJje3NTaNvYpntgcwVwPDRYhbw0sow-0Oa767j64TApQombU4ZWwfgIPlzCXWZ8PIAQKJ8XqELjMhxTIdW3uS7FlL8SJPmvVWcrDCwYVT9PsRdcWFnoAAgEAQwGTZqN68tQl9VnswCq7l6N7eMdXW8n6L4eYqwjvDJnTtBRcHijV7naNrpvTeXSmGR6k583KaVgvmMc4JffarwEuD3TrpA9SdyeEIAl_E_Qz1hTVLmSZT_EIQuTAIgvm1IIFfUCTo_SY-5RNfwys3orQCagAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.thriveportland.com/sculptra-butt-lift-portland-or/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.thriveportland.com%2Fsculptra-butt-lift-portland-or%2F",
+      "source": "Thrive Aesthetic & Wellness"
+    },
+    {
+      "position": 9,
+      "title": "Sculptra Facial Injections",
+      "link": "https://www.portlandfacedoctor.com/non-surgical/injectables/sculptra/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.portlandfacedoctor.com/non-surgical/injectables/sculptra/&ved=2ahUKEwjV-ouG5J6WAxXE_8kDHTvVBwcQFnoECCgQAQ",
+      "displayed_link": "https://www.portlandfacedoctor.com › injectables › scul...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAZlBMVEW3lUq3lUm0kD-zjjmxizK2k0W-n1_by67w6t_____7-ve7m1i6mVLq4NHj1sHm28nMtYquhiTRvJWzjjrWxKP39O60jz21kkPKsoPIr36xizHUwZ7z7ubf0bjt5tne0LfDp27EqXJu6TsWAAABQUlEQVR4AY2QBaLlMAgAkVSoe55U73_JDfX9PvUOkAD8DSQ2bAwTflIe-0EoIlEYxPxBU5LKRiaSx3R3XMhBKRIGVX1zzenyshWJq6Y7nH3IyfMVijSvd2E3h3i51nAvMnScw0aX3RKtFZdJmAy0yctl7D3do7Auw6JztjjdaABYi7_Qe1b2v6qpOWIbAsq0Lo-HeyE4jI4DkIZV9psLnVOLFLmP-n9pnVFL0IpMtMl63JvYJ1KJtCXBJmnaN7qBICIaOKm0T5WzB1dmXrvH09NQE2ln-qZXN6ydsAtQ6L3GbuiEejeDpbHb3E0rWaeJKn1XhpFTPqJj1yR0xnBH7DJDNrmPsGNnKcrM1cuHIBtz4HyxcGLjKJSVwpjXnPqnQ61smkiUkoo8YO9yCpJ5DmPfD0PRESJ8AD2qmYk8-Bv_ADQrFd3SDuRSAAAAAElFTkSuQmCC.png",
+      "snippet": "Sculptra in Portland restores a youthful appearance to your face by activating collagen production. This collagen makes the skin more elastic & minimizes ...",
+      "snippet_highlighted_words": [
+        "Sculptra in Portland restores a youthful appearance to your face"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Sculptra in Portland restores a youthful appearance to your face by activating collagen production. This collagen makes the skin more elastic & minimizes ...",
+          "source_info_link": "https://www.portlandfacedoctor.com/non-surgical/injectables/sculptra/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAZlBMVEW3lUq3lUm0kD-zjjmxizK2k0W-n1_by67w6t_____7-ve7m1i6mVLq4NHj1sHm28nMtYquhiTRvJWzjjrWxKP39O60jz21kkPKsoPIr36xizHUwZ7z7ubf0bjt5tne0LfDp27EqXJu6TsWAAABQUlEQVR4AY2QBaLlMAgAkVSoe55U73_JDfX9PvUOkAD8DSQ2bAwTflIe-0EoIlEYxPxBU5LKRiaSx3R3XMhBKRIGVX1zzenyshWJq6Y7nH3IyfMVijSvd2E3h3i51nAvMnScw0aX3RKtFZdJmAy0yctl7D3do7Auw6JztjjdaABYi7_Qe1b2v6qpOWIbAsq0Lo-HeyE4jI4DkIZV9psLnVOLFLmP-n9pnVFL0IpMtMl63JvYJ1KJtCXBJmnaN7qBICIaOKm0T5WzB1dmXrvH09NQE2ln-qZXN6ydsAtQ6L3GbuiEejeDpbHb3E0rWaeJKn1XhpFTPqJj1yR0xnBH7DJDNrmPsGNnKcrM1cuHIBtz4HyxcGLjKJSVwpjXnPqnQ61smkiUkoo8YO9yCpJ5DmPfD0PRESJ8AD2qmYk8-Bv_ADQrFd3SDuRSAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.portlandfacedoctor.com/non-surgical/injectables/sculptra/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.portlandfacedoctor.com%2Fnon-surgical%2Finjectables%2Fsculptra%2F",
+      "source": "Portland Face Doctor"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Sculptra portland price",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnu4GXmw0Ncl0Ov7v7ns59xzcn7y9A:1786664532012&q=Sculptra+portland+price&sa=X&ved=2ahUKEwjV-ouG5J6WAxXE_8kDHTvVBwcQ1QJ6BAhMEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Sculptra+portland+price&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Sculptra portland reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnu4GXmw0Ncl0Ov7v7ns59xzcn7y9A:1786664532012&q=Sculptra+portland+reviews&sa=X&ved=2ahUKEwjV-ouG5J6WAxXE_8kDHTvVBwcQ1QJ6BAhQEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Sculptra+portland+reviews&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Sculptra portland oregon reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnu4GXmw0Ncl0Ov7v7ns59xzcn7y9A:1786664532012&q=Sculptra+portland+oregon+reviews&sa=X&ved=2ahUKEwjV-ouG5J6WAxXE_8kDHTvVBwcQ1QJ6BAhKEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Sculptra+portland+oregon+reviews&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Sculptra before and after",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnu4GXmw0Ncl0Ov7v7ns59xzcn7y9A:1786664532012&q=Sculptra+before+and+after&sa=X&ved=2ahUKEwjV-ouG5J6WAxXE_8kDHTvVBwcQ1QJ6BAhOEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Sculptra+before+and+after&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Sculptra near me",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnu4GXmw0Ncl0Ov7v7ns59xzcn7y9A:1786664532012&q=Sculptra+near+me&sa=X&ved=2ahUKEwjV-ouG5J6WAxXE_8kDHTvVBwcQ1QJ6BAhPEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Sculptra+near+me&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Microneedling Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnu4GXmw0Ncl0Ov7v7ns59xzcn7y9A:1786664532012&q=Microneedling+Portland&sa=X&ved=2ahUKEwjV-ouG5J6WAxXE_8kDHTvVBwcQ1QJ6BAhNEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Microneedling+Portland&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Sculptra sauna",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnu4GXmw0Ncl0Ov7v7ns59xzcn7y9A:1786664532012&q=Sculptra+sauna&sa=X&ved=2ahUKEwjV-ouG5J6WAxXE_8kDHTvVBwcQ1QJ6BAhJEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Sculptra+sauna&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Thermage Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnu4GXmw0Ncl0Ov7v7ns59xzcn7y9A:1786664532012&q=Thermage+Portland&sa=X&ved=2ahUKEwjV-ouG5J6WAxXE_8kDHTvVBwcQ1QJ6BAhLEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Thermage+Portland&start=0"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=sculptra+portland&oq=sculptra+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=sculptra+portland&oq=sculptra+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+      "3": "https://www.google.com/search?q=sculptra+portland&oq=sculptra+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=20&sourceid=chrome&ie=UTF-8",
+      "4": "https://www.google.com/search?q=sculptra+portland&oq=sculptra+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=30&sourceid=chrome&ie=UTF-8",
+      "5": "https://www.google.com/search?q=sculptra+portland&oq=sculptra+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=sculptra+portland&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=sculptra+portland&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=sculptra+portland&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=sculptra+portland&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=sculptra+portland&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=sculptra+portland&start=40"
+    }
+  }
+}

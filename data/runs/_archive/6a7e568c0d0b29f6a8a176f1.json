@@ -1,0 +1,396 @@
+{
+  "search_metadata": {
+    "id": "6a7e568c0d0b29f6a8a176f1",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/Mziox41fCYX_GcunmIw3Xg/6a7e568c0d0b29f6a8a176f1.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/Mziox41fCYX_GcunmIw3Xg/6a7e568c0d0b29f6a8a176f1.json_with_pixel_position",
+    "created_at": "2026-08-13 23:43:08 UTC",
+    "processed_at": "2026-08-13 23:43:08 UTC",
+    "google_url": "https://www.google.com/search?q=broadband+light+portland&oq=broadband+light+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/Mziox41fCYX_GcunmIw3Xg/6a7e568c0d0b29f6a8a176f1.html",
+    "total_time_taken": 1.42
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "broadband light portland",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 10,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "broadband light portland",
+    "total_results": 124,
+    "page_number": 2,
+    "time_taken_displayed": 0.27,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "BBL Laser Facial in Portland, OR | BBL Facial Near Me",
+      "link": "https://www.keylaserinstitute.com/treatments/laser/bbl-ipl/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.keylaserinstitute.com/treatments/laser/bbl-ipl/&ved=2ahUKEwiH6reh5J6WAxU_8LsIHXiNBAo4ChAWegQIFBAB",
+      "displayed_link": "https://www.keylaserinstitute.com › Treatments › Laser",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAn1BMVEVHcExjZ2wXGRwICQsGBwgBAQIFBQbDy9IFBQYpNEgMDQ8MDQ9ocX5VWl-wuMCfp66osLcHCAkVGBwHCAk9SV8AAAAwPVRWX3A8SF40QVlPWm2NlqE6Rl03RFuSmqZJVGlxeYajrLWstL2aoq1daHlBTWMnNlDDy9Jpc4OWn6pkbn9ZY3b4_v-DjJmHkJ14gpC1vcU0Njrs8_bT2t8eLkrU90UzAAAAFHRSTlMA-Ae58GJ_aUglWTRAfI5kxdgSo71O7GMAAAFPSURBVCiRpdHZVoMwEAbgtNrazT3LZIEkhH0rbX3_ZzNULWD1wuN_ARw-ZsKZQeg_2d1dZ_eFaycEE4wxIc5Xfy_WF5RpRLNE0cxGOIht0qVyuRhhFihMM8cB0zDjPCTLEYYtBxUFAWBQtsfVBWmTSs0rG0Xad9gHE-RcUWESxrQyIuBqgroqjYmaN5lYa0xZ6TGCiPN903Wnrmv2eSxgwLnkwpu0p2MWSq-CFxdEBQdINDNh3cZMJwCjM9ETxxhA0aaWVQCAcSAHfMwV9uFh7ar-SRlGtmjo61-BKOqWn79yhAx7eegLVFnW-lwYG_I82pqlfUVVx9qfSC0hmxHeh14hzXTp5-8O5Hay8FlLQYuj1kDljAz_-jElVqQlM37GjhFyg6ZZHGzOWBLbA_nW9KzEuNYZ4m1-hWhLCPV01fMzr33Z5mdD6GW5-o3-lnfCKywJ61CXUQAAAABJRU5ErkJggg.png",
+      "snippet": "The Sciton BroadBand Light machine is unique in that it uses intense pulsed light to improve your overall facial aesthetics. Unlike lasers, IPL uses a broad ...",
+      "snippet_highlighted_words": [
+        "uses intense pulsed light to improve your overall facial aesthetics"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The Sciton BroadBand Light machine is unique in that it uses intense pulsed light to improve your overall facial aesthetics. Unlike lasers, IPL uses a broad ...",
+          "source_info_link": "https://www.keylaserinstitute.com/treatments/laser/bbl-ipl/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAn1BMVEVHcExjZ2wXGRwICQsGBwgBAQIFBQbDy9IFBQYpNEgMDQ8MDQ9ocX5VWl-wuMCfp66osLcHCAkVGBwHCAk9SV8AAAAwPVRWX3A8SF40QVlPWm2NlqE6Rl03RFuSmqZJVGlxeYajrLWstL2aoq1daHlBTWMnNlDDy9Jpc4OWn6pkbn9ZY3b4_v-DjJmHkJ14gpC1vcU0Njrs8_bT2t8eLkrU90UzAAAAFHRSTlMA-Ae58GJ_aUglWTRAfI5kxdgSo71O7GMAAAFPSURBVCiRpdHZVoMwEAbgtNrazT3LZIEkhH0rbX3_ZzNULWD1wuN_ARw-ZsKZQeg_2d1dZ_eFaycEE4wxIc5Xfy_WF5RpRLNE0cxGOIht0qVyuRhhFihMM8cB0zDjPCTLEYYtBxUFAWBQtsfVBWmTSs0rG0Xad9gHE-RcUWESxrQyIuBqgroqjYmaN5lYa0xZ6TGCiPN903Wnrmv2eSxgwLnkwpu0p2MWSq-CFxdEBQdINDNh3cZMJwCjM9ETxxhA0aaWVQCAcSAHfMwV9uFh7ar-SRlGtmjo61-BKOqWn79yhAx7eegLVFnW-lwYG_I82pqlfUVVx9qfSC0hmxHeh14hzXTp5-8O5Hay8FlLQYuj1kDljAz_-jElVqQlM37GjhFyg6ZZHGzOWBLbA_nW9KzEuNYZ4m1-hWhLCPV01fMzr33Z5mdD6GW5-o3-lnfCKywJ61CXUQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.keylaserinstitute.com/treatments/laser/bbl-ipl/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.keylaserinstitute.com%2Ftreatments%2Flaser%2Fbbl-ipl%2F",
+      "source": "Key Laser Institute",
+      "read_more_link": "https://www.keylaserinstitute.com/treatments/laser/bbl-ipl/#:~:text=The%20Sciton%20BroadBand%20Light%20machine,lasers%2C%20IPL%20uses%20a%20broad"
+    },
+    {
+      "position": 2,
+      "title": "Laser Skin Treatments Portland Oregon",
+      "link": "https://www.portlandfacedoctor.com/non-surgical/lasers-and-light/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.portlandfacedoctor.com/non-surgical/lasers-and-light/&ved=2ahUKEwiH6reh5J6WAxU_8LsIHXiNBAo4ChAWegQIFRAB",
+      "displayed_link": "https://www.portlandfacedoctor.com › lasers-and-light",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAZlBMVEW3lUq3lUm0kD-zjjmxizK2k0W-n1_by67w6t_____7-ve7m1i6mVLq4NHj1sHm28nMtYquhiTRvJWzjjrWxKP39O60jz21kkPKsoPIr36xizHUwZ7z7ubf0bjt5tne0LfDp27EqXJu6TsWAAABQUlEQVR4AY2QBaLlMAgAkVSoe55U73_JDfX9PvUOkAD8DSQ2bAwTflIe-0EoIlEYxPxBU5LKRiaSx3R3XMhBKRIGVX1zzenyshWJq6Y7nH3IyfMVijSvd2E3h3i51nAvMnScw0aX3RKtFZdJmAy0yctl7D3do7Auw6JztjjdaABYi7_Qe1b2v6qpOWIbAsq0Lo-HeyE4jI4DkIZV9psLnVOLFLmP-n9pnVFL0IpMtMl63JvYJ1KJtCXBJmnaN7qBICIaOKm0T5WzB1dmXrvH09NQE2ln-qZXN6ydsAtQ6L3GbuiEejeDpbHb3E0rWaeJKn1XhpFTPqJj1yR0xnBH7DJDNrmPsGNnKcrM1cuHIBtz4HyxcGLjKJSVwpjXnPqnQ61smkiUkoo8YO9yCpJ5DmPfD0PRESJ8AD2qmYk8-Bv_ADQrFd3SDuRSAAAAAElFTkSuQmCC.png",
+      "snippet": "BBL (Broad Band Light) by Sciton – For people suffering from broken capillaries, Rosacea, and other pigment problems, this laser is often a great choice.",
+      "snippet_highlighted_words": [
+        "BBL (Broad Band Light) by Sciton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "BBL (Broad Band Light) by Sciton – For people suffering from broken capillaries, Rosacea, and other pigment problems, this laser is often a great choice.",
+          "source_info_link": "https://www.portlandfacedoctor.com/non-surgical/lasers-and-light/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAZlBMVEW3lUq3lUm0kD-zjjmxizK2k0W-n1_by67w6t_____7-ve7m1i6mVLq4NHj1sHm28nMtYquhiTRvJWzjjrWxKP39O60jz21kkPKsoPIr36xizHUwZ7z7ubf0bjt5tne0LfDp27EqXJu6TsWAAABQUlEQVR4AY2QBaLlMAgAkVSoe55U73_JDfX9PvUOkAD8DSQ2bAwTflIe-0EoIlEYxPxBU5LKRiaSx3R3XMhBKRIGVX1zzenyshWJq6Y7nH3IyfMVijSvd2E3h3i51nAvMnScw0aX3RKtFZdJmAy0yctl7D3do7Auw6JztjjdaABYi7_Qe1b2v6qpOWIbAsq0Lo-HeyE4jI4DkIZV9psLnVOLFLmP-n9pnVFL0IpMtMl63JvYJ1KJtCXBJmnaN7qBICIaOKm0T5WzB1dmXrvH09NQE2ln-qZXN6ydsAtQ6L3GbuiEejeDpbHb3E0rWaeJKn1XhpFTPqJj1yR0xnBH7DJDNrmPsGNnKcrM1cuHIBtz4HyxcGLjKJSVwpjXnPqnQ61smkiUkoo8YO9yCpJ5DmPfD0PRESJ8AD2qmYk8-Bv_ADQrFd3SDuRSAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.portlandfacedoctor.com/non-surgical/lasers-and-light/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.portlandfacedoctor.com%2Fnon-surgical%2Flasers-and-light%2F",
+      "source": "Portland Face Doctor",
+      "read_more_link": "https://www.portlandfacedoctor.com/non-surgical/lasers-and-light/#:~:text=BBL%20(Broad%20Band%20Light)%20by,is%20often%20a%20great%20choice."
+    },
+    {
+      "position": 3,
+      "title": "TOP 10 BEST BBL Laser in Portland, OR - Updated 2026",
+      "link": "https://www.yelp.com/search?find_desc=Bbl+Laser&find_loc=Portland%2C+OR",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.yelp.com/search%3Ffind_desc%3DBbl%2BLaser%26find_loc%3DPortland%252C%2BOR&ved=2ahUKEwiH6reh5J6WAxU_8LsIHXiNBAo4ChAWegQIKBAB",
+      "displayed_link": "https://www.yelp.com › Health & Medical",
+      "favicon": "https://serpapi.com/searches/6a7e568c0d0b29f6a8a176f1/images/3CR7Fwl6UtQV8Qv0PK45I5sJWiA0ul6Pr0OkUSyscKw.png",
+      "snippet": "Top 10 Best Bbl Laser Near Portland, Oregon · Milan Laser Hair Removal · Renew Aesthetic & Laser Clinic · LaserAway · Z Clinic Med Spa · MD Beauty Lab · Balm Pearl.",
+      "snippet_highlighted_words": [
+        "Milan Laser Hair Removal"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Top 10 Best Bbl Laser Near Portland, Oregon · Milan Laser Hair Removal · Renew Aesthetic & Laser Clinic · LaserAway · Z Clinic Med Spa · MD Beauty Lab · Balm Pearl.",
+          "source_info_link": "https://www.yelp.com/search?find_desc=Bbl+Laser&find_loc=Portland%2C+OR",
+          "icon": "https://serpapi.com/searches/6a7e568c0d0b29f6a8a176f1/images/3CR7Fwl6UtQV8Qv0PK45IyhzefelQ4-wRY5urh57PF1Hywrrqla-J98MYb6TQqZa.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.yelp.com/search?find_desc=Bbl+Laser&find_loc=Portland%2C+OR&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.yelp.com%2Fsearch%3Ffind_desc%3DBbl%2BLaser%26find_loc%3DPortland%252C%2BOR",
+      "source": "Yelp",
+      "read_more_link": "https://www.yelp.com/search?find_desc=Bbl+Laser&find_loc=Portland,+OR#:~:text=Top%2010%20Best%20Bbl%20Laser,Near%20Portland%2C%20Oregon&text=Milan%20Laser%20Hair%20Removal&text=Renew%20Aesthetic%20%26%20Laser%20Clinic&text=LaserAway&text=Z%20Clinic%20Med%20Spa&text=MD%20Beauty%20Lab&text=Balm%20Pearl"
+    },
+    {
+      "position": 4,
+      "title": "Oregon IPL Treatment for Skin Revitalization",
+      "link": "https://www.frontierdermatology.com/ipl-bbl/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.frontierdermatology.com/ipl-bbl/&ved=2ahUKEwiH6reh5J6WAxU_8LsIHXiNBAo4ChAWegQIIxAB",
+      "displayed_link": "https://www.frontierdermatology.com › ipl-bbl",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAABP0lEQVR4Aa3SgWYEQQyA4X3_JyiAggIOOCywWDAgCEHMIowgQAjDTDpX1cJdQX9g5gOSbPOP_glz9RJllS_Q-KrkTzEHWqbRMxzu3Hoafr16_8ExZgaQsaZCtz6zaX5jus_pQEI6DPXDM-UXzTKY9CJzYTgXqv2gSNqxqJ1n5QqReUnmAzOzSTogVsRyP4i0LzQecxsSKVcG46XasFSl4utHUcY2LulSM6jVsCoxlE83qaIwthlkCx2tIEiPxg2cm7DywinCV8TFtIMIFjUOQkZS28aczFKzizvtt6MgR-ABjHJu3mcI0OhUAJt7RB9w3wshx8bVp9NZu51qBFR5xPvb_STvc3Pjyx126wr7fhbgbgeox8y5ZffGiOVm3ZqamY_-kO_xZVgTuB068qu55HefmRmLbbw4sHz0_3f7vE_j9eSD_P5NkAAAAABJRU5ErkJggg.png",
+      "snippet": "BBL™ BroadBand Light technology that provides innovative treatments to tighten, brighten and restore your skin to its natural beauty, with little recovery time ...",
+      "snippet_highlighted_words": [
+        "BroadBand Light"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "BBL™ BroadBand Light technology that provides innovative treatments to tighten, brighten and restore your skin to its natural beauty, with little recovery time ...",
+          "source_info_link": "https://www.frontierdermatology.com/ipl-bbl/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAABP0lEQVR4Aa3SgWYEQQyA4X3_JyiAggIOOCywWDAgCEHMIowgQAjDTDpX1cJdQX9g5gOSbPOP_glz9RJllS_Q-KrkTzEHWqbRMxzu3Hoafr16_8ExZgaQsaZCtz6zaX5jus_pQEI6DPXDM-UXzTKY9CJzYTgXqv2gSNqxqJ1n5QqReUnmAzOzSTogVsRyP4i0LzQecxsSKVcG46XasFSl4utHUcY2LulSM6jVsCoxlE83qaIwthlkCx2tIEiPxg2cm7DywinCV8TFtIMIFjUOQkZS28aczFKzizvtt6MgR-ABjHJu3mcI0OhUAJt7RB9w3wshx8bVp9NZu51qBFR5xPvb_STvc3Pjyx126wr7fhbgbgeox8y5ZffGiOVm3ZqamY_-kO_xZVgTuB068qu55HefmRmLbbw4sHz0_3f7vE_j9eSD_P5NkAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.frontierdermatology.com/ipl-bbl/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.frontierdermatology.com%2Fipl-bbl%2F",
+      "source": "Frontier Dermatology",
+      "read_more_link": "https://www.frontierdermatology.com/ipl-bbl/#:~:text=BBL%E2%84%A2%20BroadBand%20Light%20technology%20that,beauty%2C%20with%20little%20recovery%20time"
+    },
+    {
+      "position": 5,
+      "title": "BBL Skin Rejuvenation in Happy Valley & Portland",
+      "link": "https://purapdx.com/forever-young-bbl/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://purapdx.com/forever-young-bbl/&ved=2ahUKEwiH6reh5J6WAxU_8LsIHXiNBAo4ChAWegQIHRAB",
+      "displayed_link": "https://purapdx.com › forever-young-bbl",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAAA4AAAAQBAMAAADUulMJAAAAMFBMVEVHcEwyMjIxMTEwMDAxMTEyMjIuLi4yMjIxMTExMTExMTEyMjIxMTEyMjIxMTEyMjLQH7InAAAAEHRSTlMAfMMWXNgHuGqXQoaoUinqnkgq_gAAAFdJREFUeAFjYFRmAAMRBggIg9PsCSBaMKGTAcTgVJ-wXH0DkMHGffbVfAMgYwcDA1cwAwNfAZA9m4GB2wFIP2VgYAHJ2UNNMYXSghCK7xiEXmMAoZ8xAACAmg4oXs5hfAAAAABJRU5ErkJggg.png",
+      "snippet": "Forever Young BBL is designed to improve tone, clarity, and overall skin quality by targeting sun damage, redness, pigmentation, and early signs of aging.",
+      "snippet_highlighted_words": [
+        "Forever Young BBL"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Forever Young BBL is designed to improve tone, clarity, and overall skin quality by targeting sun damage, redness, pigmentation, and early signs of aging.",
+          "source_info_link": "https://purapdx.com/forever-young-bbl/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAAA4AAAAQBAMAAADUulMJAAAAMFBMVEVHcEwyMjIxMTEwMDAxMTEyMjIuLi4yMjIxMTExMTExMTEyMjIxMTEyMjIxMTEyMjLQH7InAAAAEHRSTlMAfMMWXNgHuGqXQoaoUinqnkgq_gAAAFdJREFUeAFjYFRmAAMRBggIg9PsCSBaMKGTAcTgVJ-wXH0DkMHGffbVfAMgYwcDA1cwAwNfAZA9m4GB2wFIP2VgYAHJ2UNNMYXSghCK7xiEXmMAoZ8xAACAmg4oXs5hfAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://purapdx.com/forever-young-bbl/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fpurapdx.com%2Fforever-young-bbl%2F",
+      "source": "PuraPDX",
+      "read_more_link": "https://purapdx.com/forever-young-bbl/#:~:text=Forever%20Young%20BBL%20is%20designed,and%20early%20signs%20of%20aging."
+    },
+    {
+      "position": 6,
+      "title": "BBL Skin Rejuvenation in Portland | Reverse Sun Damage ...",
+      "link": "https://www.spasasse.com/bbl-skin-rejuvenation",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.spasasse.com/bbl-skin-rejuvenation&ved=2ahUKEwiH6reh5J6WAxU_8LsIHXiNBAo4ChAWegQIJBAB",
+      "displayed_link": "https://www.spasasse.com › bbl-skin-rejuvenation",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAaVBMVEX____-_v729vXn5uWkoJra2dayr6u8ubWcmJLEwr6ZlY7KyMXz8vGppaCsqaTLycbU09CQjIXi4d-Lhn7s6-rQzsuzsKvY19R_eW-Dfna-vLd4cmlbU0tDOC1NQzqCfHhTSkJqZVphWVLWE73NAAABe0lEQVR4AY3MiW6bQABF0Tsbs8CsMBAwdtz-_0dWaUNU1YrUo_XpSo__JEBKvqO0Gew32XkZximOr382hVxqc3aao7Nt4ctYrZp6SaZaU6cuVXaKi1VRW2dHF0odw6pdKtvVRPIqbQH829uC2PNytPWKzW_OJS3BCGhhHqqMVxyN7sdtBllyEcvuwtG_Yg5d59yw5yLMvas2VVkTv_XDuAUQj3dgMICat9IBgSbFhkA-ziARAtBHJAL0bKsKBXg_z6eTgLPdrf0Aqkrtx20XgHuc56Mj5zC3qiJQRl9NKnyY9PPnE1po8zJIAM0aDAIiUJ4PCc2t0vKheGMVwF2CvN-Akk2VAIJxb7sfVmzwvkaZ9DD7Pw2Q9jC5zvJzzXtrw1auGKe3OgQJ5YBp9XudnOBTarb0qsi32dJqX_3ouaov2aba69wHF3JKxvfMZdHDiNncFmNJ-ZBpTcvVBEIYbYPo0XqRsp14YXTZxuI6IPiHgBaH7bVcpoW__QIhPxVCJwGshQAAAABJRU5ErkJggg.png",
+      "snippet": "BBL IS THE WORLD'S MOST POWERFUL IPL (INTENSE PULSED LIGHT) DEVICE ON THE MARKET. IT SETS NEW STANDARDS IN TREATING SKIN CONDITIONS ASSOCIATED WITH AGING, ...",
+      "snippet_highlighted_words": [
+        "BBL IS THE WORLD'S MOST POWERFUL IPL (INTENSE PULSED LIGHT) DEVICE ON THE MARKET"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "BBL IS THE WORLD'S MOST POWERFUL IPL (INTENSE PULSED LIGHT) DEVICE ON THE MARKET. IT SETS NEW STANDARDS IN TREATING SKIN CONDITIONS ASSOCIATED WITH AGING, ...",
+          "source_info_link": "https://www.spasasse.com/bbl-skin-rejuvenation",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAaVBMVEX____-_v729vXn5uWkoJra2dayr6u8ubWcmJLEwr6ZlY7KyMXz8vGppaCsqaTLycbU09CQjIXi4d-Lhn7s6-rQzsuzsKvY19R_eW-Dfna-vLd4cmlbU0tDOC1NQzqCfHhTSkJqZVphWVLWE73NAAABe0lEQVR4AY3MiW6bQABF0Tsbs8CsMBAwdtz-_0dWaUNU1YrUo_XpSo__JEBKvqO0Gew32XkZximOr382hVxqc3aao7Nt4ctYrZp6SaZaU6cuVXaKi1VRW2dHF0odw6pdKtvVRPIqbQH829uC2PNytPWKzW_OJS3BCGhhHqqMVxyN7sdtBllyEcvuwtG_Yg5d59yw5yLMvas2VVkTv_XDuAUQj3dgMICat9IBgSbFhkA-ziARAtBHJAL0bKsKBXg_z6eTgLPdrf0Aqkrtx20XgHuc56Mj5zC3qiJQRl9NKnyY9PPnE1po8zJIAM0aDAIiUJ4PCc2t0vKheGMVwF2CvN-Akk2VAIJxb7sfVmzwvkaZ9DD7Pw2Q9jC5zvJzzXtrw1auGKe3OgQJ5YBp9XudnOBTarb0qsi32dJqX_3ouaov2aba69wHF3JKxvfMZdHDiNncFmNJ-ZBpTcvVBEIYbYPo0XqRsp14YXTZxuI6IPiHgBaH7bVcpoW__QIhPxVCJwGshQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.spasasse.com/bbl-skin-rejuvenation&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.spasasse.com%2Fbbl-skin-rejuvenation",
+      "source": "Spa Sassé"
+    },
+    {
+      "position": 7,
+      "title": "IPL Skin Rejuvenation Treatment in Portland, OR",
+      "link": "https://espritcosmetic.com/procedures/aesthetic-medicine/skin-rejuvenation/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://espritcosmetic.com/procedures/aesthetic-medicine/skin-rejuvenation/&ved=2ahUKEwiH6reh5J6WAxU_8LsIHXiNBAo4ChAWegQIIRAB",
+      "displayed_link": "https://espritcosmetic.com › aesthetic-medicine › skin-rej...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAbFBMVEWJgXaKgHaIgHWJgXSKgHR-d2yPh3yNhHrj3NKEe3GYkIWln5aak4rr596UjIHGv7eTioHSycGtpZyhmI_Lxr3Aua_a1svUz8exq6OPh4CQioT69u_r6uXMy8V7dG6NhHn28uvj3tm8tKyLgHaAxlq4AAAA9ElEQVR4AdWSBWLDMAxFpV_w5JDbMNP977hwxozPjEJ6Hh4hAqbVOgJ4cOExn7oAPLwA-hfwyGHkuAEemE3CowsTOBFwPoNw3x1YR3Uj5-GCxvoDQ5TIMD8JRITJsp0TuS5WHVg8c7naLhw_CK8RxUkQGJew_AmI55k4itMsP9lF6VV56lgCWkCtU-eaCrwmaU9dWWjTVHm1BwZaxOuUf5Yg9owz_HJtU0dp2qi1EdvIWVeN6wunEFuMARFWw8A9c39A2ohv-75vhm6o9XTIu6kgxUrVtRoYh2H_Yd48yhfG85m3nnz3hXdk__ddwBt_2Hl0fgt-WAvjfrUitwAAAABJRU5ErkJggg.png",
+      "snippet": "Broad Band Light is commonly called “BBL.” It is also referred to as Photo Rejuvenation. A generic term for BBL is “Intense Pulse Light.” The Sciton BBL is an ...",
+      "snippet_highlighted_words": [
+        "Broad Band Light is commonly called “BBL"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Broad Band Light is commonly called “BBL.” It is also referred to as Photo Rejuvenation. A generic term for BBL is “Intense Pulse Light.” The Sciton BBL is an ...",
+          "source_info_link": "https://espritcosmetic.com/procedures/aesthetic-medicine/skin-rejuvenation/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAbFBMVEWJgXaKgHaIgHWJgXSKgHR-d2yPh3yNhHrj3NKEe3GYkIWln5aak4rr596UjIHGv7eTioHSycGtpZyhmI_Lxr3Aua_a1svUz8exq6OPh4CQioT69u_r6uXMy8V7dG6NhHn28uvj3tm8tKyLgHaAxlq4AAAA9ElEQVR4AdWSBWLDMAxFpV_w5JDbMNP977hwxozPjEJ6Hh4hAqbVOgJ4cOExn7oAPLwA-hfwyGHkuAEemE3CowsTOBFwPoNw3x1YR3Uj5-GCxvoDQ5TIMD8JRITJsp0TuS5WHVg8c7naLhw_CK8RxUkQGJew_AmI55k4itMsP9lF6VV56lgCWkCtU-eaCrwmaU9dWWjTVHm1BwZaxOuUf5Yg9owz_HJtU0dp2qi1EdvIWVeN6wunEFuMARFWw8A9c39A2ohv-75vhm6o9XTIu6kgxUrVtRoYh2H_Yd48yhfG85m3nnz3hXdk__ddwBt_2Hl0fgt-WAvjfrUitwAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://espritcosmetic.com/procedures/aesthetic-medicine/skin-rejuvenation/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fespritcosmetic.com%2Fprocedures%2Faesthetic-medicine%2Fskin-rejuvenation%2F",
+      "source": "Esprit® Cosmetic Surgeons",
+      "read_more_link": "https://espritcosmetic.com/procedures/aesthetic-medicine/skin-rejuvenation/#:~:text=Broad%20Band%20Light%20is%20commonly,an%20ultramodern%2C%20highly%20versatile%20technology."
+    },
+    {
+      "position": 8,
+      "title": "Broken Blood Vessels Treatment in Portland, OR",
+      "link": "https://www.keylaserinstitute.com/conditions/broken-blood-vessels/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.keylaserinstitute.com/conditions/broken-blood-vessels/&ved=2ahUKEwiH6reh5J6WAxU_8LsIHXiNBAo4ChAWegQIHhAB",
+      "displayed_link": "https://www.keylaserinstitute.com › Conditions",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAn1BMVEVHcExjZ2wXGRwICQsGBwgBAQIFBQbDy9IFBQYpNEgMDQ8MDQ9ocX5VWl-wuMCfp66osLcHCAkVGBwHCAk9SV8AAAAwPVRWX3A8SF40QVlPWm2NlqE6Rl03RFuSmqZJVGlxeYajrLWstL2aoq1daHlBTWMnNlDDy9Jpc4OWn6pkbn9ZY3b4_v-DjJmHkJ14gpC1vcU0Njrs8_bT2t8eLkrU90UzAAAAFHRSTlMA-Ae58GJ_aUglWTRAfI5kxdgSo71O7GMAAAFPSURBVCiRpdHZVoMwEAbgtNrazT3LZIEkhH0rbX3_ZzNULWD1wuN_ARw-ZsKZQeg_2d1dZ_eFaycEE4wxIc5Xfy_WF5RpRLNE0cxGOIht0qVyuRhhFihMM8cB0zDjPCTLEYYtBxUFAWBQtsfVBWmTSs0rG0Xad9gHE-RcUWESxrQyIuBqgroqjYmaN5lYa0xZ6TGCiPN903Wnrmv2eSxgwLnkwpu0p2MWSq-CFxdEBQdINDNh3cZMJwCjM9ETxxhA0aaWVQCAcSAHfMwV9uFh7ar-SRlGtmjo61-BKOqWn79yhAx7eegLVFnW-lwYG_I82pqlfUVVx9qfSC0hmxHeh14hzXTp5-8O5Hay8FlLQYuj1kDljAz_-jElVqQlM37GjhFyg6ZZHGzOWBLbA_nW9KzEuNYZ4m1-hWhLCPV01fMzr33Z5mdD6GW5-o3-lnfCKywJ61CXUQAAAABJRU5ErkJggg.png",
+      "snippet": "Broadband Light (BBL) is an advanced treatment option specifically designed to address broken blood vessels and other vascular concerns. BBL uses high-intensity ...",
+      "snippet_highlighted_words": [
+        "Broadband Light (BBL"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Broadband Light (BBL) is an advanced treatment option specifically designed to address broken blood vessels and other vascular concerns. BBL uses high-intensity ...",
+          "source_info_link": "https://www.keylaserinstitute.com/conditions/broken-blood-vessels/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAn1BMVEVHcExjZ2wXGRwICQsGBwgBAQIFBQbDy9IFBQYpNEgMDQ8MDQ9ocX5VWl-wuMCfp66osLcHCAkVGBwHCAk9SV8AAAAwPVRWX3A8SF40QVlPWm2NlqE6Rl03RFuSmqZJVGlxeYajrLWstL2aoq1daHlBTWMnNlDDy9Jpc4OWn6pkbn9ZY3b4_v-DjJmHkJ14gpC1vcU0Njrs8_bT2t8eLkrU90UzAAAAFHRSTlMA-Ae58GJ_aUglWTRAfI5kxdgSo71O7GMAAAFPSURBVCiRpdHZVoMwEAbgtNrazT3LZIEkhH0rbX3_ZzNULWD1wuN_ARw-ZsKZQeg_2d1dZ_eFaycEE4wxIc5Xfy_WF5RpRLNE0cxGOIht0qVyuRhhFihMM8cB0zDjPCTLEYYtBxUFAWBQtsfVBWmTSs0rG0Xad9gHE-RcUWESxrQyIuBqgroqjYmaN5lYa0xZ6TGCiPN903Wnrmv2eSxgwLnkwpu0p2MWSq-CFxdEBQdINDNh3cZMJwCjM9ETxxhA0aaWVQCAcSAHfMwV9uFh7ar-SRlGtmjo61-BKOqWn79yhAx7eegLVFnW-lwYG_I82pqlfUVVx9qfSC0hmxHeh14hzXTp5-8O5Hay8FlLQYuj1kDljAz_-jElVqQlM37GjhFyg6ZZHGzOWBLbA_nW9KzEuNYZ4m1-hWhLCPV01fMzr33Z5mdD6GW5-o3-lnfCKywJ61CXUQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.keylaserinstitute.com/conditions/broken-blood-vessels/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.keylaserinstitute.com%2Fconditions%2Fbroken-blood-vessels%2F",
+      "source": "Key Laser Institute",
+      "read_more_link": "https://www.keylaserinstitute.com/conditions/broken-blood-vessels/#:~:text=Broadband%20Light%20(BBL)%20is%20an,vessels%20beneath%20the%20skin's%20surface."
+    },
+    {
+      "position": 9,
+      "title": "IPL Sun Damage Treatment Portland OR",
+      "link": "https://www.portlandfacedoctor.com/non-surgical/lasers-and-light/bbl/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.portlandfacedoctor.com/non-surgical/lasers-and-light/bbl/&ved=2ahUKEwiH6reh5J6WAxU_8LsIHXiNBAo4ChAWegQIHxAB",
+      "displayed_link": "https://www.portlandfacedoctor.com › non-surgical › bbl",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAZlBMVEW3lUq3lUm0kD-zjjmxizK2k0W-n1_by67w6t_____7-ve7m1i6mVLq4NHj1sHm28nMtYquhiTRvJWzjjrWxKP39O60jz21kkPKsoPIr36xizHUwZ7z7ubf0bjt5tne0LfDp27EqXJu6TsWAAABQUlEQVR4AY2QBaLlMAgAkVSoe55U73_JDfX9PvUOkAD8DSQ2bAwTflIe-0EoIlEYxPxBU5LKRiaSx3R3XMhBKRIGVX1zzenyshWJq6Y7nH3IyfMVijSvd2E3h3i51nAvMnScw0aX3RKtFZdJmAy0yctl7D3do7Auw6JztjjdaABYi7_Qe1b2v6qpOWIbAsq0Lo-HeyE4jI4DkIZV9psLnVOLFLmP-n9pnVFL0IpMtMl63JvYJ1KJtCXBJmnaN7qBICIaOKm0T5WzB1dmXrvH09NQE2ln-qZXN6ydsAtQ6L3GbuiEejeDpbHb3E0rWaeJKn1XhpFTPqJj1yR0xnBH7DJDNrmPsGNnKcrM1cuHIBtz4HyxcGLjKJSVwpjXnPqnQ61smkiUkoo8YO9yCpJ5DmPfD0PRESJ8AD2qmYk8-Bv_ADQrFd3SDuRSAAAAAElFTkSuQmCC.png",
+      "snippet": "In addition to the Lumenis Quantum IPL device, we also use the following lasers to treat sun damage: Acupulse by Lumenis; BBL (Broad Band Light) by Sciton ...",
+      "snippet_highlighted_words": [
+        "BBL (Broad Band Light) by Sciton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "In addition to the Lumenis Quantum IPL device, we also use the following lasers to treat sun damage: Acupulse by Lumenis; BBL (Broad Band Light) by Sciton ...",
+          "source_info_link": "https://www.portlandfacedoctor.com/non-surgical/lasers-and-light/bbl/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAZlBMVEW3lUq3lUm0kD-zjjmxizK2k0W-n1_by67w6t_____7-ve7m1i6mVLq4NHj1sHm28nMtYquhiTRvJWzjjrWxKP39O60jz21kkPKsoPIr36xizHUwZ7z7ubf0bjt5tne0LfDp27EqXJu6TsWAAABQUlEQVR4AY2QBaLlMAgAkVSoe55U73_JDfX9PvUOkAD8DSQ2bAwTflIe-0EoIlEYxPxBU5LKRiaSx3R3XMhBKRIGVX1zzenyshWJq6Y7nH3IyfMVijSvd2E3h3i51nAvMnScw0aX3RKtFZdJmAy0yctl7D3do7Auw6JztjjdaABYi7_Qe1b2v6qpOWIbAsq0Lo-HeyE4jI4DkIZV9psLnVOLFLmP-n9pnVFL0IpMtMl63JvYJ1KJtCXBJmnaN7qBICIaOKm0T5WzB1dmXrvH09NQE2ln-qZXN6ydsAtQ6L3GbuiEejeDpbHb3E0rWaeJKn1XhpFTPqJj1yR0xnBH7DJDNrmPsGNnKcrM1cuHIBtz4HyxcGLjKJSVwpjXnPqnQ61smkiUkoo8YO9yCpJ5DmPfD0PRESJ8AD2qmYk8-Bv_ADQrFd3SDuRSAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.portlandfacedoctor.com/non-surgical/lasers-and-light/bbl/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.portlandfacedoctor.com%2Fnon-surgical%2Flasers-and-light%2Fbbl%2F",
+      "source": "Portland Face Doctor",
+      "read_more_link": "https://www.portlandfacedoctor.com/non-surgical/lasers-and-light/bbl/#:~:text=In%20addition%20to%20the%20Lumenis,(Broad%20Band%20Light)%20by%20Sciton"
+    },
+    {
+      "position": 10,
+      "title": "MOXI™ + BBL® HEROic™ in Portland, OR—Réviance® ...",
+      "link": "https://www.revianceportland.com/medical-spa/energy-treatments/moxi-bbl-heroic/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.revianceportland.com/medical-spa/energy-treatments/moxi-bbl-heroic/&ved=2ahUKEwiH6reh5J6WAxU_8LsIHXiNBAo4ChAWegQIIhAB",
+      "displayed_link": "https://www.revianceportland.com › energy-treatments",
+      "favicon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OkMBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3LTc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3NzU3Nzc3Nzc3Ny03Ny4tN__AABEIACAAIAMBIgACEQEDEQH_xAAWAAEBAQAAAAAAAAAAAAAAAAAFBgT_xAAuEAABAwMDAgQEBwAAAAAAAAABAgMEBQYRACExE1ESQWFxIoKy8AcUIzJCRIH_xAAXAQADAQAAAAAAAAAAAAAAAAABAgUD_8QAIBEAAQIGAwEAAAAAAAAAAAAAAQAhAgMRIlGBYXHBEv_aAAwDAQACEQMRAD8A02w807WYsWQwy8y-4EKDiMnfseRpC4J8WmVuTDZpEBTLKgPjQrxHYHnPrqetN3NzUwZ5kJ1ovp3F21IZ4Wn6E6oF49KQGlV58TtQpkCfbxrdFQpnpHEiOVFQT3wT2yD7alet66cptQFMsCf1tl1F8tR0n-Q8ICle3I99SXW9dGCrhLNAYjC1WgpSbspKVgpP5lOx01fFeVGu2cwunU19LK0AF6MCpQ8KTurnz1PWC6VXLBcfktMxI7ocdW88lCUgAkcnuPLW_wDEJ5AuSbOjiBMhvFCkPNupWf2gEHBzyD5aU0MzS0FRKbKavOG1W6NFueiZMRtkMvxh_Wx2HkBnB_w6g-trfQ7qcpyyw2pyJEfV-v0PiyOM-E7HS1Yo8GMy1IokulVRhY3AfQ04j5FHf720YbWKEQ-7gO1__9k.jpeg",
+      "snippet": "BBL HEROic (BroadBand Light) is an advanced light-based treatment that targets pigmentation, redness, sun damage, and vascular concerns. It improves uneven ...",
+      "snippet_highlighted_words": [
+        "BBL HEROic (BroadBand Light"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "BBL HEROic (BroadBand Light) is an advanced light-based treatment that targets pigmentation, redness, sun damage, and vascular concerns. It improves uneven ...",
+          "source_info_link": "https://www.revianceportland.com/medical-spa/energy-treatments/moxi-bbl-heroic/",
+          "icon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OkMBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3LTc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3NzU3Nzc3Nzc3Ny03Ny4tN__AABEIACAAIAMBIgACEQEDEQH_xAAWAAEBAQAAAAAAAAAAAAAAAAAFBgT_xAAuEAABAwMDAgQEBwAAAAAAAAABAgMEBQYRACExE1ESQWFxIoKy8AcUIzJCRIH_xAAXAQADAQAAAAAAAAAAAAAAAAABAgUD_8QAIBEAAQIGAwEAAAAAAAAAAAAAAQAhAgMRIlGBYXHBEv_aAAwDAQACEQMRAD8A02w807WYsWQwy8y-4EKDiMnfseRpC4J8WmVuTDZpEBTLKgPjQrxHYHnPrqetN3NzUwZ5kJ1ovp3F21IZ4Wn6E6oF49KQGlV58TtQpkCfbxrdFQpnpHEiOVFQT3wT2yD7alet66cptQFMsCf1tl1F8tR0n-Q8ICle3I99SXW9dGCrhLNAYjC1WgpSbspKVgpP5lOx01fFeVGu2cwunU19LK0AF6MCpQ8KTurnz1PWC6VXLBcfktMxI7ocdW88lCUgAkcnuPLW_wDEJ5AuSbOjiBMhvFCkPNupWf2gEHBzyD5aU0MzS0FRKbKavOG1W6NFueiZMRtkMvxh_Wx2HkBnB_w6g-trfQ7qcpyyw2pyJEfV-v0PiyOM-E7HS1Yo8GMy1IokulVRhY3AfQ04j5FHf720YbWKEQ-7gO1__9k.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.revianceportland.com/medical-spa/energy-treatments/moxi-bbl-heroic/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.revianceportland.com%2Fmedical-spa%2Fenergy-treatments%2Fmoxi-bbl-heroic%2F",
+      "source": "Réviance® Plastic Surgery & Aesthetic Center",
+      "read_more_link": "https://www.revianceportland.com/medical-spa/energy-treatments/moxi-bbl-heroic/#:~:text=BBL%20HEROic%20(BroadBand%20Light)%20is,while%20enhancing%20overall%20skin%20clarity."
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Broadband light portland reddit",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnuE_qOiLoqmTRq8LYh3oA_1Dit1sQ:1786664589358&q=Broadband+light+portland+reddit&sa=X&ved=2ahUKEwiH6reh5J6WAxU_8LsIHXiNBAo4ChDVAnoECBsQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Broadband+light+portland+reddit&start=10"
+    },
+    {
+      "block_position": 1,
+      "query": "Broadband light portland price",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnuE_qOiLoqmTRq8LYh3oA_1Dit1sQ:1786664589358&q=Broadband+light+portland+price&sa=X&ved=2ahUKEwiH6reh5J6WAxU_8LsIHXiNBAo4ChDVAnoECCoQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Broadband+light+portland+price&start=10"
+    },
+    {
+      "block_position": 1,
+      "query": "Broadband light portland reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnuE_qOiLoqmTRq8LYh3oA_1Dit1sQ:1786664589358&q=Broadband+light+portland+reviews&sa=X&ved=2ahUKEwiH6reh5J6WAxU_8LsIHXiNBAo4ChDVAnoECCkQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Broadband+light+portland+reviews&start=10"
+    },
+    {
+      "block_position": 1,
+      "query": "Broadband light portland cost",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnuE_qOiLoqmTRq8LYh3oA_1Dit1sQ:1786664589358&q=Broadband+light+portland+cost&sa=X&ved=2ahUKEwiH6reh5J6WAxU_8LsIHXiNBAo4ChDVAnoECCcQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Broadband+light+portland+cost&start=10"
+    },
+    {
+      "block_position": 1,
+      "query": "Best broadband light portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnuE_qOiLoqmTRq8LYh3oA_1Dit1sQ:1786664589358&q=Best+broadband+light+portland&sa=X&ved=2ahUKEwiH6reh5J6WAxU_8LsIHXiNBAo4ChDVAnoECCYQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Best+broadband+light+portland&start=10"
+    },
+    {
+      "block_position": 1,
+      "query": "BBL laser Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnuE_qOiLoqmTRq8LYh3oA_1Dit1sQ:1786664589358&q=BBL+laser+Portland&sa=X&ved=2ahUKEwiH6reh5J6WAxU_8LsIHXiNBAo4ChDVAnoECCUQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=BBL+laser+Portland&start=10"
+    },
+    {
+      "block_position": 1,
+      "query": "Moxi broadband light portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnuE_qOiLoqmTRq8LYh3oA_1Dit1sQ:1786664589358&q=Moxi+broadband+light+portland&sa=X&ved=2ahUKEwiH6reh5J6WAxU_8LsIHXiNBAo4ChDVAnoECCAQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Moxi+broadband+light+portland&start=10"
+    },
+    {
+      "block_position": 1,
+      "query": "Halo laser Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnuE_qOiLoqmTRq8LYh3oA_1Dit1sQ:1786664589358&q=Halo+laser+Portland&sa=X&ved=2ahUKEwiH6reh5J6WAxU_8LsIHXiNBAo4ChDVAnoECBwQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Halo+laser+Portland&start=10"
+    }
+  ],
+  "pagination": {
+    "current": 2,
+    "next": "https://www.google.com/search?q=broadband+light+portland&oq=broadband+light+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=20&sourceid=chrome&ie=UTF-8",
+    "previous": "https://www.google.com/search?q=broadband+light+portland&oq=broadband+light+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "1": "https://www.google.com/search?q=broadband+light+portland&oq=broadband+light+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+      "3": "https://www.google.com/search?q=broadband+light+portland&oq=broadband+light+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=20&sourceid=chrome&ie=UTF-8",
+      "4": "https://www.google.com/search?q=broadband+light+portland&oq=broadband+light+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=30&sourceid=chrome&ie=UTF-8",
+      "5": "https://www.google.com/search?q=broadband+light+portland&oq=broadband+light+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 2,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=broadband+light+portland&start=10",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=broadband+light+portland&start=10",
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=broadband+light+portland&start=20",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=broadband+light+portland&start=20",
+    "other_pages": {
+      "1": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=broadband+light+portland&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=broadband+light+portland&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=broadband+light+portland&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=broadband+light+portland&start=40"
+    }
+  }
+}

@@ -1,0 +1,401 @@
+{
+  "search_metadata": {
+    "id": "6a7e5afd3c99bad1c2c1e530",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/8vpUbAAw29tY3y4qfGi3eQ/6a7e5afd3c99bad1c2c1e530.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/8vpUbAAw29tY3y4qfGi3eQ/6a7e5afd3c99bad1c2c1e530.json_with_pixel_position",
+    "created_at": "2026-08-14 00:02:05 UTC",
+    "processed_at": "2026-08-14 00:02:05 UTC",
+    "google_url": "https://www.google.com/search?q=lip+filler+portland&oq=lip+filler+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=50&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/8vpUbAAw29tY3y4qfGi3eQ/6a7e5afd3c99bad1c2c1e530.html",
+    "total_time_taken": 5.45
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "lip filler portland",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 50,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "lip filler portland",
+    "total_results": 129,
+    "page_number": 6,
+    "time_taken_displayed": 0.5,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Dermal Fillers Portland OR | Lip Filler | Facial Balance",
+      "link": "https://refreshedmd.com/services/dermal-fillers-in-portland-or/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://refreshedmd.com/services/dermal-fillers-in-portland-or/&ved=2ahUKEwiYwMrB6J6WAxWrlu4BHfrdLo04MhAWegQIFBAB",
+      "displayed_link": "https://refreshedmd.com › services › dermal-fillers-in-po...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAOVBMVEXUqZ3WrKHUqJzTp5vZs6jgwLfTqJzatavixbzevLPdu7HcuK7XsKXSpJjhwrnXrqPp0crt2NHp0spLWIJiAAAAwUlEQVR4Ac2RQXLEIBADxQhrzIyz3uT_j80h5TKwJMfU9pWWUAHekILfMZB1Ayhbn7v2FlEzIrlSGHs5KJNUmhMzH4-E2SWf22zwWWzYMxpGz2lRic6wWlMYkZ-4YR6GCTXeDceTmFHeGdGFGTvqZZh_pvBCuSuEEwu61On2t4DlFV2KsRjZP4QWAhuHxbNBDLsUGNHeOAbm_40Hp8imrtK_TmKC28EfxaQ98QpreIGA2tyEBcbiGZlX0wqTZPhnvgFEXwSZ_Xe8QQAAAABJRU5ErkJggg.png",
+      "snippet": "Restore lost volume with dermal fillers in Portland, OR. We offer lip fillers, jawline contouring, and facial balancing. Book your treatment today!",
+      "snippet_highlighted_words": [
+        "dermal fillers",
+        "Portland",
+        "lip fillers"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Restore lost volume with dermal fillers in Portland, OR. We offer lip fillers, jawline contouring, and facial balancing. Book your treatment today!",
+          "source_info_link": "https://refreshedmd.com/services/dermal-fillers-in-portland-or/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAOVBMVEXUqZ3WrKHUqJzTp5vZs6jgwLfTqJzatavixbzevLPdu7HcuK7XsKXSpJjhwrnXrqPp0crt2NHp0spLWIJiAAAAwUlEQVR4Ac2RQXLEIBADxQhrzIyz3uT_j80h5TKwJMfU9pWWUAHekILfMZB1Ayhbn7v2FlEzIrlSGHs5KJNUmhMzH4-E2SWf22zwWWzYMxpGz2lRic6wWlMYkZ-4YR6GCTXeDceTmFHeGdGFGTvqZZh_pvBCuSuEEwu61On2t4DlFV2KsRjZP4QWAhuHxbNBDLsUGNHeOAbm_40Hp8imrtK_TmKC28EfxaQ98QpreIGA2tyEBcbiGZlX0wqTZPhnvgFEXwSZ_Xe8QQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://refreshedmd.com/services/dermal-fillers-in-portland-or/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Frefreshedmd.com%2Fservices%2Fdermal-fillers-in-portland-or%2F",
+      "source": "Refreshed MD"
+    },
+    {
+      "position": 2,
+      "title": "Treatments | Art Of Injectables | Portland",
+      "link": "https://www.aoipdx.com/treatments",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.aoipdx.com/treatments&ved=2ahUKEwiYwMrB6J6WAxWrlu4BHfrdLo04MhAWegQIFRAB",
+      "displayed_link": "https://www.aoipdx.com › treatments",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEW-imK9iF-7hFm5gVTClHHMqI7Ss53IoILj08jz8e739_b19PL39_Xz8O3gzsHFm3zBk2_p3tb18_Hl182_jmnWvKnz7-vw6uXaw7LdybrJo4i3eknPrpbr4dm3flHTtqKOvyNwAAABd0lEQVR4AW2SB3LEIAxFQdiwqBgbcNt6_1uGkp48FzTz1Qf1gQYzjNaOgwGtfqKNu3ikAssUzA8Z5oWjvBMxZfjSjCUv34hxhE9tRfkF23cVLPo_4Njrztv-D9v7DMN_gNNFc-uBjD9gRq9x0Aomhi2eS_rGLnid6ARltjhd8bgN9v6OvSVaZva7UTMK5gWDOZEamAJzfnhBpUYS_8j4yO6OXgqkdzpHLoZTdxLhccJxskMsKh2WotmqNTbRbyZuTzxhp2IK2ZWkidd2ri88LC7PhONJO5BIS5uxGbBjidv1mpHDJUqBlTJ7bSNeHF4Cei5jpIGlUkaBs7sNCUOiKTCqR-s6HqD00PL6h8Jd19RHabHCWZe8vQLdT7T5RWKkB06gKt5LG0dkjnQ_Ysskumn6ir3Gndg_dO8GQxcV9MWx3n3pK9Y4_LpE4CSW0BTKODUwbqFrDa0njp5DKsE-4vnrXkM-dt5uK_LjyKB-ocHokK9Bmy_pDY-7IID3EAo3AAAAAElFTkSuQmCC.png",
+      "snippet": "At Art of Injectables, we offer several dermal filler options and will choose the proper amount, type of filler, and location of treatment to best meet your ...",
+      "snippet_highlighted_words": [
+        "dermal filler"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "At Art of Injectables, we offer several dermal filler options and will choose the proper amount, type of filler, and location of treatment to best meet your ...",
+          "source_info_link": "https://www.aoipdx.com/treatments",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEW-imK9iF-7hFm5gVTClHHMqI7Ss53IoILj08jz8e739_b19PL39_Xz8O3gzsHFm3zBk2_p3tb18_Hl182_jmnWvKnz7-vw6uXaw7LdybrJo4i3eknPrpbr4dm3flHTtqKOvyNwAAABd0lEQVR4AW2SB3LEIAxFQdiwqBgbcNt6_1uGkp48FzTz1Qf1gQYzjNaOgwGtfqKNu3ikAssUzA8Z5oWjvBMxZfjSjCUv34hxhE9tRfkF23cVLPo_4Njrztv-D9v7DMN_gNNFc-uBjD9gRq9x0Aomhi2eS_rGLnid6ARltjhd8bgN9v6OvSVaZva7UTMK5gWDOZEamAJzfnhBpUYS_8j4yO6OXgqkdzpHLoZTdxLhccJxskMsKh2WotmqNTbRbyZuTzxhp2IK2ZWkidd2ri88LC7PhONJO5BIS5uxGbBjidv1mpHDJUqBlTJ7bSNeHF4Cei5jpIGlUkaBs7sNCUOiKTCqR-s6HqD00PL6h8Jd19RHabHCWZe8vQLdT7T5RWKkB06gKt5LG0dkjnQ_Ysskumn6ir3Gndg_dO8GQxcV9MWx3n3pK9Y4_LpE4CSW0BTKODUwbqFrDa0njp5DKsE-4vnrXkM-dt5uK_LjyKB-ocHokK9Bmy_pDY-7IID3EAo3AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.aoipdx.com/treatments&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.aoipdx.com%2Ftreatments",
+      "source": "Art Of Injectables",
+      "read_more_link": "https://www.aoipdx.com/treatments#:~:text=At%20Art%20of%20Injectables%2C%20we,your%20facial%20anatomy%20and%20goals."
+    },
+    {
+      "position": 3,
+      "title": "Plush",
+      "link": "https://www.plushbotoxbar.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.plushbotoxbar.com/&ved=2ahUKEwiYwMrB6J6WAxWrlu4BHfrdLo04MhAWegQIHBAB",
+      "displayed_link": "https://www.plushbotoxbar.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAxlBMVEVHcEyUfUKnjEqskk1UORWrlE-ojkuokE2plVGqkU2slE6pkEymjUyojkqvllCXgEWHej2ullCxnVS2n1a8p1q7o1q8pVvCrWDFsWLEsWTDr2HGt2rEr2HTwnHFsWTYyXbEr2PMumnLt2fMuGjEr2PLt2nPvGvWxnPRv27XxXPPv27dznjXxnLWx3TVxXPbynfYx3Dez3fez3rby3bezXjf0Xzj1X_e03zg0nzo2oTl14Li1IDNwG7m2YPp3IXr3obs34ns34fVlr2AAAAAQnRSTlMADlhJDS6u2x2FYWz_O5NIAnoTrEXAhXxkU5gey7WtmNVGwmi83olzW8EofI4746gvWpBIaINuTuGXrPYLvXiExaG6C4MnAAABcElEQVR4AYTMRwIDIQwDQNHB3kbn_y_NOcVkjrYkfFDaYMtY57CjfIj7hRQIW3yoP_-D-YQsBfL-chCRgTvvzYQiPKRvkiOR0pm5XI-8ceWQ-coQPdVZTklHCMzVYLheBoKzAA93ygMbyow25a-bbfVaCwTVDXq1SQ1YEgNBdG1ObJvtiZP7H2qNQZ7L9XF3o6jaWvHDDryoS4b5bNlrjDuuxHumqqqu4utrQE0lUGTflTdyqDj8SoMnaYHryqEc2bwar_2QuGa4ScMg85XcO6htCidOjTCOIzUOyyT2nIOGsiitF6uqjTwGdZxuwnqnqEBUJWVhGNhBIFcqUJEg2qmnNC9hZiUQVtCyGMhQkeD8v14DQtCWGndNWwPspEUGM2DtOIARK2JdnfCIAkJJoHwsAvi_oW9aRtjQtWMbNwhuKy1u6l0bTmMzL_MChnYqWspoM_X7ltTGplnmaaLjMoNxmpY1nS--jxVjk_b9Tv4dy2MvVIvxbU4AAAAASUVORK5CYII.png",
+      "snippet": "Welcome to Plush… Portland's first injectable bar focusing exclusively on the art and skill of Botox and Fillers. Beauty is an intimate, personal aspect of ...",
+      "snippet_highlighted_words": [
+        "Portland's",
+        "Fillers"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Welcome to Plush… Portland's first injectable bar focusing exclusively on the art and skill of Botox and Fillers. Beauty is an intimate, personal aspect of ...",
+          "source_info_link": "https://www.plushbotoxbar.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAxlBMVEVHcEyUfUKnjEqskk1UORWrlE-ojkuokE2plVGqkU2slE6pkEymjUyojkqvllCXgEWHej2ullCxnVS2n1a8p1q7o1q8pVvCrWDFsWLEsWTDr2HGt2rEr2HTwnHFsWTYyXbEr2PMumnLt2fMuGjEr2PLt2nPvGvWxnPRv27XxXPPv27dznjXxnLWx3TVxXPbynfYx3Dez3fez3rby3bezXjf0Xzj1X_e03zg0nzo2oTl14Li1IDNwG7m2YPp3IXr3obs34ns34fVlr2AAAAAQnRSTlMADlhJDS6u2x2FYWz_O5NIAnoTrEXAhXxkU5gey7WtmNVGwmi83olzW8EofI4746gvWpBIaINuTuGXrPYLvXiExaG6C4MnAAABcElEQVR4AYTMRwIDIQwDQNHB3kbn_y_NOcVkjrYkfFDaYMtY57CjfIj7hRQIW3yoP_-D-YQsBfL-chCRgTvvzYQiPKRvkiOR0pm5XI-8ceWQ-coQPdVZTklHCMzVYLheBoKzAA93ygMbyow25a-bbfVaCwTVDXq1SQ1YEgNBdG1ObJvtiZP7H2qNQZ7L9XF3o6jaWvHDDryoS4b5bNlrjDuuxHumqqqu4utrQE0lUGTflTdyqDj8SoMnaYHryqEc2bwar_2QuGa4ScMg85XcO6htCidOjTCOIzUOyyT2nIOGsiitF6uqjTwGdZxuwnqnqEBUJWVhGNhBIFcqUJEg2qmnNC9hZiUQVtCyGMhQkeD8v14DQtCWGndNWwPspEUGM2DtOIARK2JdnfCIAkJJoHwsAvi_oW9aRtjQtWMbNwhuKy1u6l0bTmMzL_MChnYqWspoM_X7ltTGplnmaaLjMoNxmpY1nS--jxVjk_b9Tv4dy2MvVIvxbU4AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.plushbotoxbar.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.plushbotoxbar.com%2F",
+      "source": "plushbotoxbar.com",
+      "read_more_link": "https://www.plushbotoxbar.com/#:~:text=Welcome%20to%20Plush%E2%80%A6,aspect%20of%20your%20anti%2Daging%20care."
+    },
+    {
+      "position": 4,
+      "title": "Lip Fillers in Portland | Cost, Longevity, and Aftercare",
+      "link": "https://primemedspapdx.com/lip-fillers-portland/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://primemedspapdx.com/lip-fillers-portland/&ved=2ahUKEwiYwMrB6J6WAxWrlu4BHfrdLo04MhAWegQIHhAB",
+      "displayed_link": "https://primemedspapdx.com › lip-fillers-portland",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAA4VBMVEVHcEwXGRsYGBkHCAgrJR0UExMHBwgKCgsGBwcFBQYDAwUHBwcFBgeWaBqFYBl3YCGnhjW7mkTpwEnPnzamex_UqUWigziabCDo0nb16Iyci03gqTbcqz7rvE0TExTgqDXHkifZozPGmk3osTv113ELDA3LlCnJkSjMmzPcojC_jSe9hCTqrjXpsDrkrT3tvU0JCQmyeRurexvZnzDrtkHqtEGUYw6QYQ_OlSWHWhLCiyKDVQ5-UQysdhYFBQZ-UgmLWQzrsDTvtDh0Rwl_VBJ5TAl9TwtPMQg_QUQmJyoEBARZR2xXAAAAS3RSTlMABBYaEApQS0QvKjpbB1pjX0UJTk6KgxCEw2u5IBJTU3TfA5ntIo2jJ3wYITl1YeFVtzWu1SuasYBM_28p4DWn_WmhhDLYu3ZBQmSGzjsDAAABMElEQVR4AdXMQ4IEARBE0V-utm3btnn_-wzb2M-8ZWZE8PcIoiTzlqJqusFo0lQTL6k6J7LZ-KJu5oZRh3vC799itVntdofT5XY4ufP793h9AP4ACEFumUSAUPg3FokEwMytKM5YPOECZ5JUGNKg6FxlxGwuX3AUXaVYuVKFSA2o3wYaTWj97ocg2e4AmsBFtwm-LN8SLlesEgEwZjiz9AByAP0sZ5KBM-sAIO6m6BvyIpAcjfnWdBcn9giRMD-m0v3Ct-6EVrgaLpdjxCIqV7PTf5705RaLUGW5TBWcZq7GKx-sN1soNVqFQmhRSZWNRm4IO-toJANYkk4AJ2buaAoX-8P-y4F7ZpkzWRaTUUUWuFefApmM8PM4SjzLmKcooigJSt3Ma1K9rmpqXee_-QSKfBtR0CuJHgAAAABJRU5ErkJggg.png",
+      "date": "Aug 30, 2025",
+      "snippet": "Lip fillers in Portland: see cost factors, longevity (6–12 months), swelling timeline & aftercare. Book your consultation at Prime MedSpa.",
+      "snippet_highlighted_words": [
+        "Lip fillers",
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Lip fillers in Portland: see cost factors, longevity (6–12 months), swelling timeline & aftercare. Book your consultation at Prime MedSpa.",
+          "source_info_link": "https://primemedspapdx.com/lip-fillers-portland/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAA4VBMVEVHcEwXGRsYGBkHCAgrJR0UExMHBwgKCgsGBwcFBQYDAwUHBwcFBgeWaBqFYBl3YCGnhjW7mkTpwEnPnzamex_UqUWigziabCDo0nb16Iyci03gqTbcqz7rvE0TExTgqDXHkifZozPGmk3osTv113ELDA3LlCnJkSjMmzPcojC_jSe9hCTqrjXpsDrkrT3tvU0JCQmyeRurexvZnzDrtkHqtEGUYw6QYQ_OlSWHWhLCiyKDVQ5-UQysdhYFBQZ-UgmLWQzrsDTvtDh0Rwl_VBJ5TAl9TwtPMQg_QUQmJyoEBARZR2xXAAAAS3RSTlMABBYaEApQS0QvKjpbB1pjX0UJTk6KgxCEw2u5IBJTU3TfA5ntIo2jJ3wYITl1YeFVtzWu1SuasYBM_28p4DWn_WmhhDLYu3ZBQmSGzjsDAAABMElEQVR4AdXMQ4IEARBE0V-utm3btnn_-wzb2M-8ZWZE8PcIoiTzlqJqusFo0lQTL6k6J7LZ-KJu5oZRh3vC799itVntdofT5XY4ufP793h9AP4ACEFumUSAUPg3FokEwMytKM5YPOECZ5JUGNKg6FxlxGwuX3AUXaVYuVKFSA2o3wYaTWj97ocg2e4AmsBFtwm-LN8SLlesEgEwZjiz9AByAP0sZ5KBM-sAIO6m6BvyIpAcjfnWdBcn9giRMD-m0v3Ct-6EVrgaLpdjxCIqV7PTf5705RaLUGW5TBWcZq7GKx-sN1soNVqFQmhRSZWNRm4IO-toJANYkk4AJ2buaAoX-8P-y4F7ZpkzWRaTUUUWuFefApmM8PM4SjzLmKcooigJSt3Ma1K9rmpqXee_-QSKfBtR0CuJHgAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://primemedspapdx.com/lip-fillers-portland/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fprimemedspapdx.com%2Flip-fillers-portland%2F",
+      "source": "Prime Med Spa"
+    },
+    {
+      "position": 5,
+      "title": "How Much Do Lip Fillers Cost in Portland? - Elevated Aesthetics",
+      "link": "https://elevatedwithelana.com/how-much-do-lip-fillers-cost-in-portland/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://elevatedwithelana.com/how-much-do-lip-fillers-cost-in-portland/&ved=2ahUKEwiYwMrB6J6WAxWrlu4BHfrdLo04MhAWegQIHxAB",
+      "displayed_link": "https://elevatedwithelana.com › how-much-do-lip-fillers...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAMFBMVEVHcEzaHJHaHJHaHJHaHJHaHJHaHJHaHJHaHJHaHJHaHJHaHJHaHJHaHJHaHJHaHJFUXuxuAAAAD3RSTlMAZXRDMY4gVrUKxajv3hW43QqpAAAAtUlEQVQokdWQSwLEIAhDQfBTP839bztWqrWL2c-wijyMGKL_rYzzK-Pa8rvjfJgSUaBrMimd8Ch2FHTub5QPRDoghGQeHWaTER3omI04rk4A021b_fAhD1KDxGhMEzZHgybcSyyRWxFTZ5s9wJko9fkf6vD1mRHMrCwYkPveJPVqM4USwU8Q4FASD8vgWO0bs1p6pybYDtv7K45tozdMe_4KOVUiu1FRZ8L3VdFgKdHRx4R-sz7oMwWgaBzr6wAAAABJRU5ErkJggg.png",
+      "date": "Feb 21, 2025",
+      "snippet": "In Portland, the cost of lip fillers typically ranges between $600 to $2,000 per syringe, with an average price of around $1,200. The total cost ...",
+      "snippet_highlighted_words": [
+        "Portland",
+        "lip fillers"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "In Portland, the cost of lip fillers typically ranges between $600 to $2,000 per syringe, with an average price of around $1,200. The total cost ...",
+          "source_info_link": "https://elevatedwithelana.com/how-much-do-lip-fillers-cost-in-portland/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAMFBMVEVHcEzaHJHaHJHaHJHaHJHaHJHaHJHaHJHaHJHaHJHaHJHaHJHaHJHaHJHaHJHaHJFUXuxuAAAAD3RSTlMAZXRDMY4gVrUKxajv3hW43QqpAAAAtUlEQVQokdWQSwLEIAhDQfBTP839bztWqrWL2c-wijyMGKL_rYzzK-Pa8rvjfJgSUaBrMimd8Ch2FHTub5QPRDoghGQeHWaTER3omI04rk4A021b_fAhD1KDxGhMEzZHgybcSyyRWxFTZ5s9wJko9fkf6vD1mRHMrCwYkPveJPVqM4USwU8Q4FASD8vgWO0bs1p6pybYDtv7K45tozdMe_4KOVUiu1FRZ8L3VdFgKdHRx4R-sz7oMwWgaBzr6wAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://elevatedwithelana.com/how-much-do-lip-fillers-cost-in-portland/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Felevatedwithelana.com%2Fhow-much-do-lip-fillers-cost-in-portland%2F",
+      "source": "elevatedwithelana.com",
+      "read_more_link": "https://elevatedwithelana.com/how-much-do-lip-fillers-cost-in-portland/#:~:text=In%20Portland%2C%20the%20cost%20of,least%20one%20syringe%20per%20session."
+    },
+    {
+      "position": 6,
+      "title": "Botox, Fillers & Facials in Portland",
+      "link": "https://www.skinspirit.com/locations/portland",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.skinspirit.com/locations/portland&ved=2ahUKEwiYwMrB6J6WAxWrlu4BHfrdLo04MhAWegQIKhAB",
+      "displayed_link": "https://www.skinspirit.com › locations › portland",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEUQMSsBLCUMLykILicFLSYAKiRWZmInQDtAUk4uRUA8T0scODNLXFhFV1Nqd3Q0SUWgqKYAIRmZoZ96hoQAGhCOmJZSY2CHkpAAFQiTnJoAJyAZNjFteXaBjIpgbmsAKCERdRwuAAAAbUlEQVR4AWKgFIwCAMlRkYBQFISAGd63Y2Xr_S_m1u4OGiqE0AcEU0pCYQFf2a7gmqu6v_VVadTrAhEt_rBp5brPK_a9wDnj4SWEV-vZbJaiXosuhyhDJKA7_pA9HmNMLrSIMZif9-V7tASjAAAusg1TKnYpPAAAAABJRU5ErkJggg.png",
+      "snippet": "SkinSpirit Portland, OR: Our expert-led medical spa delivers natural results with Botox, fillers, and facials ... Dermal Filler · Facial balancing · Kybella.",
+      "snippet_highlighted_words": [
+        "Portland",
+        "Dermal Filler"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "SkinSpirit Portland, OR: Our expert-led medical spa delivers natural results with Botox, fillers, and facials ... Dermal Filler · Facial balancing · Kybella.",
+          "source_info_link": "https://www.skinspirit.com/locations/portland",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEUQMSsBLCUMLykILicFLSYAKiRWZmInQDtAUk4uRUA8T0scODNLXFhFV1Nqd3Q0SUWgqKYAIRmZoZ96hoQAGhCOmJZSY2CHkpAAFQiTnJoAJyAZNjFteXaBjIpgbmsAKCERdRwuAAAAbUlEQVR4AWKgFIwCAMlRkYBQFISAGd63Y2Xr_S_m1u4OGiqE0AcEU0pCYQFf2a7gmqu6v_VVadTrAhEt_rBp5brPK_a9wDnj4SWEV-vZbJaiXosuhyhDJKA7_pA9HmNMLrSIMZif9-V7tASjAAAusg1TKnYpPAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.skinspirit.com/locations/portland&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.skinspirit.com%2Flocations%2Fportland",
+      "source": "SkinSpirit",
+      "read_more_link": "https://www.skinspirit.com/locations/portland#:~:text=book%20now"
+    },
+    {
+      "position": 7,
+      "title": "8 Good Reasons to get Lip Filler Portland Oregon",
+      "link": "https://www.youtube.com/watch?v=hc7qRbC1pH4",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.youtube.com/watch%3Fv%3Dhc7qRbC1pH4&ved=2ahUKEwiYwMrB6J6WAxWrlu4BHfrdLo04MhAWegQIIhAB",
+      "displayed_link": "5.8K+ views · 7 years ago",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "This Procedure is Ruining Faces ! Dr. Anil Rajani · 194K views ; The Silent Signs Of Breast Cancer. Dr Liz O'Riordan · 408K views ; The 5 Step Lip ...",
+      "snippet_highlighted_words": [
+        "Lip"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "This Procedure is Ruining Faces ! Dr. Anil Rajani · 194K views ; The Silent Signs Of Breast Cancer. Dr Liz O'Riordan · 408K views ; The 5 Step Lip ...",
+          "source_info_link": "https://www.youtube.com/watch?v=hc7qRbC1pH4",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.youtube.com/watch?v=hc7qRbC1pH4&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dhc7qRbC1pH4",
+      "source": "YouTube · Dr. Anil Rajani",
+      "read_more_link": "https://www.youtube.com/watch?v=hc7qRbC1pH4#:~:text=This%20Procedure%20is%20Ruining%20Faces,Dr.%20Anil%20Rajani%E2%80%A2194K%20views&text=Anil%20Rajani%E2%80%A2194K%20views&text=The%20Silent%20Signs%20Of%20Breast,Dr%20Liz%20O'Riordan%E2%80%A2408K%20views&text=Dr%20Liz%20O'Riordan%E2%80%A2408K%20views&text=The%205%20Step%20Lip%20Filler,Finesse%2D%20Getting%20it%20Right!"
+    },
+    {
+      "position": 8,
+      "title": "Lip Filler Portland: Top Trends Clients Want in 2025",
+      "link": "https://cosmetiqmedicine.com/lip-filler-portland-trends/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://cosmetiqmedicine.com/lip-filler-portland-trends/&ved=2ahUKEwiYwMrB6J6WAxWrlu4BHfrdLo04MhAWegQIHRAB",
+      "displayed_link": "https://cosmetiqmedicine.com › lip-filler-portland-trends",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAACJ0lEQVR4AZXPA3AcQBQG4K1t27Zt27Zt24rtTGMbZyu2bfsQJ3-v4_Jy38wb7D6S_6nJpovkORQzoo64gKfbuIYrXVqAGWHuZ6QBX2YGA-gX6nxWHBP4cjv5XZjvuykeT3qMF9ieOskx2ULh6c6EQGskYnxuV8fQNVtFTnfTBabrGUKdMeBoTQFFY74t1-rwEYdrZDTNcPdwkiBxv8i1OplL-zoNrE-DIdIdB67GaIi1hoGnNx1srWkINpwIgfZ4CLXHgvlpCKjKXP73syUijy8byE8A-iayDZ4mM79E-WlvxLPDQ_HxzGBQNeaA8mU63p7oj1cnx4FptK4pgfY-LIGp-wDAJPI3GlemPLB7twVWzxaBa7YJfIstsHm1GHT9tc0U82O6RJVqRevrMDEjR2S5oohvMA8OL6bB4-taJEWyq4kqpaWlXcrKy-sKy2Ub7D5uzwphOUNCs4bQaktheWU1vbKyer-qBhOUUVHdjPkSn9eINB0PvuZo0G3v1MgacU75p6mqQR9lNFU3YL677pFihuN7UOzfQGx_orG8pvFNWVnZ_bac4VYla4jxMT4bEGW7BhG2m0CzfcivqWv9rGwwmqiiTOpQI6t35AdY1nkanAbN-goifW74ABhE1KHxYOc6juGqZrHJElCtz-0n6upNuvZx1jzYzLA605ISbLeEqCsl0n-80OFSA9viQH5WuNN4oq5Ips6USK6dRqSYfi87xGYM-Ycfs0dQwlKijpYAAAAASUVORK5CYII.png",
+      "snippet": "The Top Lip Filler Portland Trends · 1. The Natural Hydrated Look · 2. The Defined Cupid's Bow · 3. Russian Lip Technique · 4. Balanced Proportions (Upper vs.",
+      "snippet_highlighted_words": [
+        "Lip Filler Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The Top Lip Filler Portland Trends · 1. The Natural Hydrated Look · 2. The Defined Cupid's Bow · 3. Russian Lip Technique · 4. Balanced Proportions (Upper vs.",
+          "source_info_link": "https://cosmetiqmedicine.com/lip-filler-portland-trends/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAACJ0lEQVR4AZXPA3AcQBQG4K1t27Zt27Zt24rtTGMbZyu2bfsQJ3-v4_Jy38wb7D6S_6nJpovkORQzoo64gKfbuIYrXVqAGWHuZ6QBX2YGA-gX6nxWHBP4cjv5XZjvuykeT3qMF9ieOskx2ULh6c6EQGskYnxuV8fQNVtFTnfTBabrGUKdMeBoTQFFY74t1-rwEYdrZDTNcPdwkiBxv8i1OplL-zoNrE-DIdIdB67GaIi1hoGnNx1srWkINpwIgfZ4CLXHgvlpCKjKXP73syUijy8byE8A-iayDZ4mM79E-WlvxLPDQ_HxzGBQNeaA8mU63p7oj1cnx4FptK4pgfY-LIGp-wDAJPI3GlemPLB7twVWzxaBa7YJfIstsHm1GHT9tc0U82O6RJVqRevrMDEjR2S5oohvMA8OL6bB4-taJEWyq4kqpaWlXcrKy-sKy2Ub7D5uzwphOUNCs4bQaktheWU1vbKyer-qBhOUUVHdjPkSn9eINB0PvuZo0G3v1MgacU75p6mqQR9lNFU3YL677pFihuN7UOzfQGx_orG8pvFNWVnZ_bac4VYla4jxMT4bEGW7BhG2m0CzfcivqWv9rGwwmqiiTOpQI6t35AdY1nkanAbN-goifW74ABhE1KHxYOc6juGqZrHJElCtz-0n6upNuvZx1jzYzLA605ISbLeEqCsl0n-80OFSA9viQH5WuNN4oq5Ips6USK6dRqSYfi87xGYM-Ycfs0dQwlKijpYAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://cosmetiqmedicine.com/lip-filler-portland-trends/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcosmetiqmedicine.com%2Flip-filler-portland-trends%2F",
+      "source": "Cosmetiq Medicine",
+      "read_more_link": "https://cosmetiqmedicine.com/lip-filler-portland-trends/#:~:text=The%20Top%20Lip%20Filler%20Portland,Trends&text=1.%20The%20Natural%20Hydrated%20Look&text=2.%20The%20Defined%20Cupid's%20Bow&text=3.%20Russian%20Lip%20Technique&text=4.%20Balanced%20Proportions%20(Upper%20vs."
+    },
+    {
+      "position": 9,
+      "title": "Portland's Best Lip Fillers – Plump, Smooth, and Beautiful",
+      "link": "https://knottstdermatology.com/plump-smooth-and-beautiful-lips-portlands-best-lip-filler-services/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://knottstdermatology.com/plump-smooth-and-beautiful-lips-portlands-best-lip-filler-services/&ved=2ahUKEwiYwMrB6J6WAxWrlu4BHfrdLo04MhAWegQIIBAB",
+      "displayed_link": "https://knottstdermatology.com › plump-smooth-and-be...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAKlBMVEVHcExXZDxXZDxXZDtXZDxXZDxXZDxXZDxXYztXZDxXZDtXZDxWZDxXZDzBMv3gAAAADXRSTlMAfR2fLWyySOTKiVYMbWNd-QAAALRJREFUKJHVkQsOAyEIRAHF_9z_ugXWavcIJTGgD5RBor-yyqrKShS-xhmnNIgy0ZIGyCKSgl6XM1iK9MEeD5TIL_zclXo4aFyCFE73Q-3JnXxhmt8uGiR8PrDU0-IA9Gwc9rv10osNdiD_0GQUvGGj8qbLcb9vvmlUz9PtpVvujOOt81Ds2pjNhodiq8KgOz6X4NT6c6tY9ivetiVPdQE2qG6qRdgTJYvY2kFENjnmO7F_sQ_8TQXYJ7E3sQAAAABJRU5ErkJggg.png",
+      "date": "Apr 10, 2025",
+      "snippet": "Ready for fuller lips? Get lip fillers in Portland with experienced professionals for lasting, natural-looking results.",
+      "snippet_highlighted_words": [
+        "lip fillers",
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Ready for fuller lips? Get lip fillers in Portland with experienced professionals for lasting, natural-looking results.",
+          "source_info_link": "https://knottstdermatology.com/plump-smooth-and-beautiful-lips-portlands-best-lip-filler-services/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAKlBMVEVHcExXZDxXZDxXZDtXZDxXZDxXZDxXZDxXYztXZDxXZDtXZDxWZDxXZDzBMv3gAAAADXRSTlMAfR2fLWyySOTKiVYMbWNd-QAAALRJREFUKJHVkQsOAyEIRAHF_9z_ugXWavcIJTGgD5RBor-yyqrKShS-xhmnNIgy0ZIGyCKSgl6XM1iK9MEeD5TIL_zclXo4aFyCFE73Q-3JnXxhmt8uGiR8PrDU0-IA9Gwc9rv10osNdiD_0GQUvGGj8qbLcb9vvmlUz9PtpVvujOOt81Ds2pjNhodiq8KgOz6X4NT6c6tY9ivetiVPdQE2qG6qRdgTJYvY2kFENjnmO7F_sQ_8TQXYJ7E3sQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://knottstdermatology.com/plump-smooth-and-beautiful-lips-portlands-best-lip-filler-services/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fknottstdermatology.com%2Fplump-smooth-and-beautiful-lips-portlands-best-lip-filler-services%2F",
+      "source": "Knott Street Dermatology"
+    },
+    {
+      "position": 10,
+      "title": "r/askportland - Recommendations for Lip Filler?",
+      "link": "https://www.reddit.com/r/askportland/comments/1s78ss1/recommendations_for_lip_filler/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/askportland/comments/1s78ss1/recommendations_for_lip_filler/&ved=2ahUKEwiYwMrB6J6WAxWrlu4BHfrdLo04MhAWegQIIRAB",
+      "displayed_link": "10+ comments · 4 months ago",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PQD_NgD-XS32dlf5vK3____64dusLADUz9H-jXLOPAoSHiFrLBm3uLn3_f7jVS_b6e77pJDJo6H718__RQDw9ffs5-jm8fPIXlHqKwD5-PjolIP_VgP_SQLQ2uAyODvQ4ekABAhqcHK4ptuCAAAAHnRSTlMAPobB7P9mHdb__________________________8J6YdtgAAABWUlEQVR4AWySYZNDMBCGWyw2SI9TGnWqILT____dm6Enc-MZH8Qz2V3Je_rj7Lgekec659N_fIgPnn-yCULaYaYwsCqShYhiQXQ-dJxIedltQDZfqZQyY6K1st3vO78WsiyNDI3zySK_caJUygTMzN7eTnxdBXMcb3-0TsMC30RUJfciqSIs8JCZycHwWV1n2UVuXDKzxsDOySWu5AGVoB_TUh5imhJFpQTNfav7uDcSlBERJLUN9LOLewn6LnpCNS0EyvKg-vLRjVRLUIuxe8hSDYyyLqatyr68jdO6cxpvWGIeDOQQujagNs7YuumbJmYiZz0E3aJvMc95Ps8F-rV6PQQ0JY4XpVqVv0Cu2lYps9HbDp6HRS9Kv1-vt1Z4HeDI_1yZiFMNFIzWqYkChftl8zSkegE6HSYmENgxYYQHRGzUHiLHyh3ModvZo7nHxA71ofwdSnYAAPpVIo4RUPiIAAAAAElFTkSuQmCC.png",
+      "snippet": "Annemarie. I think she may just go by Marie now, but anyway, she is the only non plastic surgeon I have ever trusted with my face. She truly ...",
+      "about_this_result": {
+        "source": {
+          "description": "Annemarie. I think she may just go by Marie now, but anyway, she is the only non plastic surgeon I have ever trusted with my face. She truly ...",
+          "source_info_link": "https://www.reddit.com/r/askportland/comments/1s78ss1/recommendations_for_lip_filler/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PQD_NgD-XS32dlf5vK3____64dusLADUz9H-jXLOPAoSHiFrLBm3uLn3_f7jVS_b6e77pJDJo6H718__RQDw9ffs5-jm8fPIXlHqKwD5-PjolIP_VgP_SQLQ2uAyODvQ4ekABAhqcHK4ptuCAAAAHnRSTlMAPobB7P9mHdb__________________________8J6YdtgAAABWUlEQVR4AWySYZNDMBCGWyw2SI9TGnWqILT____dm6Enc-MZH8Qz2V3Je_rj7Lgekec659N_fIgPnn-yCULaYaYwsCqShYhiQXQ-dJxIedltQDZfqZQyY6K1st3vO78WsiyNDI3zySK_caJUygTMzN7eTnxdBXMcb3-0TsMC30RUJfciqSIs8JCZycHwWV1n2UVuXDKzxsDOySWu5AGVoB_TUh5imhJFpQTNfav7uDcSlBERJLUN9LOLewn6LnpCNS0EyvKg-vLRjVRLUIuxe8hSDYyyLqatyr68jdO6cxpvWGIeDOQQujagNs7YuumbJmYiZz0E3aJvMc95Ps8F-rV6PQQ0JY4XpVqVv0Cu2lYps9HbDp6HRS9Kv1-vt1Z4HeDI_1yZiFMNFIzWqYkChftl8zSkegE6HSYmENgxYYQHRGzUHiLHyh3ModvZo7nHxA71ofwdSnYAAPpVIo4RUPiIAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reddit.com/r/askportland/comments/1s78ss1/recommendations_for_lip_filler/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reddit.com%2Fr%2Faskportland%2Fcomments%2F1s78ss1%2Frecommendations_for_lip_filler%2F",
+      "source": "Reddit · r/askportland",
+      "read_more_link": "https://www.reddit.com/r/askportland/comments/1s78ss1/recommendations_for_lip_filler/#:~:text=Annemarie.%20I%20think%20she%20may,want%20and%20delivers%20every%20time."
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Lip filler portland price",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsZiQE_Vka546iFKMTJjVaQa8HGOQ:1786665730509&q=Lip+filler+portland+price&sa=X&ved=2ahUKEwiYwMrB6J6WAxWrlu4BHfrdLo04MhDVAnoECBsQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Lip+filler+portland+price&start=50"
+    },
+    {
+      "block_position": 1,
+      "query": "Lip filler portland oregon",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsZiQE_Vka546iFKMTJjVaQa8HGOQ:1786665730509&q=Lip+filler+portland+oregon&sa=X&ved=2ahUKEwiYwMrB6J6WAxWrlu4BHfrdLo04MhDVAnoECDQQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Lip+filler+portland+oregon&start=50"
+    },
+    {
+      "block_position": 1,
+      "query": "Lip filler portland oregon cost",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsZiQE_Vka546iFKMTJjVaQa8HGOQ:1786665730509&q=Lip+filler+portland+oregon+cost&sa=X&ved=2ahUKEwiYwMrB6J6WAxWrlu4BHfrdLo04MhDVAnoECDgQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Lip+filler+portland+oregon+cost&start=50"
+    },
+    {
+      "block_position": 1,
+      "query": "Lip filler Portland reddit",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsZiQE_Vka546iFKMTJjVaQa8HGOQ:1786665730509&q=Lip+filler+Portland+reddit&sa=X&ved=2ahUKEwiYwMrB6J6WAxWrlu4BHfrdLo04MhDVAnoECDMQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Lip+filler+Portland+reddit&start=50"
+    },
+    {
+      "block_position": 1,
+      "query": "Best lip filler Portland reddit",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsZiQE_Vka546iFKMTJjVaQa8HGOQ:1786665730509&q=Best+lip+filler+Portland+reddit&sa=X&ved=2ahUKEwiYwMrB6J6WAxWrlu4BHfrdLo04MhDVAnoECC4QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Best+lip+filler+Portland+reddit&start=50"
+    },
+    {
+      "block_position": 1,
+      "query": "Lip filler near me",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsZiQE_Vka546iFKMTJjVaQa8HGOQ:1786665730509&q=Lip+filler+near+me&sa=X&ved=2ahUKEwiYwMrB6J6WAxWrlu4BHfrdLo04MhDVAnoECCgQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Lip+filler+near+me&start=50"
+    },
+    {
+      "block_position": 1,
+      "query": "Lip filler Vancouver, wa",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsZiQE_Vka546iFKMTJjVaQa8HGOQ:1786665730509&q=Lip+filler+Vancouver,+wa&sa=X&ved=2ahUKEwiYwMrB6J6WAxWrlu4BHfrdLo04MhDVAnoECCQQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Lip+filler+Vancouver%2C+wa&start=50"
+    },
+    {
+      "block_position": 1,
+      "query": "Russian Lip Filler Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsZiQE_Vka546iFKMTJjVaQa8HGOQ:1786665730509&q=Russian+Lip+Filler+Portland&sa=X&ved=2ahUKEwiYwMrB6J6WAxWrlu4BHfrdLo04MhDVAnoECCMQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Russian+Lip+Filler+Portland&start=50"
+    }
+  ],
+  "pagination": {
+    "current": 6,
+    "next": "https://www.google.com/search?q=lip+filler+portland&oq=lip+filler+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=60&sourceid=chrome&ie=UTF-8",
+    "previous": "https://www.google.com/search?q=lip+filler+portland&oq=lip+filler+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "4": "https://www.google.com/search?q=lip+filler+portland&oq=lip+filler+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=30&sourceid=chrome&ie=UTF-8",
+      "5": "https://www.google.com/search?q=lip+filler+portland&oq=lip+filler+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8",
+      "7": "https://www.google.com/search?q=lip+filler+portland&oq=lip+filler+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=60&sourceid=chrome&ie=UTF-8",
+      "8": "https://www.google.com/search?q=lip+filler+portland&oq=lip+filler+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=70&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 6,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=lip+filler+portland&start=40",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=lip+filler+portland&start=40",
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=lip+filler+portland&start=60",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=lip+filler+portland&start=60",
+    "other_pages": {
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=lip+filler+portland&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=lip+filler+portland&start=40",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=lip+filler+portland&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=lip+filler+portland&start=70"
+    }
+  }
+}

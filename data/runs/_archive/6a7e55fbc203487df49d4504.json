@@ -1,0 +1,503 @@
+{
+  "search_metadata": {
+    "id": "6a7e55fbc203487df49d4504",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/WJVIDKKhkC-l43XkuulIfw/6a7e55fbc203487df49d4504.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/WJVIDKKhkC-l43XkuulIfw/6a7e55fbc203487df49d4504.json_with_pixel_position",
+    "created_at": "2026-08-13 23:40:43 UTC",
+    "processed_at": "2026-08-13 23:40:43 UTC",
+    "google_url": "https://www.google.com/search?q=botox+beaverton&oq=botox+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/WJVIDKKhkC-l43XkuulIfw/6a7e55fbc203487df49d4504.html",
+    "total_time_taken": 1.92
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "botox beaverton",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 0,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "botox beaverton",
+    "total_results": 107,
+    "time_taken_displayed": 0.35,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "local_map": {
+    "image": "https://www.google.com/maps/vt/data=gSHQ-MJpgKE_PRxSHGZ5eK860MetHI-E7GHzOxo3C0nKmTfq3E7J4MXfNl77XvkLh1Va0epetA_jzSuEmW-CU-QFypVon6PVZb2nxit1hYxJKT5Axd_o4ZqJrguTb3xAdupN2nCAB8OG5uqyvgnFXr8_iWlA0VdUdPGwjdfV0LmjNZPh9anMekPHHXbZYR6zq7PCqAN-tfK9t8Q7K3juEubVLnCoaHyZlwFOlQGDxCOJrYd4Oklf_F3Tbl-VhoiUQacAoeptu5kiTrQFp1SbUD5V7O-ZpDeiMBuDL7jl3AxFzaoUDG9m8RzVkmtY94xgDMZ2N3jTnraBExzFaX1rm376-98oDvWymGAwc9ecKMbjhx0NSKPx9jJbnY75IQnNNXsv0wm0zRAxVEi_7qO7TGXAluYqxCsBGI_u--FN2mqU0nDUOfku238_Bf3q1kg32e4AnVqcd2rtes-5iRzbwGlG8PaaBfE6AUFcA1V7k-dOKzUp1EZ3BpKK4xOzDch5ybNyr_vh686reJ3NZ-9f8FRaW2Alt8za_VHNOutN0M_M7GW5RYH678sC7IujnZb0OT55O0Tas9HVnrXUJogdNRu_aKFTClGK_73Qp7m__0jbAgPcsDD8s-R-XwE9XKJ0_B6bGcFrkVhw1RWZWGzzHbNsvHHUBKaSF0wWDmHC0SfWem2fcP4fCU2v70cDo2JpXzM2pRahbuzM-wFY5UpYnEf3P69os0QaTYMT9Ol-01fCo9hkLCZFBJdQbivCCqRaeF_xjghLBRkY1SikKpdRd_PcskM8NYJhfTfaAfyWHE6z8M_zPLyKVVsud2wJrDgcmSdktPKiWwe0Kdw-XaQDHI1A3Rrt5wwJ3c3Jr3GWYB9iztB_mF7O2dS_KgoCfTjuY-T5Ev0unHjS_6gyzAja6hKmzfG-6aTmBNlGU5zqIHhQ3r7vNm21Tor6tmLxa5ad-zNtlMYufPmn7pFrQdkvauSIRM-tIBA2fV1wk6LfzSGsWdEhA6oyRWWElelIDAvoC-KoZyAtLNEyCnNapzvs0EqlV54JLy1W-a75NMCO2sWa0RXA-VyKd6FiN-BMHKtLy591Q1DkPPUDwiyB4YP9YsW5gzp9VnTo_Ym3i3qNpkbfrxawPKsWIyQquRSlbsWRQvfVgnAXTe5IOGsNhC7XPEWw6nWqrHX-eKGIlOX8TypfbzIjSoG-BxZYmzTmWdBckAY7ipHOe7rctmhFydhxbDbH5IRQOnI5_cKPKfcUi-591YZq9loO9R4oLYv6tXA6z8Lm5axUIQvkXFljV_5uP4swCg95mHyvrVKX59k0uizXlAAkH5GCm_ELyVc-hVtQpr3agIlabhmrdxwxrH-BWJDnLlmInISlLuZ7ahIF_oIWSdMgl9cNIOA5NJn6Onzu12Q0n6O2VZ4RTCRjffdoWspvZM4Khd5pBZx5-4kBCsu8TK6Ffl7iOMGO9TeWGuxK94xHaXQBnifUzVTs-E7J_ute8GZACu9TLeBAxDG6F6swCESckcRsWClcA_P_wDE1nXFJbLslgtqO-fkmGXF9FNCBFq2aSeiBN4KbXmVRN525vHwpWPpm2mLF-EarOidpJGn2p1M69iAZHhuln6xm3xmFO7HGiNpqCcwY-ZYFm1zQgoBPuc7zOInz_wG8PIjFAJEdjroojHQP7IHZoNnK_Gl1cS65gfXH51pEGG1zELS75IIg7hRD6evMMq5vKGvJZbclmGr-4mwgSO3aIsJZPtsr-dH_H-m3b8NMeS0EEJwQyoSwtL-RM2WapcvUF_n7L4PkGlBcffg2eAh_-rWTa8EJ7JQMWeP9nowAi2nki0eLclfbyC4hz1fu87BpdGhb3ysSnTG7IHpNHdwMS1bZISDS46K3pHJ9KlWiqHaKHWlXgEBH5yOCRDbOlonpTtR2k7HR7OQ9Z8vB3cDRHHge4ieXyRWUVft1CN849cyt48a4CDeNsRpsZOYub2yOA8eTTCaA924BrXwtQ7nGoqsYZaXtZp85FOxxPc8Y1WqotQK0J7wDN_duW1fHG6NwasXzUEYmOFGAGT4gDFpI3ePCHxn7dy56Vm3cMVt5CCJPHdbIFqKDBHr_L1vlYM6r99_Q-iqBE84mYMhxfwfqmwbUb1KOAeavwP0HQzJsuy2ObBlPWjaSS16_o5wls0uJn03DzOeDElRPuyVTNDgSPCfwAfbrLjfYnACGi7VaXqIIBefFjf7tncKbKC8MD_FxI7Zy6cvi1s2NFED8T3Z4fm7yp2ZoeIKM3vQyU_0qNIm7XZ9pae3--F5YGML64Q0ygRHmSf6OOX_7dpCAbOy9uYCcqLb9Ll6O8FrA56WuWtbfSqsWUqE_Yed7aqmPpjG-BWq1alVLZnfceBYdevIrCeXd8Smb7yPS9FZZ95_OAN-vpAAAwHLTRJgjZI0LoKwTgTjVFljsHgL7hE5b1nldxQ",
+    "gps_coordinates": {
+      "latitude": 45.4904643369847,
+      "longitude": -122.79281616210938
+    }
+  },
+  "local_results": {
+    "places": [
+      {
+        "position": 1,
+        "rating": 4.9,
+        "reviews": 196,
+        "reviews_original": "(196)",
+        "links": {
+          "website": "https://renewaestheticclinic.com/aesthetic-clinics/beaverton/",
+          "directions": "https://www.google.com/maps/dir//Renew+Aesthetic+%26+Laser+Clinic+Nimbus,+10029+SW+Nimbus+Ave+%23110,+Beaverton,+OR+97008/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x54950d001ff36c3f:0xbfd202febda941ca?sa=X&ved=2ahUKEwixzojc456WAxVJFBAIHTDECvAQ48ADegQIGBAA&hl=en&gl=us"
+        },
+        "place_id": "13822113499480408522",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=13822113499480408522&q=botox+beaverton&start=0",
+        "provider_id": "/g/11fx8ld4n6",
+        "gps_coordinates": {
+          "latitude": 45.447657,
+          "longitude": -122.790597
+        },
+        "title": "Renew Aesthetic & Laser Clinic Nimbus",
+        "type": "Medical spa",
+        "years_in_business": "7+ years in business",
+        "address": "Beaverton, OR",
+        "phone": "(971) 470-3186",
+        "hours": "Open · Closes 6 PM",
+        "extensions": [
+          "Provides: Botox"
+        ]
+      },
+      {
+        "position": 2,
+        "rating": 5,
+        "reviews": 133,
+        "reviews_original": "(133)",
+        "links": {
+          "website": "https://foxyallureaesthetics.com/",
+          "directions": "https://www.google.com/maps/dir//Foxy+Allure+Aesthetics,+9725+SW+Beaverton+Hillsdale+Hwy+Ste+330,+Beaverton,+OR+97005/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x54950dc8e9cd91f5:0xc19a004ae2302e64?sa=X&ved=2ahUKEwixzojc456WAxVJFBAIHTDECvAQ48ADegQIGRAA&hl=en&gl=us"
+        },
+        "place_id": "13950463117355920996",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=13950463117355920996&q=botox+beaverton&start=0",
+        "provider_id": "/g/11rz2l2lmw",
+        "gps_coordinates": {
+          "latitude": 45.486989,
+          "longitude": -122.777094
+        },
+        "title": "Foxy Allure Aesthetics",
+        "type": "Medical spa",
+        "years_in_business": "3+ years in business",
+        "address": "Beaverton, OR",
+        "phone": "(541) 778-5048",
+        "hours": "Open · Closes 7 PM",
+        "extensions": [
+          "Provides: Botox treatments"
+        ]
+      },
+      {
+        "position": 3,
+        "rating": 5,
+        "reviews": 529,
+        "reviews_original": "(529)",
+        "links": {
+          "website": "http://www.plumpmedspa.com/",
+          "directions": "https://www.google.com/maps/dir//Plump+Medspa,+2725+SW+Cedar+Hills+Blvd+%23115,+Beaverton,+OR+97005/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x54957507649f2d3f:0xa3fa461cae55e908?sa=X&ved=2ahUKEwixzojc456WAxVJFBAIHTDECvAQ48ADegQIFxAA&hl=en&gl=us"
+        },
+        "place_id": "11815833661357811976",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=11815833661357811976&q=botox+beaverton&start=0",
+        "provider_id": "/g/11km2xg410",
+        "gps_coordinates": {
+          "latitude": 45.500296,
+          "longitude": -122.808413
+        },
+        "title": "Plump Medspa",
+        "type": "Medical spa",
+        "years_in_business": "5+ years in business",
+        "address": "Beaverton, OR",
+        "phone": "(503) 805-5979",
+        "hours": "Closes soon · 5 PM",
+        "extensions": [
+          "Provides: Botox/Xeomin"
+        ]
+      }
+    ],
+    "more_locations_link": "https://www.google.com/search?q=botox+beaverton&sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnshrLVAU0kWCWlYiYNU7Ms-lRjpJQ:1786664443874&udm=1&lsack=-1V-avHkM8mowPAPsIirgA8&sa=X&ved=2ahUKEwixzojc456WAxVJFBAIHTDECvAQjGp6BAghEAA"
+  },
+  "related_questions": [
+    {
+      "question": "How much do 20 units of Botox normally cost?",
+      "type": "ai_overview",
+      "page_token": "ijtJNXicHZDRboIwAEWzn_FRoToXTMwSBmWY2FmwLfRlKUWEUaBKJ463_cu-al8zsteT3Jzc8_2jqrb-fbiVxuh-s1gMwzA_d91Zneayaxai_2rlQgqlMiHrzfppbT8Xcut_hu7LJXQx0Zp6kRWPZcW9XciJNsL2Aa5RnwUcZzAXMdQHnHQghirOW0q5cqCoId03-lFa9wM5ogEv9eHIzoAFeThtTUzuK-HREY_RRYDdxE2SKT7s7ahPRmzYK3JPzKDJnYi2HqlPG2KXFbb0gamoQ_XkBXdMfQOFjyBlDj-pdIWWGjPipLIOAQU7nteojaEToARec1q2R5gXlJnIL6XZ09SkCQ-FZa0y5iyJD7G0lJZN7r65XYVJNMoP1RACgRwVFMn0U5XgGCA3BhxyinzpcRqpyCZ4Vsjbdjn777l9Lxqz0dfu_AcY-oPP",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=ijtJNXicHZDRboIwAEWzn_FRoToXTMwSBmWY2FmwLfRlKUWEUaBKJ463_cu-al8zsteT3Jzc8_2jqrb-fbiVxuh-s1gMwzA_d91Zneayaxai_2rlQgqlMiHrzfppbT8Xcut_hu7LJXQx0Zp6kRWPZcW9XciJNsL2Aa5RnwUcZzAXMdQHnHQghirOW0q5cqCoId03-lFa9wM5ogEv9eHIzoAFeThtTUzuK-HREY_RRYDdxE2SKT7s7ahPRmzYK3JPzKDJnYi2HqlPG2KXFbb0gamoQ_XkBXdMfQOFjyBlDj-pdIWWGjPipLIOAQU7nteojaEToARec1q2R5gXlJnIL6XZ09SkCQ-FZa0y5iyJD7G0lJZN7r65XYVJNMoP1RACgRwVFMn0U5XgGCA3BhxyinzpcRqpyCZ4Vsjbdjn777l9Lxqz0dfu_AcY-oPP",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSTVVHSjJXbE5EUldkeVptUlNlRnAzVWpFeVoxQTRkVUpoVlZsU2QxbE5SV1pvWjE5V05rTkRXako2U0hwSU5GcGxYekZoZGxOaFJ6VlhURFZsVW1SNE5rUkZTa1Y1V0dSamQycDVkakY1ZEhsUFNVZHpibmxLY0VkRVVSSVhMVEZXTFdGMlNHdE5PRzF2ZDFCQlVITkphWEpuUVRnYUlrRkVjM0k1WmxKbVNXVk5ibmgxWW1OaE1reDBNRVpTWmpVMk1ucFRUa1pSVjNjIiwiZmN2IjoiMyIsImVpIjoiLTFWLWF2SGtNOG1vd1BBUHNJaXJnQTgiLCJxYyI6IkNnOWliM1J2ZUNCaVpXRjJaWEowYjI0UUFCZ0JmYkxFSXo4IiwicXVlc3Rpb24iOiJIb3cgbXVjaCBkbyAyMCB1bml0cyBvZiBCb3RveCBub3JtYWxseSBjb3N0PyIsImxrIjoiR2kxb2IzY2diWFZqYUNCa2IyVnpJREl3SUhWdWFYUnpJRzltSUdKdmRHOTRJRzV2Y20xaGJHeDVJR052YzNRIiwiYnMiOiJjM1dQT3d2Q01CUkdjYzJrdUhYNjhMbFlsTmk5SUE0RkIzRnlsRDVTVTJseklVbFJfNzE5aUxXSS16bmZ1WmRkMkNxZ080b3lsa2dJZklOU1pkYUFVdXpJMGdPS2RCSG0tUk14R2V2enRlUEtqaGVtWjBTX0J0c3o5eXhEaTh6QVNnR3Ywa3NOWGVZQ0tlbDNKRk0zRWR1TWxQSDUyQmw1YUtCMnJrYlpnVTJEWHJiMTZrSWw0NmpGbFpUUFo4NmtmMTNVdzZqQjJJa3RQbU9tS3VVSnRnaTFDTF9lYnI5ZE9uUDVuLXpHaDRNWCIsImlkIjoiZmNfLTFWLWF2SGtNOG1vd1BBUHNJaXJnQThfNiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSTVVHSjJXbE5EUldkeVptUlNlRnAzVWpFeVoxQTRkVUpoVlZsU2QxbE5SV1pvWjE5V05rTkRXako2U0hwSU5GcGxYekZoZGxOaFJ6VlhURFZsVW1SNE5rUkZTa1Y1V0dSamQycDVkakY1ZEhsUFNVZHpibmxLY0VkRVVSSVhMVEZXTFdGMlNHdE5PRzF2ZDFCQlVITkphWEpuUVRnYUlrRkVjM0k1WmxKbVNXVk5ibmgxWW1OaE1reDBNRVpTWmpVMk1ucFRUa1pSVjNjIiwiZmN2IjoiMyIsImVpIjoiLTFWLWF2SGtNOG1vd1BBUHNJaXJnQTgiLCJxYyI6IkNnOWliM1J2ZUNCaVpXRjJaWEowYjI0UUFCZ0JmYkxFSXo4IiwicXVlc3Rpb24iOiJIb3cgbXVjaCBkbyAyMCB1bml0cyBvZiBCb3RveCBub3JtYWxseSBjb3N0PyIsImxrIjoiR2kxb2IzY2diWFZqYUNCa2IyVnpJREl3SUhWdWFYUnpJRzltSUdKdmRHOTRJRzV2Y20xaGJHeDVJR052YzNRIiwiYnMiOiJjM1dQT3d2Q01CUkdjYzJrdUhYNjhMbFlsTmk5SUE0RkIzRnlsRDVTVTJseklVbFJfNzE5aUxXSS16bmZ1WmRkMkNxZ080b3lsa2dJZklOU1pkYUFVdXpJMGdPS2RCSG0tUk14R2V2enRlUEtqaGVtWjBTX0J0c3o5eXhEaTh6QVNnR3Ywa3NOWGVZQ0tlbDNKRk0zRWR1TWxQSDUyQmw1YUtCMnJrYlpnVTJEWHJiMTZrSWw0NmpGbFpUUFo4NmtmMTNVdzZqQjJJa3RQbU9tS3VVSnRnaTFDTF9lYnI5ZE9uUDVuLXpHaDRNWCIsImlkIjoiZmNfLTFWLWF2SGtNOG1vd1BBUHNJaXJnQThfNiJ9"
+    },
+    {
+      "question": "What is the 4-hour rule for Botox injections?",
+      "type": "ai_overview",
+      "page_token": "Kw3TA3icHZBNbuIwGEDVy3RZ7AR1BiQ0UiY_UJS0cfwTZzNKPgMG2ySCiITseoU5w5xqTlNUvfVbvPf5zx7P5v_TX9333XU5mw3D8HJo24PdvUDrZvX1foYZ1NY2NZjl649X_GsPq-gGwe8LBDnrOh4SVJy596CUU-oD5kMu5igT2RoSXACKjbBmBL-qC0-VKtGSCu6I-OkzxvumwBXgbgKzGVI3EhqqqfSrVCJy260rpwpMVMgTviZbQVXCJ52xidQsjrz3RHUN1yYzdi9MLCuB0e6kto2THo3iQZbKT23nxHmDlFig3BkP6JtW09uVurEiD6-ISV0bfEodjDBJnK61yf2YNz4feYFFkSw-0jKac6SPgpp5pKFPuexlWW1qhOaNWPgsinNAtgOngvegPeaMTHCy7tF3Lz1LWah1FlY5ReOFn4IttXySiN-YyXKWP-_htvKfv1-v_uxdv-wu7eELcZONUg",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=Kw3TA3icHZBNbuIwGEDVy3RZ7AR1BiQ0UiY_UJS0cfwTZzNKPgMG2ySCiITseoU5w5xqTlNUvfVbvPf5zx7P5v_TX9333XU5mw3D8HJo24PdvUDrZvX1foYZ1NY2NZjl649X_GsPq-gGwe8LBDnrOh4SVJy596CUU-oD5kMu5igT2RoSXACKjbBmBL-qC0-VKtGSCu6I-OkzxvumwBXgbgKzGVI3EhqqqfSrVCJy260rpwpMVMgTviZbQVXCJ52xidQsjrz3RHUN1yYzdi9MLCuB0e6kto2THo3iQZbKT23nxHmDlFig3BkP6JtW09uVurEiD6-ISV0bfEodjDBJnK61yf2YNz4feYFFkSw-0jKac6SPgpp5pKFPuexlWW1qhOaNWPgsinNAtgOngvegPeaMTHCy7tF3Lz1LWah1FlY5ReOFn4IttXySiN-YyXKWP-_htvKfv1-v_uxdv-wu7eELcZONUg",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSTVVHSjJXbE5EUldkeVptUlNlRnAzVWpFeVoxQTRkVUpoVlZsU2QxbE5SV1pvWjE5V05rTkRXako2U0hwSU5GcGxYekZoZGxOaFJ6VlhURFZsVW1SNE5rUkZTa1Y1V0dSamQycDVkakY1ZEhsUFNVZHpibmxLY0VkRVVSSVhMVEZXTFdGMlNHdE5PRzF2ZDFCQlVITkphWEpuUVRnYUlrRkVjM0k1WmxKbVNXVk5ibmgxWW1OaE1reDBNRVpTWmpVMk1ucFRUa1pSVjNjIiwiZmN2IjoiMyIsImVpIjoiLTFWLWF2SGtNOG1vd1BBUHNJaXJnQTgiLCJxYyI6IkNnOWliM1J2ZUNCaVpXRjJaWEowYjI0UUFCZ0JmYkxFSXo4IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSA0LWhvdXIgcnVsZSBmb3IgQm90b3ggaW5qZWN0aW9ucz8iLCJsayI6IkdoRTBJR2h2ZFhJZ1ltOTBiM2dnY25Wc1pRIiwiYnMiOiJjM1dQT3d2Q01CUkdjYzJrdUhYNjhMbFlsTmk5SUE0RkIzRnlsRDVTVTJseklVbFJfNzE5aUxXSS16bmZ1WmRkMkNxZ080b3lsa2dJZklOU1pkYUFVdXpJMGdPS2RCSG0tUk14R2V2enRlUEtqaGVtWjBTX0J0c3o5eXhEaTh6QVNnR3Ywa3NOWGVZQ0tlbDNKRk0zRWR1TWxQSDUyQmw1YUtCMnJrYlpnVTJEWHJiMTZrSWw0NmpGbFpUUFo4NmtmMTNVdzZqQjJJa3RQbU9tS3VVSnRnaTFDTF9lYnI5ZE9uUDVuLXpHaDRNWCIsImlkIjoiZmNfLTFWLWF2SGtNOG1vd1BBUHNJaXJnQThfNiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSTVVHSjJXbE5EUldkeVptUlNlRnAzVWpFeVoxQTRkVUpoVlZsU2QxbE5SV1pvWjE5V05rTkRXako2U0hwSU5GcGxYekZoZGxOaFJ6VlhURFZsVW1SNE5rUkZTa1Y1V0dSamQycDVkakY1ZEhsUFNVZHpibmxLY0VkRVVSSVhMVEZXTFdGMlNHdE5PRzF2ZDFCQlVITkphWEpuUVRnYUlrRkVjM0k1WmxKbVNXVk5ibmgxWW1OaE1reDBNRVpTWmpVMk1ucFRUa1pSVjNjIiwiZmN2IjoiMyIsImVpIjoiLTFWLWF2SGtNOG1vd1BBUHNJaXJnQTgiLCJxYyI6IkNnOWliM1J2ZUNCaVpXRjJaWEowYjI0UUFCZ0JmYkxFSXo4IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSA0LWhvdXIgcnVsZSBmb3IgQm90b3ggaW5qZWN0aW9ucz8iLCJsayI6IkdoRTBJR2h2ZFhJZ1ltOTBiM2dnY25Wc1pRIiwiYnMiOiJjM1dQT3d2Q01CUkdjYzJrdUhYNjhMbFlsTmk5SUE0RkIzRnlsRDVTVTJseklVbFJfNzE5aUxXSS16bmZ1WmRkMkNxZ080b3lsa2dJZklOU1pkYUFVdXpJMGdPS2RCSG0tUk14R2V2enRlUEtqaGVtWjBTX0J0c3o5eXhEaTh6QVNnR3Ywa3NOWGVZQ0tlbDNKRk0zRWR1TWxQSDUyQmw1YUtCMnJrYlpnVTJEWHJiMTZrSWw0NmpGbFpUUFo4NmtmMTNVdzZqQjJJa3RQbU9tS3VVSnRnaTFDTF9lYnI5ZE9uUDVuLXpHaDRNWCIsImlkIjoiZmNfLTFWLWF2SGtNOG1vd1BBUHNJaXJnQThfNiJ9"
+    },
+    {
+      "question": "How much does Botox cost in Oregon?",
+      "type": "ai_overview",
+      "page_token": "pWGsaXicHdBdboIwAADg7DI-TgqTBROzDG0ZxuJo1xb6skBBUcqPE0F52112qp1mZjf48n3_6ENd_j70Rde15_l0OgzD475p9jp_VE01Tc63Wk1VonWaqHJuP9vgZacW8OK7y5Pvhqxt-YoYtOwusXZqdvS7jdA0EaCUJrgpLo8UkSKFYEkjjbJIWQRebc4hSLxWczPDOWxnaqXtoJwNW6axqGSITRAEH1kSWmuRms4m1m6fCN9UqADxcb3M4LWXqODE06YykCEgvtFVcCJGgbdvZIdHPqQUQDKut7T2h9RDOAJFIzwUEuBQ5a3fNxyNjLVLSQEPeSF4Rcrs7s8rh8BCdZjHXRxJPzGMp1Q4FoMoVIZuVZW5W7c5hIyM6qgrZgV9oJ0oLPmQryTA7P5QEy1RUGLGZWC9dtkw2al-YU3-Pxefu6qbt1_N_g9jHII0",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=pWGsaXicHdBdboIwAADg7DI-TgqTBROzDG0ZxuJo1xb6skBBUcqPE0F52112qp1mZjf48n3_6ENd_j70Rde15_l0OgzD475p9jp_VE01Tc63Wk1VonWaqHJuP9vgZacW8OK7y5Pvhqxt-YoYtOwusXZqdvS7jdA0EaCUJrgpLo8UkSKFYEkjjbJIWQRebc4hSLxWczPDOWxnaqXtoJwNW6axqGSITRAEH1kSWmuRms4m1m6fCN9UqADxcb3M4LWXqODE06YykCEgvtFVcCJGgbdvZIdHPqQUQDKut7T2h9RDOAJFIzwUEuBQ5a3fNxyNjLVLSQEPeSF4Rcrs7s8rh8BCdZjHXRxJPzGMp1Q4FoMoVIZuVZW5W7c5hIyM6qgrZgV9oJ0oLPmQryTA7P5QEy1RUGLGZWC9dtkw2al-YU3-Pxefu6qbt1_N_g9jHII0",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSTVVHSjJXbE5EUldkeVptUlNlRnAzVWpFeVoxQTRkVUpoVlZsU2QxbE5SV1pvWjE5V05rTkRXako2U0hwSU5GcGxYekZoZGxOaFJ6VlhURFZsVW1SNE5rUkZTa1Y1V0dSamQycDVkakY1ZEhsUFNVZHpibmxLY0VkRVVSSVhMVEZXTFdGMlNHdE5PRzF2ZDFCQlVITkphWEpuUVRnYUlrRkVjM0k1WmxKbVNXVk5ibmgxWW1OaE1reDBNRVpTWmpVMk1ucFRUa1pSVjNjIiwiZmN2IjoiMyIsImVpIjoiLTFWLWF2SGtNOG1vd1BBUHNJaXJnQTgiLCJxYyI6IkNnOWliM1J2ZUNCaVpXRjJaWEowYjI0UUFCZ0JmYkxFSXo4IiwicXVlc3Rpb24iOiJIb3cgbXVjaCBkb2VzIEJvdG94IGNvc3QgaW4gT3JlZ29uPyIsImxrIjoiR2lKb2IzY2diWFZqYUNCa2IyVnpJR0p2ZEc5NElHTnZjM1FnYVc0Z2IzSmxaMjl1IiwiYnMiOiJjM1dQT3d2Q01CUkdjYzJrdUhYNjhMbFlsTmk5SUE0RkIzRnlsRDVTVTJseklVbFJfNzE5aUxXSS16bmZ1WmRkMkNxZ080b3lsa2dJZklOU1pkYUFVdXpJMGdPS2RCSG0tUk14R2V2enRlUEtqaGVtWjBTX0J0c3o5eXhEaTh6QVNnR3Ywa3NOWGVZQ0tlbDNKRk0zRWR1TWxQSDUyQmw1YUtCMnJrYlpnVTJEWHJiMTZrSWw0NmpGbFpUUFo4NmtmMTNVdzZqQjJJa3RQbU9tS3VVSnRnaTFDTF9lYnI5ZE9uUDVuLXpHaDRNWCIsImlkIjoiZmNfLTFWLWF2SGtNOG1vd1BBUHNJaXJnQThfNiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSTVVHSjJXbE5EUldkeVptUlNlRnAzVWpFeVoxQTRkVUpoVlZsU2QxbE5SV1pvWjE5V05rTkRXako2U0hwSU5GcGxYekZoZGxOaFJ6VlhURFZsVW1SNE5rUkZTa1Y1V0dSamQycDVkakY1ZEhsUFNVZHpibmxLY0VkRVVSSVhMVEZXTFdGMlNHdE5PRzF2ZDFCQlVITkphWEpuUVRnYUlrRkVjM0k1WmxKbVNXVk5ibmgxWW1OaE1reDBNRVpTWmpVMk1ucFRUa1pSVjNjIiwiZmN2IjoiMyIsImVpIjoiLTFWLWF2SGtNOG1vd1BBUHNJaXJnQTgiLCJxYyI6IkNnOWliM1J2ZUNCaVpXRjJaWEowYjI0UUFCZ0JmYkxFSXo4IiwicXVlc3Rpb24iOiJIb3cgbXVjaCBkb2VzIEJvdG94IGNvc3QgaW4gT3JlZ29uPyIsImxrIjoiR2lKb2IzY2diWFZqYUNCa2IyVnpJR0p2ZEc5NElHTnZjM1FnYVc0Z2IzSmxaMjl1IiwiYnMiOiJjM1dQT3d2Q01CUkdjYzJrdUhYNjhMbFlsTmk5SUE0RkIzRnlsRDVTVTJseklVbFJfNzE5aUxXSS16bmZ1WmRkMkNxZ080b3lsa2dJZklOU1pkYUFVdXpJMGdPS2RCSG0tUk14R2V2enRlUEtqaGVtWjBTX0J0c3o5eXhEaTh6QVNnR3Ywa3NOWGVZQ0tlbDNKRk0zRWR1TWxQSDUyQmw1YUtCMnJrYlpnVTJEWHJiMTZrSWw0NmpGbFpUUFo4NmtmMTNVdzZqQjJJa3RQbU9tS3VVSnRnaTFDTF9lYnI5ZE9uUDVuLXpHaDRNWCIsImlkIjoiZmNfLTFWLWF2SGtNOG1vd1BBUHNJaXJnQThfNiJ9"
+    },
+    {
+      "question": "How much should 3 areas of Botox cost?",
+      "type": "ai_overview",
+      "page_token": "uWDRaXicHdBdboIwAADg7DI-KoiwaWKWVGDiD6a1LcLLUgtaaCt1VlHfdpedaqdZsu8I3_ePqk_y9-UmrDWXyWDQdV3_2LZHVfV5qwfs8jjxAWdK7RmXk-A1cN8PfBpdEzA7JwASY2iIHByjYBPGVyRFguVd5Fk6I9liuSYCExo7pbeYo-H9g8nUVLIAlTYFpKLlSkRV7SKufQOHkbsJ0zPxEF3hBYPaLveNqIl6u0OqLpn254USi-Ik73tH5GinbIVjkT6lU3i02IY0YMQPqh0IWXh0K2UOLBar9dAXmxBIvEMWuWCF8bpLpb3QRsxSh2rilTfcSJd5xYyEqtlmPooEt2ua23xXJMxxRvts7JEohtxRhusSbEBbQ4KevFGaRsonNB_RZ7mE2bjDmf9IY6MzDJK8dk9ljAiEvQO_Tb3e_-f086DtxHy1xz-AEoNa",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=uWDRaXicHdBdboIwAADg7DI-KoiwaWKWVGDiD6a1LcLLUgtaaCt1VlHfdpedaqdZsu8I3_ePqk_y9-UmrDWXyWDQdV3_2LZHVfV5qwfs8jjxAWdK7RmXk-A1cN8PfBpdEzA7JwASY2iIHByjYBPGVyRFguVd5Fk6I9liuSYCExo7pbeYo-H9g8nUVLIAlTYFpKLlSkRV7SKufQOHkbsJ0zPxEF3hBYPaLveNqIl6u0OqLpn254USi-Ik73tH5GinbIVjkT6lU3i02IY0YMQPqh0IWXh0K2UOLBar9dAXmxBIvEMWuWCF8bpLpb3QRsxSh2rilTfcSJd5xYyEqtlmPooEt2ua23xXJMxxRvts7JEohtxRhusSbEBbQ4KevFGaRsonNB_RZ7mE2bjDmf9IY6MzDJK8dk9ljAiEvQO_Tb3e_-f086DtxHy1xz-AEoNa",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSTVVHSjJXbE5EUldkeVptUlNlRnAzVWpFeVoxQTRkVUpoVlZsU2QxbE5SV1pvWjE5V05rTkRXako2U0hwSU5GcGxYekZoZGxOaFJ6VlhURFZsVW1SNE5rUkZTa1Y1V0dSamQycDVkakY1ZEhsUFNVZHpibmxLY0VkRVVSSVhMVEZXTFdGMlNHdE5PRzF2ZDFCQlVITkphWEpuUVRnYUlrRkVjM0k1WmxKbVNXVk5ibmgxWW1OaE1reDBNRVpTWmpVMk1ucFRUa1pSVjNjIiwiZmN2IjoiMyIsImVpIjoiLTFWLWF2SGtNOG1vd1BBUHNJaXJnQTgiLCJxYyI6IkNnOWliM1J2ZUNCaVpXRjJaWEowYjI0UUFCZ0JmYkxFSXo4IiwicXVlc3Rpb24iOiJIb3cgbXVjaCBzaG91bGQgMyBhcmVhcyBvZiBCb3RveCBjb3N0PyIsImxrIjoiR2lWb2IzY2diWFZqYUNCemFHOTFiR1FnTXlCaGNtVmhjeUJ2WmlCaWIzUnZlQ0JqYjNOMCIsImJzIjoiYzNXUE93dkNNQlJHY2Mya3VIWDY4TGxZbE5pOUlBNEZCM0Z5bEQ1U1UybHpJVWxSXzcxOWlMV0ktem5mdVpkZDJDcWdPNG95bGtnSWZJTlNaZGFBVXV6STBnT0tkQkhtLVJNeEdldnp0ZVBLamhlbVowU19CdHN6OXl4RGk4ekFTZ0d2MGtzTlhlWUNLZWwzSkZNM0VkdU1sUEg1MkJsNWFLQjJya2JaZ1UyRFhyYjE2a0lsNDZqRmxaVFBaODZrZjEzVXc2akIySWt0UG1PbUt1VUp0Z2kxQ0xfZWJyOWRPblA1bi16R2g0TVgiLCJpZCI6ImZjXy0xVi1hdkhrTThtb3dQQVBzSWlyZ0E4XzYifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSTVVHSjJXbE5EUldkeVptUlNlRnAzVWpFeVoxQTRkVUpoVlZsU2QxbE5SV1pvWjE5V05rTkRXako2U0hwSU5GcGxYekZoZGxOaFJ6VlhURFZsVW1SNE5rUkZTa1Y1V0dSamQycDVkakY1ZEhsUFNVZHpibmxLY0VkRVVSSVhMVEZXTFdGMlNHdE5PRzF2ZDFCQlVITkphWEpuUVRnYUlrRkVjM0k1WmxKbVNXVk5ibmgxWW1OaE1reDBNRVpTWmpVMk1ucFRUa1pSVjNjIiwiZmN2IjoiMyIsImVpIjoiLTFWLWF2SGtNOG1vd1BBUHNJaXJnQTgiLCJxYyI6IkNnOWliM1J2ZUNCaVpXRjJaWEowYjI0UUFCZ0JmYkxFSXo4IiwicXVlc3Rpb24iOiJIb3cgbXVjaCBzaG91bGQgMyBhcmVhcyBvZiBCb3RveCBjb3N0PyIsImxrIjoiR2lWb2IzY2diWFZqYUNCemFHOTFiR1FnTXlCaGNtVmhjeUJ2WmlCaWIzUnZlQ0JqYjNOMCIsImJzIjoiYzNXUE93dkNNQlJHY2Mya3VIWDY4TGxZbE5pOUlBNEZCM0Z5bEQ1U1UybHpJVWxSXzcxOWlMV0ktem5mdVpkZDJDcWdPNG95bGtnSWZJTlNaZGFBVXV6STBnT0tkQkhtLVJNeEdldnp0ZVBLamhlbVowU19CdHN6OXl4RGk4ekFTZ0d2MGtzTlhlWUNLZWwzSkZNM0VkdU1sUEg1MkJsNWFLQjJya2JaZ1UyRFhyYjE2a0lsNDZqRmxaVFBaODZrZjEzVXc2akIySWt0UG1PbUt1VUp0Z2kxQ0xfZWJyOWRPblA1bi16R2g0TVgiLCJpZCI6ImZjXy0xVi1hdkhrTThtb3dQQVBzSWlyZ0E4XzYifQ%3D%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Award-Winning Med Spa in Beaverton | Yan Duan, FNP",
+      "link": "https://renewaestheticclinic.com/aesthetic-clinics/beaverton/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://renewaestheticclinic.com/aesthetic-clinics/beaverton/&ved=2ahUKEwixzojc456WAxVJFBAIHTDECvAQFnoECDkQAQ",
+      "displayed_link": "https://renewaestheticclinic.com › Our Clinics",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAP1BMVEVHcEzQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3j____Pl3Lgvajkx7XUpIXs2MzLj2basZj16-X79vMTVrVaAAAACnRSTlMAhhaF_GAX5zfCeXmY0AAAAORJREFUKJGFkwcOgzAMRUMbyLCzc_-z1qEZpkXtl7CEnvzxQoghvRklpTKbFp_alZ1S-wUdDJ34WExbaT-kF7tRp8cds_btrO6hOuvsLyEEiogDyn0mogMAT08JuFJ7NQ1m8IVwHlSLbcLiasJYy4SbMBP6AD6RcujQjFoJuuSgehdhQCUky6TcpmErGYypxkwsLrhsAbFExsh2FQQeU60xzRkZ1kpLjaxN--RDoK9GVk9bDBsf5BYLrsn3wQdPcthi73NnK8OmM777UL-W_fh_JreUHe_jeiqSn-bvoz69n1-_wwvcNxpmcQ4KgQAAAABJRU5ErkJggg.png",
+      "snippet": "Phone (971) 470-3186 Portland Phone (503) 208-2999 … specialists in noninvasive skin rejuvenation, body contouring, and cosmetic injectables. Botox and laser ...",
+      "snippet_highlighted_words": [
+        "specialists in noninvasive skin rejuvenation, body contouring, and cosmetic injectables"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Phone (971) 470-3186 Portland Phone (503) 208-2999 … specialists in noninvasive skin rejuvenation, body contouring, and cosmetic injectables. Botox and laser ...",
+          "source_info_link": "https://renewaestheticclinic.com/aesthetic-clinics/beaverton/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAP1BMVEVHcEzQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3j____Pl3Lgvajkx7XUpIXs2MzLj2basZj16-X79vMTVrVaAAAACnRSTlMAhhaF_GAX5zfCeXmY0AAAAORJREFUKJGFkwcOgzAMRUMbyLCzc_-z1qEZpkXtl7CEnvzxQoghvRklpTKbFp_alZ1S-wUdDJ34WExbaT-kF7tRp8cds_btrO6hOuvsLyEEiogDyn0mogMAT08JuFJ7NQ1m8IVwHlSLbcLiasJYy4SbMBP6AD6RcujQjFoJuuSgehdhQCUky6TcpmErGYypxkwsLrhsAbFExsh2FQQeU60xzRkZ1kpLjaxN--RDoK9GVk9bDBsf5BYLrsn3wQdPcthi73NnK8OmM777UL-W_fh_JreUHe_jeiqSn-bvoz69n1-_wwvcNxpmcQ4KgQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://renewaestheticclinic.com/aesthetic-clinics/beaverton/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Frenewaestheticclinic.com%2Faesthetic-clinics%2Fbeaverton%2F",
+      "source": "Renew Aesthetic"
+    },
+    {
+      "position": 2,
+      "title": "PLUMP MEDSPA | Filler & Neurotoxin Treatments in ...",
+      "link": "https://www.plumpmedspa.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.plumpmedspa.com/&ved=2ahUKEwixzojc456WAxVJFBAIHTDECvAQFnoECDYQAQ",
+      "displayed_link": "https://www.plumpmedspa.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAJ1BMVEVHcEwYEhAWEQ8GBQUKCgkICAcJCAgNDAoAAAAKCggKCgkJCQgPDAsvJNINAAAADXRSTlMABwmR5trEQf9pr7cnvrNUPQAAAHlJREFUeAFjoBYQVFJSUkTiM7sAgWtyAUKgAwzaCtAEOjrRBToKEAJuaalAgQCEwAIGhtKOjnaEwAYGBp6OjmYUAYaMjm5UgRUdbagCO-AqEGag2HIUxRavVVvh7sB0KcIv-Hzbgh4eCdAQQwgAKeoKsM-cWUBJtAIA0nRMHL7AyroAAAAASUVORK5CYII.png",
+      "snippet": "Visit Us. By Appointment 2725 SW Cedar Hills Blvd Ste 115 Beaverton, OR 97005. Phone (503) 805-5979. Hours Daily: 11 AM- 5 PM. book now →. To navigate the map ...",
+      "snippet_highlighted_words": [
+        "Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Visit Us. By Appointment 2725 SW Cedar Hills Blvd Ste 115 Beaverton, OR 97005. Phone (503) 805-5979. Hours Daily: 11 AM- 5 PM. book now →. To navigate the map ...",
+          "source_info_link": "https://www.plumpmedspa.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAJ1BMVEVHcEwYEhAWEQ8GBQUKCgkICAcJCAgNDAoAAAAKCggKCgkJCQgPDAsvJNINAAAADXRSTlMABwmR5trEQf9pr7cnvrNUPQAAAHlJREFUeAFjoBYQVFJSUkTiM7sAgWtyAUKgAwzaCtAEOjrRBToKEAJuaalAgQCEwAIGhtKOjnaEwAYGBp6OjmYUAYaMjm5UgRUdbagCO-AqEGag2HIUxRavVVvh7sB0KcIv-Hzbgh4eCdAQQwgAKeoKsM-cWUBJtAIA0nRMHL7AyroAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.plumpmedspa.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.plumpmedspa.com%2F",
+      "source": "plump medspa",
+      "read_more_link": "https://www.plumpmedspa.com/#:~:text=Visit%20Us,book%20now%20%E2%86%92"
+    },
+    {
+      "position": 3,
+      "title": "TOP 10 BEST Botox in Beaverton, OR - Verified Listings Only",
+      "link": "https://www.yelp.com/search?find_desc=Botox&find_loc=Beaverton%2C+OR",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.yelp.com/search%3Ffind_desc%3DBotox%26find_loc%3DBeaverton%252C%2BOR&ved=2ahUKEwixzojc456WAxVJFBAIHTDECvAQFnoECDcQAQ",
+      "displayed_link": "https://www.yelp.com › Beauty & Spas",
+      "favicon": "https://serpapi.com/searches/6a7e55fbc203487df49d4504/images/S2qO1nKCjW5o6S143qCbXK3w5Eg6_mPhe9xTo-mcZAk.png",
+      "snippet": "Top 10 Best Botox Near Beaverton, Oregon · Balm West · Renew Aesthetic & Laser Clinic · LaserAway · Radiante Aesthetics · MD Beauty Lab · Z Clinic Med Spa · Art ...",
+      "snippet_highlighted_words": [
+        "Balm West"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Top 10 Best Botox Near Beaverton, Oregon · Balm West · Renew Aesthetic & Laser Clinic · LaserAway · Radiante Aesthetics · MD Beauty Lab · Z Clinic Med Spa · Art ...",
+          "source_info_link": "https://www.yelp.com/search?find_desc=Botox&find_loc=Beaverton%2C+OR",
+          "icon": "https://serpapi.com/searches/6a7e55fbc203487df49d4504/images/S2qO1nKCjW5o6S143qCbXBL1Bz2Vlwvfba3z-MfmW17kSwEGz8ZFk5bTWLu1U_Jt.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.yelp.com/search?find_desc=Botox&find_loc=Beaverton%2C+OR&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.yelp.com%2Fsearch%3Ffind_desc%3DBotox%26find_loc%3DBeaverton%252C%2BOR",
+      "source": "Yelp",
+      "read_more_link": "https://www.yelp.com/search?find_desc=Botox&find_loc=Beaverton,+OR#:~:text=Top%2010%20Best%20Botox%20Near,Beaverton%2C%20Oregon&text=Balm%20West&text=Renew%20Aesthetic%20%26%20Laser%20Clinic&text=LaserAway&text=Radiante%20Aesthetics&text=MD%20Beauty%20Lab&text=Z%20Clinic%20Med%20Spa&text=Art%20of%20Injectables"
+    },
+    {
+      "position": 4,
+      "title": "Foxy Allure Aesthetics | Med Spa in Beaverton, OR | Botox ...",
+      "link": "https://foxyallureaesthetics.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://foxyallureaesthetics.com/&ved=2ahUKEwixzojc456WAxVJFBAIHTDECvAQFnoECDgQAQ",
+      "displayed_link": "https://foxyallureaesthetics.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAS1BMVEVHcEz-sr7-orD-pbP-qbf-rrr-sb3-wsv-wMr-sb3-pLL-tsL-u8b-usX-wcv-o7L-xs_-wsz-tsH-y9P-wMr-n67-lqX_tcD-09nJKSXOAAAAGHRSTlMASpvI____ypca____q__j_-Ms_3r_DGRd90P-AAABiklEQVR4AW2TBwKDIAxFwxSFsqne_6QliXa_TvXxw4Q3hFTaWLM4AX9Y5aa1mVjvfbit8IXUxocQJwGFENxn80QNycg5RzTKW0id2fbNaC3gv_psr0mwFD0FNCL-uzLSpr8iyIixACE3EtAorndXqAgZjgpsE4pQZ9G6kHEVkaegOzzpbMR4A4Ax2OjwRr-KAAgWNgUfLGeEADnIGPVTqDwb0YEiYST4ovBkLJAGIb8FNyNyCAUGI76FjoIPgQXqwX1XCVFSsJBJoBIrwKo0sSFpBxdR8AUU5_cwE3PG7WDN9FKJEYUFh6kA-nG0dhoBHaN9zNF6BwI7IA4U0IhoeG-tNT4H62c4TkFB4Xg3aO3nNy6WhHogHJGvCB-CtbhYdYf9YEoXooobGybEaGlP3bGLiBlJ7rtMJnBGzAswlNAGwptrlkejtcrCisI4N8bGBhVpDhh3HHacBgmWIkxrcLJgABt6Yiwa8-tYL0NeAkfowUWO_e3wskEZm7wvWMTk_ev4p227lvtGiAc4WiVy2GcytgAAAABJRU5ErkJggg.png",
+      "snippet": "Foxy Allure Aesthetics – your trusted provider for expert Botox and Fillers in Beaverton, OR. Contact Us (541) 778-5048 Book Now (541) 778-5048",
+      "snippet_highlighted_words": [
+        "Foxy Allure Aesthetics"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Foxy Allure Aesthetics – your trusted provider for expert Botox and Fillers in Beaverton, OR. Contact Us (541) 778-5048 Book Now (541) 778-5048",
+          "source_info_link": "https://foxyallureaesthetics.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAS1BMVEVHcEz-sr7-orD-pbP-qbf-rrr-sb3-wsv-wMr-sb3-pLL-tsL-u8b-usX-wcv-o7L-xs_-wsz-tsH-y9P-wMr-n67-lqX_tcD-09nJKSXOAAAAGHRSTlMASpvI____ypca____q__j_-Ms_3r_DGRd90P-AAABiklEQVR4AW2TBwKDIAxFwxSFsqne_6QliXa_TvXxw4Q3hFTaWLM4AX9Y5aa1mVjvfbit8IXUxocQJwGFENxn80QNycg5RzTKW0id2fbNaC3gv_psr0mwFD0FNCL-uzLSpr8iyIixACE3EtAorndXqAgZjgpsE4pQZ9G6kHEVkaegOzzpbMR4A4Ax2OjwRr-KAAgWNgUfLGeEADnIGPVTqDwb0YEiYST4ovBkLJAGIb8FNyNyCAUGI76FjoIPgQXqwX1XCVFSsJBJoBIrwKo0sSFpBxdR8AUU5_cwE3PG7WDN9FKJEYUFh6kA-nG0dhoBHaN9zNF6BwI7IA4U0IhoeG-tNT4H62c4TkFB4Xg3aO3nNy6WhHogHJGvCB-CtbhYdYf9YEoXooobGybEaGlP3bGLiBlJ7rtMJnBGzAswlNAGwptrlkejtcrCisI4N8bGBhVpDhh3HHacBgmWIkxrcLJgABt6Yiwa8-tYL0NeAkfowUWO_e3wskEZm7wvWMTk_ev4p227lvtGiAc4WiVy2GcytgAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://foxyallureaesthetics.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ffoxyallureaesthetics.com%2F",
+      "source": "Foxy Allure Aesthetics"
+    },
+    {
+      "position": 5,
+      "title": "Looking for a good Botox place : r/beaverton",
+      "link": "https://www.reddit.com/r/beaverton/comments/1os4m3m/looking_for_a_good_botox_place/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reddit.com/r/beaverton/comments/1os4m3m/looking_for_a_good_botox_place/&ved=2ahUKEwixzojc456WAxVJFBAIHTDECvAQFnoECDwQAQ",
+      "displayed_link": "20+ comments · 9 months ago",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PQD_NgD-XS32dlf5vK3____64dusLADUz9H-jXLOPAoSHiFrLBm3uLn3_f7jVS_b6e77pJDJo6H718__RQDw9ffs5-jm8fPIXlHqKwD5-PjolIP_VgP_SQLQ2uAyODvQ4ekABAhqcHK4ptuCAAAAHnRSTlMAPobB7P9mHdb__________________________8J6YdtgAAABWUlEQVR4AWySYZNDMBCGWyw2SI9TGnWqILT____dm6Enc-MZH8Qz2V3Je_rj7Lgekec659N_fIgPnn-yCULaYaYwsCqShYhiQXQ-dJxIedltQDZfqZQyY6K1st3vO78WsiyNDI3zySK_caJUygTMzN7eTnxdBXMcb3-0TsMC30RUJfciqSIs8JCZycHwWV1n2UVuXDKzxsDOySWu5AGVoB_TUh5imhJFpQTNfav7uDcSlBERJLUN9LOLewn6LnpCNS0EyvKg-vLRjVRLUIuxe8hSDYyyLqatyr68jdO6cxpvWGIeDOQQujagNs7YuumbJmYiZz0E3aJvMc95Ps8F-rV6PQQ0JY4XpVqVv0Cu2lYps9HbDp6HRS9Kv1-vt1Z4HeDI_1yZiFMNFIzWqYkChftl8zSkegE6HSYmENgxYYQHRGzUHiLHyh3ModvZo7nHxA71ofwdSnYAAPpVIo4RUPiIAAAAAElFTkSuQmCC.png",
+      "snippet": "Arwa Salti is amazing and very reasonably priced. Tanasbourne Plastic Surgery. Glam503 in Beaverton/Tigard has fantastic prices and she is in a ...",
+      "snippet_highlighted_words": [
+        "Arwa Salti is amazing and very reasonably priced"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Arwa Salti is amazing and very reasonably priced. Tanasbourne Plastic Surgery. Glam503 in Beaverton/Tigard has fantastic prices and she is in a ...",
+          "source_info_link": "https://www.reddit.com/r/beaverton/comments/1os4m3m/looking_for_a_good_botox_place/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PQD_NgD-XS32dlf5vK3____64dusLADUz9H-jXLOPAoSHiFrLBm3uLn3_f7jVS_b6e77pJDJo6H718__RQDw9ffs5-jm8fPIXlHqKwD5-PjolIP_VgP_SQLQ2uAyODvQ4ekABAhqcHK4ptuCAAAAHnRSTlMAPobB7P9mHdb__________________________8J6YdtgAAABWUlEQVR4AWySYZNDMBCGWyw2SI9TGnWqILT____dm6Enc-MZH8Qz2V3Je_rj7Lgekec659N_fIgPnn-yCULaYaYwsCqShYhiQXQ-dJxIedltQDZfqZQyY6K1st3vO78WsiyNDI3zySK_caJUygTMzN7eTnxdBXMcb3-0TsMC30RUJfciqSIs8JCZycHwWV1n2UVuXDKzxsDOySWu5AGVoB_TUh5imhJFpQTNfav7uDcSlBERJLUN9LOLewn6LnpCNS0EyvKg-vLRjVRLUIuxe8hSDYyyLqatyr68jdO6cxpvWGIeDOQQujagNs7YuumbJmYiZz0E3aJvMc95Ps8F-rV6PQQ0JY4XpVqVv0Cu2lYps9HbDp6HRS9Kv1-vt1Z4HeDI_1yZiFMNFIzWqYkChftl8zSkegE6HSYmENgxYYQHRGzUHiLHyh3ModvZo7nHxA71ofwdSnYAAPpVIo4RUPiIAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reddit.com/r/beaverton/comments/1os4m3m/looking_for_a_good_botox_place/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reddit.com%2Fr%2Fbeaverton%2Fcomments%2F1os4m3m%2Flooking_for_a_good_botox_place%2F",
+      "source": "Reddit · r/beaverton"
+    },
+    {
+      "position": 6,
+      "title": "Botox in Beaverton, OR | LaserAway ...",
+      "link": "https://www.laseraway.com/locations/or/beaverton/botox/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.laseraway.com/locations/or/beaverton/botox/&ved=2ahUKEwixzojc456WAxVJFBAIHTDECvAQFnoECDsQAQ",
+      "displayed_link": "https://www.laseraway.com › locations › botox",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAaVBMVEVHcEzv7_Dt7e3Kysr5-fn29vf5-fr6-vvk5OXq6urw8PD09PTx8fHV1dX19fX09PT09PT____8_Pz29vZnZ2mOjpCpqarf39_o6Oju7u5wcHKIiIrV1dZ6eny2trfHx8iampu_v8B_f4HRWUyVAAAAEXRSTlMAc1oP08Xm8i9MhaKGFrCXmG57WJUAAAETSURBVCiRdZPpcoQgEIRREXSvZAZUDo-N7_-QQUBWSKV_TfnVDE0zEnKqq1qGyNtbR0r1LUIU0jpDz1dCXu2lu2NQiPeJcXEooxjpk8G0L_uc94ow-eVKK205mXqfzgsOcighVA628A9kzg3mcBrHNZY9qeADUQOodd0i_PJTTzjnjikJ97cHVMuUJ0F8bvNiBrEtRvkxKYgAj4BQh5CUFQny8garPE_mwdBFuMt3MnQrO9_S6FDdQwj-7j_h0yxlrNyb0wKKRVrfwBtC6vxIgFEGSw8Skz8lXHTKeEusCYvwYaPVMBljtrQKfcpEKKVBK60UVmkv8_05lJibTHPEenJVddlO_mj-7Pw35e53oPc6oV9f7it5gDVtmQAAAABJRU5ErkJggg.png",
+      "snippet": "LaserAway - Beaverton, offering botox injections for wrinkles and fine lines. Conveniently located on SW Cedar Hills Blvd,",
+      "snippet_highlighted_words": [
+        "Beaverton",
+        "botox"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "LaserAway - Beaverton, offering botox injections for wrinkles and fine lines. Conveniently located on SW Cedar Hills Blvd,",
+          "source_info_link": "https://www.laseraway.com/locations/or/beaverton/botox/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAaVBMVEVHcEzv7_Dt7e3Kysr5-fn29vf5-fr6-vvk5OXq6urw8PD09PTx8fHV1dX19fX09PT09PT____8_Pz29vZnZ2mOjpCpqarf39_o6Oju7u5wcHKIiIrV1dZ6eny2trfHx8iampu_v8B_f4HRWUyVAAAAEXRSTlMAc1oP08Xm8i9MhaKGFrCXmG57WJUAAAETSURBVCiRdZPpcoQgEIRREXSvZAZUDo-N7_-QQUBWSKV_TfnVDE0zEnKqq1qGyNtbR0r1LUIU0jpDz1dCXu2lu2NQiPeJcXEooxjpk8G0L_uc94ow-eVKK205mXqfzgsOcighVA628A9kzg3mcBrHNZY9qeADUQOodd0i_PJTTzjnjikJ97cHVMuUJ0F8bvNiBrEtRvkxKYgAj4BQh5CUFQny8garPE_mwdBFuMt3MnQrO9_S6FDdQwj-7j_h0yxlrNyb0wKKRVrfwBtC6vxIgFEGSw8Skz8lXHTKeEusCYvwYaPVMBljtrQKfcpEKKVBK60UVmkv8_05lJibTHPEenJVddlO_mj-7Pw35e53oPc6oV9f7it5gDVtmQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.laseraway.com/locations/or/beaverton/botox/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.laseraway.com%2Flocations%2For%2Fbeaverton%2Fbotox%2F",
+      "source": "LaserAway"
+    },
+    {
+      "position": 7,
+      "title": "Botox and Dermal Fillers at your Beaverton Dentist",
+      "link": "https://www.beavertontendercare.com/botox-and-dermal-fillers-at-your-beaverton-dentist/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.beavertontendercare.com/botox-and-dermal-fillers-at-your-beaverton-dentist/&ved=2ahUKEwixzojc456WAxVJFBAIHTDECvAQFnoECGIQAQ",
+      "displayed_link": "https://www.beavertontendercare.com › Blog",
+      "favicon": "https://serpapi.com/searches/6a7e55fbc203487df49d4504/images/S2qO1nKCjW5o6S143qCbXH1TbiY8fJrDiR88WCgr1Lw.png",
+      "snippet": "Right now, we're offering Botox for new patients at $8/unit*! Whether you need it for TMJ, headaches, or cosmetic reasons, we can help. Call us now and mention ...",
+      "snippet_highlighted_words": [
+        "Botox for new patients at $8/unit"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Right now, we're offering Botox for new patients at $8/unit*! Whether you need it for TMJ, headaches, or cosmetic reasons, we can help. Call us now and mention ...",
+          "source_info_link": "https://www.beavertontendercare.com/botox-and-dermal-fillers-at-your-beaverton-dentist/",
+          "icon": "https://serpapi.com/searches/6a7e55fbc203487df49d4504/images/S2qO1nKCjW5o6S143qCbXGgcg0YNYxDAjXTRHKgoKy-SBrWIgP17PwxGhScJjviu.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.beavertontendercare.com/botox-and-dermal-fillers-at-your-beaverton-dentist/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.beavertontendercare.com%2Fbotox-and-dermal-fillers-at-your-beaverton-dentist%2F",
+      "source": "Beaverton TenderCare",
+      "read_more_link": "https://www.beavertontendercare.com/botox-and-dermal-fillers-at-your-beaverton-dentist/#:~:text=Right%20now%2C%20we're%20offering%20Botox,and%20mention%20this%20special%20offer."
+    },
+    {
+      "position": 8,
+      "title": "Cosmetic Botox Filler Treatments Beaverton",
+      "link": "https://www.thriveportland.com/cosmetic-botox-filler-treatments-beaverton/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.thriveportland.com/cosmetic-botox-filler-treatments-beaverton/&ved=2ahUKEwixzojc456WAxVJFBAIHTDECvAQFnoECDUQAQ",
+      "displayed_link": "https://www.thriveportland.com › Blog",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAqFBMVEX_______3-___y6NrawojYtnPTsG3XuX3hy6H8-fT__v_9_Pnt38b59u7KnTvMnj_LmS348eHv4sz-__vy8OHLmjPXvYL39uzPmjDTtHXv6tnRqVrHljPUrmPZtn7dyZrInjfKn0DNpUvn3cDs5s3o1rzHlR_InSzRplLm1rPRqmLcvorewZPdyqHJpVDLoEjHoDvVwH3l2bfFlR3Rs2zRmT_Hp0zx6Mn_rcQSAAAB50lEQVR4AW2S52KCMBRGv1wHBEhuFGMcoASQ4epu3__Jund7snN-3YEvBEBvxz8MhqPxOAglfhFRnChKNJvxBJMpUhGJTylmyth57BZLrNZZjgFSfLLZqsLrMq1kvdB6DL_DO0TLJpStZztEWrJ_ll1T0but8ryXe9-yR50VtjwgyMcOACjCCymozhvXN8cZKAUAEREIJ3--2Lr182_gwgTJMkBelpcDAgg7yzpAZ01PUlFgsm2smbWCQKpi9p7Tk70wK8LWejNLrLcHkgS6ihPLtkduiw1Jqxchci68qyoA3RzVhWlqcSyMuG7OFQ5NmyvFISAubKCwmlYx4jp2M5Cqaof6InuR3uYKalXHECp1CpjVqxiJt1sA65d8mpsd9WWTJje3NTaNvYpntgcwVwPDRYhbw0sow-0Oa767j64TApQombU4ZWwfgIPlzCXWZ8PIAQKJ8XqELjMhxTIdW3uS7FlL8SJPmvVWcrDCwYVT9PsRdcWFnoAAgEAQwGTZqN68tQl9VnswCq7l6N7eMdXW8n6L4eYqwjvDJnTtBRcHijV7naNrpvTeXSmGR6k583KaVgvmMc4JffarwEuD3TrpA9SdyeEIAl_E_Qz1hTVLmSZT_EIQuTAIgvm1IIFfUCTo_SY-5RNfwys3orQCagAAAABJRU5ErkJggg.png",
+      "snippet": "Dr. Adam Maddox of Thrive offers dermal fillers, Botox, and many other aesthetic solutions for the face, skin, and body, and encourages patients to visit",
+      "snippet_highlighted_words": [
+        "offers dermal fillers, Botox"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Dr. Adam Maddox of Thrive offers dermal fillers, Botox, and many other aesthetic solutions for the face, skin, and body, and encourages patients to visit",
+          "source_info_link": "https://www.thriveportland.com/cosmetic-botox-filler-treatments-beaverton/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAqFBMVEX_______3-___y6NrawojYtnPTsG3XuX3hy6H8-fT__v_9_Pnt38b59u7KnTvMnj_LmS348eHv4sz-__vy8OHLmjPXvYL39uzPmjDTtHXv6tnRqVrHljPUrmPZtn7dyZrInjfKn0DNpUvn3cDs5s3o1rzHlR_InSzRplLm1rPRqmLcvorewZPdyqHJpVDLoEjHoDvVwH3l2bfFlR3Rs2zRmT_Hp0zx6Mn_rcQSAAAB50lEQVR4AW2S52KCMBRGv1wHBEhuFGMcoASQ4epu3__Jund7snN-3YEvBEBvxz8MhqPxOAglfhFRnChKNJvxBJMpUhGJTylmyth57BZLrNZZjgFSfLLZqsLrMq1kvdB6DL_DO0TLJpStZztEWrJ_ll1T0but8ryXe9-yR50VtjwgyMcOACjCCymozhvXN8cZKAUAEREIJ3--2Lr182_gwgTJMkBelpcDAgg7yzpAZ01PUlFgsm2smbWCQKpi9p7Tk70wK8LWejNLrLcHkgS6ihPLtkduiw1Jqxchci68qyoA3RzVhWlqcSyMuG7OFQ5NmyvFISAubKCwmlYx4jp2M5Cqaof6InuR3uYKalXHECp1CpjVqxiJt1sA65d8mpsd9WWTJje3NTaNvYpntgcwVwPDRYhbw0sow-0Oa767j64TApQombU4ZWwfgIPlzCXWZ8PIAQKJ8XqELjMhxTIdW3uS7FlL8SJPmvVWcrDCwYVT9PsRdcWFnoAAgEAQwGTZqN68tQl9VnswCq7l6N7eMdXW8n6L4eYqwjvDJnTtBRcHijV7naNrpvTeXSmGR6k583KaVgvmMc4JffarwEuD3TrpA9SdyeEIAl_E_Qz1hTVLmSZT_EIQuTAIgvm1IIFfUCTo_SY-5RNfwys3orQCagAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.thriveportland.com/cosmetic-botox-filler-treatments-beaverton/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.thriveportland.com%2Fcosmetic-botox-filler-treatments-beaverton%2F",
+      "source": "Thrive Aesthetic & Wellness"
+    },
+    {
+      "position": 9,
+      "title": "Aura Aesthetics: Best Med Spa in Portland | Botox & Lip Fillers",
+      "link": "https://www.aurapdx.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.aurapdx.com/&ved=2ahUKEwixzojc456WAxVJFBAIHTDECvAQFnoECDoQAQ",
+      "displayed_link": "https://www.aurapdx.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA3ElEQVR4AWL4jwcMM8kHmwF00CEMAjEMBdB5L9B4j8JLJF7hvbjgkPMKe-IU8tzU1JKJJZU1VZfMLJmp-GwHCUDAVPzXbG0BnVohT9fk557L-MRhLRegJjYKewRgja6Y1LgHgjqGDcC6va3oW-8LWcfYs3HfUVIms6yoDeVogSXk1tbQCS8Hi9sOCMpGq4nwLTsNMLmPdb1UTHZmxLMgDNyzaSife6qGv0co4iqUfmGmMJbKXsonuhhpJnKUUpRE0ckb1lKVuCwZUYtmrt_PNum__h5I7wMTQzgNAQBzx97L4h964QAAAABJRU5ErkJggg.png",
+      "snippet": "Aura Aesthetics is a woman-owned medspa in Portland, OR offers Botox, fillers and more. Your beauty, your way. Book your customized treatment today.",
+      "snippet_highlighted_words": [
+        "Aura Aesthetics is a woman-owned medspa in Portland"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "About",
+            "link": "https://www.aurapdx.com/about"
+          },
+          {
+            "title": "Treatments",
+            "link": "https://www.aurapdx.com/treatments"
+          },
+          {
+            "title": "Deals",
+            "link": "https://www.aurapdx.com/deals"
+          },
+          {
+            "title": "Payment Plans",
+            "link": "https://www.aurapdx.com/payment-plans"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Aura Aesthetics is a woman-owned medspa in Portland, OR offers Botox, fillers and more. Your beauty, your way. Book your customized treatment today.",
+          "source_info_link": "https://www.aurapdx.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA3ElEQVR4AWL4jwcMM8kHmwF00CEMAjEMBdB5L9B4j8JLJF7hvbjgkPMKe-IU8tzU1JKJJZU1VZfMLJmp-GwHCUDAVPzXbG0BnVohT9fk557L-MRhLRegJjYKewRgja6Y1LgHgjqGDcC6va3oW-8LWcfYs3HfUVIms6yoDeVogSXk1tbQCS8Hi9sOCMpGq4nwLTsNMLmPdb1UTHZmxLMgDNyzaSife6qGv0co4iqUfmGmMJbKXsonuhhpJnKUUpRE0ckb1lKVuCwZUYtmrt_PNum__h5I7wMTQzgNAQBzx97L4h964QAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.aurapdx.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.aurapdx.com%2F",
+      "source": "Aura Aesthetics"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Botox beaverton prices",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnshrLVAU0kWCWlYiYNU7Ms-lRjpJQ:1786664443874&q=Botox+beaverton+prices&sa=X&ved=2ahUKEwixzojc456WAxVJFBAIHTDECvAQ1QJ6BAhdEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Botox+beaverton+prices&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Best botox beaverton",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnshrLVAU0kWCWlYiYNU7Ms-lRjpJQ:1786664443874&q=Best+botox+beaverton&sa=X&ved=2ahUKEwixzojc456WAxVJFBAIHTDECvAQ1QJ6BAhhEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Best+botox+beaverton&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Botox beaverton cost",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnshrLVAU0kWCWlYiYNU7Ms-lRjpJQ:1786664443874&q=Botox+beaverton+cost&sa=X&ved=2ahUKEwixzojc456WAxVJFBAIHTDECvAQ1QJ6BAhgEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Botox+beaverton+cost&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Lip filler Beaverton",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnshrLVAU0kWCWlYiYNU7Ms-lRjpJQ:1786664443874&q=Lip+filler+Beaverton&sa=X&ved=2ahUKEwixzojc456WAxVJFBAIHTDECvAQ1QJ6BAhfEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Lip+filler+Beaverton&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Botox near me",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnshrLVAU0kWCWlYiYNU7Ms-lRjpJQ:1786664443874&q=Botox+near+me&sa=X&ved=2ahUKEwixzojc456WAxVJFBAIHTDECvAQ1QJ6BAhbEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Botox+near+me&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Renew Aesthetic Clinic beaverton",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnshrLVAU0kWCWlYiYNU7Ms-lRjpJQ:1786664443874&q=Renew+Aesthetic+Clinic+beaverton&sa=X&ved=2ahUKEwixzojc456WAxVJFBAIHTDECvAQ1QJ6BAhaEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Renew+Aesthetic+Clinic+beaverton&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Medspa Beaverton",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnshrLVAU0kWCWlYiYNU7Ms-lRjpJQ:1786664443874&q=Medspa+Beaverton&sa=X&ved=2ahUKEwixzojc456WAxVJFBAIHTDECvAQ1QJ6BAhcEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medspa+Beaverton&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Services offered by Renew Aesthetic Laser Clinic Nimbus Beaverton",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnshrLVAU0kWCWlYiYNU7Ms-lRjpJQ:1786664443874&q=Services+offered+by+Renew+Aesthetic+Laser+Clinic+Nimbus+Beaverton&sa=X&ved=2ahUKEwixzojc456WAxVJFBAIHTDECvAQ1QJ6BAheEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Services+offered+by+Renew+Aesthetic+Laser+Clinic+Nimbus+Beaverton&start=0"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=botox+beaverton&oq=botox+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=botox+beaverton&oq=botox+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+      "3": "https://www.google.com/search?q=botox+beaverton&oq=botox+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=20&sourceid=chrome&ie=UTF-8",
+      "4": "https://www.google.com/search?q=botox+beaverton&oq=botox+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=30&sourceid=chrome&ie=UTF-8",
+      "5": "https://www.google.com/search?q=botox+beaverton&oq=botox+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=botox+beaverton&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=botox+beaverton&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=botox+beaverton&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=botox+beaverton&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=botox+beaverton&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=botox+beaverton&start=40"
+    }
+  }
+}

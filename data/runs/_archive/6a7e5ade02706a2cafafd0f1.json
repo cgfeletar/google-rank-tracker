@@ -1,0 +1,383 @@
+{
+  "search_metadata": {
+    "id": "6a7e5ade02706a2cafafd0f1",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/Hr8XeljiZr-P36yvw-iJAQ/6a7e5ade02706a2cafafd0f1.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/Hr8XeljiZr-P36yvw-iJAQ/6a7e5ade02706a2cafafd0f1.json_with_pixel_position",
+    "created_at": "2026-08-14 00:01:34 UTC",
+    "processed_at": "2026-08-14 00:01:34 UTC",
+    "google_url": "https://www.google.com/search?q=medical+aesthetics+portland&oq=medical+aesthetics+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=80&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/Hr8XeljiZr-P36yvw-iJAQ/6a7e5ade02706a2cafafd0f1.html",
+    "total_time_taken": 12.04
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "medical aesthetics portland",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 80,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "medical aesthetics portland",
+    "total_results": 109,
+    "page_number": 9,
+    "time_taken_displayed": 0.37,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Aesthetic Clinics in Portland, OR - Vantage Registry",
+      "link": "https://vantageregistry.com/aesthetic-clinics/portland-or",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://vantageregistry.com/aesthetic-clinics/portland-or&ved=2ahUKEwivtai16J6WAxUoumMGHSNlNa84UBAWegQIFRAB",
+      "displayed_link": "https://vantageregistry.com › Aesthetic Clinics",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAtFBMVEX____05ufNh4yvJjH9-Pj79fbJgITu2Nrrz9HnycvQkJTYpanFc3jSl5u-XWPlvsBzfYUAAAAAABcAAAxGT1zMztHgy6e_kzfDlDDBkCTMrnbSr3DOqWTn1bm_wsUAABLW19nx5tXElTX69vAcKTsAACJmbHX59e3GmD7dxJqjpqsAABy8tKbEljfu4s6zN0BRRjLHmkPMpFmgAAAIHDGFeWXZvItYYG01Pkyws7fh5Onu2riFxD7lAAAAw0lEQVR4AWIYeMCIR46JmQWrOCsbUBc7B5DFyYUpywYzkpObSm5k5eFEE-HmRbABXI7DAQRBAAT7bGNt284_rjOnvs31hhDnfXzZ7vaH4wlnimZYjuYF_CFKexmAotIaBJohVN0wn6IFjbadrzAB4HqHEeAHN1GhmRCT97UINw6eC8SJqihpKmCU3dQvWyOHWNh2yQRnkMgHSa7CgNacgFFAUhvH7eMQb6saCJr9rn2_TUGyq7s0SdIQQmAnwnUMQw0AAJ1HEW8a_s0uAAAAAElFTkSuQmCC.png",
+      "snippet": "Aesthetic Clinics in Portland, OR · Blooming Moon Wellness Spa · Face by Erin | FBE · Laser Skin Solutions - Portland · Love Medical Spa · Oregon Medical & Laser.",
+      "snippet_highlighted_words": [
+        "Aesthetic",
+        "Portland",
+        "Portland",
+        "Medical",
+        "Medical"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Aesthetic Clinics in Portland, OR · Blooming Moon Wellness Spa · Face by Erin | FBE · Laser Skin Solutions - Portland · Love Medical Spa · Oregon Medical & Laser.",
+          "source_info_link": "https://vantageregistry.com/aesthetic-clinics/portland-or",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAtFBMVEX____05ufNh4yvJjH9-Pj79fbJgITu2Nrrz9HnycvQkJTYpanFc3jSl5u-XWPlvsBzfYUAAAAAABcAAAxGT1zMztHgy6e_kzfDlDDBkCTMrnbSr3DOqWTn1bm_wsUAABLW19nx5tXElTX69vAcKTsAACJmbHX59e3GmD7dxJqjpqsAABy8tKbEljfu4s6zN0BRRjLHmkPMpFmgAAAIHDGFeWXZvItYYG01Pkyws7fh5Onu2riFxD7lAAAAw0lEQVR4AWIYeMCIR46JmQWrOCsbUBc7B5DFyYUpywYzkpObSm5k5eFEE-HmRbABXI7DAQRBAAT7bGNt284_rjOnvs31hhDnfXzZ7vaH4wlnimZYjuYF_CFKexmAotIaBJohVN0wn6IFjbadrzAB4HqHEeAHN1GhmRCT97UINw6eC8SJqihpKmCU3dQvWyOHWNh2yQRnkMgHSa7CgNacgFFAUhvH7eMQb6saCJr9rn2_TUGyq7s0SdIQQmAnwnUMQw0AAJ1HEW8a_s0uAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://vantageregistry.com/aesthetic-clinics/portland-or&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fvantageregistry.com%2Faesthetic-clinics%2Fportland-or",
+      "source": "vantageregistry.com",
+      "read_more_link": "https://vantageregistry.com/aesthetic-clinics/portland-or#:~:text=Aesthetic%20Clinics%20in%20Portland%2C%20OR&text=Blooming%20Moon%20Wellness%20Spa&text=Face%20by%20Erin%20%7C%20FBE&text=Laser%20Skin%20Solutions%20%2D%20Portland&text=Love%20Medical%20Spa&text=Oregon%20Medical%20%26%20Laser"
+    },
+    {
+      "position": 2,
+      "title": "TOP 10 BEST Medical Aesthetics near Old Town",
+      "link": "https://m.yelp.com/search?find_desc=Medical+Aesthetics&find_loc=Old+Town+-+Chinatown%2C+Portland%2C+OR",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://m.yelp.com/search%3Ffind_desc%3DMedical%2BAesthetics%26find_loc%3DOld%2BTown%2B-%2BChinatown%252C%2BPortland%252C%2BOR&ved=2ahUKEwivtai16J6WAxUoumMGHSNlNa84UBAWegQIFBAB",
+      "displayed_link": "https://m.yelp.com › ... › Medical Aesthetics",
+      "favicon": "https://serpapi.com/searches/6a7e5ade02706a2cafafd0f1/images/rurJJsGri-pHtO5ZDEl3iAcHfTC7c2WYwxO0mLLATqU.png",
+      "snippet": "Best Medical Aesthetics near Old Town - Chinatown, Portland, OR · Sponsored Results · LaserAway Portland Cascade Station - Medical Aesthetics near me - Portland, ...",
+      "snippet_highlighted_words": [
+        "Medical Aesthetics",
+        "Portland",
+        "Portland",
+        "Medical Aesthetics",
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Best Medical Aesthetics near Old Town - Chinatown, Portland, OR · Sponsored Results · LaserAway Portland Cascade Station - Medical Aesthetics near me - Portland, ...",
+          "source_info_link": "https://m.yelp.com/search?find_desc=Medical+Aesthetics&find_loc=Old+Town+-+Chinatown%2C+Portland%2C+OR",
+          "icon": "https://serpapi.com/searches/6a7e5ade02706a2cafafd0f1/images/rurJJsGri-pHtO5ZDEl3iDCCumOKhPLy0peHQtRrFukAALNq4hj_Rw5uEBXOEoUM.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://m.yelp.com/search?find_desc=Medical+Aesthetics&find_loc=Old+Town+-+Chinatown%2C+Portland%2C+OR&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fm.yelp.com%2Fsearch%3Ffind_desc%3DMedical%2BAesthetics%26find_loc%3DOld%2BTown%2B-%2BChinatown%252C%2BPortland%252C%2BOR",
+      "source": "Yelp",
+      "read_more_link": "https://m.yelp.com/search?find_desc=Medical+Aesthetics&find_loc=Old+Town+-+Chinatown,+Portland,+OR#:~:text=Best%20Medical%20Aesthetics%20near%20Old,Town%20%2D%20Chinatown%2C%20Portland%2C%20OR&text=Sponsored%20Results&text=LaserAway%20Portland%20Cascade%20Station"
+    },
+    {
+      "position": 3,
+      "title": "Portland spa offers 'biggest launch in aesthetic history' with ...",
+      "link": "https://www.youtube.com/watch?v=mcB-UEKulhw",
+      "displayed_link": "400+ views · 3 years ago",
+      "thumbnail": "https://serpapi.com/searches/6a7e5ade02706a2cafafd0f1/images/rurJJsGri-pHtO5ZDEl3iM60HoHM8kf7XO7vhnESAPo.jpeg",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "Portlanders can get the A-list spa experience with Celebrity Med Spa's EmFace treatments -- providing more lift and less wrinkles.",
+      "duration": "4:37",
+      "about_this_result": {
+        "source": {
+          "description": "Portlanders can get the A-list spa experience with Celebrity Med Spa's EmFace treatments -- providing more lift and less wrinkles.",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.youtube.com/watch?v=mcB-UEKulhw&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DmcB-UEKulhw",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRuZ0cSdUTtBaeSKXlXPGKo8x9Gv1GmDDLflA",
+      "source": "YouTube · KOIN 6"
+    },
+    {
+      "position": 4,
+      "title": "Spa Services & Skin Care",
+      "link": "https://www.portlandplasticsurgerygroup.com/mdbeautylab/spa-services/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.portlandplasticsurgerygroup.com/mdbeautylab/spa-services/&ved=2ahUKEwivtai16J6WAxUoumMGHSNlNa84UBAWegQIIxAB",
+      "displayed_link": "https://www.portlandplasticsurgerygroup.com › spa-servi...",
+      "snippet": "Our extensive spa services make it easy for men and women alike to find top-of-the-line skin care at our medical spa right here in Portland, Oregon. Home ...",
+      "snippet_highlighted_words": [
+        "medical",
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Our extensive spa services make it easy for men and women alike to find top-of-the-line skin care at our medical spa right here in Portland, Oregon. Home ...",
+          "source_info_link": "https://www.portlandplasticsurgerygroup.com/mdbeautylab/spa-services/"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.portlandplasticsurgerygroup.com/mdbeautylab/spa-services/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.portlandplasticsurgerygroup.com%2Fmdbeautylab%2Fspa-services%2F",
+      "source": "Portland Plastic Surgery Group",
+      "read_more_link": "https://www.portlandplasticsurgerygroup.com/mdbeautylab/spa-services/#:~:text=Our%20extensive%20spa%20services%20make,Home"
+    },
+    {
+      "position": 5,
+      "title": "Portland Med Spa Services | Botox Fillers Laser XERF",
+      "link": "https://cosmetiqmedicine.com/treatments/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://cosmetiqmedicine.com/treatments/&ved=2ahUKEwivtai16J6WAxUoumMGHSNlNa84UBAWegQIJBAB",
+      "displayed_link": "https://cosmetiqmedicine.com › treatments",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAACJ0lEQVR4AZXPA3AcQBQG4K1t27Zt27Zt24rtTGMbZyu2bfsQJ3-v4_Jy38wb7D6S_6nJpovkORQzoo64gKfbuIYrXVqAGWHuZ6QBX2YGA-gX6nxWHBP4cjv5XZjvuykeT3qMF9ieOskx2ULh6c6EQGskYnxuV8fQNVtFTnfTBabrGUKdMeBoTQFFY74t1-rwEYdrZDTNcPdwkiBxv8i1OplL-zoNrE-DIdIdB67GaIi1hoGnNx1srWkINpwIgfZ4CLXHgvlpCKjKXP73syUijy8byE8A-iayDZ4mM79E-WlvxLPDQ_HxzGBQNeaA8mU63p7oj1cnx4FptK4pgfY-LIGp-wDAJPI3GlemPLB7twVWzxaBa7YJfIstsHm1GHT9tc0U82O6RJVqRevrMDEjR2S5oohvMA8OL6bB4-taJEWyq4kqpaWlXcrKy-sKy2Ub7D5uzwphOUNCs4bQaktheWU1vbKyer-qBhOUUVHdjPkSn9eINB0PvuZo0G3v1MgacU75p6mqQR9lNFU3YL677pFihuN7UOzfQGx_orG8pvFNWVnZ_bac4VYla4jxMT4bEGW7BhG2m0CzfcivqWv9rGwwmqiiTOpQI6t35AdY1nkanAbN-goifW74ABhE1KHxYOc6juGqZrHJElCtz-0n6upNuvZx1jzYzLA605ISbLeEqCsl0n-80OFSA9viQH5WuNN4oq5Ips6USK6dRqSYfi87xGYM-Ycfs0dQwlKijpYAAAAASUVORK5CYII.png",
+      "snippet": "Portland & Vancouver med spa — Botox, fillers, XERF, laser treatments & wellness. Natural ... Advanced Aesthetic Treatmentsfor Face, Skin & Wellness. Expert ...",
+      "snippet_highlighted_words": [
+        "Portland",
+        "med",
+        "Aesthetic"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Portland & Vancouver med spa — Botox, fillers, XERF, laser treatments & wellness. Natural ... Advanced Aesthetic Treatmentsfor Face, Skin & Wellness. Expert ...",
+          "source_info_link": "https://cosmetiqmedicine.com/treatments/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAACJ0lEQVR4AZXPA3AcQBQG4K1t27Zt27Zt24rtTGMbZyu2bfsQJ3-v4_Jy38wb7D6S_6nJpovkORQzoo64gKfbuIYrXVqAGWHuZ6QBX2YGA-gX6nxWHBP4cjv5XZjvuykeT3qMF9ieOskx2ULh6c6EQGskYnxuV8fQNVtFTnfTBabrGUKdMeBoTQFFY74t1-rwEYdrZDTNcPdwkiBxv8i1OplL-zoNrE-DIdIdB67GaIi1hoGnNx1srWkINpwIgfZ4CLXHgvlpCKjKXP73syUijy8byE8A-iayDZ4mM79E-WlvxLPDQ_HxzGBQNeaA8mU63p7oj1cnx4FptK4pgfY-LIGp-wDAJPI3GlemPLB7twVWzxaBa7YJfIstsHm1GHT9tc0U82O6RJVqRevrMDEjR2S5oohvMA8OL6bB4-taJEWyq4kqpaWlXcrKy-sKy2Ub7D5uzwphOUNCs4bQaktheWU1vbKyer-qBhOUUVHdjPkSn9eINB0PvuZo0G3v1MgacU75p6mqQR9lNFU3YL677pFihuN7UOzfQGx_orG8pvFNWVnZ_bac4VYla4jxMT4bEGW7BhG2m0CzfcivqWv9rGwwmqiiTOpQI6t35AdY1nkanAbN-goifW74ABhE1KHxYOc6juGqZrHJElCtz-0n6upNuvZx1jzYzLA605ISbLeEqCsl0n-80OFSA9viQH5WuNN4oq5Ips6USK6dRqSYfi87xGYM-Ycfs0dQwlKijpYAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://cosmetiqmedicine.com/treatments/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcosmetiqmedicine.com%2Ftreatments%2F",
+      "source": "Cosmetiq Medicine",
+      "read_more_link": "https://cosmetiqmedicine.com/treatments/#:~:text=Advanced%20Aesthetic%20Treatmentsfor%20Face%2C%20Skin,Expert"
+    },
+    {
+      "position": 6,
+      "title": "State-of-the-art Med Spa opens in Seattle - New Day NW",
+      "link": "https://www.youtube.com/watch?v=ll_o7OCqpW8",
+      "displayed_link": "620+ views · 1 year ago",
+      "thumbnail": "https://serpapi.com/searches/6a7e5ade02706a2cafafd0f1/images/rurJJsGri-pHtO5ZDEl3iHF59KAS5vU2O3GvRZUZoWs.jpeg",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "... Aesthetics offer tailored, individualized care ... Suzette Miranda, medical director at Swedish Plastic and Aesthetic Surgery and MedSpa.",
+      "duration": "5:30",
+      "about_this_result": {
+        "source": {
+          "description": "... Aesthetics offer tailored, individualized care ... Suzette Miranda, medical director at Swedish Plastic and Aesthetic Surgery and MedSpa.",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.youtube.com/watch?v=ll_o7OCqpW8&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dll_o7OCqpW8",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTs15RZngr0n33hNjDVvO20IzOxIOPP-__T4A",
+      "source": "YouTube · KING 5 Seattle"
+    },
+    {
+      "position": 7,
+      "title": "Med Spas in Portland, OR | Botox, Fillers & Laser - AllMedSpas",
+      "link": "https://www.allmedspas.com/med-spas-portland-or/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.allmedspas.com/med-spas-portland-or/&ved=2ahUKEwivtai16J6WAxUoumMGHSNlNa84UBAWegQIIBAB",
+      "displayed_link": "https://www.allmedspas.com › med-spas-portland-or",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAYFBMVEX____y5uH16ubu4Nvt3djy497-_v_p2NP48_Ho0crx3tj5-vtPW2zQ0tbo6euboajIy8-KkZpncX-kqbCqr7Wytrzf4ePbua788u6prrWCipSgpa3AxMmQl6B8hZHU1tkJwjTIAAAAWElEQVR4Ae3JQwLAQBAAwYltrv__ytg6R9XHhsf5SfL1VlQN1vSmmWFatmY7rucH4IZRnCRp5uVeOn7TkAtZLhOESUSDhPGEZALlochh4CiWasIly4Lf89VanQObC3MQ5wAAAABJRU5ErkJggg.png",
+      "snippet": "Med Spas in Portland, OR · Prime MedSpa PDX · Rivière Med Spa · Aura Aesthetics · Skin by Lovely · Evolve Aesthetics & Wellness PDX · Fresh Faces RX | Advanced ...",
+      "snippet_highlighted_words": [
+        "Med",
+        "Portland",
+        "Med",
+        "Aesthetics",
+        "Aesthetics"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Med Spas in Portland, OR · Prime MedSpa PDX · Rivière Med Spa · Aura Aesthetics · Skin by Lovely · Evolve Aesthetics & Wellness PDX · Fresh Faces RX | Advanced ...",
+          "source_info_link": "https://www.allmedspas.com/med-spas-portland-or/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAYFBMVEX____y5uH16ubu4Nvt3djy497-_v_p2NP48_Ho0crx3tj5-vtPW2zQ0tbo6euboajIy8-KkZpncX-kqbCqr7Wytrzf4ePbua788u6prrWCipSgpa3AxMmQl6B8hZHU1tkJwjTIAAAAWElEQVR4Ae3JQwLAQBAAwYltrv__ytg6R9XHhsf5SfL1VlQN1vSmmWFatmY7rucH4IZRnCRp5uVeOn7TkAtZLhOESUSDhPGEZALlochh4CiWasIly4Lf89VanQObC3MQ5wAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.allmedspas.com/med-spas-portland-or/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.allmedspas.com%2Fmed-spas-portland-or%2F",
+      "source": "allmedspas.com",
+      "read_more_link": "https://www.allmedspas.com/med-spas-portland-or/#:~:text=Med%20Spas%20in%20Portland%2C%20OR&text=Prime%20MedSpa%20PDX&text=Rivi%C3%A8re%20Med%20Spa&text=Aura%20Aesthetics&text=Skin%20by%20Lovely&text=Evolve%20Aesthetics%20%26%20Wellness%20PDX&text=Fresh%20Faces%20RX%20%7C%20Advanced,Dr%20Jodee%20M%20Anderson%20MD"
+    },
+    {
+      "position": 8,
+      "title": "My laser treatment journey with @beampdx_aesthetics My ...",
+      "link": "https://www.instagram.com/reel/DQ47WBJkl-s/?hl=en",
+      "displayed_link": "100+ likes · 9 months ago",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ_WFpBmq477-wiIkTiai6skJHj1i6Z3goEP9VeIEa4NzHmrr2SBbU9w&s",
+      "favicon": "https://serpapi.com/searches/6a7e5ade02706a2cafafd0f1/images/rurJJsGri-pHtO5ZDEl3iFVrHpLzZ2KiY5ycP4bkWic.png",
+      "snippet": "... portland • laser treatments in lake oswego • portland laser ... Photo by Kurr Aesthetics and Med Spa on July 30, 2026. May be an. 17 ...",
+      "duration": "1:23",
+      "about_this_result": {
+        "source": {
+          "description": "... portland • laser treatments in lake oswego • portland laser ... Photo by Kurr Aesthetics and Med Spa on July 30, 2026. May be an. 17 ...",
+          "icon": "https://serpapi.com/searches/6a7e5ade02706a2cafafd0f1/images/rurJJsGri-pHtO5ZDEl3iFkejgfPdNc5ctfP0B5F-dXDuUZCnwoKSbssYKrw7EOL.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.instagram.com/reel/DQ47WBJkl-s/?hl=en&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.instagram.com%2Freel%2FDQ47WBJkl-s%2F%3Fhl%3Den",
+      "source": "Instagram · michelevenlee"
+    },
+    {
+      "position": 9,
+      "title": "Med Spas in Portland, OR: Directory (2026) | MedSpa Compass",
+      "link": "https://medspacompass.com/city/portland/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://medspacompass.com/city/portland/&ved=2ahUKEwivtai16J6WAxUoumMGHSNlNa84UBAWegQIIRAB",
+      "displayed_link": "https://medspacompass.com › Med spas",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAQlBMVEVHcEwyWVQ0W1Q0W1Q0W1QzW1NCY1s0W1QoVVB7fmSsm3HHq3l4fWPDp3WBgGATTEadq6b-_frCuaLh49_b3tra3dkGzmoyAAAACHRSTlMAB4_i_y__jruCCuQAAACnSURBVHgBfdPBEsMgCEVRjNSgxiAm-f9frd3BVPK2Z-a6QQAIW8S_xS3A3AedfQACuguwoVpKqLaDfo9yJv0uoMZSNKJBrBU9pKPWgzwstRYPsbZWnSzlH2ZSaKu2qzBNmZ5WSGcrzKWdtMIug3lIp2VWZAyRZRb5krmLNeruXCeNpqurFvkWudmg7XayqCaC6CE_DxuMpmuq8f3AXk_z7ajnwu59hy_-BRAmk7lifQAAAABJRU5ErkJggg.png",
+      "snippet": "Med spa listings in Portland ; DAELA Cosmetic Tattoo · Recorded services: Dermal fillers, Facials, Sculptra. Google 5.0 · 1,731 reviews ; Ideal Image Tigard.",
+      "snippet_highlighted_words": [
+        "Med",
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Med spa listings in Portland ; DAELA Cosmetic Tattoo · Recorded services: Dermal fillers, Facials, Sculptra. Google 5.0 · 1,731 reviews ; Ideal Image Tigard.",
+          "source_info_link": "https://medspacompass.com/city/portland/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAQlBMVEVHcEwyWVQ0W1Q0W1Q0W1QzW1NCY1s0W1QoVVB7fmSsm3HHq3l4fWPDp3WBgGATTEadq6b-_frCuaLh49_b3tra3dkGzmoyAAAACHRSTlMAB4_i_y__jruCCuQAAACnSURBVHgBfdPBEsMgCEVRjNSgxiAm-f9frd3BVPK2Z-a6QQAIW8S_xS3A3AedfQACuguwoVpKqLaDfo9yJv0uoMZSNKJBrBU9pKPWgzwstRYPsbZWnSzlH2ZSaKu2qzBNmZ5WSGcrzKWdtMIug3lIp2VWZAyRZRb5krmLNeruXCeNpqurFvkWudmg7XayqCaC6CE_DxuMpmuq8f3AXk_z7ajnwu59hy_-BRAmk7lifQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://medspacompass.com/city/portland/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fmedspacompass.com%2Fcity%2Fportland%2F",
+      "source": "medspacompass.com",
+      "read_more_link": "https://medspacompass.com/city/portland/#:~:text=Med%20spa%20listings%20in%20Portland&text=DAELA%20Cosmetic%20Tattoo&text=Recorded%20services%3A%20Dermal%20fillers%2C%20Facials%2C,%C2%B7%201%2C731%20reviewsView%20profile%20%E2%86%92&text=Ideal%20Image%20Tigard"
+    },
+    {
+      "position": 10,
+      "title": "Med Spas in Portland, OR — 5 Providers | Verity",
+      "link": "https://verityaesthetics.app/med-spas/oregon/portland",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://verityaesthetics.app/med-spas/oregon/portland&ved=2ahUKEwivtai16J6WAxUoumMGHSNlNa84UBAWegQIIhAB",
+      "displayed_link": "https://verityaesthetics.app › Med Spas › Oregon",
+      "snippet": "Portland is home to 5 listed med spas and aesthetics providers on Verity, offering treatments from laser treatment providers, beauty & facial providers, and ...",
+      "snippet_highlighted_words": [
+        "Portland",
+        "med",
+        "aesthetics"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Portland is home to 5 listed med spas and aesthetics providers on Verity, offering treatments from laser treatment providers, beauty & facial providers, and ...",
+          "source_info_link": "https://verityaesthetics.app/med-spas/oregon/portland"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://verityaesthetics.app/med-spas/oregon/portland&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fverityaesthetics.app%2Fmed-spas%2Foregon%2Fportland",
+      "source": "verityaesthetics.app",
+      "read_more_link": "https://verityaesthetics.app/med-spas/oregon/portland#:~:text=Portland%20is%20home%20to%205,facial%20providers%2C%20and%20injectables%20providers."
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Medical aesthetics portland services",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvUUUiLvoTCrTR8J-DlGqKu_0mOFQ:1786665704775&q=Medical+aesthetics+portland+services&sa=X&ved=2ahUKEwivtai16J6WAxUoumMGHSNlNa84UBDVAnoECB4QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medical+aesthetics+portland+services&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Medical aesthetics portland reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvUUUiLvoTCrTR8J-DlGqKu_0mOFQ:1786665704775&q=Medical+aesthetics+portland+reviews&sa=X&ved=2ahUKEwivtai16J6WAxUoumMGHSNlNa84UBDVAnoECDUQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medical+aesthetics+portland+reviews&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Best medical aesthetics portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvUUUiLvoTCrTR8J-DlGqKu_0mOFQ:1786665704775&q=Best+medical+aesthetics+portland&sa=X&ved=2ahUKEwivtai16J6WAxUoumMGHSNlNa84UBDVAnoECDQQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Best+medical+aesthetics+portland&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Medical aesthetics portland prices",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvUUUiLvoTCrTR8J-DlGqKu_0mOFQ:1786665704775&q=Medical+aesthetics+portland+prices&sa=X&ved=2ahUKEwivtai16J6WAxUoumMGHSNlNa84UBDVAnoECC4QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medical+aesthetics+portland+prices&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Medical aesthetics portland cost",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvUUUiLvoTCrTR8J-DlGqKu_0mOFQ:1786665704775&q=Medical+aesthetics+portland+cost&sa=X&ved=2ahUKEwivtai16J6WAxUoumMGHSNlNa84UBDVAnoECCgQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medical+aesthetics+portland+cost&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Cheap medical aesthetics portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvUUUiLvoTCrTR8J-DlGqKu_0mOFQ:1786665704775&q=Cheap+medical+aesthetics+portland&sa=X&ved=2ahUKEwivtai16J6WAxUoumMGHSNlNa84UBDVAnoECCYQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Cheap+medical+aesthetics+portland&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "J.A. Medical Aesthetics",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvUUUiLvoTCrTR8J-DlGqKu_0mOFQ:1786665704775&q=J.A.+Medical+Aesthetics&sa=X&ved=2ahUKEwivtai16J6WAxUoumMGHSNlNa84UBDVAnoECCUQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=J.A.+Medical+Aesthetics&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Aura Aesthetics portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvUUUiLvoTCrTR8J-DlGqKu_0mOFQ:1786665704775&q=Aura+Aesthetics+portland&sa=X&ved=2ahUKEwivtai16J6WAxUoumMGHSNlNa84UBDVAnoECB8QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Aura+Aesthetics+portland&start=80"
+    }
+  ],
+  "pagination": {
+    "current": 9,
+    "next": "https://www.google.com/search?q=medical+aesthetics+portland&oq=medical+aesthetics+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=90&sourceid=chrome&ie=UTF-8",
+    "previous": "https://www.google.com/search?q=medical+aesthetics+portland&oq=medical+aesthetics+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=70&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "7": "https://www.google.com/search?q=medical+aesthetics+portland&oq=medical+aesthetics+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=60&sourceid=chrome&ie=UTF-8",
+      "8": "https://www.google.com/search?q=medical+aesthetics+portland&oq=medical+aesthetics+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=70&sourceid=chrome&ie=UTF-8",
+      "10": "https://www.google.com/search?q=medical+aesthetics+portland&oq=medical+aesthetics+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=90&sourceid=chrome&ie=UTF-8",
+      "11": "https://www.google.com/search?q=medical+aesthetics+portland&oq=medical+aesthetics+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=100&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 9,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+aesthetics+portland&start=70",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+aesthetics+portland&start=70",
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+aesthetics+portland&start=90",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+aesthetics+portland&start=90",
+    "other_pages": {
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+aesthetics+portland&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+aesthetics+portland&start=70",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+aesthetics+portland&start=90",
+      "11": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+aesthetics+portland&start=100"
+    }
+  }
+}

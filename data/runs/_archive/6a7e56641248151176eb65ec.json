@@ -1,0 +1,744 @@
+{
+  "search_metadata": {
+    "id": "6a7e56641248151176eb65ec",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/k-YWREFx4PyZy38fjY94sg/6a7e56641248151176eb65ec.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/k-YWREFx4PyZy38fjY94sg/6a7e56641248151176eb65ec.json_with_pixel_position",
+    "created_at": "2026-08-13 23:42:28 UTC",
+    "processed_at": "2026-08-13 23:42:28 UTC",
+    "google_url": "https://www.google.com/search?q=skinpen+microneedling+beaverton&oq=skinpen+microneedling+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/k-YWREFx4PyZy38fjY94sg/6a7e56641248151176eb65ec.html",
+    "total_time_taken": 2.08
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "skinpen microneedling beaverton",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 0,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "skinpen microneedling beaverton",
+    "total_results": 176,
+    "time_taken_displayed": 0.3,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "local_map": {
+    "image": "https://www.google.com/maps/vt/data=oEDcjzhIDg8UgBxWytfw2s39TVFHPPNePKashXtAG43dkRth2eHYTepy0nc99SJDRgARo23XGZE47D2D5bNU-vqwVa4LdILRR_TRJGB2Msnzoxel7tFg_TCcNxTbPMvjH_q8mE2SS4qUtDYDGOWmNhT5cBrASMekmcAIAk9CD-QRlDCFATpYFoZRb3KVmCEmQVZpzO_MUelwEhn5wf01J8h34-uZ0V-2Rekxhg2BL5uJV20L_ceClF3va6DTntv64c6rOkZ0E5GI8TLPaCMK30x6vyrae6kUcdTJpZHOwPrvAhH4eqThxaz07wWDGkz8rczfXpLrlDlKDBxh1_1uExo7na8hwZleipXl0cWXLH_E-4_EWKszxu1Isk38p1WQH_FDuRZuRYOJWjW5gRmJuzoAL1Dmb9wt8bSH1E5aB9ouF1xBMr4zJrFVrMYFuzH0TRqMPJH-zOg3c56LGVw2CkVfczqoXuQfeLFrS9-czhMHlai9zak5MiXNW7NZnlMsnlfHWeyybfzjt83KnWPiPvh_llj0NvgWHcQlmgcTkF0qqHH7he00gSW2eEHBLIpG1XsgKNFKWGxuFurGU-lrzKEnr1BZZX-nZj53ne4XX9Yc5fPYTKYQ_5x_r51Pmz3jF8r3VqL3AR3TWeiCHlxNPTzicxuXlwXAi2Dej6WSmaaoNpT5Z-mtvWvMNfWQJHoZKr4EcGycEOUH6-h_TlODTXvVqoetijHMVMOr29aruOeX5JC3_4UGxRojXVtn9-q2xGeIIlVAL8ZaUmVGSZPQJOu1NvxQPhyk8FT-wBPoifmgWlHs3QvyUiCYvC_CpcV8ppM5KkP8kGWg59O0dAEfkbb0yEt2SUZFcRhdbevN-rIiidWMg4KyIG_kEpaZZsxUq-UWHFbtIsHFUdP0KAFyevay7oxpUHKFhTfQt19vLD_S5xwRGech--LT72-EQNPH4YLDXC-sXlKaTB7g5waqwAVreazrvqzIxeeuMxy_YJ4G0hL7mtHMrYEFVJ-CsZzT19MRAVkpknSd15LbJhcmqoY7AdCCoKcC1wPH5_abKrbU_ng9oEXjNT_0y2wNA1CgIP6mIN2tHGPx7lgyqEKMAlNanm2qOOqWL-Hn1eA6oyry7Mc-LUeJLC6Ikl66umycsJ90VqZvnncB2OS2H09IGehLlMgdRWPF6LF5K-wr_pnMIsWZbCCY5L6AahFKZLGlsx6wQ8eaJDuXHBPLc03_a2Dqr2k0fcWK9SoEdBCBRU44ej0Axls9Q_k19LFI2TRvbja8qgf2sCltTTfiXlMGXNxOJ1sM3aP2TrJif6hBI-div-bGiAUgof52MFJHn_Vte28kacRdsb78XIIt74j27qRtSBUTP7O7ccBVdBOZ-85tPnuLTN75q8NNm3BT_vNPlEsrEm-f-GPmSRPoBzAqS3BVqRm-rThNh7DOWWfJTB3NZ8cjV5g7kUcMgq81hTRDehRyqRNJnANn2xDYoojlVXjLmb031QedRi8K0gGcfdFIczBvpM6Z5KVjrPDxxdUTRmCUiGlgG5q0kmJqgjlSDn9mymzeWa3tc1mGUTkQh4CNHew3lgoqF4rHm-sWAdcY-23KwCA8JUziKSS4vK2qWe5NZEQ3IaFd8Rcunn2alWnAzNg8ii0os3zUS60yCnYs0aH1cGCwrOzqmkwV3u2d26iUG0dhUpcUI_F0VTUHNqo9vd5_W9T-ho_2KTH0kzV0BPr0u6tIDcPdcUqZK5tfVnZ2unpoRkY-zZVKPrF5lsS9czvN3m9XwpT8xxf5fgaAiio5LdFqMJVrHcPyGCnuJIF3aGIMSysCEQjMyvDRRim1RZeAUrzS0o3bhjaLf5_ZcI65GHEs4LOxnik0kjN9vLjsjG-RABQnQPpfqgsRIL_LIVLDtDG4aXejzgBJabedDGE1-nvhFMdqG_OQ9F6iaUb13TqE8_N9bKMlqUdzmLGQ_QvOJb9tWuU6dzfOVkEdoMs_6xAwyiYfgpaYmujCsHFnfqdpgCeODOLdDfUz_Ehji_Lwamm81AQ3Lswz_bfjPcnDh-Z8UaU85v5cdslaIUwkxEIB9JCV2vW_kGXcGldW0NVTe1uMLQ_ayhZ-fcdsA0V2bZuVtcAVgSq2XcWCLquTt1V633WH6Rl7bSKRamo3QUeZWCNZXPCCkjABIdJJvmadb4NF0HIFUG05b7VVqHB3j-VhPkHKR1SfoBWygknuvcVnDZDT2X8WHYO2p5p-aIio80438AYA8x7Mciv4X8Z-c50407YuDPaAW_i8P2cJugPlLp6tLNuVt19uKstTkifprArW-U8G1w764whtzUrQY7Pf7m3uCixb6kEJL6vQfjoHCJ612lwHk96NDBbXtLY0crdc52DE72JpjU3uUFS-wQaCYFjQ34NA3yjGoWrATr_85Ue32eUYuH51cDP3YJPq3dgfl-2mt7ZPfx9mOgv-6RKs2vbMACFuJNfmMsT1IxZQlFG7PMsmJWWl5_-dudVF1N-eOm3SdL6rFccR6HcIMFFPnZPc8LIY1EgmaYaSV2gOWu3Jq-cylk_CDJHie0pgyg2dWr5yXIoh66_FmOdwTgqjKPg_ChX6dww2U79ZiWjsMZ6gN_TZ37asj-oFtt4VMZlaxkPGXA50",
+    "gps_coordinates": {
+      "latitude": 45.4904643369847,
+      "longitude": -122.79109954833986
+    }
+  },
+  "local_results": {
+    "places": [
+      {
+        "position": 1,
+        "rating": 5,
+        "reviews": 133,
+        "reviews_original": "(133)",
+        "description": "\"The results are flawless—natural, refreshed, and exactly what I hoped for.\"",
+        "links": {
+          "website": "https://foxyallureaesthetics.com/",
+          "directions": "https://www.google.com/maps/dir//Foxy+Allure+Aesthetics,+9725+SW+Beaverton+Hillsdale+Hwy+Ste+330,+Beaverton,+OR+97005/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x54950dc8e9cd91f5:0xc19a004ae2302e64?sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQ48ADegQIGBAA&hl=en&gl=us"
+        },
+        "place_id": "13950463117355920996",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=13950463117355920996&q=skinpen+microneedling+beaverton&start=0",
+        "provider_id": "/g/11rz2l2lmw",
+        "gps_coordinates": {
+          "latitude": 45.486989,
+          "longitude": -122.777094
+        },
+        "title": "Foxy Allure Aesthetics",
+        "type": "Medical spa",
+        "years_in_business": "3+ years in business",
+        "address": "Beaverton, OR",
+        "phone": "(541) 778-5048",
+        "hours": "Open · Closes 7 PM"
+      },
+      {
+        "position": 2,
+        "rating": 5,
+        "reviews": 173,
+        "reviews_original": "(173)",
+        "description": "\"It’s not only nourishing for my skin, but also painless and relaxing.\"",
+        "links": {
+          "website": "https://www.bclearaesthetics.com/",
+          "directions": "https://www.google.com/maps/dir//B.Clear+Aesthetics,+8705+SW+Nimbus+Ave+%23270,+Beaverton,+OR+97008/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x54950d292f6c2129:0x65bab819dc5579b3?sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQ48ADegQIFhAA&hl=en&gl=us"
+        },
+        "place_id": "7330373764709185971",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=7330373764709185971&q=skinpen+microneedling+beaverton&start=0",
+        "provider_id": "/g/11h5rtz19l",
+        "gps_coordinates": {
+          "latitude": 45.456673,
+          "longitude": -122.78921
+        },
+        "title": "B.Clear Aesthetics",
+        "type": "Skin care clinic",
+        "address": "Beaverton, OR",
+        "phone": "(503) 847-9532",
+        "hours": "Open · Closes 7 PM"
+      },
+      {
+        "position": 3,
+        "rating": 4.9,
+        "reviews": 153,
+        "reviews_original": "(153)",
+        "description": "\"... was virtually pain-free yet made a huge impact on my skin.\"",
+        "links": {
+          "website": "https://lespamedicalspa.com/",
+          "directions": "https://www.google.com/maps/dir//Le+Spa+Medical+Spa,+4150+SW+110th+Ave,+Beaverton,+OR+97005/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x54950d6c31731517:0xfb82274f87343f48?sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQ48ADegQIFxAA&hl=en&gl=us"
+        },
+        "place_id": "18123091073016545096",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=18123091073016545096&q=skinpen+microneedling+beaverton&start=0",
+        "provider_id": "/g/11pdfx7vcj",
+        "gps_coordinates": {
+          "latitude": 45.489941,
+          "longitude": -122.789736
+        },
+        "title": "Le Spa Medical Spa",
+        "type": "Medical spa",
+        "years_in_business": "3+ years in business",
+        "address": "Beaverton, OR",
+        "phone": "(503) 567-1032",
+        "hours": "Closes soon · 5 PM"
+      }
+    ],
+    "more_locations_link": "https://www.google.com/search?q=skinpen+microneedling+beaverton&sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsEU9STpSjVKDhvNql_kL2lvkGbvQ:1786664550011&udm=1&lsack=ZlZ-aoAjj86nzg_EkZ_BCA&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQjGp6BAghEAA"
+  },
+  "immersive_products": [
+    {
+      "category": "Popular products",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcScy41YNuhmpYpqOgoYxwe_7uN7Po2mN34QDqENcFJoqtAj-JNidfd_csHZWyET3MgI5nFUijDtAreIMEOGKD2MbqRFMOQDvlYvMv245A",
+      "source_logo": "https://encrypted-tbn3.gstatic.com/favicon-tbn?q=tbn%3AANd9GcSpNqbjQpvPtiP_j4bTJaKvJ0tkSDA9L8HqgvOSqS5KxBqYh0TRTYi9U9ZFH8rXtwmefaY55qc9NFO_IKqerWP9DVZ8Ao0Trzp8NA",
+      "source": "Texas Dermatology",
+      "title": "SkinPen Microneedling Face, Neck & Decollette",
+      "price": "$375.00",
+      "extracted_price": 375,
+      "immersive_product_page_token": "bLYei3icLVLLbtpAAFS_J6rk9a5fvcVgE1wM9QK7Zi-V2V2w8dpejJ0QPqDX_kJEkkrpsap67XekX1NS9TKXGc1oRvP1LItfTLH3WXO927l2fdp-Dkr22R9cv-i2ET3vCvETmJ6HLA9ayHIsy0Gug-wXnnWZarZvNADINSAEDjIs13QMF8EfucyEKmo522xkO2z4Px2yHRdZCCFomhYyPQi-F1W2lf95GwAITQe6nmXbwLVcBzy24vDwvO9le__7UBa1lvVVVfC2qaV8899erWV2K9uuqZ-3-uLy8Fi9gb7tzvn2qe-VfAV3V4PrcTIejMVy5N2L0TFfV8lhASPFTK-fhKTPUqzYwF-IUWiwND5v1bk_nHN1lvW3JtO3G_7n3ZdgHwwG_dhPllqTITbmp7xjMLHoIvooYDTiS4vGAaFZBeBURRNsaoZDnPIgHM3pCvBdvp_dkDJW-b2olU6ol7NQ3c8rNpleoleQNFz53Vzl6eokshQmBilzY0pZymuRc-WZpJpOWKBtDMlKBjhekwRioEeLUOfTS5E4OKax8ku2iIaixEtaacSNaEaMyOQnkSdUAFx6aXZic0aDO2aIjpWkjQ0WURUNYoinPAxAbBCASWDFhqolyVVcCZSkfkN3bEOUnqypbtdpyGTQ7fjJ361HiiygX03VdEhvWMlvyH5Rqk4cx5RWx2xCw9uE6v1syHpZiQ2mXZYa0TDBTZEs8YnvVLVMk-O69jcE-vFlnyFerMBSRQULVLQOdUVH3V7cPR0P7ebVuA6tbj5DOXexX-HuhMrQVMMQzD3nUyF1GicfgOPato0s6_JN9BcQ9ALL",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=bLYei3icLVLLbtpAAFS_J6rk9a5fvcVgE1wM9QK7Zi-V2V2w8dpejJ0QPqDX_kJEkkrpsap67XekX1NS9TKXGc1oRvP1LItfTLH3WXO927l2fdp-Dkr22R9cv-i2ET3vCvETmJ6HLA9ayHIsy0Gug-wXnnWZarZvNADINSAEDjIs13QMF8EfucyEKmo522xkO2z4Px2yHRdZCCFomhYyPQi-F1W2lf95GwAITQe6nmXbwLVcBzy24vDwvO9le__7UBa1lvVVVfC2qaV8899erWV2K9uuqZ-3-uLy8Fi9gb7tzvn2qe-VfAV3V4PrcTIejMVy5N2L0TFfV8lhASPFTK-fhKTPUqzYwF-IUWiwND5v1bk_nHN1lvW3JtO3G_7n3ZdgHwwG_dhPllqTITbmp7xjMLHoIvooYDTiS4vGAaFZBeBURRNsaoZDnPIgHM3pCvBdvp_dkDJW-b2olU6ol7NQ3c8rNpleoleQNFz53Vzl6eokshQmBilzY0pZymuRc-WZpJpOWKBtDMlKBjhekwRioEeLUOfTS5E4OKax8ku2iIaixEtaacSNaEaMyOQnkSdUAFx6aXZic0aDO2aIjpWkjQ0WURUNYoinPAxAbBCASWDFhqolyVVcCZSkfkN3bEOUnqypbtdpyGTQ7fjJ361HiiygX03VdEhvWMlvyH5Rqk4cx5RWx2xCw9uE6v1syHpZiQ2mXZYa0TDBTZEs8YnvVLVMk-O69jcE-vFlnyFerMBSRQULVLQOdUVH3V7cPR0P7ebVuA6tbj5DOXexX-HuhMrQVMMQzD3nUyF1GicfgOPato0s6_JN9BcQ9ALL"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSeFkdqEUFr4GBg-B_PsGUJ1sMCPGLJ3APsz7hQsHu7GK3n9MtP1Fw4QQkS_3He30NH_PgrUqq-VODZWKQbI5949uZQT-UGxQ",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcSvs73vPUWY0Ib5ZvgoQdEEk2uC7Wi4-GsdxeXjweqqDcmvmfnJEZcLQhLxJOqfC9sPDnLjc4B7F7m5NAvHOgrQufAloovuWTC2kc6FlWs",
+      "source": "totalmedsolutions.com",
+      "title": "SkinPen – Full Face, Three (3) Sessions",
+      "price": "$599.00",
+      "extracted_price": 599,
+      "immersive_product_page_token": "A1cTP3icdZLLbptAFIbV54kqcY-nO4MNmAQcLgN4NtGYAQYzXMIl2LxEXyFykkrpsqq67XOkT1NH6rabszn6Pv3n6P96TotfiKHPuFkeDgulnvP7dYnuVW351nYNGZOhID_5BQ8AECRFFDlRBOBaVIS3BA-YNXlBnn7QFBNW1Ok2y9Ju1ST_Qb4XFc7Tf3tJAQIQJUkWOFEW5WthoTx3pH96fRjT7vS7L4u6Teurqki6pk7TD39-tU_xY9oNTf2atxfL03P1MdrH4Uzzl3Fk6Ts_XWnLjbvRNgQa4ESMI91Xbh-IFkMCGG_1cMSxx5CmBsTQORTb55ydx_5M2TmtvzW4fcySP5_ouuk1rZ9UF7ZtuPI4n1vMLocMxLwonqkV1XR2eKbCwOncQFWSwJ1sPZltaEuRAVaBAGWHqYYbe3OydrpQYEJqkF0Uqp4vUujN6CEyPcuBVMPlMcJr_m5rWAap1Tufo3BrbESf280YwiGEC46YrZlAkjkrNPqmamBGG7_03At7E5XHOIwG_ZJV2NUMeTM93EbhQOKG8yooJDXTkpUlhhxq4JoWfrDjAohcm6fc1nAGO2JOUoLCN9EB8yBGJj3ahnNzuXuw1y2_j1pKDLQjBz1bU4T3ejPsIqDiqpGcSlYQD3TMt5lbOqpRWKpnOqdthKAN2yyMaHD52xTW3oNfgkdc5lPCNtLFa-1FUr8c-y5755a6PPhbaTmRCdyq27i2-nvknMaqMaWp2wvT9IW_XiiKIsnypU_yXzlJ818",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=A1cTP3icdZLLbptAFIbV54kqcY-nO4MNmAQcLgN4NtGYAQYzXMIl2LxEXyFykkrpsqq67XOkT1NH6rabszn6Pv3n6P96TotfiKHPuFkeDgulnvP7dYnuVW351nYNGZOhID_5BQ8AECRFFDlRBOBaVIS3BA-YNXlBnn7QFBNW1Ok2y9Ju1ST_Qb4XFc7Tf3tJAQIQJUkWOFEW5WthoTx3pH96fRjT7vS7L4u6Teurqki6pk7TD39-tU_xY9oNTf2atxfL03P1MdrH4Uzzl3Fk6Ts_XWnLjbvRNgQa4ESMI91Xbh-IFkMCGG_1cMSxx5CmBsTQORTb55ydx_5M2TmtvzW4fcySP5_ouuk1rZ9UF7ZtuPI4n1vMLocMxLwonqkV1XR2eKbCwOncQFWSwJ1sPZltaEuRAVaBAGWHqYYbe3OydrpQYEJqkF0Uqp4vUujN6CEyPcuBVMPlMcJr_m5rWAap1Tufo3BrbESf280YwiGEC46YrZlAkjkrNPqmamBGG7_03At7E5XHOIwG_ZJV2NUMeTM93EbhQOKG8yooJDXTkpUlhhxq4JoWfrDjAohcm6fc1nAGO2JOUoLCN9EB8yBGJj3ahnNzuXuw1y2_j1pKDLQjBz1bU4T3ejPsIqDiqpGcSlYQD3TMt5lbOqpRWKpnOqdthKAN2yyMaHD52xTW3oNfgkdc5lPCNtLFa-1FUr8c-y5755a6PPhbaTmRCdyq27i2-nvknMaqMaWp2wvT9IW_XiiKIsnypU_yXzlJ818"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQB9uQQX-WG3p7SSEHK_QaX0QdXM_dIhCX_fay7zXuh38svwdWaz__bEWnLC7qWTsHTgN6jIh4lMnqKdmn-nAOFdM8_k-AjFK1IxYjbaKPm1sPmVCAMVSI7tw",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcRmDuvhWG6wt9fSwzHwXEfJ7sFMDYvBTQtPhkxJxkhtvzPRjiIMlnkOhf-jisfoJpuVF0EyoGeX8b6fqy3xHZWkLh5KV7IYJ5gsMDnWLCE4",
+      "source": "Spa & Equipment",
+      "title": "SkinAct Wireless Microneedling Pen No",
+      "rating": 4.8,
+      "reviews": 50,
+      "price": "$199.00",
+      "extracted_price": 199,
+      "immersive_product_page_token": "Gvk9LnicbY9LjqNGAIalXCHHaI1UVVA8smsMGDMGt4EqcG1aBYWNTfFosNvYyh1yB_dMpMlyZpRtztE5TTxSdsn2__S_fruV-z-ZZB9493g4GFp73T07NXu2Zo9f-qETp-K4F9-hBjGEGBnIgAioqqph8KXgRy673V58w7qJNFVFOlR009A1w0Bfq5ILuW_L1XZbDnZX_EhRNMUAKlQgNBSENQhM8499w3flvxxqAKtYU3WgmyZQMILa2yDGd_A0e0a6ik0VaCbWdENXDAx_fYpW9vP_os8vp3K4_DXW-7Yv24dmXwxdW5Y_Bu0e8pK_lsOxaz_v-nvt1__a35q7jHVN1ZCu6wCjO77Tt_71eKt2n04nWb7D88PscbFezBaCzM2LmE9V3qzHRPElQ-Zp6dITzyLJZlYi5i5gWXDbydtpvFXyVra_d7x_3RZ___Sz0432bDzP1qTvqR2BxKn8kvZbho5KkEhaZB2Mr1KGc2cqUwpZIgaaypg7fr1Mi3PcOIDN6SZNmF-mOEupARNQnTmKAKuFmrc7FDp4kcMe80y8rNzeY41U03RCASmuhc0-FnblCS84ExmxJemTpA0ZBWFceMUldRfH-ODPCfG1DBrXIK2vm0bWIfC9lRtuN7UYSttdrGx_ndfQS2PYcK-b2DVKgmaaooyg_GplAXDPpK6SopnsmPYfVzTqiOK3oq5RgsIx8ar9Ogs9bgcTl5EXedYlpNaMJ-wsWtFzIkhKaFc2YZOgo5dTmeWUXiIv9De13AaKpTDFf8lQpzJwnnLFb4R0600jquQa7VeOed9dDbzGfkjDcOUwO5ASRErIxLx_5QpLitZapA3EdH68CBKcI9uqEzIeyyxAESGYNNE2BNRZkmpZtDSjoA-IvYtd2Y_pHlY5cF_4YYfytm8zQIdUmrM1cPiidp1CWWAm15cEWrZQrJZLdxK1iMn9z6a1NsHBWodZ3yyz4tM0Dtt38OjiY7zSrmMON-Vhs-3tpd-nT9cu8z6QFy_G61-gbmiapmIMFMX4B45tRXM",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=Gvk9LnicbY9LjqNGAIalXCHHaI1UVVA8smsMGDMGt4EqcG1aBYWNTfFosNvYyh1yB_dMpMlyZpRtztE5TTxSdsn2__S_fruV-z-ZZB9493g4GFp73T07NXu2Zo9f-qETp-K4F9-hBjGEGBnIgAioqqph8KXgRy673V58w7qJNFVFOlR009A1w0Bfq5ILuW_L1XZbDnZX_EhRNMUAKlQgNBSENQhM8499w3flvxxqAKtYU3WgmyZQMILa2yDGd_A0e0a6ik0VaCbWdENXDAx_fYpW9vP_os8vp3K4_DXW-7Yv24dmXwxdW5Y_Bu0e8pK_lsOxaz_v-nvt1__a35q7jHVN1ZCu6wCjO77Tt_71eKt2n04nWb7D88PscbFezBaCzM2LmE9V3qzHRPElQ-Zp6dITzyLJZlYi5i5gWXDbydtpvFXyVra_d7x_3RZ___Sz0432bDzP1qTvqR2BxKn8kvZbho5KkEhaZB2Mr1KGc2cqUwpZIgaaypg7fr1Mi3PcOIDN6SZNmF-mOEupARNQnTmKAKuFmrc7FDp4kcMe80y8rNzeY41U03RCASmuhc0-FnblCS84ExmxJemTpA0ZBWFceMUldRfH-ODPCfG1DBrXIK2vm0bWIfC9lRtuN7UYSttdrGx_ndfQS2PYcK-b2DVKgmaaooyg_GplAXDPpK6SopnsmPYfVzTqiOK3oq5RgsIx8ar9Ogs9bgcTl5EXedYlpNaMJ-wsWtFzIkhKaFc2YZOgo5dTmeWUXiIv9De13AaKpTDFf8lQpzJwnnLFb4R0600jquQa7VeOed9dDbzGfkjDcOUwO5ASRErIxLx_5QpLitZapA3EdH68CBKcI9uqEzIeyyxAESGYNNE2BNRZkmpZtDSjoA-IvYtd2Y_pHlY5cF_4YYfytm8zQIdUmrM1cPiidp1CWWAm15cEWrZQrJZLdxK1iMn9z6a1NsHBWodZ3yyz4tM0Dtt38OjiY7zSrmMON-Vhs-3tpd-nT9cu8z6QFy_G61-gbmiapmIMFMX4B45tRXM"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQrYbGGA84VOu4byCQuobWEHYdDn6bDIomPQoyXXjHMDVdrZMJf2kR16Ol_jXtvBuJ7FR65YqjgjB6WzsNdTVosweilC2PA1DDTpnnZR2Hhjc58QNX96VM9",
+      "source_logo": "https://encrypted-tbn3.gstatic.com/favicon-tbn?q=tbn%3AANd9GcT6Mtfky9oSWyWfCGU35VLOYQdy30Sw9YH1PdkMRmPVA_iHIt8quX4l-aEYksTczTpH5bAM5lKM1H5rjdfJjq2ci0pwa8c6DL0",
+      "source": "Dr. Pen Online",
+      "title": "Dr. Pen M8S Microneedling Pen",
+      "rating": 4.8,
+      "reviews": 491,
+      "price": "$93.49",
+      "extracted_price": 93.49,
+      "original_price": "$110",
+      "extracted_original_price": 110,
+      "delivery": "Free delivery",
+      "extensions": [
+        "15% OFF"
+      ],
+      "immersive_product_page_token": "z6yNYnicbZDNjqNGFIWlvEIeozUSVRR_2bXNT9vTYPNTYGrTKgpsbAooY9xglHfIO7hnIk2WkyjbPEfnaUJnPdK9q3Ouzv3Ob_fi-Dfh5BNtH08nXW2mw4tVkZfF8vGb6Nr8yvpj_l3TJQkAVUGaaiiqbBjyN0Z7ytvDMf8LABlpsgR0pBsaggDqCHwvC5rzY1Ns9vuiM1v24UMq0mUga4qKZAgkA0L9j2NND8X_-p8IyPqsqrIi68Y8KkRvXX55h9vlC9S1OVyRoGEgqGqKrmq_boON-fJj7ev5WnS3fy7VsRFF81AfWdc2RfHx0eEhK-hr0fVt8_UgPnJ_cP9Wz9CKpiIV6lCT9BldUwB6E6_9vTx8uV558Q6Gh-Xjyl8tVzl2jFvujGVW-5dIXnMCjeuzHV_pLuBkuYhyx5bIzr0f-P16uZf8XjS_t1S87tm_P_1stRdzeRmWPhYiNgMp3JUoieKeWYEIq_EWnxYweSqXG4tcmckXbggCN1p3FHo8n7z-GdvCq_mQxjGNbNEzzmmA-y12CMBR3FG7dDAIYIoJSKre3DiiZpWyw5M1UXOxj6zxNXG8mkVBmFUBT0F-86dYiqsAxQ6SQzhWiW27Gfa2CTZwUY-CRPk5g2vPk8q1CwzuR6SiEEOS8DGU8ituDihxlNSvUuRCL3VrgUO-VnEclEGFpty2xyJeTKTy5QwrPq37ijhkFdv5ij15xxz2Ja0V0-eiS6x1wxyhMmcA_lSeZraBNbafNWQ1756AcogcYPqJCze2SAOLSWyyb7tpPWwS4dHJQ_mp3IRVv_ZAPninsnWrFSKS4bmAYBq3_cwUY8D3H_5A8oLMSsfMUc5-TYK5746BIPFAIBjP2zQZZQJLa5PogED74jZWaHNxSY6gzCT7TE8HmDWi2Ulxl3Bj6UsWXVW2xeSVQrjnxU0FcSy8vMqHuZdT1vgDwWXInPFzbBmffci-jJdu_y492kofbtTpkoG0OKV7YT6vRbKd2t3TJ3x-ChX_F6DpqqoiRZFkWf8PAJxGUA",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=z6yNYnicbZDNjqNGFIWlvEIeozUSVRR_2bXNT9vTYPNTYGrTKgpsbAooY9xglHfIO7hnIk2WkyjbPEfnaUJnPdK9q3Ouzv3Ob_fi-Dfh5BNtH08nXW2mw4tVkZfF8vGb6Nr8yvpj_l3TJQkAVUGaaiiqbBjyN0Z7ytvDMf8LABlpsgR0pBsaggDqCHwvC5rzY1Ns9vuiM1v24UMq0mUga4qKZAgkA0L9j2NND8X_-p8IyPqsqrIi68Y8KkRvXX55h9vlC9S1OVyRoGEgqGqKrmq_boON-fJj7ev5WnS3fy7VsRFF81AfWdc2RfHx0eEhK-hr0fVt8_UgPnJ_cP9Wz9CKpiIV6lCT9BldUwB6E6_9vTx8uV558Q6Gh-Xjyl8tVzl2jFvujGVW-5dIXnMCjeuzHV_pLuBkuYhyx5bIzr0f-P16uZf8XjS_t1S87tm_P_1stRdzeRmWPhYiNgMp3JUoieKeWYEIq_EWnxYweSqXG4tcmckXbggCN1p3FHo8n7z-GdvCq_mQxjGNbNEzzmmA-y12CMBR3FG7dDAIYIoJSKre3DiiZpWyw5M1UXOxj6zxNXG8mkVBmFUBT0F-86dYiqsAxQ6SQzhWiW27Gfa2CTZwUY-CRPk5g2vPk8q1CwzuR6SiEEOS8DGU8ituDihxlNSvUuRCL3VrgUO-VnEclEGFpty2xyJeTKTy5QwrPq37ijhkFdv5ij15xxz2Ja0V0-eiS6x1wxyhMmcA_lSeZraBNbafNWQ1756AcogcYPqJCze2SAOLSWyyb7tpPWwS4dHJQ_mp3IRVv_ZAPninsnWrFSKS4bmAYBq3_cwUY8D3H_5A8oLMSsfMUc5-TYK5746BIPFAIBjP2zQZZQJLa5PogED74jZWaHNxSY6gzCT7TE8HmDWi2Ulxl3Bj6UsWXVW2xeSVQrjnxU0FcSy8vMqHuZdT1vgDwWXInPFzbBmffci-jJdu_y492kofbtTpkoG0OKV7YT6vRbKd2t3TJ3x-ChX_F6DpqqoiRZFkWf8PAJxGUA"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQQ8ifbb6KV1aEe3SXk9lSp3MNlzhwlDSqS4tb-CZWM_3Agys--AWYkcCOvMy2xMXe4mLbv393cf-YCZsn5UMgzLFrDttZepHb1p95uXEs",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcQV4dEEad-3Znf5L3ia4cYqAuw4VZhDncCObO70qKYChGwQD5oLMoKpkLA55IiyoSAWNP2pzFIKRUskpgUY6Fuv_YovGPEcoSA",
+      "source": "Estetica Spa",
+      "title": "SkinPen Microneedling Package of 6",
+      "price": "$2,290.00",
+      "extracted_price": 2290,
+      "original_price": "$382/ct",
+      "extracted_original_price": 382,
+      "immersive_product_page_token": "IbBi1nicJZFNbptAAIXV80SRZoYZfrqLjbFNYhIwwwCbCpgxYIafYIhdDtBtr1A5baV22Vbd9hzpaeqo6_f0fU96H8-i_B3L-Dppb_Z7XW2m_N2iit_N5jffur7lYzaU_CdG2AA6BrphqEQjyNCMb1kyJLLNS_4LQh0qCiK6gYmmGwrRNP1HIRIuy0bc73aiN9vsQoFEA8hAOkYKgAhpCKrfyzrJxf8YGVjVNIAxAgaGgGCkPvf88OnL4yj6938OVdl0ormqy6xvGyFe6flVKpIn0Q9t8yXvXiHKZQvGCgEEaZBgCBX0XJf803P3NJyL_PM4SvECj1fzm7W7nq85XRrv-fJUpLV78BVbxsgY76xgTEJPxvOZz5cWiMPNOZfn8XAu5Fk0X9uke9plf998WDwu5vNxPXNp1wWmB3yTn2KzwB4teloHhRvO2GYVr-neWfqrnDgUJj4dVt7SQaIa2jTIiL-QFkf2MaDFMUXEChjGXt2BJIxJZlqYhS72kfS2sIBZ1cW-GWFq8nFb8ebym52GEeSsG6iUtx4o1O00i9mej05Fj8HySBxGhgjJiTXdhjP44FWWHzWzIgFOy_Y53F68ETqZwueLaLJtLq3IMbOjkA5wWXakFDpJJRcOK6agJkEWdtuojqBY0ZPvz5wUOBu6jFms2H1ieetL_z6onK0HrP3Gd5yocm4Tc0Y2rOhcNuz4ac1YfUrumPXksu7x3oxHUfOdx4YkBLbpem3pUm_K9rKmyOgzGKEMZSTw7VXK9JOQxW06RSSt-dKl9oa6n0-HfvcCbiwybO_V6ZDCSOyjXWfe2R17mNpwdU0fV1vivoWarqoqJgQoiv4PUg4FLQ",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=IbBi1nicJZFNbptAAIXV80SRZoYZfrqLjbFNYhIwwwCbCpgxYIafYIhdDtBtr1A5baV22Vbd9hzpaeqo6_f0fU96H8-i_B3L-Dppb_Z7XW2m_N2iit_N5jffur7lYzaU_CdG2AA6BrphqEQjyNCMb1kyJLLNS_4LQh0qCiK6gYmmGwrRNP1HIRIuy0bc73aiN9vsQoFEA8hAOkYKgAhpCKrfyzrJxf8YGVjVNIAxAgaGgGCkPvf88OnL4yj6938OVdl0ormqy6xvGyFe6flVKpIn0Q9t8yXvXiHKZQvGCgEEaZBgCBX0XJf803P3NJyL_PM4SvECj1fzm7W7nq85XRrv-fJUpLV78BVbxsgY76xgTEJPxvOZz5cWiMPNOZfn8XAu5Fk0X9uke9plf998WDwu5vNxPXNp1wWmB3yTn2KzwB4teloHhRvO2GYVr-neWfqrnDgUJj4dVt7SQaIa2jTIiL-QFkf2MaDFMUXEChjGXt2BJIxJZlqYhS72kfS2sIBZ1cW-GWFq8nFb8ebym52GEeSsG6iUtx4o1O00i9mej05Fj8HySBxGhgjJiTXdhjP44FWWHzWzIgFOy_Y53F68ETqZwueLaLJtLq3IMbOjkA5wWXakFDpJJRcOK6agJkEWdtuojqBY0ZPvz5wUOBu6jFms2H1ieetL_z6onK0HrP3Gd5yocm4Tc0Y2rOhcNuz4ac1YfUrumPXksu7x3oxHUfOdx4YkBLbpem3pUm_K9rKmyOgzGKEMZSTw7VXK9JOQxW06RSSt-dKl9oa6n0-HfvcCbiwybO_V6ZDCSOyjXWfe2R17mNpwdU0fV1vivoWarqoqJgQoiv4PUg4FLQ"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcReoLE4RHzkbGX_hm6uZrVQCAnp5pWt6FkY9OE6pVXJgvzCrkkcQOrCkTpbJZQbXZNE39FXDBFav1NihEOqljnoP-DCglhYvbChv-Fjkao",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcSpgIgeCQPJ5FC26X36Hb_vocdozko5kXximw9awjEqJTB1lQqLIPxSfXxwOsMnqNFle3VDbOlLCd438yvEdw6D9bjt6Gs",
+      "source": "SpaDerma",
+      "title": "SkinPen Microneedling",
+      "price": "$425.00",
+      "extracted_price": 425,
+      "delivery": "Free delivery",
+      "immersive_product_page_token": "Fbu85HicdZJJbtswAEXR8wQBSMmSre4s2_IAW64mSuImoExaEyUyGmJbl-gVAicpkC6LotueIz1NE6Dbbv7m__dW_-uV5b8wx7dETItiotdDerco8Z05m77KRtD-0OX0JwSqBsYaGI10XR8bI2io-uuBdISLNKePPzJGKM9rtj8eWTMXh_8g3_OKpOxfP1a0saqPoaIBqCvvc6A_NbR9fLnvWXP53ZZ5LVl9U-WHRtSMffjTm4SRB9Z0on5J5bvl8an6CPnQXbP0ue85e4Onm9l07axnaxosjQtdnrOkclpf3XCsGP3WQj2JXI5npk-XFsDR7prya99eM35l9TdB5MPx8OdTthDtbNaeTCeQEs1d4Km7wV3RHvkOjJVNlxRuTSvp2CHKfHD2PDDRworDQ5ieIuCoXiXbABrSgw4kCyv2gwBsI5mRwQrs1QE6BXa8kGJbESO_3kBc4XWimg2BzoAre-36tAoKqwgst0BKx3cl2vnlpg-4EeKyOyFLmmSBBS5KSHh5JorbJygTzJ8OXl2CJDT4fkm3NkRdYhk69c3GLdIBzbmMOSKuEpwo6HrHN-d2YAs6n563EfZZKBEKUy0eTEgja-9FGXYjd0ADsuIQnBcZJoklujg0TFKJkV1pOoaGRaA8OqVtLvON6a7syz7EnuvjzIE4ToaNCCJuowJxUiCE5-geW6YkA66fz21zfANTS-u8vT60CYxZER_lfLuR4ZdBRKvb4H7lac5nOJ68X2mkaUBVJ38BXQP0aA",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=Fbu85HicdZJJbtswAEXR8wQBSMmSre4s2_IAW64mSuImoExaEyUyGmJbl-gVAicpkC6LotueIz1NE6Dbbv7m__dW_-uV5b8wx7dETItiotdDerco8Z05m77KRtD-0OX0JwSqBsYaGI10XR8bI2io-uuBdISLNKePPzJGKM9rtj8eWTMXh_8g3_OKpOxfP1a0saqPoaIBqCvvc6A_NbR9fLnvWXP53ZZ5LVl9U-WHRtSMffjTm4SRB9Z0on5J5bvl8an6CPnQXbP0ue85e4Onm9l07axnaxosjQtdnrOkclpf3XCsGP3WQj2JXI5npk-XFsDR7prya99eM35l9TdB5MPx8OdTthDtbNaeTCeQEs1d4Km7wV3RHvkOjJVNlxRuTSvp2CHKfHD2PDDRworDQ5ieIuCoXiXbABrSgw4kCyv2gwBsI5mRwQrs1QE6BXa8kGJbESO_3kBc4XWimg2BzoAre-36tAoKqwgst0BKx3cl2vnlpg-4EeKyOyFLmmSBBS5KSHh5JorbJygTzJ8OXl2CJDT4fkm3NkRdYhk69c3GLdIBzbmMOSKuEpwo6HrHN-d2YAs6n563EfZZKBEKUy0eTEgja-9FGXYjd0ADsuIQnBcZJoklujg0TFKJkV1pOoaGRaA8OqVtLvON6a7syz7EnuvjzIE4ToaNCCJuowJxUiCE5-geW6YkA66fz21zfANTS-u8vT60CYxZER_lfLuR4ZdBRKvb4H7lac5nOJ68X2mkaUBVJ38BXQP0aA"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR0WK5ohmW3Y7I66zGKiDGp_xH8_3yix_MI4TO5bP2jGq6Eu5PSuKC43TNU-OuMaWIuluJE5Wp1zF10ThFaKq-ySzgmS4m6UiitnWp188Q",
+      "source_logo": "https://encrypted-tbn0.gstatic.com/favicon-tbn?q=tbn%3AANd9GcQEzp7DfGlGZ5VDC7ylLFVnhFgY6hVxj_IwfdGP-_uhqaMMgZBG2jCrMxe9pvmwCEL_eo4xy0iCxfaFgQ1mBEaiioRZ6OcIdw4",
+      "source": "MTPskintech",
+      "title": "Dr. Pen A9 Microneedling Pen",
+      "rating": 5,
+      "reviews": 5,
+      "price": "$83.00",
+      "extracted_price": 83,
+      "delivery": "Free delivery",
+      "immersive_product_page_token": "RQoTn3icbZPLjqNGFIaV52lFqgvX7My1IQ0eoChwbSxMYXMpYxpjG1t5h7xC5J6JNFkmUbZ5js6LZBu3sp2z_c7l0y-dn-9V8xcT7PvisGhbTelvu7XdsbVhLr4O44Gfyqnhf0KMgfIoDcqqAhVF1RT4tSymQhx2HxipqqapEKsIYISxjKH8e10VXDR9tdxuq9E6lA3_Q5UkAKAiK7KOVE0Cqq791uyLXfU_1mQgI0VBAEpI1qCmacrbyI_v6JO5hlDVZVUFCkRY0vBjk_7Tp3hprb_NvryeqvH697Fr-qHqn_ZNOR76qvoQ2j1tquJcjdOh_7IbPu5-Y_5t3_Bf3obzdK93n08nUb3Dy5O58CLP9Hjq6lfuzvVmHx0J9gVD-unFoacijwUzDcJdB7A8uO_E_XS81-Je9b8eiuG8Lf_57l_7vDLNsTSjdBioFYMkS0GcBfIyr48pFi2FOkyzSCIImnE3vAbUiYo9l_Jb7a5ywws6tmJWvSV9NDPLgCyLReiurgRwObVpkbT-ECDtlu3FSwH4Naa-y4AnbZ7TmduzRFN5TkWKiDt0BYBWRoxVgMOs7GC9yYcjpfWj5yIlzzHk9hSEjjHFrm8nPQ2CNkwiEMdV7mFieZBY9UBsDcTdbIQZkwgxhlSwJnUPIIaDH-VGUKWs4HA1J7acRISHzAoJoXq-QrMZgjorWuO6oX60yeopS2tUAsdMod-HLkMJefhnfk_ybip6CjgVLkGT8sjttun0sUzrh7c_x0I8B2jKSyzMQAwR746At-FpgxcTsyJYZsNMOj9kmJLQrcHSDs3A1oMo92_0VosXYtiVEOcgmwCz6_1LXiaOGI5Z88gEOK9Fu0ObfuhzQMdM6GYE7MLrHLvEnsyEPwYt31PExCplPxZ5nYdtfAmB7lHMcUgEC23783wct-9g4chTspRO_TrL4ukCr7dL-Vyuu8C66blclOPiB_h4LkWRZBlgrP4HWKA1RQ",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=RQoTn3icbZPLjqNGFIaV52lFqgvX7My1IQ0eoChwbSxMYXMpYxpjG1t5h7xC5J6JNFkmUbZ5js6LZBu3sp2z_c7l0y-dn-9V8xcT7PvisGhbTelvu7XdsbVhLr4O44Gfyqnhf0KMgfIoDcqqAhVF1RT4tSymQhx2HxipqqapEKsIYISxjKH8e10VXDR9tdxuq9E6lA3_Q5UkAKAiK7KOVE0Cqq791uyLXfU_1mQgI0VBAEpI1qCmacrbyI_v6JO5hlDVZVUFCkRY0vBjk_7Tp3hprb_NvryeqvH697Fr-qHqn_ZNOR76qvoQ2j1tquJcjdOh_7IbPu5-Y_5t3_Bf3obzdK93n08nUb3Dy5O58CLP9Hjq6lfuzvVmHx0J9gVD-unFoacijwUzDcJdB7A8uO_E_XS81-Je9b8eiuG8Lf_57l_7vDLNsTSjdBioFYMkS0GcBfIyr48pFi2FOkyzSCIImnE3vAbUiYo9l_Jb7a5ywws6tmJWvSV9NDPLgCyLReiurgRwObVpkbT-ECDtlu3FSwH4Naa-y4AnbZ7TmduzRFN5TkWKiDt0BYBWRoxVgMOs7GC9yYcjpfWj5yIlzzHk9hSEjjHFrm8nPQ2CNkwiEMdV7mFieZBY9UBsDcTdbIQZkwgxhlSwJnUPIIaDH-VGUKWs4HA1J7acRISHzAoJoXq-QrMZgjorWuO6oX60yeopS2tUAsdMod-HLkMJefhnfk_ybip6CjgVLkGT8sjttun0sUzrh7c_x0I8B2jKSyzMQAwR746At-FpgxcTsyJYZsNMOj9kmJLQrcHSDs3A1oMo92_0VosXYtiVEOcgmwCz6_1LXiaOGI5Z88gEOK9Fu0ObfuhzQMdM6GYE7MLrHLvEnsyEPwYt31PExCplPxZ5nYdtfAmB7lHMcUgEC23783wct-9g4chTspRO_TrL4ukCr7dL-Vyuu8C66blclOPiB_h4LkWRZBlgrP4HWKA1RQ"
+    },
+    {
+      "category": "Popular products",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTg7SetMZqh-ucApjUJfDN7MZYxGCeJW2zgibGbTD_wuXULZE1f2cSt1BDrEOlQjCgbwvzOUJpwf-u76EAyy3XOAbbhFfOGBP--7hduI4H1lfyBjIKGCRkvbw",
+      "source_logo": "https://encrypted-tbn3.gstatic.com/favicon-tbn?q=tbn%3AANd9GcTX6smYCCAyvjaggAYUAllbXCEtftDBCT_w5XbGGcCzsFgzIP-cO0bTjZp1Fix00yjaME9TTRku8McP32LzXxzmfhRgk1dXbHcA3_BQnA",
+      "source": "Beauty Spot Studio Beauty Spot Studio",
+      "title": "Microneedle (Small Area)",
+      "price": "$100.00",
+      "extracted_price": 100,
+      "immersive_product_page_token": "f8fL5HicbZJNbptAAIXV80SVGDAYujM24JB4CGNmsGcTDQwGzDBgwPHPJXqFyEkqpctW6rbnSE_TRN128zaf3rd57-slK39RQT-zZrLdmoY85_dORe_t6eS17Rq-T4eS_wS6YY2tETCANR4Z47Ghma8pG5ho8pI__igyxkUps2CzybpZk_6_8b2sWZ79w-bYMMdAGxmqaarKSDMU86nj_ePLbp91p999Vco2k1d1mXaNzLIPe36VZOwh64ZGvuTtu-Txqf6I9mG4FPnzfi-yN3C4mk6uw-vpNceedeLesUjqsI80X1DV2t-6ZM9WSNCpHXHPVehqccnFZd9fCnHJ5LeGtQ-b9M-nwmn66bQ_2CFuWzJDSuTaO1yvT7GAkm9Rz2v3RLyWIdeaw0oXy4qESVT4uOYOl_kBxXAUrIoznnHBgR8Q6ZNlhdbJXCiREp7CShjQ9ecZdtvAxSdC3EWA9Z4CfxeqPmDeEMeSo7R226iy-rUSqqgCd6geKN_afUj8YOHRhnsOYDg_MizYSvH7lfq-liA109Cab50hlPQGev6MSiGXWzjwmqs4Rio_-7dxfFSSCuzWwgEQI5876Tk5cwzPPopWPMYiVyGGx1DAis64nkpaOgVlidsM69iyWd2MYK0bFFguA-0mrKDtlb6N5vAUxHS5mAk7VUmJNOiRyneZqofp1tZgdZQLYqmJCu3nY99t3pSJqw_L4P0MR2LyjBx2k3gyeMsbfNcv4xp00eQLGJuGYYx0XdE04y8fEvLz",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_immersive_product&page_token=f8fL5HicbZJNbptAAIXV80SVGDAYujM24JB4CGNmsGcTDQwGzDBgwPHPJXqFyEkqpctW6rbnSE_TRN128zaf3rd57-slK39RQT-zZrLdmoY85_dORe_t6eS17Rq-T4eS_wS6YY2tETCANR4Z47Ghma8pG5ho8pI__igyxkUps2CzybpZk_6_8b2sWZ79w-bYMMdAGxmqaarKSDMU86nj_ePLbp91p999Vco2k1d1mXaNzLIPe36VZOwh64ZGvuTtu-Txqf6I9mG4FPnzfi-yN3C4mk6uw-vpNceedeLesUjqsI80X1DV2t-6ZM9WSNCpHXHPVehqccnFZd9fCnHJ5LeGtQ-b9M-nwmn66bQ_2CFuWzJDSuTaO1yvT7GAkm9Rz2v3RLyWIdeaw0oXy4qESVT4uOYOl_kBxXAUrIoznnHBgR8Q6ZNlhdbJXCiREp7CShjQ9ecZdtvAxSdC3EWA9Z4CfxeqPmDeEMeSo7R226iy-rUSqqgCd6geKN_afUj8YOHRhnsOYDg_MizYSvH7lfq-liA109Cab50hlPQGev6MSiGXWzjwmqs4Rio_-7dxfFSSCuzWwgEQI5876Tk5cwzPPopWPMYiVyGGx1DAis64nkpaOgVlidsM69iyWd2MYK0bFFguA-0mrKDtlb6N5vAUxHS5mAk7VUmJNOiRyneZqofp1tZgdZQLYqmJCu3nY99t3pSJqw_L4P0MR2LyjBx2k3gyeMsbfNcv4xp00eQLGJuGYYx0XdE04y8fEvLz"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "How much does SkinPen microneedling cost?",
+      "type": "ai_overview",
+      "page_token": "qbWoX3icHdBRbpswAABQ7TL9bEIomRIpmkqwIW5xh4MN-GcyNgklNniJFwJ_u8tOtdNM2jvC-_1Hf_aXv19c65y9bReLcRyfz8Nw1s2zHMxC3KZeLqTQuhbysl1_XXvfTnIHfoFw__MQZtRaFpHlseQzBzCoTPrCE3ZPC-I1GkfvTJX1rB5Hs6nYclyxku3zFdOUZlOTk_1Hqbu8w9e6HIImPjjphZ00qCsnj8kEoRq296NvjYjYRUBk60Qts0ITBaBozGEmcfA9NQg1jL-JhDnh4x6DmyNgY2SJKJ1hmxVBnGsYcNC-Kxpc1VK5nD7eSp9HBL6OFMpARmhVd9XEwYNWc9uDlosaDq4qNqEwwws2wZp7Gyg8e8ouOIw_UUgSPH0UnCg_9bHBg0xsSiGxzHsd89jeUqZ6NgOPz7B_Osn7zn_6v7n7cTJua6_D-R-Dr4LM",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=qbWoX3icHdBRbpswAABQ7TL9bEIomRIpmkqwIW5xh4MN-GcyNgklNniJFwJ_u8tOtdNM2jvC-_1Hf_aXv19c65y9bReLcRyfz8Nw1s2zHMxC3KZeLqTQuhbysl1_XXvfTnIHfoFw__MQZtRaFpHlseQzBzCoTPrCE3ZPC-I1GkfvTJX1rB5Hs6nYclyxku3zFdOUZlOTk_1Hqbu8w9e6HIImPjjphZ00qCsnj8kEoRq296NvjYjYRUBk60Qts0ITBaBozGEmcfA9NQg1jL-JhDnh4x6DmyNgY2SJKJ1hmxVBnGsYcNC-Kxpc1VK5nD7eSp9HBL6OFMpARmhVd9XEwYNWc9uDlosaDq4qNqEwwws2wZp7Gyg8e8ouOIw_UUgSPH0UnCg_9bHBg0xsSiGxzHsd89jeUqZ6NgOPz7B_Osn7zn_6v7n7cTJua6_D-R-Dr4LM",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJTbWxVTkhSTVQxcEZUSGd3YXpSa1EzSldVVlJNYWt4VFJUQjBZMGR5Y2tKdGEyWlhaa0ZMUVVGblFXNHlSMlpoYm1GS1IyNU9kelJzVjNobFJWOHlaV1JZV0RSdWFFZG9WblpLVTFwalZIaERWVmRoVUdWSVltRjFZVkpLVkdseFp4SVdXbXhhTFdGdlFXcHFPRFp1ZW1kZlJXdGFYMEpEUVJvaVFVUnpjamxtVkd4WE4wWk9iRTk2WTAxa05sWjJSekZ4VGtaMFR5MTVlRGxQWnciLCJmY3YiOiIzIiwiZWkiOiJabFotYW9Bamo4Nm56Z19Fa1pfQkNBIiwicWMiOiJDaDl6YTJsdWNHVnVJRzFwWTNKdmJtVmxaR3hwYm1jZ1ltVmhkbVZ5ZEc5dUVBQVlBWDF1aFJzXyIsInF1ZXN0aW9uIjoiSG93IG11Y2ggZG9lcyBTa2luUGVuIG1pY3JvbmVlZGxpbmcgY29zdD8iLCJsayI6IkdodHphMmx1SUhCbGJpQnRhV055YjI1bFpXUnNhVzVuSUdOdmMzUSIsImJzIjoiYzMyT1BRdkNRQkJFc2QzSy1rUmNDeFB0Sk5pbkVNRllLZmtGNS1WaUZwUGJrTHNRX1BlZW9NR1BZRGt6ajhmQUFWWjc3ckJxVllFWmE0dnBsY3hSRzZ4SU5XeTB6a295RjFSc1hSeE54Y1Q2R2V2QkhWSUlFX3MxZE9TSzN0bHg0eE41MDFJRU5JZy1fUFViQ2ljSXR0SmdndWYyaHJKWFNZdS0xZFlWMnBFaWFlSW9GQXZsTzNxU0w5TVBDVHRBXzNPelJzZU1YR2FZY19QNUpZN21Za2JfbWZIb0RnIiwiaWQiOiJmY19abFotYW9Bamo4Nm56Z19Fa1pfQkNBXzYifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJTbWxVTkhSTVQxcEZUSGd3YXpSa1EzSldVVlJNYWt4VFJUQjBZMGR5Y2tKdGEyWlhaa0ZMUVVGblFXNHlSMlpoYm1GS1IyNU9kelJzVjNobFJWOHlaV1JZV0RSdWFFZG9WblpLVTFwalZIaERWVmRoVUdWSVltRjFZVkpLVkdseFp4SVdXbXhhTFdGdlFXcHFPRFp1ZW1kZlJXdGFYMEpEUVJvaVFVUnpjamxtVkd4WE4wWk9iRTk2WTAxa05sWjJSekZ4VGtaMFR5MTVlRGxQWnciLCJmY3YiOiIzIiwiZWkiOiJabFotYW9Bamo4Nm56Z19Fa1pfQkNBIiwicWMiOiJDaDl6YTJsdWNHVnVJRzFwWTNKdmJtVmxaR3hwYm1jZ1ltVmhkbVZ5ZEc5dUVBQVlBWDF1aFJzXyIsInF1ZXN0aW9uIjoiSG93IG11Y2ggZG9lcyBTa2luUGVuIG1pY3JvbmVlZGxpbmcgY29zdD8iLCJsayI6IkdodHphMmx1SUhCbGJpQnRhV055YjI1bFpXUnNhVzVuSUdOdmMzUSIsImJzIjoiYzMyT1BRdkNRQkJFc2QzSy1rUmNDeFB0Sk5pbkVNRllLZmtGNS1WaUZwUGJrTHNRX1BlZW9NR1BZRGt6ajhmQUFWWjc3ckJxVllFWmE0dnBsY3hSRzZ4SU5XeTB6a295RjFSc1hSeE54Y1Q2R2V2QkhWSUlFX3MxZE9TSzN0bHg0eE41MDFJRU5JZy1fUFViQ2ljSXR0SmdndWYyaHJKWFNZdS0xZFlWMnBFaWFlSW9GQXZsTzNxU0w5TVBDVHRBXzNPelJzZU1YR2FZY19QNUpZN21Za2JfbWZIb0RnIiwiaWQiOiJmY19abFotYW9Bamo4Nm56Z19Fa1pfQkNBXzYifQ%3D%3D"
+    },
+    {
+      "question": "Is microneedling with SkinPen worth it?",
+      "type": "ai_overview",
+      "page_token": "VaXdu3icHdBRboIwGADg7DI-KgVx0cQsQ6lIBspPW5GXpVIULYU668DH3WWn2mm27AZfvq_v-tzInydTGaNvs9Go67rhqW1PdTksWjXit0dTjApe1wdeyNnkeYJejsXcv_ve4rr2Eqo1W4KVSuSTTKyFdeuZ3RNoapPZhoEt3jLnFUGmF3SFCAtkl-JpxBVzckUd5uhtrKwxIaEbI4nKJcacjhEhOAQc38lKPyIFsGuqdWpVk4MTZpHtqpTqntGK80xcS7pGYIeJoPrGVI4LS4_jRjSRhQDotCWNICkS7M8VgUQGrN7sasxFwDrSSDe-1JJJHZSUPcqABRSF4Fc5P-DW7HdTj6t2HCt3kqMp5kgfExl7q3PoQRA_NrscuITtxsdOdNlb4JuEZnmfnJHN7Z4Vys0PQeUNjsXn3Bn8b87fj8rM9Ed7-gWAvIBW",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=VaXdu3icHdBRboIwGADg7DI-KgVx0cQsQ6lIBspPW5GXpVIULYU668DH3WWn2mm27AZfvq_v-tzInydTGaNvs9Go67rhqW1PdTksWjXit0dTjApe1wdeyNnkeYJejsXcv_ve4rr2Eqo1W4KVSuSTTKyFdeuZ3RNoapPZhoEt3jLnFUGmF3SFCAtkl-JpxBVzckUd5uhtrKwxIaEbI4nKJcacjhEhOAQc38lKPyIFsGuqdWpVk4MTZpHtqpTqntGK80xcS7pGYIeJoPrGVI4LS4_jRjSRhQDotCWNICkS7M8VgUQGrN7sasxFwDrSSDe-1JJJHZSUPcqABRSF4Fc5P-DW7HdTj6t2HCt3kqMp5kgfExl7q3PoQRA_NrscuITtxsdOdNlb4JuEZnmfnJHN7Z4Vys0PQeUNjsXn3Bn8b87fj8rM9Ed7-gWAvIBW",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJTbWxVTkhSTVQxcEZUSGd3YXpSa1EzSldVVlJNYWt4VFJUQjBZMGR5Y2tKdGEyWlhaa0ZMUVVGblFXNHlSMlpoYm1GS1IyNU9kelJzVjNobFJWOHlaV1JZV0RSdWFFZG9WblpLVTFwalZIaERWVmRoVUdWSVltRjFZVkpLVkdseFp4SVdXbXhhTFdGdlFXcHFPRFp1ZW1kZlJXdGFYMEpEUVJvaVFVUnpjamxtVkd4WE4wWk9iRTk2WTAxa05sWjJSekZ4VGtaMFR5MTVlRGxQWnciLCJmY3YiOiIzIiwiZWkiOiJabFotYW9Bamo4Nm56Z19Fa1pfQkNBIiwicWMiOiJDaDl6YTJsdWNHVnVJRzFwWTNKdmJtVmxaR3hwYm1jZ1ltVmhkbVZ5ZEc5dUVBQVlBWDF1aFJzXyIsInF1ZXN0aW9uIjoiSXMgbWljcm9uZWVkbGluZyB3aXRoIFNraW5QZW4gd29ydGggaXQ/IiwibGsiOiJHaVpwY3lCdGFXTnliMjVsWldSc2FXNW5JSGRwZEdnZ2MydHBibkJsYmlCM2IzSjBhQ0JwZEEiLCJicyI6ImMzMk9QUXZDUUJCRXNkM0sta1JjQ3hQdEpOaW5FTUZZS2ZrRjUtVmlGcFBia0xzUV9QZWVvTUdQWURremo4ZkFBVlo3N3JCcVZZRVphNHZwbGN4Ukc2eElOV3kwemtveUYxUnNYUnhOeGNUNkdldkJIVklJRV9zMWRPU0szdGx4NHhONTAxSUVOSWctX1BVYkNpY0l0dEpnZ3VmMmhySlhTWXUtMWRZVjJwRWlhZUlvRkF2bE8zcVNMOU1QQ1R0QV8zT3pSc2VNWEdhWWNfUDVKWTdtWWtiX21mSG9EZyIsImlkIjoiZmNfWmxaLWFvQWpqODZuemdfRWtaX0JDQV82In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJTbWxVTkhSTVQxcEZUSGd3YXpSa1EzSldVVlJNYWt4VFJUQjBZMGR5Y2tKdGEyWlhaa0ZMUVVGblFXNHlSMlpoYm1GS1IyNU9kelJzVjNobFJWOHlaV1JZV0RSdWFFZG9WblpLVTFwalZIaERWVmRoVUdWSVltRjFZVkpLVkdseFp4SVdXbXhhTFdGdlFXcHFPRFp1ZW1kZlJXdGFYMEpEUVJvaVFVUnpjamxtVkd4WE4wWk9iRTk2WTAxa05sWjJSekZ4VGtaMFR5MTVlRGxQWnciLCJmY3YiOiIzIiwiZWkiOiJabFotYW9Bamo4Nm56Z19Fa1pfQkNBIiwicWMiOiJDaDl6YTJsdWNHVnVJRzFwWTNKdmJtVmxaR3hwYm1jZ1ltVmhkbVZ5ZEc5dUVBQVlBWDF1aFJzXyIsInF1ZXN0aW9uIjoiSXMgbWljcm9uZWVkbGluZyB3aXRoIFNraW5QZW4gd29ydGggaXQ%2FIiwibGsiOiJHaVpwY3lCdGFXTnliMjVsWldSc2FXNW5JSGRwZEdnZ2MydHBibkJsYmlCM2IzSjBhQ0JwZEEiLCJicyI6ImMzMk9QUXZDUUJCRXNkM0sta1JjQ3hQdEpOaW5FTUZZS2ZrRjUtVmlGcFBia0xzUV9QZWVvTUdQWURremo4ZkFBVlo3N3JCcVZZRVphNHZwbGN4Ukc2eElOV3kwemtveUYxUnNYUnhOeGNUNkdldkJIVklJRV9zMWRPU0szdGx4NHhONTAxSUVOSWctX1BVYkNpY0l0dEpnZ3VmMmhySlhTWXUtMWRZVjJwRWlhZUlvRkF2bE8zcVNMOU1QQ1R0QV8zT3pSc2VNWEdhWWNfUDVKWTdtWWtiX21mSG9EZyIsImlkIjoiZmNfWmxaLWFvQWpqODZuemdfRWtaX0JDQV82In0%3D"
+    },
+    {
+      "question": "Can I buy a SkinPen as an esthetician?",
+      "type": "ai_overview",
+      "page_token": "nY-0H3icHdBRbpswGABg7TJ9bOySZEqkaKoXm5SVP8VgG3iZqCGh2A5uQgfJ2-6yU_U0m_bwXeD7_ce-ncznl6EdBn9Zz2bjON4f-_5om3vdu1l1uZ70TFfWvlbarJdfl_jbQW_oByXf359IIryXW44yujAJpgjo1CWCLTI3TerkUy7YuZD2h9zVWamiorDHaxO2hWQ2Bht5ifVcozbZS1g24XxQHXlP0Opc04lltjWis7mSAuU3juQNbmkH7Fmgq87JvjSwTa0ZIfSuUPwBWPuSOhzHCFDs-kW85aMy9lw84H0WPN6qHC6AMI3p9CRU3QuFocnl-Kz4PAtXL3UAl5py0ew4oW1ZvbJ-KNSKVK6fg1ssS7xiFfaHxAAJ3yLCd3Ddq1IIFhVl7o0OWFp2UaA6GP-BLIhcimraiJbcHfSvTXD3f3Pz8-CGtT_3x7-7F4EN",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=nY-0H3icHdBRbpswGABg7TJ9bOySZEqkaKoXm5SVP8VgG3iZqCGh2A5uQgfJ2-6yU_U0m_bwXeD7_ce-ncznl6EdBn9Zz2bjON4f-_5om3vdu1l1uZ70TFfWvlbarJdfl_jbQW_oByXf359IIryXW44yujAJpgjo1CWCLTI3TerkUy7YuZD2h9zVWamiorDHaxO2hWQ2Bht5ifVcozbZS1g24XxQHXlP0Opc04lltjWis7mSAuU3juQNbmkH7Fmgq87JvjSwTa0ZIfSuUPwBWPuSOhzHCFDs-kW85aMy9lw84H0WPN6qHC6AMI3p9CRU3QuFocnl-Kz4PAtXL3UAl5py0ew4oW1ZvbJ-KNSKVK6fg1ssS7xiFfaHxAAJ3yLCd3Ddq1IIFhVl7o0OWFp2UaA6GP-BLIhcimraiJbcHfSvTXD3f3Pz8-CGtT_3x7-7F4EN",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJTbWxVTkhSTVQxcEZUSGd3YXpSa1EzSldVVlJNYWt4VFJUQjBZMGR5Y2tKdGEyWlhaa0ZMUVVGblFXNHlSMlpoYm1GS1IyNU9kelJzVjNobFJWOHlaV1JZV0RSdWFFZG9WblpLVTFwalZIaERWVmRoVUdWSVltRjFZVkpLVkdseFp4SVdXbXhhTFdGdlFXcHFPRFp1ZW1kZlJXdGFYMEpEUVJvaVFVUnpjamxtVkd4WE4wWk9iRTk2WTAxa05sWjJSekZ4VGtaMFR5MTVlRGxQWnciLCJmY3YiOiIzIiwiZWkiOiJabFotYW9Bamo4Nm56Z19Fa1pfQkNBIiwicWMiOiJDaDl6YTJsdWNHVnVJRzFwWTNKdmJtVmxaR3hwYm1jZ1ltVmhkbVZ5ZEc5dUVBQVlBWDF1aFJzXyIsInF1ZXN0aW9uIjoiQ2FuIEkgYnV5IGEgU2tpblBlbiBhcyBhbiBlc3RoZXRpY2lhbj8iLCJsayI6IkdpVmpZVzRnYVNCaWRYa2dZU0J6YTJsdWNHVnVJR0Z6SUdGdUlHVnpkR2hsZEdsamFXRnUiLCJicyI6ImMzMk9QUXZDUUJCRXNkM0sta1JjQ3hQdEpOaW5FTUZZS2ZrRjUtVmlGcFBia0xzUV9QZWVvTUdQWURremo4ZkFBVlo3N3JCcVZZRVphNHZwbGN4Ukc2eElOV3kwemtveUYxUnNYUnhOeGNUNkdldkJIVklJRV9zMWRPU0szdGx4NHhONTAxSUVOSWctX1BVYkNpY0l0dEpnZ3VmMmhySlhTWXUtMWRZVjJwRWlhZUlvRkF2bE8zcVNMOU1QQ1R0QV8zT3pSc2VNWEdhWWNfUDVKWTdtWWtiX21mSG9EZyIsImlkIjoiZmNfWmxaLWFvQWpqODZuemdfRWtaX0JDQV82In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJTbWxVTkhSTVQxcEZUSGd3YXpSa1EzSldVVlJNYWt4VFJUQjBZMGR5Y2tKdGEyWlhaa0ZMUVVGblFXNHlSMlpoYm1GS1IyNU9kelJzVjNobFJWOHlaV1JZV0RSdWFFZG9WblpLVTFwalZIaERWVmRoVUdWSVltRjFZVkpLVkdseFp4SVdXbXhhTFdGdlFXcHFPRFp1ZW1kZlJXdGFYMEpEUVJvaVFVUnpjamxtVkd4WE4wWk9iRTk2WTAxa05sWjJSekZ4VGtaMFR5MTVlRGxQWnciLCJmY3YiOiIzIiwiZWkiOiJabFotYW9Bamo4Nm56Z19Fa1pfQkNBIiwicWMiOiJDaDl6YTJsdWNHVnVJRzFwWTNKdmJtVmxaR3hwYm1jZ1ltVmhkbVZ5ZEc5dUVBQVlBWDF1aFJzXyIsInF1ZXN0aW9uIjoiQ2FuIEkgYnV5IGEgU2tpblBlbiBhcyBhbiBlc3RoZXRpY2lhbj8iLCJsayI6IkdpVmpZVzRnYVNCaWRYa2dZU0J6YTJsdWNHVnVJR0Z6SUdGdUlHVnpkR2hsZEdsamFXRnUiLCJicyI6ImMzMk9QUXZDUUJCRXNkM0sta1JjQ3hQdEpOaW5FTUZZS2ZrRjUtVmlGcFBia0xzUV9QZWVvTUdQWURremo4ZkFBVlo3N3JCcVZZRVphNHZwbGN4Ukc2eElOV3kwemtveUYxUnNYUnhOeGNUNkdldkJIVklJRV9zMWRPU0szdGx4NHhONTAxSUVOSWctX1BVYkNpY0l0dEpnZ3VmMmhySlhTWXUtMWRZVjJwRWlhZUlvRkF2bE8zcVNMOU1QQ1R0QV8zT3pSc2VNWEdhWWNfUDVKWTdtWWtiX21mSG9EZyIsImlkIjoiZmNfWmxaLWFvQWpqODZuemdfRWtaX0JDQV82In0%3D"
+    },
+    {
+      "question": "Is 40 too old for microneedling?",
+      "type": "ai_overview",
+      "page_token": "34dYOHicHdBRboIwGADg7DI-Koi4YGKWIRQl43dUaKEvSy0CSguoCOrb7rJT7TRL9h3h-_6Rx7r6fenKrmuvi8lkGIZx0TSFPIxFoyb8-qjFRHAp91xUi_nrXH_LxdK9ufbqvLHDuG2Jg7XIKbpEg55p2WfkWQlHJcTEOnOVaTHFWxojlcV6IBwYwsjvQ3XXGEE3YmRhpJi3pdgMDX8dxVkF9bu5N7JTpturnbROgSLPNII7eIXJNTMWtAwCw_8IEGhbggn3ug1UeiSqFoEhL0KWHT6xXSqRyxyUUskSMs1CqIWWEnlKpwSD4w_CwdcgaWfJszAJde-BQwhd2zQkgN2S8T1qupRaNlfNDJQ5Z7qFuN7mYQW2d_RtvIbHljJ8SEjPEeQHr02oLB8HBCWpy2kU60fxxAqvZT3KRb80Rv-by69cdYv20hR_LDOBvQ",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=34dYOHicHdBRboIwGADg7DI-Koi4YGKWIRQl43dUaKEvSy0CSguoCOrb7rJT7TRL9h3h-_6Rx7r6fenKrmuvi8lkGIZx0TSFPIxFoyb8-qjFRHAp91xUi_nrXH_LxdK9ufbqvLHDuG2Jg7XIKbpEg55p2WfkWQlHJcTEOnOVaTHFWxojlcV6IBwYwsjvQ3XXGEE3YmRhpJi3pdgMDX8dxVkF9bu5N7JTpturnbROgSLPNII7eIXJNTMWtAwCw_8IEGhbggn3ug1UeiSqFoEhL0KWHT6xXSqRyxyUUskSMs1CqIWWEnlKpwSD4w_CwdcgaWfJszAJde-BQwhd2zQkgN2S8T1qupRaNlfNDJQ5Z7qFuN7mYQW2d_RtvIbHljJ8SEjPEeQHr02oLB8HBCWpy2kU60fxxAqvZT3KRb80Rv-by69cdYv20hR_LDOBvQ",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJTbWxVTkhSTVQxcEZUSGd3YXpSa1EzSldVVlJNYWt4VFJUQjBZMGR5Y2tKdGEyWlhaa0ZMUVVGblFXNHlSMlpoYm1GS1IyNU9kelJzVjNobFJWOHlaV1JZV0RSdWFFZG9WblpLVTFwalZIaERWVmRoVUdWSVltRjFZVkpLVkdseFp4SVdXbXhhTFdGdlFXcHFPRFp1ZW1kZlJXdGFYMEpEUVJvaVFVUnpjamxtVkd4WE4wWk9iRTk2WTAxa05sWjJSekZ4VGtaMFR5MTVlRGxQWnciLCJmY3YiOiIzIiwiZWkiOiJabFotYW9Bamo4Nm56Z19Fa1pfQkNBIiwicWMiOiJDaDl6YTJsdWNHVnVJRzFwWTNKdmJtVmxaR3hwYm1jZ1ltVmhkbVZ5ZEc5dUVBQVlBWDF1aFJzXyIsInF1ZXN0aW9uIjoiSXMgNDAgdG9vIG9sZCBmb3IgbWljcm9uZWVkbGluZz8iLCJsayI6IkdoOXBjeUEwTUNCMGIyOGdiMnhrSUdadmNpQnRhV055YjI1bFpXUnNhVzVuIiwiYnMiOiJjMzJPUFF2Q1FCQkVzZDNLLWtSY0N4UHRKTmluRU1GWUtma0Y1LVZpRnBQYmtMc1FfUGVlb01HUFlEa3pqOGZBQVZaNzdyQnFWWUVaYTR2cGxjeFJHNnhJTld5MHprb3lGMVJzWFJ4TnhjVDZHZXZCSFZJSUVfczFkT1NLM3RseDR4TjUwMUlFTklnLV9QVWJDaWNJdHRKZ2d1ZjJockpYU1l1LTFkWVYycEVpYWVJb0ZBdmxPM3FTTDlNUENUdEFfM096UnNlTVhHYVljX1A1Slk3bVlrYl9tZkhvRGciLCJpZCI6ImZjX1psWi1hb0Fqajg2bnpnX0VrWl9CQ0FfNiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJTbWxVTkhSTVQxcEZUSGd3YXpSa1EzSldVVlJNYWt4VFJUQjBZMGR5Y2tKdGEyWlhaa0ZMUVVGblFXNHlSMlpoYm1GS1IyNU9kelJzVjNobFJWOHlaV1JZV0RSdWFFZG9WblpLVTFwalZIaERWVmRoVUdWSVltRjFZVkpLVkdseFp4SVdXbXhhTFdGdlFXcHFPRFp1ZW1kZlJXdGFYMEpEUVJvaVFVUnpjamxtVkd4WE4wWk9iRTk2WTAxa05sWjJSekZ4VGtaMFR5MTVlRGxQWnciLCJmY3YiOiIzIiwiZWkiOiJabFotYW9Bamo4Nm56Z19Fa1pfQkNBIiwicWMiOiJDaDl6YTJsdWNHVnVJRzFwWTNKdmJtVmxaR3hwYm1jZ1ltVmhkbVZ5ZEc5dUVBQVlBWDF1aFJzXyIsInF1ZXN0aW9uIjoiSXMgNDAgdG9vIG9sZCBmb3IgbWljcm9uZWVkbGluZz8iLCJsayI6IkdoOXBjeUEwTUNCMGIyOGdiMnhrSUdadmNpQnRhV055YjI1bFpXUnNhVzVuIiwiYnMiOiJjMzJPUFF2Q1FCQkVzZDNLLWtSY0N4UHRKTmluRU1GWUtma0Y1LVZpRnBQYmtMc1FfUGVlb01HUFlEa3pqOGZBQVZaNzdyQnFWWUVaYTR2cGxjeFJHNnhJTld5MHprb3lGMVJzWFJ4TnhjVDZHZXZCSFZJSUVfczFkT1NLM3RseDR4TjUwMUlFTklnLV9QVWJDaWNJdHRKZ2d1ZjJockpYU1l1LTFkWVYycEVpYWVJb0ZBdmxPM3FTTDlNUENUdEFfM096UnNlTVhHYVljX1A1Slk3bVlrYl9tZkhvRGciLCJpZCI6ImZjX1psWi1hb0Fqajg2bnpnX0VrWl9CQ0FfNiJ9"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Micro-Needling Skin Treatment Beaverton, OR",
+      "link": "https://celebritymedspa.com/microneedling/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://celebritymedspa.com/microneedling/&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQFnoECDcQAQ",
+      "displayed_link": "https://celebritymedspa.com › microneedling",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAMFBMVEWPOIOPOIOPOIOMMICJKHzCmrzVu9GjYpm4ibCyf6rLqsaVRImqcKGaUI_j0eCFGXhq-HI3AAAAAnRSTlP5_AfmKfsAAABwSURBVHgBY0ADQkpIQACVq0BPrrKzkhEQGkO5rukuTcYtKjOMlUFclRV7OlevfbVrzsudRiDue9t3y1alp55MygJz031TY9LTTtbEPwLrNXvxe_f1LdXVTsFgroqz5ZoZU2KOFhtB7UWxCAYGlIsKAJpLRkQq4SKrAAAAAElFTkSuQmCC.png",
+      "snippet": "We perform microneedling with SkinPen®, an FDA-cleared microneedling device designed for consistent, medical-grade results and sterile, single-use needle ...",
+      "snippet_highlighted_words": [
+        "microneedling",
+        "SkinPen",
+        "microneedling"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "We perform microneedling with SkinPen®, an FDA-cleared microneedling device designed for consistent, medical-grade results and sterile, single-use needle ...",
+          "source_info_link": "https://celebritymedspa.com/microneedling/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAMFBMVEWPOIOPOIOPOIOMMICJKHzCmrzVu9GjYpm4ibCyf6rLqsaVRImqcKGaUI_j0eCFGXhq-HI3AAAAAnRSTlP5_AfmKfsAAABwSURBVHgBY0ADQkpIQACVq0BPrrKzkhEQGkO5rukuTcYtKjOMlUFclRV7OlevfbVrzsudRiDue9t3y1alp55MygJz031TY9LTTtbEPwLrNXvxe_f1LdXVTsFgroqz5ZoZU2KOFhtB7UWxCAYGlIsKAJpLRkQq4SKrAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://celebritymedspa.com/microneedling/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcelebritymedspa.com%2Fmicroneedling%2F",
+      "source": "Celebrity Med Spa",
+      "read_more_link": "https://celebritymedspa.com/microneedling/#:~:text=Ready%20to%20get%20started%3F%20Book"
+    },
+    {
+      "position": 2,
+      "title": "SKINPEN MICRONEEDLING",
+      "link": "https://www.amoura.skin/skinpen",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.amoura.skin/skinpen&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQFnoECD0QAQ",
+      "displayed_link": "https://www.amoura.skin › skinpen",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAiElEQVR4Ae3BAQcDIRiA4RfgAB-EEEIEh4gAceAABiEC4EBAAAHYvx4sg2ED4J6H2080GlCIAMaAYUEPWkaekZ7xXQblZHHplI4dhTnxI2ZD581EN3SutEE7cNdF8jUDAAq8JhLEi7dEEhBYxCrZ3MYBYdvFKc2HLdWGlqgnM7T9kR1fCP-4vQBnexb28B6liQAAAABJRU5ErkJggg.png",
+      "snippet": "SkinPen Microneedling in Beaverton for acne scars and collagen renewal. Best Microneedling near Hillsboro and Tigard for texture and fine lines. ​. What is ...",
+      "snippet_highlighted_words": [
+        "SkinPen Microneedling in Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "SkinPen Microneedling in Beaverton for acne scars and collagen renewal. Best Microneedling near Hillsboro and Tigard for texture and fine lines. ​. What is ...",
+          "source_info_link": "https://www.amoura.skin/skinpen",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAiElEQVR4Ae3BAQcDIRiA4RfgAB-EEEIEh4gAceAABiEC4EBAAAHYvx4sg2ED4J6H2080GlCIAMaAYUEPWkaekZ7xXQblZHHplI4dhTnxI2ZD581EN3SutEE7cNdF8jUDAAq8JhLEi7dEEhBYxCrZ3MYBYdvFKc2HLdWGlqgnM7T9kR1fCP-4vQBnexb28B6liQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.amoura.skin/skinpen&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.amoura.skin%2Fskinpen",
+      "source": "amoura skin & body",
+      "read_more_link": "https://www.amoura.skin/skinpen#:~:text=NEW%20CLIENT"
+    },
+    {
+      "position": 3,
+      "title": "SkinPen Microneedling | Portland, Oregon",
+      "link": "https://www.waldorfcenter.com/non-surgical/skin-tightening/dermapen-microneedling/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.waldorfcenter.com/non-surgical/skin-tightening/dermapen-microneedling/&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQFnoECDkQAQ",
+      "displayed_link": "https://www.waldorfcenter.com › skin-tightening › der...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABQAAAAcCAMAAABWBG9SAAAAYFBMVEX____4-PjJycmtrKz-_v7c3NzX19fR0dG_vr7t7e2pqKi9vLyZmJijoqLg39_FxcXp6emqqamdnJzy8vKJiIiWlJW3trZ8entycHFnZWWNjI0sKSpfXl7S0tKAf394dndOnNs4AAABHklEQVR4AWIgBABV0AWWxSAMQFEaCgmShFoqY_tf5Xy3d6znFu8cON9_UohIKX9gcdVxiO8oom1w40TDC9HNbumIXX6tOU25HzQxCr-QUKCksST_GuknBG0LiOXhgcEZBPVi7F_YMzQOxOZ9rnyzLksahcGGMdd1vqH0YgDeD2PdlnW_YadWYrG8HNu-bV83pFIQCs38XUUEbxilBfXFtoxFIf70F0xN0Mbfv71pHY3054KgisVgnqMdfGT6SWcMqkBQ62-s0RYu1Nw5obPmulEZsbKGy8iuxYJm-di98h-Tgjv3kwiJrNZ1q2wKyV2yBqrFjDkTAXS3F0GIUHwY7EwY3K3UVAHBgml82FmDICrFiNK5Vy3ECB90q-8fXyfhThAt1LApigAAAABJRU5ErkJggg.png",
+      "snippet": "To arrange a consultation for SkinPen microneedling, Fill out an online contact form or call 503-646-0101. Northwest areas of Beaverton and Portland, Oregon.",
+      "snippet_highlighted_words": [
+        "503-646-0101"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "To arrange a consultation for SkinPen microneedling, Fill out an online contact form or call 503-646-0101. Northwest areas of Beaverton and Portland, Oregon.",
+          "source_info_link": "https://www.waldorfcenter.com/non-surgical/skin-tightening/dermapen-microneedling/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABQAAAAcCAMAAABWBG9SAAAAYFBMVEX____4-PjJycmtrKz-_v7c3NzX19fR0dG_vr7t7e2pqKi9vLyZmJijoqLg39_FxcXp6emqqamdnJzy8vKJiIiWlJW3trZ8entycHFnZWWNjI0sKSpfXl7S0tKAf394dndOnNs4AAABHklEQVR4AWIgBABV0AWWxSAMQFEaCgmShFoqY_tf5Xy3d6znFu8cON9_UohIKX9gcdVxiO8oom1w40TDC9HNbumIXX6tOU25HzQxCr-QUKCksST_GuknBG0LiOXhgcEZBPVi7F_YMzQOxOZ9rnyzLksahcGGMdd1vqH0YgDeD2PdlnW_YadWYrG8HNu-bV83pFIQCs38XUUEbxilBfXFtoxFIf70F0xN0Mbfv71pHY3054KgisVgnqMdfGT6SWcMqkBQ62-s0RYu1Nw5obPmulEZsbKGy8iuxYJm-di98h-Tgjv3kwiJrNZ1q2wKyV2yBqrFjDkTAXS3F0GIUHwY7EwY3K3UVAHBgml82FmDICrFiNK5Vy3ECB90q-8fXyfhThAt1LApigAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.waldorfcenter.com/non-surgical/skin-tightening/dermapen-microneedling/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.waldorfcenter.com%2Fnon-surgical%2Fskin-tightening%2Fdermapen-microneedling%2F",
+      "source": "The Waldorf Center for Plastic Surgery"
+    },
+    {
+      "position": 4,
+      "title": "TOP 10 BEST Microneedling in Beaverton, OR",
+      "link": "https://m.yelp.com/search?find_desc=Microneedling&find_loc=Beaverton%2C+OR",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://m.yelp.com/search%3Ffind_desc%3DMicroneedling%26find_loc%3DBeaverton%252C%2BOR&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQFnoECDgQAQ",
+      "displayed_link": "https://m.yelp.com › Health & Medical",
+      "favicon": "https://serpapi.com/searches/6a7e56641248151176eb65ec/images/1wCFpNk71qbKOD9xrS8hKtRS-td8dGgYPVM5JvlEJuQ.png",
+      "snippet": "(971) 303-8060. Ruth offering a microneedling treatment with Skinpen Ruth offering a microneedling treatment with Skinpen",
+      "snippet_highlighted_words": [
+        "microneedling",
+        "Skinpen",
+        "microneedling",
+        "Skinpen"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "(971) 303-8060. Ruth offering a microneedling treatment with Skinpen Ruth offering a microneedling treatment with Skinpen",
+          "source_info_link": "https://m.yelp.com/search?find_desc=Microneedling&find_loc=Beaverton%2C+OR",
+          "icon": "https://serpapi.com/searches/6a7e56641248151176eb65ec/images/1wCFpNk71qbKOD9xrS8hKrz90esC5BtrTRx4t0owLuU80EFRs4BY0nhfQ6JNH1h9.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://m.yelp.com/search?find_desc=Microneedling&find_loc=Beaverton%2C+OR&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fm.yelp.com%2Fsearch%3Ffind_desc%3DMicroneedling%26find_loc%3DBeaverton%252C%2BOR",
+      "source": "Yelp"
+    },
+    {
+      "position": 5,
+      "title": "Microneedling",
+      "link": "https://foxyallureaesthetics.com/microneedling/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://foxyallureaesthetics.com/microneedling/&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQFnoECGYQAQ",
+      "displayed_link": "https://foxyallureaesthetics.com › microneedling",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAS1BMVEVHcEz-sr7-orD-pbP-qbf-rrr-sb3-wsv-wMr-sb3-pLL-tsL-u8b-usX-wcv-o7L-xs_-wsz-tsH-y9P-wMr-n67-lqX_tcD-09nJKSXOAAAAGHRSTlMASpvI____ypca____q__j_-Ms_3r_DGRd90P-AAABiklEQVR4AW2TBwKDIAxFwxSFsqne_6QliXa_TvXxw4Q3hFTaWLM4AX9Y5aa1mVjvfbit8IXUxocQJwGFENxn80QNycg5RzTKW0id2fbNaC3gv_psr0mwFD0FNCL-uzLSpr8iyIixACE3EtAorndXqAgZjgpsE4pQZ9G6kHEVkaegOzzpbMR4A4Ax2OjwRr-KAAgWNgUfLGeEADnIGPVTqDwb0YEiYST4ovBkLJAGIb8FNyNyCAUGI76FjoIPgQXqwX1XCVFSsJBJoBIrwKo0sSFpBxdR8AUU5_cwE3PG7WDN9FKJEYUFh6kA-nG0dhoBHaN9zNF6BwI7IA4U0IhoeG-tNT4H62c4TkFB4Xg3aO3nNy6WhHogHJGvCB-CtbhYdYf9YEoXooobGybEaGlP3bGLiBlJ7rtMJnBGzAswlNAGwptrlkejtcrCisI4N8bGBhVpDhh3HHacBgmWIkxrcLJgABt6Yiwa8-tYL0NeAkfowUWO_e3wskEZm7wvWMTk_ev4p227lvtGiAc4WiVy2GcytgAAAABJRU5ErkJggg.png",
+      "snippet": "Microneedling with SkinPen is a cutting-edge skincare procedure enhance the skin's natural radiance. (541) 778-5048 9725 SW Beaverton Hillsdale Hwy Suite 330 ...",
+      "snippet_highlighted_words": [
+        "541) 778-5048 9725 SW Beaverton Hillsdale Hwy Suite 330"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Microneedling with SkinPen is a cutting-edge skincare procedure enhance the skin's natural radiance. (541) 778-5048 9725 SW Beaverton Hillsdale Hwy Suite 330  ...",
+          "source_info_link": "https://foxyallureaesthetics.com/microneedling/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAS1BMVEVHcEz-sr7-orD-pbP-qbf-rrr-sb3-wsv-wMr-sb3-pLL-tsL-u8b-usX-wcv-o7L-xs_-wsz-tsH-y9P-wMr-n67-lqX_tcD-09nJKSXOAAAAGHRSTlMASpvI____ypca____q__j_-Ms_3r_DGRd90P-AAABiklEQVR4AW2TBwKDIAxFwxSFsqne_6QliXa_TvXxw4Q3hFTaWLM4AX9Y5aa1mVjvfbit8IXUxocQJwGFENxn80QNycg5RzTKW0id2fbNaC3gv_psr0mwFD0FNCL-uzLSpr8iyIixACE3EtAorndXqAgZjgpsE4pQZ9G6kHEVkaegOzzpbMR4A4Ax2OjwRr-KAAgWNgUfLGeEADnIGPVTqDwb0YEiYST4ovBkLJAGIb8FNyNyCAUGI76FjoIPgQXqwX1XCVFSsJBJoBIrwKo0sSFpBxdR8AUU5_cwE3PG7WDN9FKJEYUFh6kA-nG0dhoBHaN9zNF6BwI7IA4U0IhoeG-tNT4H62c4TkFB4Xg3aO3nNy6WhHogHJGvCB-CtbhYdYf9YEoXooobGybEaGlP3bGLiBlJ7rtMJnBGzAswlNAGwptrlkejtcrCisI4N8bGBhVpDhh3HHacBgmWIkxrcLJgABt6Yiwa8-tYL0NeAkfowUWO_e3wskEZm7wvWMTk_ev4p227lvtGiAc4WiVy2GcytgAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://foxyallureaesthetics.com/microneedling/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ffoxyallureaesthetics.com%2Fmicroneedling%2F",
+      "source": "Foxy Allure Aesthetics"
+    },
+    {
+      "position": 6,
+      "title": "SkinPen Microneedling Portland, Oregon",
+      "link": "https://gorinplasticsurgery.com/medspa-portland/skinpen-microneedling/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://gorinplasticsurgery.com/medspa-portland/skinpen-microneedling/&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQFnoECGcQAQ",
+      "displayed_link": "https://gorinplasticsurgery.com › Med Spa Services",
+      "favicon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDAwNGg0PGjclHyU3NzcrNzc3Nzc3NzcrKysrNzc3KzcrKzcrKzcrKysrNzc3Nys3KysrKzcrNzc3Kzc3N__AABEIABAAEAMBIgACEQEDEQH_xAAWAAADAAAAAAAAAAAAAAAAAAACAwf_xAAhEAACAQMDBQAAAAAAAAAAAAABAhEAAzEEEiFRYpGx8P_EABUBAQEAAAAAAAAAAAAAAAAAAAIB_8QAFREBAQAAAAAAAAAAAAAAAAAAQQD_2gAMAwEAAhEDEQA_ALZeYKDvMLHmk6NQLjFQUAWNmBnp9mi1QLMqAqDIPMmg04u2ySUVx2nmZ5PqqRb_2Q.jpeg",
+      "snippet": "SkinPen Microneedling. SkinPen (SkinPen®) is a medical-grade, FDA-cleared microneedling device. Contact our office online or call (503) 692-7222 to learn more!",
+      "snippet_highlighted_words": [
+        "SkinPen Microneedling",
+        "SkinPen",
+        "SkinPen",
+        "microneedling"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "SkinPen Microneedling. SkinPen (SkinPen®) is a medical-grade, FDA-cleared microneedling device. Contact our office online or call (503) 692-7222 to learn more!",
+          "source_info_link": "https://gorinplasticsurgery.com/medspa-portland/skinpen-microneedling/",
+          "icon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDAwNGg0PGjclHyU3NzcrNzc3Nzc3NzcrKysrNzc3KzcrKzcrKzcrKysrNzc3Nys3KysrKzcrNzc3Kzc3N__AABEIABAAEAMBIgACEQEDEQH_xAAWAAADAAAAAAAAAAAAAAAAAAACAwf_xAAhEAACAQMDBQAAAAAAAAAAAAABAhEAAzEEEiFRYpGx8P_EABUBAQEAAAAAAAAAAAAAAAAAAAIB_8QAFREBAQAAAAAAAAAAAAAAAAAAQQD_2gAMAwEAAhEDEQA_ALZeYKDvMLHmk6NQLjFQUAWNmBnp9mi1QLMqAqDIPMmg04u2ySUVx2nmZ5PqqRb_2Q.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://gorinplasticsurgery.com/medspa-portland/skinpen-microneedling/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fgorinplasticsurgery.com%2Fmedspa-portland%2Fskinpen-microneedling%2F",
+      "source": "Gorin Plastic Surgery"
+    },
+    {
+      "position": 7,
+      "title": "Microneedling Beaverton OR",
+      "link": "https://www.lespamedicalspa.com/services/microneedling",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.lespamedicalspa.com/services/microneedling&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQFnoECEAQAQ",
+      "displayed_link": "https://www.lespamedicalspa.com › services › micronee...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAANlBMVEX8-_v8-_v8_Pz-_f_7-fbn06vu4cfjzJ3____q2rr08e3fxYvz69zXtmrh4eHU09OysrLGxsaQGnknAAAAAnRSTlMl46djrh0AAACtSURBVHgBzZNXAgMhCEQTRnBEtt3_stE1vX3v2H1g93Q6yw-d_7BO5Y-OCgEZQtcrTGoYbVPt9SeIzOK7UXWAUfAMlTZKoBf-8ASoaEWIeDZPQIJgQJiasrGWCd2KRs3UQIdJqdkQtWSIOxk2lWqtNTydrkZN0hsaPuUwS2NO99n3tNdILRwb73BZ12XZlnXzedlWh-rTVkCyp2a_Z9We4LsCx73sP_r_qP99hwtaEwn5aMXB0wAAAABJRU5ErkJggg.png",
+      "snippet": "(503) 567-1032. Microneedling uses very fine, short, sterile needles to create tiny punctures in the skin using a device called a microneedling pen.",
+      "snippet_highlighted_words": [
+        "503) 567-1032"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "(503) 567-1032. Microneedling uses very fine, short, sterile needles to create tiny punctures in the skin using a device called a microneedling pen.",
+          "source_info_link": "https://www.lespamedicalspa.com/services/microneedling",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAANlBMVEX8-_v8-_v8_Pz-_f_7-fbn06vu4cfjzJ3____q2rr08e3fxYvz69zXtmrh4eHU09OysrLGxsaQGnknAAAAAnRSTlMl46djrh0AAACtSURBVHgBzZNXAgMhCEQTRnBEtt3_stE1vX3v2H1g93Q6yw-d_7BO5Y-OCgEZQtcrTGoYbVPt9SeIzOK7UXWAUfAMlTZKoBf-8ASoaEWIeDZPQIJgQJiasrGWCd2KRs3UQIdJqdkQtWSIOxk2lWqtNTydrkZN0hsaPuUwS2NO99n3tNdILRwb73BZ12XZlnXzedlWh-rTVkCyp2a_Z9We4LsCx73sP_r_qP99hwtaEwn5aMXB0wAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.lespamedicalspa.com/services/microneedling&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.lespamedicalspa.com%2Fservices%2Fmicroneedling",
+      "source": "Le Spa Medical Spa"
+    },
+    {
+      "position": 8,
+      "title": "It's always SkinPen season! 🍂❄️💐☀️ Microneedling with ...",
+      "link": "https://www.instagram.com/p/C__8GKzz-qU/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.instagram.com/p/C__8GKzz-qU/&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQFnoECDoQAQ",
+      "displayed_link": "https://www.instagram.com › ...",
+      "favicon": "https://serpapi.com/searches/6a7e56641248151176eb65ec/images/1wCFpNk71qbKOD9xrS8hKqWtOtoUhEx8R4yrm7dSCJ8.png",
+      "date": "Sep 16, 2024",
+      "snippet": "$359 for face only; $529 for face, neck & décolleté. We also offer PRP (Platelet Rich Plasma) Microneedling - AKA the “Vampire Facial”. Platelet ...",
+      "snippet_highlighted_words": [
+        "359 for face only; $529 for face, neck & décolleté"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "$359 for face only; $529 for face, neck & décolleté. We also offer PRP (Platelet Rich Plasma) Microneedling - AKA the “Vampire Facial”. Platelet ...",
+          "source_info_link": "https://www.instagram.com/p/C__8GKzz-qU/",
+          "icon": "https://serpapi.com/searches/6a7e56641248151176eb65ec/images/1wCFpNk71qbKOD9xrS8hKrSGVIetp4YxsIFYzIbPn_YR-OxRMZsSws1NGohIyEqu.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.instagram.com/p/C__8GKzz-qU/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.instagram.com%2Fp%2FC__8GKzz-qU%2F",
+      "source": "Instagram",
+      "read_more_link": "https://www.instagram.com/p/C__8GKzz-qU/#:~:text=%24359%20for%20face%20only%3B%20%24529,also%20increase%20your%20collagen%20production."
+    },
+    {
+      "position": 9,
+      "title": "A Complete Guide to Skinpen Microneedling",
+      "link": "https://gigharboraesthetics.com/a-complete-guide-to-skinpen-microneedling/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://gigharboraesthetics.com/a-complete-guide-to-skinpen-microneedling/&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQFnoECD4QAQ",
+      "displayed_link": "https://gigharboraesthetics.com › a-complete-guide-to-s...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAALVBMVEVHcExdUlRgUVVhUFRfUFRmUVVhUFVlUVNlUVRjUFNiUFNmUFNkUVNgUVNlUFPCplozAAAAD3RSTlMABygdEP4-tYVfS3LQM5nY5KNEAAAA4UlEQVR4AUXLgUZDUQCA4e_uXFtb2xxKmJBKSHFZD3AzINALxGgPEKBEBqDCSEhkMlDKBaA3CAxBgKj3CAf7gB-_hShRC_3-QX5Mqh1ojIHsroTXCuhF8Fn0wRC0Hs0i1iJoz3TmyIH3obBCKKQVbylRP0O9FCJYh1ahg-fYewIF7P01p1cThLmgeX77m59UUAra1YXG8Bp5Ici7Y021h5dRfSJwTxKiIL8kaW3Iyu6Y5ChSfFeS5CZKOkP4IMnmqP9IQgHLlWR7Ckt2B8gGp5J8Nvpa3dpEcjjan01KC5nkHy9jKZI_gzZnAAAAAElFTkSuQmCC.png",
+      "snippet": "SkinPen Microneedling is a type of collagen induction therapy that uses fine needles to create controlled micro-injuries in the skin.",
+      "snippet_highlighted_words": [
+        "SkinPen Microneedling"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "What Is Skinpen...",
+            "link": "https://gigharboraesthetics.com/a-complete-guide-to-skinpen-microneedling/#:~:text=What%20is%20SkinPen%20Microneedling%3F"
+          },
+          {
+            "title": "How Does Piercing The Skin...",
+            "link": "https://gigharboraesthetics.com/a-complete-guide-to-skinpen-microneedling/#:~:text=How%20Does%20Piercing%20The%20Skin%20With%20Needles%20Promote%20Healing%3F"
+          },
+          {
+            "title": "What To Expect During And...",
+            "link": "https://gigharboraesthetics.com/a-complete-guide-to-skinpen-microneedling/#:~:text=What%20to%20Expect%20During%20and%20After%20Your%20SkinPen%20Microneedling%20Treatment"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "SkinPen Microneedling is a type of collagen induction therapy that uses fine needles to create controlled micro-injuries in the skin.",
+          "source_info_link": "https://gigharboraesthetics.com/a-complete-guide-to-skinpen-microneedling/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAALVBMVEVHcExdUlRgUVVhUFRfUFRmUVVhUFVlUVNlUVRjUFNiUFNmUFNkUVNgUVNlUFPCplozAAAAD3RSTlMABygdEP4-tYVfS3LQM5nY5KNEAAAA4UlEQVR4AUXLgUZDUQCA4e_uXFtb2xxKmJBKSHFZD3AzINALxGgPEKBEBqDCSEhkMlDKBaA3CAxBgKj3CAf7gB-_hShRC_3-QX5Mqh1ojIHsroTXCuhF8Fn0wRC0Hs0i1iJoz3TmyIH3obBCKKQVbylRP0O9FCJYh1ahg-fYewIF7P01p1cThLmgeX77m59UUAra1YXG8Bp5Ici7Y021h5dRfSJwTxKiIL8kaW3Iyu6Y5ChSfFeS5CZKOkP4IMnmqP9IQgHLlWR7Ckt2B8gGp5J8Nvpa3dpEcjjan01KC5nkHy9jKZI_gzZnAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://gigharboraesthetics.com/a-complete-guide-to-skinpen-microneedling/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fgigharboraesthetics.com%2Fa-complete-guide-to-skinpen-microneedling%2F",
+      "source": "Gig Harbor Aesthetics",
+      "read_more_link": "https://gigharboraesthetics.com/a-complete-guide-to-skinpen-microneedling/#:~:text=SkinPen%20Microneedling%20is%20a%20type,controlled%20micro%2Dinjuries%20in%20the%20skin."
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Skinpen microneedling beaverton reddit",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsEU9STpSjVKDhvNql_kL2lvkGbvQ:1786664550011&q=Skinpen+microneedling+beaverton+reddit&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQ1QJ6BAhVEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Skinpen+microneedling+beaverton+reddit&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Skinpen microneedling beaverton oregon prices",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsEU9STpSjVKDhvNql_kL2lvkGbvQ:1786664550011&q=Skinpen+microneedling+beaverton+oregon+prices&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQ1QJ6BAhYEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Skinpen+microneedling+beaverton+oregon+prices&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Best microneedling Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsEU9STpSjVKDhvNql_kL2lvkGbvQ:1786664550011&q=Best+microneedling+Portland&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQ1QJ6BAhbEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Best+microneedling+Portland&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Microneedling Portland cost",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsEU9STpSjVKDhvNql_kL2lvkGbvQ:1786664550011&q=Microneedling+Portland+cost&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQ1QJ6BAhjEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Microneedling+Portland+cost&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Microneedling Portland reddit",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsEU9STpSjVKDhvNql_kL2lvkGbvQ:1786664550011&q=Microneedling+Portland+reddit&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQ1QJ6BAhgEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Microneedling+Portland+reddit&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Microneedling before and after",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsEU9STpSjVKDhvNql_kL2lvkGbvQ:1786664550011&q=Microneedling+before+and+after&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQ1QJ6BAheEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Microneedling+before+and+after&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Microneedling near me",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsEU9STpSjVKDhvNql_kL2lvkGbvQ:1786664550011&q=Microneedling+near+me&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQ1QJ6BAhaEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Microneedling+near+me&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Celebrity tan beaverton",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsEU9STpSjVKDhvNql_kL2lvkGbvQ:1786664550011&q=Celebrity+tan+beaverton&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQ1QJ6BAhZEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Celebrity+tan+beaverton&start=0"
+    }
+  ],
+  "refine_this_search": [
+    {
+      "query": "Nearby",
+      "link": "https://www.google.com/search?q=skinpen+microneedling+beaverton+nearby&hl=en&gl=us&shoprs=GAMqH3NraW5wZW4gbWljcm9uZWVkbGluZyBiZWF2ZXJ0b24yDAgDEgZOZWFyYnkYAli-sCBgAQ&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQip4GKAF6BAgZEEI",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+beaverton+nearby&start=0"
+    },
+    {
+      "query": "Price",
+      "link": "https://www.google.com/search?q=price+skinpen+microneedling+beaverton&hl=en&gl=us&shoprs=GBIqH3NraW5wZW4gbWljcm9uZWVkbGluZyBiZWF2ZXJ0b24yCQgSEgVQcmljZWAB&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQip4GKAJ6BAgZEEM",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=price+skinpen+microneedling+beaverton&start=0"
+    },
+    {
+      "query": "Reviews",
+      "link": "https://www.google.com/search?q=reviews+skinpen+microneedling+beaverton&hl=en&gl=us&shoprs=GBIqH3NraW5wZW4gbWljcm9uZWVkbGluZyBiZWF2ZXJ0b24yCwgSEgdSZXZpZXdzYAE&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQip4GKAN6BAgZEEQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=reviews+skinpen+microneedling+beaverton&start=0"
+    },
+    {
+      "query": "On sale",
+      "link": "https://www.google.com/search?q=skinpen+microneedling+beaverton+sale&hl=en&gl=us&shoprs=EgRKAhgBGAYqH3NraW5wZW4gbWljcm9uZWVkbGluZyBiZWF2ZXJ0b24yEwgGEgdPbiBzYWxlGAIiBEoCGAFYvrAgYAE&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQip4GKAR6BAgZEEU",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+beaverton+sale&start=0"
+    },
+    {
+      "query": "Buy",
+      "link": "https://www.google.com/search?q=buy+skinpen+microneedling+beaverton&hl=en&gl=us&shoprs=GBIqH3NraW5wZW4gbWljcm9uZWVkbGluZyBiZWF2ZXJ0b24yBwgSEgNCdXlgAQ&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQip4GKAV6BAgZEEY",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=buy+skinpen+microneedling+beaverton&start=0"
+    },
+    {
+      "query": "For Sale",
+      "link": "https://www.google.com/search?q=skinpen+microneedling+for+sale+beaverton&hl=en&gl=us&shoprs=GBIqH3NraW5wZW4gbWljcm9uZWVkbGluZyBiZWF2ZXJ0b24yDAgSEghGb3IgU2FsZWAB&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQip4GKAZ6BAgZEEc",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+for+sale+beaverton&start=0"
+    },
+    {
+      "query": "Facial Rollers & Microneedling",
+      "link": "https://www.google.com/search?q=facial+rollers+%26+microneedling+skinpen+microneedling+beaverton&hl=en&gl=us&shoprs=GAkqH3NraW5wZW4gbWljcm9uZWVkbGluZyBiZWF2ZXJ0b24yIggJEh5GYWNpYWwgUm9sbGVycyAmIE1pY3JvbmVlZGxpbmdgAQ&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQip4GKAd6BAgZEEg",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=facial+rollers+%26+microneedling+skinpen+microneedling+beaverton&start=0"
+    },
+    {
+      "query": "Online",
+      "link": "https://www.google.com/search?q=online+skinpen+microneedling+beaverton&hl=en&gl=us&shoprs=GBIqH3NraW5wZW4gbWljcm9uZWVkbGluZyBiZWF2ZXJ0b24yCggSEgZPbmxpbmVgAQ&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQip4GKAh6BAgZEEk",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=online+skinpen+microneedling+beaverton&start=0"
+    },
+    {
+      "query": "Under $100",
+      "link": "https://www.google.com/search?q=skinpen+microneedling+beaverton+under+$100&hl=en&gl=us&shoprs=Eg0SCxEAAAAAhNeXQRgBGAUqH3NraW5wZW4gbWljcm9uZWVkbGluZyBiZWF2ZXJ0b24yIwgFEgpVbmRlciAkMTAwGAIiDRILEQAAAACE15dBGAEqAhgBWL6wIGAB&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQip4GKAl6BAgZEEo",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+beaverton+under+%24100&start=0"
+    },
+    {
+      "query": "Acne Treatments",
+      "link": "https://www.google.com/search?q=acne+treatments+skinpen+microneedling+beaverton&hl=en&gl=us&shoprs=GAkqH3NraW5wZW4gbWljcm9uZWVkbGluZyBiZWF2ZXJ0b24yEwgJEg9BY25lIFRyZWF0bWVudHNgAQ&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQip4GKAp6BAgZEEs",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=acne+treatments+skinpen+microneedling+beaverton&start=0"
+    },
+    {
+      "query": "Moisturizers",
+      "link": "https://www.google.com/search?q=moisturizers+skinpen+microneedling+beaverton&hl=en&gl=us&shoprs=GAkqH3NraW5wZW4gbWljcm9uZWVkbGluZyBiZWF2ZXJ0b24yEAgJEgxNb2lzdHVyaXplcnNgAQ&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQip4GKAt6BAgZEEw",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=moisturizers+skinpen+microneedling+beaverton&start=0"
+    },
+    {
+      "query": "Facial Care Tools",
+      "link": "https://www.google.com/search?q=facial+care+tools+skinpen+microneedling+beaverton&hl=en&gl=us&shoprs=GAkqH3NraW5wZW4gbWljcm9uZWVkbGluZyBiZWF2ZXJ0b24yFQgJEhFGYWNpYWwgQ2FyZSBUb29sc2AB&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQip4GKAx6BAgZEE0",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=facial+care+tools+skinpen+microneedling+beaverton&start=0"
+    },
+    {
+      "query": "Wrinkles",
+      "link": "https://www.google.com/search?q=wrinkles+skinpen+microneedling+beaverton&hl=en&gl=us&shoprs=GAEqH3NraW5wZW4gbWljcm9uZWVkbGluZyBiZWF2ZXJ0b24yGggBEghXcmlua2xlczoMCLKArAIQtoCsAjAAWL6wIGAB&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQip4GKA16BAgZEE4",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=wrinkles+skinpen+microneedling+beaverton&start=0"
+    },
+    {
+      "query": "Scar Treatment",
+      "link": "https://www.google.com/search?q=scar+treatment+skinpen+microneedling+beaverton&hl=en&gl=us&shoprs=GAEqH3NraW5wZW4gbWljcm9uZWVkbGluZyBiZWF2ZXJ0b24yHwgBEg5TY2FyIFRyZWF0bWVudDoLCOzhLRCr0qoBMABYvrAgYAE&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQip4GKA56BAgZEE8",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=scar+treatment+skinpen+microneedling+beaverton&start=0"
+    },
+    {
+      "query": "Enlarged Pores",
+      "link": "https://www.google.com/search?q=enlarged+pores+skinpen+microneedling+beaverton&hl=en&gl=us&shoprs=GAEqH3NraW5wZW4gbWljcm9uZWVkbGluZyBiZWF2ZXJ0b24yIAgBEg5FbmxhcmdlZCBQb3JlczoMCLKArAIQtYCsAjAAWL6wIGAB&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQip4GKA96BAgZEFA",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=enlarged+pores+skinpen+microneedling+beaverton&start=0"
+    },
+    {
+      "query": "Collagen Boosting",
+      "link": "https://www.google.com/search?q=collagen+boosting+skinpen+microneedling+beaverton&hl=en&gl=us&shoprs=GAEqH3NraW5wZW4gbWljcm9uZWVkbGluZyBiZWF2ZXJ0b24yIQgBEhFDb2xsYWdlbiBCb29zdGluZzoKCOzhLRDG2y0wAFi-sCBgAQ&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQip4GKBB6BAgZEFE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=collagen+boosting+skinpen+microneedling+beaverton&start=0"
+    },
+    {
+      "query": "Free shipping",
+      "link": "https://www.google.com/search?q=skinpen+microneedling+beaverton+free+shipping&hl=en&gl=us&shoprs=EgRSAhABGBkqH3NraW5wZW4gbWljcm9uZWVkbGluZyBiZWF2ZXJ0b24yFwgZEg1GcmVlIHNoaXBwaW5nIgRSAhABYAE&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQip4GKBF6BAgZEFI",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+beaverton+free+shipping&start=0"
+    },
+    {
+      "query": "Microcurrent",
+      "link": "https://www.google.com/search?q=microcurrent+skinpen+microneedling+beaverton&hl=en&gl=us&shoprs=GAEqH3NraW5wZW4gbWljcm9uZWVkbGluZyBiZWF2ZXJ0b24yHAgBEgxNaWNyb2N1cnJlbnQ6Cgin6TwQq-k8MABYvrAgYAE&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQip4GKBJ6BAgZEFM",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=microcurrent+skinpen+microneedling+beaverton&start=0"
+    },
+    {
+      "query": "Blue",
+      "link": "https://www.google.com/search?q=blue+skinpen+microneedling+beaverton&hl=en&gl=us&shoprs=GAEqH3NraW5wZW4gbWljcm9uZWVkbGluZyBiZWF2ZXJ0b24yFggBEgRCbHVlOgwI9c6gARD4zqABMABYvrAgYAE&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQip4GKBN6BAgZEFQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=blue+skinpen+microneedling+beaverton&start=0"
+    },
+    {
+      "query": "Light",
+      "link": "https://www.google.com/search?q=light+skinpen+microneedling+beaverton&hl=en&gl=us&shoprs=GAEqH3NraW5wZW4gbWljcm9uZWVkbGluZyBiZWF2ZXJ0b24yFQgBEgVMaWdodDoKCKfpPBCo6TwwAFi-sCBgAQ&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQip4GKBR6BAgZEFU",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=light+skinpen+microneedling+beaverton&start=0"
+    },
+    {
+      "query": "Small business",
+      "link": "https://www.google.com/search?q=skinpen+microneedling+beaverton&hl=en&gl=us&shoprs=EgJqABgWKh9za2lucGVuIG1pY3JvbmVlZGxpbmcgYmVhdmVydG9uMhwIFhIOU21hbGwgYnVzaW5lc3MiAmoAKgQQARgBYAE&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQip4GKBV6BAgZEFY",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+beaverton&start=0"
+    },
+    {
+      "query": "Dr. Pen",
+      "link": "https://www.google.com/search?q=dr.+pen+skinpen+microneedling+beaverton&hl=en&gl=us&shoprs=GAIqH3NraW5wZW4gbWljcm9uZWVkbGluZyBiZWF2ZXJ0b24yCwgCEgdEci4gUGVuWL6wIGAB&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQip4GKBZ6BAgZEFc",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=dr.+pen+skinpen+microneedling+beaverton&start=0",
+      "thumbnail": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAWlBMVEVHcEz________________________9_f3____________________________________________Z2dnQ0ND29vbFxcXt7e3n5-fg4OCbm5uxsbGQkZB-f37pHS0wAAAAEnRSTlMAY8JHGwPo_t0NzldyiLKoOpMphInJAAABJklEQVQokWWSW5aEIAxEQRzAd3fCW2f_25zYiqTP5AfrXFMJIULcMail08bo8a0G8RU_g-wMUHhEb8a55-y1wRWImOlY1c_DpvFmJkDE08LKoTJ7M8jBpPzxt_LKfdU8ABdcwOvTqk-b28PI1eR8i-7sSj4MoiOYqpopsWswI90lVjX2QpkGMRH0j5zE0hg4TzdpchPM1TgDiUErdBPeGYOJ_SxYSY-U3EoCcJgCJgccMttUjuMbttlBLuVgJUGLdxNYSmFVYOVDcMexc1cphsfXhLAHxixNfq4iov9qdqEX7dfarPMuNvZ5MqHuRYjll5XU07Um0lbYBqvne4mGi-Z9j_8Y5arzbTCEOthu4ovdzyMtCV53tgtf6jO5nzZ7Mr3Kvm70HwdPLAuTvN69AAAAAElFTkSuQmCC.png"
+    },
+    {
+      "query": "Etsy",
+      "link": "https://www.google.com/search?q=etsy+skinpen+microneedling+beaverton&hl=en&gl=us&shoprs=GAIqH3NraW5wZW4gbWljcm9uZWVkbGluZyBiZWF2ZXJ0b24yCAgCEgRFdHN5WL6wIGAB&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQip4GKBd6BAgZEFk",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=etsy+skinpen+microneedling+beaverton&start=0",
+      "thumbnail": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAM1BMVEXxZB769vP30b3549n0m273v6P1rYjziFPydjn57eX2tpb0pHv3yLH55NjybSvzf0f52su8k95XAAAAgklEQVQ4jd2RSQ7EIAwEaRazhuT_rx2ENEomJvZ5UuKARAmatjEvIrobhRnVAc5PagAav8QD4bsnWFnoWRFMEIV9rCoJeeenV8EjysKG9CRsdpDxLBxEVCygZGhahqgJxmnCfKfLQlz85HcWC6HinHHiZfkyCkKjSeBldXtjEfKf-QDJGgNcEP3HywAAAABJRU5ErkJggg.png"
+    },
+    {
+      "query": "SpaDerma",
+      "link": "https://www.google.com/search?q=spaderma+skinpen+microneedling+beaverton&hl=en&gl=us&shoprs=GAIqH3NraW5wZW4gbWljcm9uZWVkbGluZyBiZWF2ZXJ0b24yDAgCEghTcGFEZXJtYVi-sCBgAQ&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQip4GKBh6BAgZEFs",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=spaderma+skinpen+microneedling+beaverton&start=0",
+      "thumbnail": "https://serpapi.com/searches/6a7e56641248151176eb65ec/images/IEzOMLk2xyGXm65pzVMQy9tdGQmqXSoEuinPE-KV68g.png"
+    },
+    {
+      "query": "Ulta Beauty",
+      "link": "https://www.google.com/search?q=ulta+beauty+skinpen+microneedling+beaverton&hl=en&gl=us&shoprs=GAIqH3NraW5wZW4gbWljcm9uZWVkbGluZyBiZWF2ZXJ0b24yDwgCEgtVbHRhIEJlYXV0eVi-sCBgAQ&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQip4GKBl6BAgZEF0",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=ulta+beauty+skinpen+microneedling+beaverton&start=0",
+      "thumbnail": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAQlBMVEVHcEzyaxzyaxz____yaxzyaxzyaxzyaxzyaxzyaxzyZAHyaBDxXgD4t531jmH839X0f0f2nnr3rI7-8Ov5wav6zLy-_yPcAAAACnRSTlMA6v__T8rsE5SlBDbs2AAAARRJREFUOI2Nk9m2gyAMRSVxwDBUUP__Vy8BKkKlvecJVjZJyDAMRaOcZoB5kuPwoGWFm9altUtoJOvnorUDiJuTBRQF3azhrmC52Z3xxhRCWWNcIQTQiYi7vgDyiCeBuPKjowaUQzwoZ7pABl41ECNyEP4_mQawiJ6BNQDwDYBQ3-_AmEr4AWyIjlJBpycAGFB8mIa56yEC8wA9wEYAfgPdEDaHeEyyAFP_mwmQ_UJtKhUqldo37Q7NyjmmZvELxDIw-sz4mtsNmoHj7YK2NA6p3THNGAONJqUUafYHKcU8ctEpp3E4a_0rnCw7ENfQMhF9ZO1bCXARpN25R-tptars78UJ0ZOiWdTb92P1_rG8rMf1_wNTPxGHR0NMYgAAAABJRU5ErkJggg.png"
+    },
+    {
+      "query": "S2G Medical Spa",
+      "link": "https://www.google.com/search?q=s2g+medical+spa+skinpen+microneedling+beaverton&hl=en&gl=us&shoprs=GAIqH3NraW5wZW4gbWljcm9uZWVkbGluZyBiZWF2ZXJ0b24yEwgCEg9TMkcgTWVkaWNhbCBTcGFYvrAgYAE&sa=X&ved=2ahUKEwiA7teO5J6WAxUP58kDHcTIJ4gQip4GKBp6BAgZEF8",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=s2g+medical+spa+skinpen+microneedling+beaverton&start=0",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.s2gmedspa.com&client=SHOPPING&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL&nfrp=2"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=skinpen+microneedling+beaverton&oq=skinpen+microneedling+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=skinpen+microneedling+beaverton&oq=skinpen+microneedling+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+      "3": "https://www.google.com/search?q=skinpen+microneedling+beaverton&oq=skinpen+microneedling+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=20&sourceid=chrome&ie=UTF-8",
+      "4": "https://www.google.com/search?q=skinpen+microneedling+beaverton&oq=skinpen+microneedling+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=30&sourceid=chrome&ie=UTF-8",
+      "5": "https://www.google.com/search?q=skinpen+microneedling+beaverton&oq=skinpen+microneedling+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+beaverton&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+beaverton&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+beaverton&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+beaverton&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+beaverton&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+beaverton&start=40"
+    }
+  }
+}

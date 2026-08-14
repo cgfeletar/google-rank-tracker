@@ -1,0 +1,398 @@
+{
+  "search_metadata": {
+    "id": "6a7e567e41ffc8523cd2390b",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/l53ThVTFXYEtyiWb2Yup6w/6a7e567e41ffc8523cd2390b.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/l53ThVTFXYEtyiWb2Yup6w/6a7e567e41ffc8523cd2390b.json_with_pixel_position",
+    "created_at": "2026-08-13 23:42:54 UTC",
+    "processed_at": "2026-08-13 23:42:54 UTC",
+    "google_url": "https://www.google.com/search?q=bbl+treatment+portland&oq=bbl+treatment+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/l53ThVTFXYEtyiWb2Yup6w/6a7e567e41ffc8523cd2390b.html",
+    "total_time_taken": 1.86
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "bbl treatment portland",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 10,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "bbl treatment portland",
+    "total_results": 131,
+    "page_number": 2,
+    "time_taken_displayed": 0.47,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Forever Young BBL Portland OR",
+      "link": "https://www.drbohley.com/non-surgical/forever-young-bbl-in-portland-or/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.drbohley.com/non-surgical/forever-young-bbl-in-portland-or/&ved=2ahUKEwi69-ya5J6WAxUGm_0HHdvjKdc4ChAWegQIFBAB",
+      "displayed_link": "https://www.drbohley.com › non-surgical › forever-yo...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAS1BMVEVHcEzUz8bV0MbU0MbV0MbU0MbU0MbUz8XUz8XV0MfU0MbUz8XV0cfCwLdQYFg-U0lLXFSIjoZPX1dPYFdOX1dWZVxQYFhQYFdPX1fDHYVZAAAAGXRSTlMAddT_t-7BNRWN-WKmUo0lRofs_6VkuXfQXUwtrwAAASJJREFUeAFioAYAkDUfWAyEIABEHwywIuT-x02yPcWuX0AUw2P5lxEk2ISixw8CxYHwpW0JsmE0NHVbwgMsVhTHDR4XKqgwZcWCBOS0joBy6o1TUIX0I3SArYpgdJCroTsugBmpYYbQjjjMo2L1FlvIuvRmmbkhRCkRGhLem7U4epSELCJkjLGoTBUFfIsUaQfpPqqkgabUEemd9WqVLBIciGEguLzB9kQl-v9Hw5xrzBZDS-PEnLRZz38WZ81jzgZMh58Dvo_wXKMR6yBVQmOkSWW9XtfZDpAGFoA5UA2cyxeZqOQosy0kS8_xcVWNBgrIALzpa1emsK4SVXE4yrLumu3unH0WEB33UJgsMylJeDbPCGtMZ0294m8oS6qud8B8B9j5EunlpvRFAAAAAElFTkSuQmCC.png",
+      "snippet": "Forever Young is a proprietary intense pulsed light (IPL) treatment specifically designed to treat the most common signs of aging with regular treatment ...",
+      "snippet_highlighted_words": [
+        "Forever Young is a proprietary intense pulsed light (IPL) treatment"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Forever Young is a proprietary intense pulsed light (IPL) treatment specifically designed to treat the most common signs of aging with regular treatment ...",
+          "source_info_link": "https://www.drbohley.com/non-surgical/forever-young-bbl-in-portland-or/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAS1BMVEVHcEzUz8bV0MbU0MbV0MbU0MbU0MbUz8XUz8XV0MfU0MbUz8XV0cfCwLdQYFg-U0lLXFSIjoZPX1dPYFdOX1dWZVxQYFhQYFdPX1fDHYVZAAAAGXRSTlMAddT_t-7BNRWN-WKmUo0lRofs_6VkuXfQXUwtrwAAASJJREFUeAFioAYAkDUfWAyEIABEHwywIuT-x02yPcWuX0AUw2P5lxEk2ISixw8CxYHwpW0JsmE0NHVbwgMsVhTHDR4XKqgwZcWCBOS0joBy6o1TUIX0I3SArYpgdJCroTsugBmpYYbQjjjMo2L1FlvIuvRmmbkhRCkRGhLem7U4epSELCJkjLGoTBUFfIsUaQfpPqqkgabUEemd9WqVLBIciGEguLzB9kQl-v9Hw5xrzBZDS-PEnLRZz38WZ81jzgZMh58Dvo_wXKMR6yBVQmOkSWW9XtfZDpAGFoA5UA2cyxeZqOQosy0kS8_xcVWNBgrIALzpa1emsK4SVXE4yrLumu3unH0WEB33UJgsMylJeDbPCGtMZ0294m8oS6qud8B8B9j5EunlpvRFAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.drbohley.com/non-surgical/forever-young-bbl-in-portland-or/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.drbohley.com%2Fnon-surgical%2Fforever-young-bbl-in-portland-or%2F",
+      "source": "Dr. Michael Bohley, MD",
+      "read_more_link": "https://www.drbohley.com/non-surgical/forever-young-bbl-in-portland-or/#:~:text=Forever%20Young%20is%20a%20proprietary,aging%20with%20regular%20treatment%20sessions."
+    },
+    {
+      "position": 2,
+      "title": "Top BroadBand Light (BBL) Providers in Portland, OR",
+      "link": "https://www.realself.com/find/Oregon/Portland/BroadBand-Light-(BBL)",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.realself.com/find/Oregon/Portland/BroadBand-Light-(BBL)&ved=2ahUKEwi69-ya5J6WAxUGm_0HHdvjKdc4ChAWegQIFhAB",
+      "displayed_link": "https://www.realself.com › ... › Oregon › Portland",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAeGBg0Kytra2tFRUVfX195eXlTU1P____BwcGRkZH5-fmrq6vs7OxtOTfT09PS0tLmd3P_i4b_h4KlVlPPz89DYIn5AAAACnRSTlMAQKre9v_BwuD3RZH6pQAAAK9JREFUeAF9k0UChDAQBANL4-7-_2duJydsppBIxcUQz_8FuBH8fM84QnwSWhdBIGKbEPGML0vfxLKMTSLLxEDByTTLgLwAKav6IaumqdumqWyEdE9ZMLO1v54Fv2rmAwshrfCUJcoClG0BfEjLyHbHSpDorB4ECRTUwJS-ZDYXwEK5blv2lKxkmbHt-_GUlbMnbjW5fCkcWZ4zdutTQt0yfbPVY6IeMPVo6odauQ5_Ln4VrxseWq8AAAAASUVORK5CYII.png",
+      "snippet": "Looking for BroadBand Light BBL providers in Portland, OR? Compare top-rated doctors, real patient reviews, photos, and board certifications at RealSelf.",
+      "snippet_highlighted_words": [
+        "BroadBand Light BBL providers in Portland, OR"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Looking for BroadBand Light BBL providers in Portland, OR? Compare top-rated doctors, real patient reviews, photos, and board certifications at RealSelf.",
+          "source_info_link": "https://www.realself.com/find/Oregon/Portland/BroadBand-Light-(BBL)",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAeGBg0Kytra2tFRUVfX195eXlTU1P____BwcGRkZH5-fmrq6vs7OxtOTfT09PS0tLmd3P_i4b_h4KlVlPPz89DYIn5AAAACnRSTlMAQKre9v_BwuD3RZH6pQAAAK9JREFUeAF9k0UChDAQBANL4-7-_2duJydsppBIxcUQz_8FuBH8fM84QnwSWhdBIGKbEPGML0vfxLKMTSLLxEDByTTLgLwAKav6IaumqdumqWyEdE9ZMLO1v54Fv2rmAwshrfCUJcoClG0BfEjLyHbHSpDorB4ECRTUwJS-ZDYXwEK5blv2lKxkmbHt-_GUlbMnbjW5fCkcWZ4zdutTQt0yfbPVY6IeMPVo6odauQ5_Ln4VrxseWq8AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.realself.com/find/Oregon/Portland/BroadBand-Light-(BBL)&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.realself.com%2Ffind%2FOregon%2FPortland%2FBroadBand-Light-%28BBL%29",
+      "source": "Realself"
+    },
+    {
+      "position": 3,
+      "title": "BBL HEROic™ Body Treatments Portland OR",
+      "link": "https://beampdx.com/bbl-heroic-body-treatments-portland-or/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://beampdx.com/bbl-heroic-body-treatments-portland-or/&ved=2ahUKEwi69-ya5J6WAxUGm_0HHdvjKdc4ChAWegQIIRAB",
+      "displayed_link": "https://beampdx.com › bbl-heroic-body-treatments-port...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAKlBMVEVHcEz9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHRQhe8RAAAADXRSTlMAIxhQrMlCeIg2B5ZoSbGawwAAAPVJREFUeAFjwASMioJAIKQA5ZqEGZsXG6c6Q7kNohM4J3AGckB4HAs2pGhOcuPmagBzdbgXdB7xmcG14RCYu6GRRYFrAZODBDeIxzZn4gYQzS15MgGkdbI5xIxiS5DmY8cTGNhOFgCV1eQAuTs2AVkJB4Es7W6glmiQ_sMHQMq3bmDQLQBxDYxBXPZLDJ4MYK432LQUKDfzCJg7BaKY08Ycqpg7AsRQAruodQMDF8gihgSeCSCLFkCcwTCBoQDqDI5kmCPNNqB6wQDswSaIBzW4Ub1_EBY4UzQneXIzbIAFXQLnBLZAjgUoAesDC3ZBcLALYEYIAPodRHs_lBz2AAAAAElFTkSuQmCC.png",
+      "snippet": "BBL HEROic™ body treatments at Beam Aesthetics offer Portland patients an advanced, non-invasive solution for improving skin tone, texture, ...",
+      "snippet_highlighted_words": [
+        "BBL",
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "BBL HEROic™ body treatments at Beam Aesthetics offer Portland patients an advanced, non-invasive solution for improving skin tone, texture, ...",
+          "source_info_link": "https://beampdx.com/bbl-heroic-body-treatments-portland-or/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAKlBMVEVHcEz9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHRQhe8RAAAADXRSTlMAIxhQrMlCeIg2B5ZoSbGawwAAAPVJREFUeAFjwASMioJAIKQA5ZqEGZsXG6c6Q7kNohM4J3AGckB4HAs2pGhOcuPmagBzdbgXdB7xmcG14RCYu6GRRYFrAZODBDeIxzZn4gYQzS15MgGkdbI5xIxiS5DmY8cTGNhOFgCV1eQAuTs2AVkJB4Es7W6glmiQ_sMHQMq3bmDQLQBxDYxBXPZLDJ4MYK432LQUKDfzCJg7BaKY08Ycqpg7AsRQAruodQMDF8gihgSeCSCLFkCcwTCBoQDqDI5kmCPNNqB6wQDswSaIBzW4Ub1_EBY4UzQneXIzbIAFXQLnBLZAjgUoAesDC3ZBcLALYEYIAPodRHs_lBz2AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://beampdx.com/bbl-heroic-body-treatments-portland-or/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fbeampdx.com%2Fbbl-heroic-body-treatments-portland-or%2F",
+      "source": "Beam Aesthetics",
+      "read_more_link": "https://beampdx.com/bbl-heroic-body-treatments-portland-or/#:~:text=BBL%20HEROic%E2%84%A2%20body%20treatments%20at,overall%20clarity%20on%20the%20body."
+    },
+    {
+      "position": 4,
+      "title": "Broken Blood Vessels Treatment in Portland, OR",
+      "link": "https://www.keylaserinstitute.com/conditions/broken-blood-vessels/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.keylaserinstitute.com/conditions/broken-blood-vessels/&ved=2ahUKEwi69-ya5J6WAxUGm_0HHdvjKdc4ChAWegQIIBAB",
+      "displayed_link": "https://www.keylaserinstitute.com › Conditions",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAn1BMVEVHcExjZ2wXGRwICQsGBwgBAQIFBQbDy9IFBQYpNEgMDQ8MDQ9ocX5VWl-wuMCfp66osLcHCAkVGBwHCAk9SV8AAAAwPVRWX3A8SF40QVlPWm2NlqE6Rl03RFuSmqZJVGlxeYajrLWstL2aoq1daHlBTWMnNlDDy9Jpc4OWn6pkbn9ZY3b4_v-DjJmHkJ14gpC1vcU0Njrs8_bT2t8eLkrU90UzAAAAFHRSTlMA-Ae58GJ_aUglWTRAfI5kxdgSo71O7GMAAAFPSURBVCiRpdHZVoMwEAbgtNrazT3LZIEkhH0rbX3_ZzNULWD1wuN_ARw-ZsKZQeg_2d1dZ_eFaycEE4wxIc5Xfy_WF5RpRLNE0cxGOIht0qVyuRhhFihMM8cB0zDjPCTLEYYtBxUFAWBQtsfVBWmTSs0rG0Xad9gHE-RcUWESxrQyIuBqgroqjYmaN5lYa0xZ6TGCiPN903Wnrmv2eSxgwLnkwpu0p2MWSq-CFxdEBQdINDNh3cZMJwCjM9ETxxhA0aaWVQCAcSAHfMwV9uFh7ar-SRlGtmjo61-BKOqWn79yhAx7eegLVFnW-lwYG_I82pqlfUVVx9qfSC0hmxHeh14hzXTp5-8O5Hay8FlLQYuj1kDljAz_-jElVqQlM37GjhFyg6ZZHGzOWBLbA_nW9KzEuNYZ4m1-hWhLCPV01fMzr33Z5mdD6GW5-o3-lnfCKywJ61CXUQAAAABJRU5ErkJggg.png",
+      "snippet": "Our expert team offers advanced treatments like Broadband Light (BBL) therapy, specifically designed to target and reduce the appearance of broken blood vessels ...",
+      "snippet_highlighted_words": [
+        "Broadband Light (BBL) therapy"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Our expert team offers advanced treatments like Broadband Light (BBL) therapy, specifically designed to target and reduce the appearance of broken blood vessels ...",
+          "source_info_link": "https://www.keylaserinstitute.com/conditions/broken-blood-vessels/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAn1BMVEVHcExjZ2wXGRwICQsGBwgBAQIFBQbDy9IFBQYpNEgMDQ8MDQ9ocX5VWl-wuMCfp66osLcHCAkVGBwHCAk9SV8AAAAwPVRWX3A8SF40QVlPWm2NlqE6Rl03RFuSmqZJVGlxeYajrLWstL2aoq1daHlBTWMnNlDDy9Jpc4OWn6pkbn9ZY3b4_v-DjJmHkJ14gpC1vcU0Njrs8_bT2t8eLkrU90UzAAAAFHRSTlMA-Ae58GJ_aUglWTRAfI5kxdgSo71O7GMAAAFPSURBVCiRpdHZVoMwEAbgtNrazT3LZIEkhH0rbX3_ZzNULWD1wuN_ARw-ZsKZQeg_2d1dZ_eFaycEE4wxIc5Xfy_WF5RpRLNE0cxGOIht0qVyuRhhFihMM8cB0zDjPCTLEYYtBxUFAWBQtsfVBWmTSs0rG0Xad9gHE-RcUWESxrQyIuBqgroqjYmaN5lYa0xZ6TGCiPN903Wnrmv2eSxgwLnkwpu0p2MWSq-CFxdEBQdINDNh3cZMJwCjM9ETxxhA0aaWVQCAcSAHfMwV9uFh7ar-SRlGtmjo61-BKOqWn79yhAx7eegLVFnW-lwYG_I82pqlfUVVx9qfSC0hmxHeh14hzXTp5-8O5Hay8FlLQYuj1kDljAz_-jElVqQlM37GjhFyg6ZZHGzOWBLbA_nW9KzEuNYZ4m1-hWhLCPV01fMzr33Z5mdD6GW5-o3-lnfCKywJ61CXUQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.keylaserinstitute.com/conditions/broken-blood-vessels/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.keylaserinstitute.com%2Fconditions%2Fbroken-blood-vessels%2F",
+      "source": "Key Laser Institute",
+      "read_more_link": "https://www.keylaserinstitute.com/conditions/broken-blood-vessels/#:~:text=Our%20expert%20team%20offers%20advanced,achieve%20clearer%2C%20more%20radiant%20skin."
+    },
+    {
+      "position": 5,
+      "title": "SCITON BBL | Portland, OR",
+      "link": "https://www.aurapdx.com/treatment/sciton-bbl",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.aurapdx.com/treatment/sciton-bbl&ved=2ahUKEwi69-ya5J6WAxUGm_0HHdvjKdc4ChAWegQIJBAB",
+      "displayed_link": "https://www.aurapdx.com › treatment › sciton-bbl",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA3ElEQVR4AWL4jwcMM8kHmwF00CEMAjEMBdB5L9B4j8JLJF7hvbjgkPMKe-IU8tzU1JKJJZU1VZfMLJmp-GwHCUDAVPzXbG0BnVohT9fk557L-MRhLRegJjYKewRgja6Y1LgHgjqGDcC6va3oW-8LWcfYs3HfUVIms6yoDeVogSXk1tbQCS8Hi9sOCMpGq4nwLTsNMLmPdb1UTHZmxLMgDNyzaSife6qGv0co4iqUfmGmMJbKXsonuhhpJnKUUpRE0ckb1lKVuCwZUYtmrt_PNum__h5I7wMTQzgNAQBzx97L4h964QAAAABJRU5ErkJggg.png",
+      "snippet": "Sciton BBL therapy is suitable for all patients with age-, sun-, or acne-related skin damage, such as wrinkles, acne scars, lesions, hyperpigmentation, sunspots ...",
+      "snippet_highlighted_words": [
+        "is suitable for all patients with age-, sun-, or acne-related skin damage"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Sciton BBL therapy is suitable for all patients with age-, sun-, or acne-related skin damage, such as wrinkles, acne scars, lesions, hyperpigmentation, sunspots ...",
+          "source_info_link": "https://www.aurapdx.com/treatment/sciton-bbl",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA3ElEQVR4AWL4jwcMM8kHmwF00CEMAjEMBdB5L9B4j8JLJF7hvbjgkPMKe-IU8tzU1JKJJZU1VZfMLJmp-GwHCUDAVPzXbG0BnVohT9fk557L-MRhLRegJjYKewRgja6Y1LgHgjqGDcC6va3oW-8LWcfYs3HfUVIms6yoDeVogSXk1tbQCS8Hi9sOCMpGq4nwLTsNMLmPdb1UTHZmxLMgDNyzaSife6qGv0co4iqUfmGmMJbKXsonuhhpJnKUUpRE0ckb1lKVuCwZUYtmrt_PNum__h5I7wMTQzgNAQBzx97L4h964QAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.aurapdx.com/treatment/sciton-bbl&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.aurapdx.com%2Ftreatment%2Fsciton-bbl",
+      "source": "Aura Aesthetics",
+      "read_more_link": "https://www.aurapdx.com/treatment/sciton-bbl#:~:text=Sciton%20BBL%20therapy%20is%20suitable,scars%2C%20lesions%2C%20hyperpigmentation%2C%20sunspots%2C%20etc."
+    },
+    {
+      "position": 6,
+      "title": "BBL Skin Rejuvenation in Portland | Reverse Sun Damage ...",
+      "link": "https://www.spasasse.com/bbl-skin-rejuvenation",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.spasasse.com/bbl-skin-rejuvenation&ved=2ahUKEwi69-ya5J6WAxUGm_0HHdvjKdc4ChAWegQIJhAB",
+      "displayed_link": "https://www.spasasse.com › bbl-skin-rejuvenation",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAaVBMVEX____-_v729vXn5uWkoJra2dayr6u8ubWcmJLEwr6ZlY7KyMXz8vGppaCsqaTLycbU09CQjIXi4d-Lhn7s6-rQzsuzsKvY19R_eW-Dfna-vLd4cmlbU0tDOC1NQzqCfHhTSkJqZVphWVLWE73NAAABe0lEQVR4AY3MiW6bQABF0Tsbs8CsMBAwdtz-_0dWaUNU1YrUo_XpSo__JEBKvqO0Gew32XkZximOr382hVxqc3aao7Nt4ctYrZp6SaZaU6cuVXaKi1VRW2dHF0odw6pdKtvVRPIqbQH829uC2PNytPWKzW_OJS3BCGhhHqqMVxyN7sdtBllyEcvuwtG_Yg5d59yw5yLMvas2VVkTv_XDuAUQj3dgMICat9IBgSbFhkA-ziARAtBHJAL0bKsKBXg_z6eTgLPdrf0Aqkrtx20XgHuc56Mj5zC3qiJQRl9NKnyY9PPnE1po8zJIAM0aDAIiUJ4PCc2t0vKheGMVwF2CvN-Akk2VAIJxb7sfVmzwvkaZ9DD7Pw2Q9jC5zvJzzXtrw1auGKe3OgQJ5YBp9XudnOBTarb0qsi32dJqX_3ouaov2aba69wHF3JKxvfMZdHDiNncFmNJ-ZBpTcvVBEIYbYPo0XqRsp14YXTZxuI6IPiHgBaH7bVcpoW__QIhPxVCJwGshQAAAABJRU5ErkJggg.png",
+      "snippet": "BBL energy allows your physician to treat age and sun spots, small facial veins, and many other skin conditions. Your physician's treatment plan will be ...",
+      "snippet_highlighted_words": [
+        "BBL",
+        "treatment"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "BBL energy allows your physician to treat age and sun spots, small facial veins, and many other skin conditions. Your physician's treatment plan will be ...",
+          "source_info_link": "https://www.spasasse.com/bbl-skin-rejuvenation",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAaVBMVEX____-_v729vXn5uWkoJra2dayr6u8ubWcmJLEwr6ZlY7KyMXz8vGppaCsqaTLycbU09CQjIXi4d-Lhn7s6-rQzsuzsKvY19R_eW-Dfna-vLd4cmlbU0tDOC1NQzqCfHhTSkJqZVphWVLWE73NAAABe0lEQVR4AY3MiW6bQABF0Tsbs8CsMBAwdtz-_0dWaUNU1YrUo_XpSo__JEBKvqO0Gew32XkZximOr382hVxqc3aao7Nt4ctYrZp6SaZaU6cuVXaKi1VRW2dHF0odw6pdKtvVRPIqbQH829uC2PNytPWKzW_OJS3BCGhhHqqMVxyN7sdtBllyEcvuwtG_Yg5d59yw5yLMvas2VVkTv_XDuAUQj3dgMICat9IBgSbFhkA-ziARAtBHJAL0bKsKBXg_z6eTgLPdrf0Aqkrtx20XgHuc56Mj5zC3qiJQRl9NKnyY9PPnE1po8zJIAM0aDAIiUJ4PCc2t0vKheGMVwF2CvN-Akk2VAIJxb7sfVmzwvkaZ9DD7Pw2Q9jC5zvJzzXtrw1auGKe3OgQJ5YBp9XudnOBTarb0qsi32dJqX_3ouaov2aba69wHF3JKxvfMZdHDiNncFmNJ-ZBpTcvVBEIYbYPo0XqRsp14YXTZxuI6IPiHgBaH7bVcpoW__QIhPxVCJwGshQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.spasasse.com/bbl-skin-rejuvenation&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.spasasse.com%2Fbbl-skin-rejuvenation",
+      "source": "Spa Sassé",
+      "read_more_link": "https://www.spasasse.com/bbl-skin-rejuvenation#:~:text=BBL%20energy%20allows%20your%20physician,type%20and%20your%20desired%20results."
+    },
+    {
+      "position": 7,
+      "title": "IPL Sun Damage Treatment Portland OR",
+      "link": "https://www.portlandfacedoctor.com/non-surgical/lasers-and-light/bbl/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.portlandfacedoctor.com/non-surgical/lasers-and-light/bbl/&ved=2ahUKEwi69-ya5J6WAxUGm_0HHdvjKdc4ChAWegQIHhAB",
+      "displayed_link": "https://www.portlandfacedoctor.com › non-surgical › bbl",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAZlBMVEW3lUq3lUm0kD-zjjmxizK2k0W-n1_by67w6t_____7-ve7m1i6mVLq4NHj1sHm28nMtYquhiTRvJWzjjrWxKP39O60jz21kkPKsoPIr36xizHUwZ7z7ubf0bjt5tne0LfDp27EqXJu6TsWAAABQUlEQVR4AY2QBaLlMAgAkVSoe55U73_JDfX9PvUOkAD8DSQ2bAwTflIe-0EoIlEYxPxBU5LKRiaSx3R3XMhBKRIGVX1zzenyshWJq6Y7nH3IyfMVijSvd2E3h3i51nAvMnScw0aX3RKtFZdJmAy0yctl7D3do7Auw6JztjjdaABYi7_Qe1b2v6qpOWIbAsq0Lo-HeyE4jI4DkIZV9psLnVOLFLmP-n9pnVFL0IpMtMl63JvYJ1KJtCXBJmnaN7qBICIaOKm0T5WzB1dmXrvH09NQE2ln-qZXN6ydsAtQ6L3GbuiEejeDpbHb3E0rWaeJKn1XhpFTPqJj1yR0xnBH7DJDNrmPsGNnKcrM1cuHIBtz4HyxcGLjKJSVwpjXnPqnQ61smkiUkoo8YO9yCpJ5DmPfD0PRESJ8AD2qmYk8-Bv_ADQrFd3SDuRSAAAAAElFTkSuQmCC.png",
+      "snippet": "In addition to the Lumenis Quantum IPL device, we also use the following lasers to treat sun damage: Acupulse by Lumenis; BBL (Broad Band Light) by Sciton ...",
+      "snippet_highlighted_words": [
+        "BBL (Broad Band Light) by Sciton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "In addition to the Lumenis Quantum IPL device, we also use the following lasers to treat sun damage: Acupulse by Lumenis; BBL (Broad Band Light) by Sciton ...",
+          "source_info_link": "https://www.portlandfacedoctor.com/non-surgical/lasers-and-light/bbl/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAZlBMVEW3lUq3lUm0kD-zjjmxizK2k0W-n1_by67w6t_____7-ve7m1i6mVLq4NHj1sHm28nMtYquhiTRvJWzjjrWxKP39O60jz21kkPKsoPIr36xizHUwZ7z7ubf0bjt5tne0LfDp27EqXJu6TsWAAABQUlEQVR4AY2QBaLlMAgAkVSoe55U73_JDfX9PvUOkAD8DSQ2bAwTflIe-0EoIlEYxPxBU5LKRiaSx3R3XMhBKRIGVX1zzenyshWJq6Y7nH3IyfMVijSvd2E3h3i51nAvMnScw0aX3RKtFZdJmAy0yctl7D3do7Auw6JztjjdaABYi7_Qe1b2v6qpOWIbAsq0Lo-HeyE4jI4DkIZV9psLnVOLFLmP-n9pnVFL0IpMtMl63JvYJ1KJtCXBJmnaN7qBICIaOKm0T5WzB1dmXrvH09NQE2ln-qZXN6ydsAtQ6L3GbuiEejeDpbHb3E0rWaeJKn1XhpFTPqJj1yR0xnBH7DJDNrmPsGNnKcrM1cuHIBtz4HyxcGLjKJSVwpjXnPqnQ61smkiUkoo8YO9yCpJ5DmPfD0PRESJ8AD2qmYk8-Bv_ADQrFd3SDuRSAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.portlandfacedoctor.com/non-surgical/lasers-and-light/bbl/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.portlandfacedoctor.com%2Fnon-surgical%2Flasers-and-light%2Fbbl%2F",
+      "source": "Portland Face Doctor",
+      "read_more_link": "https://www.portlandfacedoctor.com/non-surgical/lasers-and-light/bbl/#:~:text=In%20addition%20to%20the%20Lumenis,(Broad%20Band%20Light)%20by%20Sciton"
+    },
+    {
+      "position": 8,
+      "title": "MOXI™ + BBL® HEROic™ in Portland, OR—Réviance® ...",
+      "link": "https://www.revianceportland.com/medical-spa/energy-treatments/moxi-bbl-heroic/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.revianceportland.com/medical-spa/energy-treatments/moxi-bbl-heroic/&ved=2ahUKEwi69-ya5J6WAxUGm_0HHdvjKdc4ChAWegQIHRAB",
+      "displayed_link": "https://www.revianceportland.com › energy-treatments",
+      "favicon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OkMBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3LTc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3NzU3Nzc3Nzc3Ny03Ny4tN__AABEIACAAIAMBIgACEQEDEQH_xAAWAAEBAQAAAAAAAAAAAAAAAAAFBgT_xAAuEAABAwMDAgQEBwAAAAAAAAABAgMEBQYRACExE1ESQWFxIoKy8AcUIzJCRIH_xAAXAQADAQAAAAAAAAAAAAAAAAABAgUD_8QAIBEAAQIGAwEAAAAAAAAAAAAAAQAhAgMRIlGBYXHBEv_aAAwDAQACEQMRAD8A02w807WYsWQwy8y-4EKDiMnfseRpC4J8WmVuTDZpEBTLKgPjQrxHYHnPrqetN3NzUwZ5kJ1ovp3F21IZ4Wn6E6oF49KQGlV58TtQpkCfbxrdFQpnpHEiOVFQT3wT2yD7alet66cptQFMsCf1tl1F8tR0n-Q8ICle3I99SXW9dGCrhLNAYjC1WgpSbspKVgpP5lOx01fFeVGu2cwunU19LK0AF6MCpQ8KTurnz1PWC6VXLBcfktMxI7ocdW88lCUgAkcnuPLW_wDEJ5AuSbOjiBMhvFCkPNupWf2gEHBzyD5aU0MzS0FRKbKavOG1W6NFueiZMRtkMvxh_Wx2HkBnB_w6g-trfQ7qcpyyw2pyJEfV-v0PiyOM-E7HS1Yo8GMy1IokulVRhY3AfQ04j5FHf720YbWKEQ-7gO1__9k.jpeg",
+      "snippet": "BBL HEROic (BroadBand Light) is an advanced light-based treatment that targets pigmentation, redness, sun damage, and vascular concerns. It improves uneven tone ...",
+      "snippet_highlighted_words": [
+        "BBL HEROic (BroadBand Light"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "BBL HEROic (BroadBand Light) is an advanced light-based treatment that targets pigmentation, redness, sun damage, and vascular concerns. It improves uneven tone ...",
+          "source_info_link": "https://www.revianceportland.com/medical-spa/energy-treatments/moxi-bbl-heroic/",
+          "icon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OkMBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3LTc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3NzU3Nzc3Nzc3Ny03Ny4tN__AABEIACAAIAMBIgACEQEDEQH_xAAWAAEBAQAAAAAAAAAAAAAAAAAFBgT_xAAuEAABAwMDAgQEBwAAAAAAAAABAgMEBQYRACExE1ESQWFxIoKy8AcUIzJCRIH_xAAXAQADAQAAAAAAAAAAAAAAAAABAgUD_8QAIBEAAQIGAwEAAAAAAAAAAAAAAQAhAgMRIlGBYXHBEv_aAAwDAQACEQMRAD8A02w807WYsWQwy8y-4EKDiMnfseRpC4J8WmVuTDZpEBTLKgPjQrxHYHnPrqetN3NzUwZ5kJ1ovp3F21IZ4Wn6E6oF49KQGlV58TtQpkCfbxrdFQpnpHEiOVFQT3wT2yD7alet66cptQFMsCf1tl1F8tR0n-Q8ICle3I99SXW9dGCrhLNAYjC1WgpSbspKVgpP5lOx01fFeVGu2cwunU19LK0AF6MCpQ8KTurnz1PWC6VXLBcfktMxI7ocdW88lCUgAkcnuPLW_wDEJ5AuSbOjiBMhvFCkPNupWf2gEHBzyD5aU0MzS0FRKbKavOG1W6NFueiZMRtkMvxh_Wx2HkBnB_w6g-trfQ7qcpyyw2pyJEfV-v0PiyOM-E7HS1Yo8GMy1IokulVRhY3AfQ04j5FHf720YbWKEQ-7gO1__9k.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.revianceportland.com/medical-spa/energy-treatments/moxi-bbl-heroic/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.revianceportland.com%2Fmedical-spa%2Fenergy-treatments%2Fmoxi-bbl-heroic%2F",
+      "source": "Réviance® Plastic Surgery & Aesthetic Center",
+      "read_more_link": "https://www.revianceportland.com/medical-spa/energy-treatments/moxi-bbl-heroic/#:~:text=BBL%20HEROic%20(BroadBand%20Light)%20is,while%20enhancing%20overall%20skin%20clarity."
+    },
+    {
+      "position": 9,
+      "title": "MOXI Laser Treatment in Portland",
+      "link": "https://knottstdermatology.com/the-moxi-laser/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://knottstdermatology.com/the-moxi-laser/&ved=2ahUKEwi69-ya5J6WAxUGm_0HHdvjKdc4ChAWegQIHxAB",
+      "displayed_link": "https://knottstdermatology.com › the-moxi-laser",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAKlBMVEVHcExXZDxXZDxXZDtXZDxXZDxXZDxXZDxXYztXZDxXZDtXZDxWZDxXZDzBMv3gAAAADXRSTlMAfR2fLWyySOTKiVYMbWNd-QAAALRJREFUKJHVkQsOAyEIRAHF_9z_ugXWavcIJTGgD5RBor-yyqrKShS-xhmnNIgy0ZIGyCKSgl6XM1iK9MEeD5TIL_zclXo4aFyCFE73Q-3JnXxhmt8uGiR8PrDU0-IA9Gwc9rv10osNdiD_0GQUvGGj8qbLcb9vvmlUz9PtpVvujOOt81Ds2pjNhodiq8KgOz6X4NT6c6tY9ivetiVPdQE2qG6qRdgTJYvY2kFENjnmO7F_sQ_8TQXYJ7E3sQAAAABJRU5ErkJggg.png",
+      "snippet": "BBL MOXI Treatment —Combining Two Powerful Technologies · focuses on pigmentation, redness, and sun damage. · improves texture and stimulates collagen. · More ...",
+      "snippet_highlighted_words": [
+        "BBL MOXI Treatment"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "BBL MOXI Treatment —Combining Two Powerful Technologies · focuses on pigmentation, redness, and sun damage. · improves texture and stimulates collagen. · More ...",
+          "source_info_link": "https://knottstdermatology.com/the-moxi-laser/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAKlBMVEVHcExXZDxXZDxXZDtXZDxXZDxXZDxXZDxXYztXZDxXZDtXZDxWZDxXZDzBMv3gAAAADXRSTlMAfR2fLWyySOTKiVYMbWNd-QAAALRJREFUKJHVkQsOAyEIRAHF_9z_ugXWavcIJTGgD5RBor-yyqrKShS-xhmnNIgy0ZIGyCKSgl6XM1iK9MEeD5TIL_zclXo4aFyCFE73Q-3JnXxhmt8uGiR8PrDU0-IA9Gwc9rv10osNdiD_0GQUvGGj8qbLcb9vvmlUz9PtpVvujOOt81Ds2pjNhodiq8KgOz6X4NT6c6tY9ivetiVPdQE2qG6qRdgTJYvY2kFENjnmO7F_sQ_8TQXYJ7E3sQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://knottstdermatology.com/the-moxi-laser/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fknottstdermatology.com%2Fthe-moxi-laser%2F",
+      "source": "Knott Street Dermatology",
+      "read_more_link": "https://knottstdermatology.com/the-moxi-laser/#:~:text=BBL%20MOXI%20Treatment%20%E2%80%94Combining%20Two,Powerful%20Technologies&text=BBL%20technology%20focuses%20on%20pigmentation%2C,redness%2C%20and%20sun%20damage.&text=MOXI%20laser%20energy%20improves%20texture,and%20stimulates%20collagen.&text=More%20comprehensive%20skin%20rejuvenation"
+    },
+    {
+      "position": 10,
+      "title": "Oregon IPL Treatment for Skin Revitalization",
+      "link": "https://www.frontierdermatology.com/ipl-bbl/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.frontierdermatology.com/ipl-bbl/&ved=2ahUKEwi69-ya5J6WAxUGm_0HHdvjKdc4ChAWegQIHBAB",
+      "displayed_link": "https://www.frontierdermatology.com › ipl-bbl",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAABP0lEQVR4Aa3SgWYEQQyA4X3_JyiAggIOOCywWDAgCEHMIowgQAjDTDpX1cJdQX9g5gOSbPOP_glz9RJllS_Q-KrkTzEHWqbRMxzu3Hoafr16_8ExZgaQsaZCtz6zaX5jus_pQEI6DPXDM-UXzTKY9CJzYTgXqv2gSNqxqJ1n5QqReUnmAzOzSTogVsRyP4i0LzQecxsSKVcG46XasFSl4utHUcY2LulSM6jVsCoxlE83qaIwthlkCx2tIEiPxg2cm7DywinCV8TFtIMIFjUOQkZS28aczFKzizvtt6MgR-ABjHJu3mcI0OhUAJt7RB9w3wshx8bVp9NZu51qBFR5xPvb_STvc3Pjyx126wr7fhbgbgeox8y5ZffGiOVm3ZqamY_-kO_xZVgTuB068qu55HefmRmLbbw4sHz0_3f7vE_j9eSD_P5NkAAAAABJRU5ErkJggg.png",
+      "snippet": "BBL™ BroadBand Light technology that provides innovative treatments to tighten, brighten and restore your skin to its natural beauty, with little recovery time ...",
+      "snippet_highlighted_words": [
+        "BBL"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "BBL™ BroadBand Light technology that provides innovative treatments to tighten, brighten and restore your skin to its natural beauty, with little recovery time ...",
+          "source_info_link": "https://www.frontierdermatology.com/ipl-bbl/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAABP0lEQVR4Aa3SgWYEQQyA4X3_JyiAggIOOCywWDAgCEHMIowgQAjDTDpX1cJdQX9g5gOSbPOP_glz9RJllS_Q-KrkTzEHWqbRMxzu3Hoafr16_8ExZgaQsaZCtz6zaX5jus_pQEI6DPXDM-UXzTKY9CJzYTgXqv2gSNqxqJ1n5QqReUnmAzOzSTogVsRyP4i0LzQecxsSKVcG46XasFSl4utHUcY2LulSM6jVsCoxlE83qaIwthlkCx2tIEiPxg2cm7DywinCV8TFtIMIFjUOQkZS28aczFKzizvtt6MgR-ABjHJu3mcI0OhUAJt7RB9w3wshx8bVp9NZu51qBFR5xPvb_STvc3Pjyx126wr7fhbgbgeox8y5ZffGiOVm3ZqamY_-kO_xZVgTuB068qu55HefmRmLbbw4sHz0_3f7vE_j9eSD_P5NkAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.frontierdermatology.com/ipl-bbl/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.frontierdermatology.com%2Fipl-bbl%2F",
+      "source": "Frontier Dermatology",
+      "read_more_link": "https://www.frontierdermatology.com/ipl-bbl/#:~:text=BBL%E2%84%A2%20BroadBand%20Light%20technology%20that,beauty%2C%20with%20little%20recovery%20time"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Best bbl treatment portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnu-BFZlxkzHgcqXwkHrfwZ8m9TCpA:1786664575538&q=Best+bbl+treatment+portland&sa=X&ved=2ahUKEwi69-ya5J6WAxUGm_0HHdvjKdc4ChDVAnoECBsQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Best+bbl+treatment+portland&start=10"
+    },
+    {
+      "block_position": 1,
+      "query": "Bbl treatment portland price",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnu-BFZlxkzHgcqXwkHrfwZ8m9TCpA:1786664575538&q=Bbl+treatment+portland+price&sa=X&ved=2ahUKEwi69-ya5J6WAxUGm_0HHdvjKdc4ChDVAnoECDMQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Bbl+treatment+portland+price&start=10"
+    },
+    {
+      "block_position": 1,
+      "query": "Bbl treatment portland reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnu-BFZlxkzHgcqXwkHrfwZ8m9TCpA:1786664575538&q=Bbl+treatment+portland+reviews&sa=X&ved=2ahUKEwi69-ya5J6WAxUGm_0HHdvjKdc4ChDVAnoECDIQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Bbl+treatment+portland+reviews&start=10"
+    },
+    {
+      "block_position": 1,
+      "query": "Bbl treatment portland cost",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnu-BFZlxkzHgcqXwkHrfwZ8m9TCpA:1786664575538&q=Bbl+treatment+portland+cost&sa=X&ved=2ahUKEwi69-ya5J6WAxUGm_0HHdvjKdc4ChDVAnoECCsQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Bbl+treatment+portland+cost&start=10"
+    },
+    {
+      "block_position": 1,
+      "query": "BBL laser cost",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnu-BFZlxkzHgcqXwkHrfwZ8m9TCpA:1786664575538&q=BBL+laser+cost&sa=X&ved=2ahUKEwi69-ya5J6WAxUGm_0HHdvjKdc4ChDVAnoECCcQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=BBL+laser+cost&start=10"
+    },
+    {
+      "block_position": 1,
+      "query": "Laser treatment Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnu-BFZlxkzHgcqXwkHrfwZ8m9TCpA:1786664575538&q=Laser+treatment+Portland&sa=X&ved=2ahUKEwi69-ya5J6WAxUGm_0HHdvjKdc4ChDVAnoECCUQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Laser+treatment+Portland&start=10"
+    },
+    {
+      "block_position": 1,
+      "query": "HALO laser Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnu-BFZlxkzHgcqXwkHrfwZ8m9TCpA:1786664575538&q=HALO+laser+Portland&sa=X&ved=2ahUKEwi69-ya5J6WAxUGm_0HHdvjKdc4ChDVAnoECCMQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=HALO+laser+Portland&start=10"
+    },
+    {
+      "block_position": 1,
+      "query": "MOXI laser Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnu-BFZlxkzHgcqXwkHrfwZ8m9TCpA:1786664575538&q=MOXI+laser+Portland&sa=X&ved=2ahUKEwi69-ya5J6WAxUGm_0HHdvjKdc4ChDVAnoECCIQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=MOXI+laser+Portland&start=10"
+    }
+  ],
+  "pagination": {
+    "current": 2,
+    "next": "https://www.google.com/search?q=bbl+treatment+portland&oq=bbl+treatment+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=20&sourceid=chrome&ie=UTF-8",
+    "previous": "https://www.google.com/search?q=bbl+treatment+portland&oq=bbl+treatment+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "1": "https://www.google.com/search?q=bbl+treatment+portland&oq=bbl+treatment+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+      "3": "https://www.google.com/search?q=bbl+treatment+portland&oq=bbl+treatment+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=20&sourceid=chrome&ie=UTF-8",
+      "4": "https://www.google.com/search?q=bbl+treatment+portland&oq=bbl+treatment+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=30&sourceid=chrome&ie=UTF-8",
+      "5": "https://www.google.com/search?q=bbl+treatment+portland&oq=bbl+treatment+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 2,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=bbl+treatment+portland&start=10",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=bbl+treatment+portland&start=10",
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=bbl+treatment+portland&start=20",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=bbl+treatment+portland&start=20",
+    "other_pages": {
+      "1": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=bbl+treatment+portland&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=bbl+treatment+portland&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=bbl+treatment+portland&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=bbl+treatment+portland&start=40"
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "search_metadata": {
+    "id": "6a7e5bd2759dbc567ce0cf8a",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/g_aT-mlrc6-7QIyWGpxZow/6a7e5bd2759dbc567ce0cf8a.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/g_aT-mlrc6-7QIyWGpxZow/6a7e5bd2759dbc567ce0cf8a.json_with_pixel_position",
+    "created_at": "2026-08-14 00:05:38 UTC",
+    "processed_at": "2026-08-14 00:05:38 UTC",
+    "google_url": "https://www.google.com/search?q=skinpen+microneedling+beaverton&oq=skinpen+microneedling+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=90&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/g_aT-mlrc6-7QIyWGpxZow/6a7e5bd2759dbc567ce0cf8a.html",
+    "total_time_taken": 13.63
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "skinpen microneedling beaverton",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 90,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "skinpen microneedling beaverton",
+    "total_results": 86,
+    "page_number": 10,
+    "time_taken_displayed": 0.33,
+    "organic_results_state": "Fully empty"
+  },
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Skinpen microneedling beaverton reddit",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvZNZrSJR4ZuS_my0g-Pb2WuMRkGw:1786665951245&q=Skinpen+microneedling+beaverton+reddit&sa=X&ved=2ahUKEwio9-uq6Z6WAxUaQzABHRRnE144WhDVAnoECBAQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Skinpen+microneedling+beaverton+reddit&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Skinpen microneedling beaverton oregon prices",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvZNZrSJR4ZuS_my0g-Pb2WuMRkGw:1786665951245&q=Skinpen+microneedling+beaverton+oregon+prices&sa=X&ved=2ahUKEwio9-uq6Z6WAxUaQzABHRRnE144WhDVAnoECBQQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Skinpen+microneedling+beaverton+oregon+prices&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Best microneedling Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvZNZrSJR4ZuS_my0g-Pb2WuMRkGw:1786665951245&q=Best+microneedling+Portland&sa=X&ved=2ahUKEwio9-uq6Z6WAxUaQzABHRRnE144WhDVAnoECA8QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Best+microneedling+Portland&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Microneedling Portland cost",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvZNZrSJR4ZuS_my0g-Pb2WuMRkGw:1786665951245&q=Microneedling+Portland+cost&sa=X&ved=2ahUKEwio9-uq6Z6WAxUaQzABHRRnE144WhDVAnoECBYQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Microneedling+Portland+cost&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Microneedling Portland reddit",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvZNZrSJR4ZuS_my0g-Pb2WuMRkGw:1786665951245&q=Microneedling+Portland+reddit&sa=X&ved=2ahUKEwio9-uq6Z6WAxUaQzABHRRnE144WhDVAnoECBIQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Microneedling+Portland+reddit&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Microneedling before and after",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvZNZrSJR4ZuS_my0g-Pb2WuMRkGw:1786665951245&q=Microneedling+before+and+after&sa=X&ved=2ahUKEwio9-uq6Z6WAxUaQzABHRRnE144WhDVAnoECBMQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Microneedling+before+and+after&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Microneedling near me",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvZNZrSJR4ZuS_my0g-Pb2WuMRkGw:1786665951245&q=Microneedling+near+me&sa=X&ved=2ahUKEwio9-uq6Z6WAxUaQzABHRRnE144WhDVAnoECBEQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Microneedling+near+me&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Celebrity tan beaverton",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvZNZrSJR4ZuS_my0g-Pb2WuMRkGw:1786665951245&q=Celebrity+tan+beaverton&sa=X&ved=2ahUKEwio9-uq6Z6WAxUaQzABHRRnE144WhDVAnoECBUQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Celebrity+tan+beaverton&start=90"
+    }
+  ],
+  "dmca_messages": {
+    "title": "Notices about Filtered Results",
+    "messages": [
+      {
+        "content": "In order to show you the most relevant results, we have omitted some entries very similar to the 86 already displayed.If you like, you can repeat the search with the omitted results included.",
+        "highlighted_words": [
+          {
+            "link": "https://www.google.com/search?q=skinpen+microneedling+beaverton&sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvZNZrSJR4ZuS_my0g-Pb2WuMRkGw:1786665951245&filter=0",
+            "text": "repeat the search with the omitted results included"
+          }
+        ]
+      }
+    ]
+  }
+}

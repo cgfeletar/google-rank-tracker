@@ -1,0 +1,376 @@
+{
+  "search_metadata": {
+    "id": "6a7e5a5a88aca4d6e2ab9489",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/_2e1j-DIVcvcbWsygC6nOg/6a7e5a5a88aca4d6e2ab9489.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/_2e1j-DIVcvcbWsygC6nOg/6a7e5a5a88aca4d6e2ab9489.json_with_pixel_position",
+    "created_at": "2026-08-13 23:59:22 UTC",
+    "processed_at": "2026-08-13 23:59:22 UTC",
+    "google_url": "https://www.google.com/search?q=botox+beaverton&oq=botox+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=70&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/_2e1j-DIVcvcbWsygC6nOg/6a7e5a5a88aca4d6e2ab9489.html",
+    "total_time_taken": 1.77
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "botox beaverton",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 70,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "botox beaverton",
+    "total_results": 105,
+    "page_number": 8,
+    "time_taken_displayed": 0.68,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Radiant Medical Aesthetics: Medical Aesthetics Services in ...",
+      "link": "https://radiantmaesthetics.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://radiantmaesthetics.com/&ved=2ahUKEwihzYLy556WAxV6qSsGHQzmNE04RhAWegQIFBAB",
+      "displayed_link": "https://radiantmaesthetics.com",
+      "snippet": "Radiant Medical Aesthetics offers Botox, Dysport, Daxxify, RHA and Juvederm fillers, Sculptra, PRF EZgel, undereye rejuvenation, IV therapy, ...",
+      "snippet_highlighted_words": [
+        "Botox"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Radiant Medical Aesthetics offers Botox, Dysport, Daxxify, RHA and Juvederm fillers, Sculptra, PRF EZgel, undereye rejuvenation, IV therapy, ...",
+          "source_info_link": "https://radiantmaesthetics.com/"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://radiantmaesthetics.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fradiantmaesthetics.com%2F",
+      "source": "radiantmaesthetics.com"
+    },
+    {
+      "position": 2,
+      "title": "Chemical Peels & Facials in Beaverton - B. Clear Aesthetics",
+      "link": "https://www.bclearaesthetics.com/facials-beaverton",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bclearaesthetics.com/facials-beaverton&ved=2ahUKEwihzYLy556WAxV6qSsGHQzmNE04RhAWegQIFxAB",
+      "displayed_link": "https://www.bclearaesthetics.com › facials-beaverton",
+      "snippet": "Looking for a chemical peel or traditional facials in Beaverton? Contact us at B. Clear to receive the best version of these services in the state!",
+      "snippet_highlighted_words": [
+        "Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Looking for a chemical peel or traditional facials in Beaverton? Contact us at B. Clear to receive the best version of these services in the state!",
+          "source_info_link": "https://www.bclearaesthetics.com/facials-beaverton"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.bclearaesthetics.com/facials-beaverton&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.bclearaesthetics.com%2Ffacials-beaverton",
+      "source": "bclearaesthetics.com"
+    },
+    {
+      "position": 3,
+      "title": "Custom Facial Beaverton OR",
+      "link": "https://www.lespamedicalspa.com/services/custom-facial",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.lespamedicalspa.com/services/custom-facial&ved=2ahUKEwihzYLy556WAxV6qSsGHQzmNE04RhAWegQIIxAB",
+      "displayed_link": "https://www.lespamedicalspa.com › services › custom-f...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAANlBMVEX8-_v8-_v8_Pz-_f_7-fbn06vu4cfjzJ3____q2rr08e3fxYvz69zXtmrh4eHU09OysrLGxsaQGnknAAAAAnRSTlMl46djrh0AAACtSURBVHgBzZNXAgMhCEQTRnBEtt3_stE1vX3v2H1g93Q6yw-d_7BO5Y-OCgEZQtcrTGoYbVPt9SeIzOK7UXWAUfAMlTZKoBf-8ASoaEWIeDZPQIJgQJiasrGWCd2KRs3UQIdJqdkQtWSIOxk2lWqtNTydrkZN0hsaPuUwS2NO99n3tNdILRwb73BZ12XZlnXzedlWh-rTVkCyp2a_Z9We4LsCx73sP_r_qP99hwtaEwn5aMXB0wAAAABJRU5ErkJggg.png",
+      "snippet": "Radiant, Youthful Skin at Le Spa Medical Spa in Beaverton, OR. Book your free consultation today! (503) 567-1032.",
+      "snippet_highlighted_words": [
+        "Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Radiant, Youthful Skin at Le Spa Medical Spa in Beaverton, OR. Book your free consultation today! (503) 567-1032.",
+          "source_info_link": "https://www.lespamedicalspa.com/services/custom-facial",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAANlBMVEX8-_v8-_v8_Pz-_f_7-fbn06vu4cfjzJ3____q2rr08e3fxYvz69zXtmrh4eHU09OysrLGxsaQGnknAAAAAnRSTlMl46djrh0AAACtSURBVHgBzZNXAgMhCEQTRnBEtt3_stE1vX3v2H1g93Q6yw-d_7BO5Y-OCgEZQtcrTGoYbVPt9SeIzOK7UXWAUfAMlTZKoBf-8ASoaEWIeDZPQIJgQJiasrGWCd2KRs3UQIdJqdkQtWSIOxk2lWqtNTydrkZN0hsaPuUwS2NO99n3tNdILRwb73BZ12XZlnXzedlWh-rTVkCyp2a_Z9We4LsCx73sP_r_qP99hwtaEwn5aMXB0wAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.lespamedicalspa.com/services/custom-facial&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.lespamedicalspa.com%2Fservices%2Fcustom-facial",
+      "source": "Le Spa Medical Spa"
+    },
+    {
+      "position": 4,
+      "title": "Botox, Dermal & Lip Fillers, Microneedling | Facial Aesthetics.",
+      "link": "https://www.youtube.com/watch?v=EFCBIIKQySM",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.youtube.com/watch%3Fv%3DEFCBIIKQySM&ved=2ahUKEwihzYLy556WAxV6qSsGHQzmNE04RhAWegQIJRAB",
+      "displayed_link": "1 week ago",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "Botox to smooth fine lines and soften that tense, stressed look · Dermal fillers for subtle volume and balance, including lip fillers that don't ...",
+      "snippet_highlighted_words": [
+        "Botox"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Botox to smooth fine lines and soften that tense, stressed look · Dermal fillers for subtle volume and balance, including lip fillers that don't ...",
+          "source_info_link": "https://www.youtube.com/watch?v=EFCBIIKQySM",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.youtube.com/watch?v=EFCBIIKQySM&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DEFCBIIKQySM",
+      "source": "YouTube · Valor Clients",
+      "read_more_link": "https://www.youtube.com/watch?v=EFCBIIKQySM#:~:text=Conroe%20Medical%20Spa%3A%20Botox%2C%20Dermal&text=Conroe%20Medical%20Spa%3A%20Botox%2C%20Dermal"
+    },
+    {
+      "position": 5,
+      "title": "HOW IM WRINKLE FREE I get dysport done every 4 months at ...",
+      "link": "https://www.instagram.com/reel/DadTdomivhp/",
+      "displayed_link": "80+ likes · 1 month ago",
+      "thumbnail": "https://serpapi.com/searches/6a7e5a5a88aca4d6e2ab9489/images/E9Cua4Q06ImnvEbFfdKDUs2C0hx9gF_wA7Mgb9pNei0.webp",
+      "favicon": "https://serpapi.com/searches/6a7e5a5a88aca4d6e2ab9489/images/E9Cua4Q06ImnvEbFfdKDUhw0pFOYQrHd6ONFCPvfrD8.png",
+      "snippet": "Here is a short video showing my progression from Day 1 of treatment to Day 4. Full effect takes place by 2 weeks. Dysport, Botox, and Xeomin ...",
+      "duration": "0:29",
+      "about_this_result": {
+        "source": {
+          "description": "Here is a short video showing my progression from Day 1 of treatment to Day 4. Full effect takes place by 2 weeks. Dysport, Botox, and Xeomin ...",
+          "icon": "https://serpapi.com/searches/6a7e5a5a88aca4d6e2ab9489/images/E9Cua4Q06ImnvEbFfdKDUmP_T4U26YAHgTgYSEwNtZBH0ss6RCv82cDBIdUF4Wkp.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.instagram.com/reel/DadTdomivhp/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.instagram.com%2Freel%2FDadTdomivhp%2F",
+      "source": "Instagram · emsnieska"
+    },
+    {
+      "position": 6,
+      "title": "THE TOX - Updated August 2026 - 25 Photos",
+      "link": "https://www.yelp.com/biz/the-tox-beaverton",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.yelp.com/biz/the-tox-beaverton&ved=2ahUKEwihzYLy556WAxV6qSsGHQzmNE04RhAWegQIIhAB",
+      "displayed_link": "https://www.yelp.com › ... › Body Contouring",
+      "favicon": "https://serpapi.com/searches/6a7e5a5a88aca4d6e2ab9489/images/E9Cua4Q06ImnvEbFfdKDUsPui95Ic5TQyZPAUDGoOe4.png",
+      "snippet": "Affordable Botox Injections in Beaverton, Oregon · Affordable Botox and Fillers in Beaverton, Oregon · Affordable Coolsculpting Options in Beaverton, Oregon.",
+      "snippet_highlighted_words": [
+        "Botox",
+        "Beaverton",
+        "Botox",
+        "Beaverton",
+        "Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Affordable Botox Injections in Beaverton, Oregon · Affordable Botox and Fillers in Beaverton, Oregon · Affordable Coolsculpting Options in Beaverton, Oregon.",
+          "source_info_link": "https://www.yelp.com/biz/the-tox-beaverton",
+          "icon": "https://serpapi.com/searches/6a7e5a5a88aca4d6e2ab9489/images/E9Cua4Q06ImnvEbFfdKDUuyPJtNp2O4Vsu8QVFfF36_m4EBwWUrJ96eoaqf63Fr4.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.yelp.com/biz/the-tox-beaverton&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.yelp.com%2Fbiz%2Fthe-tox-beaverton",
+      "source": "Yelp",
+      "read_more_link": "https://www.yelp.com/biz/the-tox-beaverton#:~:text=Affordable%20Botox%20Injections%20in%20Beaverton%2C,Coolsculpting%20Options%20in%20Beaverton%2C%20Oregon"
+    },
+    {
+      "position": 7,
+      "title": "Wrinkle Treatment Beaverton, OR",
+      "link": "https://celebritymedspa.com/wrinkle-reduction/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://celebritymedspa.com/wrinkle-reduction/&ved=2ahUKEwihzYLy556WAxV6qSsGHQzmNE04RhAWegQIIBAB",
+      "displayed_link": "https://celebritymedspa.com › wrinkle-reduction",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAMFBMVEWPOIOPOIOPOIOMMICJKHzCmrzVu9GjYpm4ibCyf6rLqsaVRImqcKGaUI_j0eCFGXhq-HI3AAAAAnRSTlP5_AfmKfsAAABwSURBVHgBY0ADQkpIQACVq0BPrrKzkhEQGkO5rukuTcYtKjOMlUFclRV7OlevfbVrzsudRiDue9t3y1alp55MygJz031TY9LTTtbEPwLrNXvxe_f1LdXVTsFgroqz5ZoZU2KOFhtB7UWxCAYGlIsKAJpLRkQq4SKrAAAAAElFTkSuQmCC.png",
+      "snippet": "Take your wrinkle reduction results to the next level with our most popular anti-aging injectables. Delivered by our experienced physicians, our Botox and ...",
+      "snippet_highlighted_words": [
+        "Botox"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Take your wrinkle reduction results to the next level with our most popular anti-aging injectables. Delivered by our experienced physicians, our Botox and ...",
+          "source_info_link": "https://celebritymedspa.com/wrinkle-reduction/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAMFBMVEWPOIOPOIOPOIOMMICJKHzCmrzVu9GjYpm4ibCyf6rLqsaVRImqcKGaUI_j0eCFGXhq-HI3AAAAAnRSTlP5_AfmKfsAAABwSURBVHgBY0ADQkpIQACVq0BPrrKzkhEQGkO5rukuTcYtKjOMlUFclRV7OlevfbVrzsudRiDue9t3y1alp55MygJz031TY9LTTtbEPwLrNXvxe_f1LdXVTsFgroqz5ZoZU2KOFhtB7UWxCAYGlIsKAJpLRkQq4SKrAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://celebritymedspa.com/wrinkle-reduction/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcelebritymedspa.com%2Fwrinkle-reduction%2F",
+      "source": "Celebrity Med Spa",
+      "read_more_link": "https://celebritymedspa.com/wrinkle-reduction/#:~:text=Take%20your%20wrinkle%20reduction%20results,volume%2C%20and%20sculpt%20youthful%20contours."
+    },
+    {
+      "position": 8,
+      "title": "Sculptra in Beaverton | Expert Biostimulatory Dermal Fillers",
+      "link": "https://renewaestheticclinic.com/aesthetic-treatments/sculptra-beaverton/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://renewaestheticclinic.com/aesthetic-treatments/sculptra-beaverton/&ved=2ahUKEwihzYLy556WAxV6qSsGHQzmNE04RhAWegQIIRAB",
+      "displayed_link": "https://renewaestheticclinic.com › Treatments",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAP1BMVEVHcEzQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3j____Pl3Lgvajkx7XUpIXs2MzLj2basZj16-X79vMTVrVaAAAACnRSTlMAhhaF_GAX5zfCeXmY0AAAAORJREFUKJGFkwcOgzAMRUMbyLCzc_-z1qEZpkXtl7CEnvzxQoghvRklpTKbFp_alZ1S-wUdDJ34WExbaT-kF7tRp8cds_btrO6hOuvsLyEEiogDyn0mogMAT08JuFJ7NQ1m8IVwHlSLbcLiasJYy4SbMBP6AD6RcujQjFoJuuSgehdhQCUky6TcpmErGYypxkwsLrhsAbFExsh2FQQeU60xzRkZ1kpLjaxN--RDoK9GVk9bDBsf5BYLrsn3wQdPcthi73NnK8OmM777UL-W_fh_JreUHe_jeiqSn-bvoz69n1-_wwvcNxpmcQ4KgQAAAABJRU5ErkJggg.png",
+      "snippet": "Renew Aesthetic Clinic offers Sculptra in Beaverton for volumizing and skin-tightening. Schedule your consultation with our experienced provider today.",
+      "snippet_highlighted_words": [
+        "Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Renew Aesthetic Clinic offers Sculptra in Beaverton for volumizing and skin-tightening. Schedule your consultation with our experienced provider today.",
+          "source_info_link": "https://renewaestheticclinic.com/aesthetic-treatments/sculptra-beaverton/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAP1BMVEVHcEzQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3j____Pl3Lgvajkx7XUpIXs2MzLj2basZj16-X79vMTVrVaAAAACnRSTlMAhhaF_GAX5zfCeXmY0AAAAORJREFUKJGFkwcOgzAMRUMbyLCzc_-z1qEZpkXtl7CEnvzxQoghvRklpTKbFp_alZ1S-wUdDJ34WExbaT-kF7tRp8cds_btrO6hOuvsLyEEiogDyn0mogMAT08JuFJ7NQ1m8IVwHlSLbcLiasJYy4SbMBP6AD6RcujQjFoJuuSgehdhQCUky6TcpmErGYypxkwsLrhsAbFExsh2FQQeU60xzRkZ1kpLjaxN--RDoK9GVk9bDBsf5BYLrsn3wQdPcthi73NnK8OmM777UL-W_fh_JreUHe_jeiqSn-bvoz69n1-_wwvcNxpmcQ4KgQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://renewaestheticclinic.com/aesthetic-treatments/sculptra-beaverton/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Frenewaestheticclinic.com%2Faesthetic-treatments%2Fsculptra-beaverton%2F",
+      "source": "Renew Aesthetic"
+    },
+    {
+      "position": 9,
+      "title": "Dermaplaning & Microdermabrasion in Beaverton — B. Clear",
+      "link": "https://www.bclearaesthetics.com/microdermabrasion-beaverton",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bclearaesthetics.com/microdermabrasion-beaverton&ved=2ahUKEwihzYLy556WAxV6qSsGHQzmNE04RhAWegQIHxAB",
+      "displayed_link": "https://www.bclearaesthetics.com › microdermabrasion-b...",
+      "snippet": "Advanced skin treatments, such as dermaplaning and microdermabrasion, are available in Beaverton. B. Clear is here to provide treatments you won't receive ...",
+      "snippet_highlighted_words": [
+        "Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Advanced skin treatments, such as dermaplaning and microdermabrasion, are available in Beaverton. B. Clear is here to provide treatments you won't receive ...",
+          "source_info_link": "https://www.bclearaesthetics.com/microdermabrasion-beaverton"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.bclearaesthetics.com/microdermabrasion-beaverton&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.bclearaesthetics.com%2Fmicrodermabrasion-beaverton",
+      "source": "bclearaesthetics.com"
+    },
+    {
+      "position": 10,
+      "title": "Be You Esthetics | Health & Beauty in Portland, OR",
+      "link": "https://beyouesthetics.glossgenius.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://beyouesthetics.glossgenius.com/&ved=2ahUKEwihzYLy556WAxV6qSsGHQzmNE04RhAWegQIJBAB",
+      "displayed_link": "https://beyouesthetics.glossgenius.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAACCklEQVR4Ae2RAWRVYRTHf-d7927RAhgVIIRUIUIBEFkRMDIpJNAECQlrWxEECBFIFkQhQAooAhCIClLeWvVWm94937-Pj7dnM7z7cMX7uT_nHC7nf89lxIimMcisXL1lFCqsVLBxYWPZ1ENf3197fQEtAj2E5CZViL5anFwUmygAli_P71fFeQscQpQIkCAXTGS0jVvpAJ-BT31-7D6_8aM8PS_6KNoXFo4RuY90BMGGhiJYniECW_v8ThQE-lkB3gM7AZEDfcHYQkG0OWJaHnkl8QBYRYB6y7dbbEQwB4Wc14wM_AU6WX6RqpLl1LzYTHtmca19ceHn8qWFEzRAILKDaL9xvjYSQNEggpJNXYCsNRNADnIDpxECvV9g1GVtaXZsfWl2z_qTK-XgATT8BYialvRaUWcGDwAQQZVRG48Hcd9HjAcYkAIAZWvjbhhgot4FhkQehTvJZgJQVcirBgO4k60aC2DDBFgDJoDd1GD17kxJFfcmkccOA1IAL4FTwOK3s3ceAh3MzVpdbKxKdgnjFZRVnkvHig1xPypjiqDvBN7UCXATmASOZwEjE5UEubCWwIEgkijm2cyQ9Mda3KPg7cABJp9ef5e-fBo4BxwGShBALt5nACUxMEAA0LYWzyR7MXHtcVXnAqQQH4C5FKQFCgbqPQ5UQABMGD0MIXXNd91-JP5XRoz4B6fZMEK2B1zMAAAAAElFTkSuQmCC.png",
+      "snippet": "Be You Esthetics offers the glow up, the ultimate glow up, and add on: dermaplane ohhhh you fancy in Portland, OR. Nina is a sassy and fun Esthetician born ...",
+      "about_this_result": {
+        "source": {
+          "description": "Be You Esthetics offers the glow up, the ultimate glow up, and add on: dermaplane ohhhh you fancy in Portland, OR. Nina is a sassy and fun Esthetician born ...",
+          "source_info_link": "https://beyouesthetics.glossgenius.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAACCklEQVR4Ae2RAWRVYRTHf-d7927RAhgVIIRUIUIBEFkRMDIpJNAECQlrWxEECBFIFkQhQAooAhCIClLeWvVWm94937-Pj7dnM7z7cMX7uT_nHC7nf89lxIimMcisXL1lFCqsVLBxYWPZ1ENf3197fQEtAj2E5CZViL5anFwUmygAli_P71fFeQscQpQIkCAXTGS0jVvpAJ-BT31-7D6_8aM8PS_6KNoXFo4RuY90BMGGhiJYniECW_v8ThQE-lkB3gM7AZEDfcHYQkG0OWJaHnkl8QBYRYB6y7dbbEQwB4Wc14wM_AU6WX6RqpLl1LzYTHtmca19ceHn8qWFEzRAILKDaL9xvjYSQNEggpJNXYCsNRNADnIDpxECvV9g1GVtaXZsfWl2z_qTK-XgATT8BYialvRaUWcGDwAQQZVRG48Hcd9HjAcYkAIAZWvjbhhgot4FhkQehTvJZgJQVcirBgO4k60aC2DDBFgDJoDd1GD17kxJFfcmkccOA1IAL4FTwOK3s3ceAh3MzVpdbKxKdgnjFZRVnkvHig1xPypjiqDvBN7UCXATmASOZwEjE5UEubCWwIEgkijm2cyQ9Mda3KPg7cABJp9ef5e-fBo4BxwGShBALt5nACUxMEAA0LYWzyR7MXHtcVXnAqQQH4C5FKQFCgbqPQ5UQABMGD0MIXXNd91-JP5XRoz4B6fZMEK2B1zMAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://beyouesthetics.glossgenius.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fbeyouesthetics.glossgenius.com%2F",
+      "source": "Be You Esthetics"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Botox beaverton prices",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsxnhHRbv1SAEVTZqMAUGTkCFHKhQ:1786665563636&q=Botox+beaverton+prices&sa=X&ved=2ahUKEwihzYLy556WAxV6qSsGHQzmNE04RhDVAnoECBwQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Botox+beaverton+prices&start=70"
+    },
+    {
+      "block_position": 1,
+      "query": "Best botox beaverton",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsxnhHRbv1SAEVTZqMAUGTkCFHKhQ:1786665563636&q=Best+botox+beaverton&sa=X&ved=2ahUKEwihzYLy556WAxV6qSsGHQzmNE04RhDVAnoECDMQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Best+botox+beaverton&start=70"
+    },
+    {
+      "block_position": 1,
+      "query": "Botox beaverton cost",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsxnhHRbv1SAEVTZqMAUGTkCFHKhQ:1786665563636&q=Botox+beaverton+cost&sa=X&ved=2ahUKEwihzYLy556WAxV6qSsGHQzmNE04RhDVAnoECCsQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Botox+beaverton+cost&start=70"
+    },
+    {
+      "block_position": 1,
+      "query": "Lip filler Beaverton",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsxnhHRbv1SAEVTZqMAUGTkCFHKhQ:1786665563636&q=Lip+filler+Beaverton&sa=X&ved=2ahUKEwihzYLy556WAxV6qSsGHQzmNE04RhDVAnoECCgQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Lip+filler+Beaverton&start=70"
+    },
+    {
+      "block_position": 1,
+      "query": "Botox near me",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsxnhHRbv1SAEVTZqMAUGTkCFHKhQ:1786665563636&q=Botox+near+me&sa=X&ved=2ahUKEwihzYLy556WAxV6qSsGHQzmNE04RhDVAnoECCcQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Botox+near+me&start=70"
+    },
+    {
+      "block_position": 1,
+      "query": "Renew Aesthetic Clinic beaverton",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsxnhHRbv1SAEVTZqMAUGTkCFHKhQ:1786665563636&q=Renew+Aesthetic+Clinic+beaverton&sa=X&ved=2ahUKEwihzYLy556WAxV6qSsGHQzmNE04RhDVAnoECCYQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Renew+Aesthetic+Clinic+beaverton&start=70"
+    },
+    {
+      "block_position": 1,
+      "query": "Medspa Beaverton",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsxnhHRbv1SAEVTZqMAUGTkCFHKhQ:1786665563636&q=Medspa+Beaverton&sa=X&ved=2ahUKEwihzYLy556WAxV6qSsGHQzmNE04RhDVAnoECB4QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medspa+Beaverton&start=70"
+    },
+    {
+      "block_position": 1,
+      "query": "Services offered by Renew Aesthetic Laser Clinic Nimbus Beaverton",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnsxnhHRbv1SAEVTZqMAUGTkCFHKhQ:1786665563636&q=Services+offered+by+Renew+Aesthetic+Laser+Clinic+Nimbus+Beaverton&sa=X&ved=2ahUKEwihzYLy556WAxV6qSsGHQzmNE04RhDVAnoECB0QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Services+offered+by+Renew+Aesthetic+Laser+Clinic+Nimbus+Beaverton&start=70"
+    }
+  ],
+  "pagination": {
+    "current": 8,
+    "next": "https://www.google.com/search?q=botox+beaverton&oq=botox+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=80&sourceid=chrome&ie=UTF-8",
+    "previous": "https://www.google.com/search?q=botox+beaverton&oq=botox+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=60&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "6": "https://www.google.com/search?q=botox+beaverton&oq=botox+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=50&sourceid=chrome&ie=UTF-8",
+      "7": "https://www.google.com/search?q=botox+beaverton&oq=botox+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=60&sourceid=chrome&ie=UTF-8",
+      "9": "https://www.google.com/search?q=botox+beaverton&oq=botox+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=80&sourceid=chrome&ie=UTF-8",
+      "10": "https://www.google.com/search?q=botox+beaverton&oq=botox+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=90&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 8,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=botox+beaverton&start=60",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=botox+beaverton&start=60",
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=botox+beaverton&start=80",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=botox+beaverton&start=80",
+    "other_pages": {
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=botox+beaverton&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=botox+beaverton&start=60",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=botox+beaverton&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=botox+beaverton&start=90"
+    }
+  }
+}

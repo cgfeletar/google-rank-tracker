@@ -1,0 +1,160 @@
+{
+  "search_metadata": {
+    "id": "6a7e5a816c4c0ceab98ec1a9",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/MSWACbvRQ0MDMdeGpf1VRQ/6a7e5a816c4c0ceab98ec1a9.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/MSWACbvRQ0MDMdeGpf1VRQ/6a7e5a816c4c0ceab98ec1a9.json_with_pixel_position",
+    "created_at": "2026-08-14 00:00:01 UTC",
+    "processed_at": "2026-08-14 00:00:01 UTC",
+    "google_url": "https://www.google.com/search?q=med+spa+portland&oq=med+spa+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=90&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/MSWACbvRQ0MDMdeGpf1VRQ/6a7e5a816c4c0ceab98ec1a9.html",
+    "total_time_taken": 5.4
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "med spa portland",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 90,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "med spa portland",
+    "total_results": 84,
+    "page_number": 10,
+    "time_taken_displayed": 0.43,
+    "organic_results_state": "Fully empty"
+  },
+  "inline_images": [
+    {
+      "source": "https://westlinnaesthetics.com/",
+      "thumbnail": "https://serpapi.com/searches/6a7e5a816c4c0ceab98ec1a9/images/aooS1YUjY6kWq1sF__sizYH82gkGIW2Z41JR4bHetmw.jpeg",
+      "original": "https://westlinnaesthetics.com/wp-content/uploads/2023/02/Artboard-2@3x.png",
+      "title": "The Premier Med Spa Near Portland | West Linn Aesthetics",
+      "source_name": "westlinnaesthetics.com"
+    },
+    {
+      "source": "https://www.plumpmedspa.com/about",
+      "thumbnail": "https://serpapi.com/searches/6a7e5a816c4c0ceab98ec1a9/images/MgqEr5vUlBtKccojkiAa60DvGDCwRY7F0pMWJz4JOos.jpeg",
+      "original": "https://images.squarespace-cdn.com/content/v1/68c1809d26bd757573bedcdd/fd71320a-c53c-47c6-9a58-d9c2a6706053/Portland+cosmetic+injector",
+      "title": "Anatomy-Driven Aesthetic Care at Plump Med Spa in Portland ...",
+      "source_name": "plump medspa"
+    },
+    {
+      "source": "https://cosmetiqmedicine.com/",
+      "thumbnail": "https://serpapi.com/searches/6a7e5a816c4c0ceab98ec1a9/images/0dKQyqjS1eE1Z5pIYn8h2A1DIl__maaN_wPzPvY1AKI.jpeg",
+      "original": "https://cosmetiqmedicine.com/wp-content/uploads/welcome-to-vancouver-cosmetiq-medicine.webp",
+      "title": "Portland Med Spa | Botox Fillers XERF GLP-1 Lasers",
+      "source_name": "cosmetiqmedicine.com"
+    },
+    {
+      "source": "https://tattooremovalportlandor.com/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfHrWYrW_86LIn0M7BjxHwGh9a6i8IaRS2-w82-jKXlMnEjZkbBdsiamQ&s",
+      "original": "https://tattooremovalportlandor.com/wp-content/uploads/2025/07/cascade-medical-spa-logo-portland.png",
+      "title": "Cascade Medical Spa and Tattoo Removal Center | Portland",
+      "source_name": "tattooremovalportlandor.com"
+    },
+    {
+      "source": "https://www.aurapdx.com/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC3xeKwtKtCGl8M5LD-kvvmCBFrIflr579AYPZI6QT7R9nlnSfelnvzVk&s",
+      "original": "https://static.wixstatic.com/media/80a46a_98616faf1f4040be9c7c24d7a5669146~mv2.jpg/v1/fill/w_2500,h_1666,al_c/80a46a_98616faf1f4040be9c7c24d7a5669146~mv2.jpg",
+      "title": "Best Med Spa in Portland | Botox & Lip Fillers | Aura Aesthetics",
+      "source_name": "www.aurapdx.com"
+    },
+    {
+      "source": "https://tattooremovalportlandor.com/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoFVOZw2uvsFyxxO3AZ3qwlAlB1y-ydkh6xgaoERtiQ9BXkUQfr2shRcI&s",
+      "original": "https://tattooremovalportlandor.com/wp-content/uploads/2025/11/PRP-Microneedling-Cascade-medical-spa-oregon-Oregon.png",
+      "title": "Cascade Medical Spa and Tattoo Removal Center | Portland",
+      "source_name": "tattooremovalportlandor.com"
+    },
+    {
+      "source": "https://www.aurapdx.com/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9wdTjLByTZqykvY1uLNmsIOm1pz14MB0KiHxnhBnWn8NQuFb8ePuY4JM&s",
+      "original": "https://static.wixstatic.com/media/80a46a_aef580014ee147e8a7e5fae533925139~mv2.png/v1/fit/w_1080,h_496,q_90,enc_avif,quality_auto/80a46a_aef580014ee147e8a7e5fae533925139~mv2.png",
+      "title": "Best Med Spa in Portland | Botox & Lip Fillers | Aura Aesthetics",
+      "source_name": "www.aurapdx.com"
+    },
+    {
+      "source": "https://cosmetiqmedicine.com/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYt2x5tHECucpYM71YUDKF45G4bxpwjuKZBO-QRrZaTWjURrxyCROu_-c&s",
+      "original": "https://cosmetiqmedicine.com/wp-content/uploads/portland-med-spa-for-botox-filler-laser-glp1-weight-loss.png",
+      "title": "Portland Med Spa | Botox Fillers XERF GLP-1 Lasers",
+      "source_name": "cosmetiqmedicine.com"
+    },
+    {
+      "source": "https://tattooremovalportlandor.com/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiILAKEi8pllzOdyecrOoZ2z4RFJIeDJDe9QcsiCeqtrzx6Q53ZVx9Hpw&s",
+      "original": "https://tattooremovalportlandor.com/wp-content/uploads/2025/12/PRP-Hair-Restoration-Treatments-Portland-1024x1024.png",
+      "title": "Cascade Medical Spa and Tattoo Removal Center | Portland",
+      "source_name": "tattooremovalportlandor.com"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Med spa portland prices",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQntm7-g2xC8B1v8WuX4rTWPOnrWBwg:1786665605853&q=Med+spa+portland+prices&sa=X&ved=2ahUKEwigoJOG6J6WAxVQmLAFHdzlKyU4WhDVAnoECBsQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Med+spa+portland+prices&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Med spa portland reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQntm7-g2xC8B1v8WuX4rTWPOnrWBwg:1786665605853&q=Med+spa+portland+reviews&sa=X&ved=2ahUKEwigoJOG6J6WAxVQmLAFHdzlKyU4WhDVAnoECCAQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Med+spa+portland+reviews&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Best med spa Portland Oregon",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQntm7-g2xC8B1v8WuX4rTWPOnrWBwg:1786665605853&q=Best+med+spa+Portland+Oregon&sa=X&ved=2ahUKEwigoJOG6J6WAxVQmLAFHdzlKyU4WhDVAnoECBoQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Best+med+spa+Portland+Oregon&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "SkinSpirit Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQntm7-g2xC8B1v8WuX4rTWPOnrWBwg:1786665605853&q=SkinSpirit+Portland&sa=X&ved=2ahUKEwigoJOG6J6WAxVQmLAFHdzlKyU4WhDVAnoECB8QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=SkinSpirit+Portland&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Med spa Lake Oswego",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQntm7-g2xC8B1v8WuX4rTWPOnrWBwg:1786665605853&q=Med+spa+Lake+Oswego&sa=X&ved=2ahUKEwigoJOG6J6WAxVQmLAFHdzlKyU4WhDVAnoECB0QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Med+spa+Lake+Oswego&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Pearl MedSpa Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQntm7-g2xC8B1v8WuX4rTWPOnrWBwg:1786665605853&q=Pearl+MedSpa+Portland&sa=X&ved=2ahUKEwigoJOG6J6WAxVQmLAFHdzlKyU4WhDVAnoECCEQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Pearl+MedSpa+Portland&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Med spa near me",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQntm7-g2xC8B1v8WuX4rTWPOnrWBwg:1786665605853&q=Med+spa+near+me&sa=X&ved=2ahUKEwigoJOG6J6WAxVQmLAFHdzlKyU4WhDVAnoECB4QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Med+spa+near+me&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Medspa Beaverton",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQntm7-g2xC8B1v8WuX4rTWPOnrWBwg:1786665605853&q=Medspa+Beaverton&sa=X&ved=2ahUKEwigoJOG6J6WAxVQmLAFHdzlKyU4WhDVAnoECBwQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medspa+Beaverton&start=90"
+    }
+  ],
+  "dmca_messages": {
+    "title": "Notices about Filtered Results",
+    "messages": [
+      {
+        "content": "In order to show you the most relevant results, we have omitted some entries very similar to the 84 already displayed.If you like, you can repeat the search with the omitted results included.",
+        "highlighted_words": [
+          {
+            "link": "https://www.google.com/search?q=med+spa+portland&sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQntm7-g2xC8B1v8WuX4rTWPOnrWBwg:1786665605853&filter=0",
+            "text": "repeat the search with the omitted results included"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "search_metadata": {
+    "id": "6a7e5673079a2b5b85fe3518",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/qwLxe8StBekAhs3rVLbdFA/6a7e5673079a2b5b85fe3518.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/qwLxe8StBekAhs3rVLbdFA/6a7e5673079a2b5b85fe3518.json_with_pixel_position",
+    "created_at": "2026-08-13 23:42:43 UTC",
+    "processed_at": "2026-08-13 23:42:43 UTC",
+    "google_url": "https://www.google.com/search?q=skinpen+microneedling+beaverton&oq=skinpen+microneedling+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=20&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/qwLxe8StBekAhs3rVLbdFA/6a7e5673079a2b5b85fe3518.html",
+    "total_time_taken": 8.29
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "skinpen microneedling beaverton",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 20,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "skinpen microneedling beaverton",
+    "total_results": 172,
+    "page_number": 3,
+    "time_taken_displayed": 0.23,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "SkinPen® Microneedling With PRF in Portland & Lake ...",
+      "link": "https://burgessplasticsurgery.com/medspa/skinpen-microneedling-with-prf/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://burgessplasticsurgery.com/medspa/skinpen-microneedling-with-prf/&ved=2ahUKEwjCtNiY5J6WAxU1cvEDHWxBDhI4FBAWegQIFBAB",
+      "displayed_link": "https://burgessplasticsurgery.com › MedSpa",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAbFBMVEX____29vfq6ere3d_JyMrFxMW9vL7U09X5-fnX1tnj4-X7-vva2dsgHR8AAACsqq03Mzfs7Oy3triwrrGQjpCAfoBIRkkXExfR0NN4dnhgX2BcWlyioaM9Oj2XlpdraWtUUVUqJykRCQ8vLC7vdXyLAAAA2ElEQVR4AdWRBZbEIBAFG-h0DJdxn_vfcSGe9_YCU1Eo9AM_CeOigFWFiFQ3W9V2rOn7ppdKt5wLY3FxToIwPngGELWDTJU_I0xCSrlQHQTQVHv0kzzB-QKFdAUcZaNpWYuWULgs8nbvRyngYaEQrCjyRGTuDmb5vOZP83ihyzKdcgGvbivrBzmOeNLjJsx9lo-3IAEFP-_BTY0Y7_QNRmiWoG7zVuJHjO09TrLXYQnh9jZd30jDaJKoxRqfM_FGcomPfc-74PtMk4OXjstg439HNlAhg9_jD6GuCzrh9iX4AAAAAElFTkSuQmCC.png",
+      "snippet": "At In My Own Skin MedSpa, we offer SkinPen® Microneedling—a clinically proven treatment designed to stimulate your skin's own repair process, improving texture, ...",
+      "snippet_highlighted_words": [
+        "SkinPen® Microneedling"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "At In My Own Skin MedSpa, we offer SkinPen® Microneedling—a clinically proven treatment designed to stimulate your skin's own repair process, improving texture, ...",
+          "source_info_link": "https://burgessplasticsurgery.com/medspa/skinpen-microneedling-with-prf/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAbFBMVEX____29vfq6ere3d_JyMrFxMW9vL7U09X5-fnX1tnj4-X7-vva2dsgHR8AAACsqq03Mzfs7Oy3triwrrGQjpCAfoBIRkkXExfR0NN4dnhgX2BcWlyioaM9Oj2XlpdraWtUUVUqJykRCQ8vLC7vdXyLAAAA2ElEQVR4AdWRBZbEIBAFG-h0DJdxn_vfcSGe9_YCU1Eo9AM_CeOigFWFiFQ3W9V2rOn7ppdKt5wLY3FxToIwPngGELWDTJU_I0xCSrlQHQTQVHv0kzzB-QKFdAUcZaNpWYuWULgs8nbvRyngYaEQrCjyRGTuDmb5vOZP83ihyzKdcgGvbivrBzmOeNLjJsx9lo-3IAEFP-_BTY0Y7_QNRmiWoG7zVuJHjO09TrLXYQnh9jZd30jDaJKoxRqfM_FGcomPfc-74PtMk4OXjstg439HNlAhg9_jD6GuCzrh9iX4AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://burgessplasticsurgery.com/medspa/skinpen-microneedling-with-prf/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fburgessplasticsurgery.com%2Fmedspa%2Fskinpen-microneedling-with-prf%2F",
+      "source": "Burgess Plastic Surgery",
+      "read_more_link": "https://burgessplasticsurgery.com/medspa/skinpen-microneedling-with-prf/#:~:text=At%20In%20My%20Own%20Skin,texture%2C%20tone%2C%20and%20overall%20radiance."
+    },
+    {
+      "position": 2,
+      "title": "Microneedling Skinpen LP",
+      "link": "https://knottstdermatology.com/microneedling-skinpen-lp/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://knottstdermatology.com/microneedling-skinpen-lp/&ved=2ahUKEwjCtNiY5J6WAxU1cvEDHWxBDhI4FBAWegQIFxAB",
+      "displayed_link": "https://knottstdermatology.com › microneedling-skinpe...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAKlBMVEVHcExXZDxXZDxXZDtXZDxXZDxXZDxXZDxXYztXZDxXZDtXZDxWZDxXZDzBMv3gAAAADXRSTlMAfR2fLWyySOTKiVYMbWNd-QAAALRJREFUKJHVkQsOAyEIRAHF_9z_ugXWavcIJTGgD5RBor-yyqrKShS-xhmnNIgy0ZIGyCKSgl6XM1iK9MEeD5TIL_zclXo4aFyCFE73Q-3JnXxhmt8uGiR8PrDU0-IA9Gwc9rv10osNdiD_0GQUvGGj8qbLcb9vvmlUz9PtpVvujOOt81Ds2pjNhodiq8KgOz6X4NT6c6tY9ivetiVPdQE2qG6qRdgTJYvY2kFENjnmO7F_sQ_8TQXYJ7E3sQAAAABJRU5ErkJggg.png",
+      "snippet": "At Knott Street, we now offer SkinPen treatments as it is the first microneedling device cleared by the U.S. Food and Drug Administration, clinically proven ...",
+      "snippet_highlighted_words": [
+        "SkinPen treatments"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "At Knott Street, we now offer SkinPen treatments as it is the first microneedling device cleared by the U.S. Food and Drug Administration, clinically proven ...",
+          "source_info_link": "https://knottstdermatology.com/microneedling-skinpen-lp/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAKlBMVEVHcExXZDxXZDxXZDtXZDxXZDxXZDxXZDxXYztXZDxXZDtXZDxWZDxXZDzBMv3gAAAADXRSTlMAfR2fLWyySOTKiVYMbWNd-QAAALRJREFUKJHVkQsOAyEIRAHF_9z_ugXWavcIJTGgD5RBor-yyqrKShS-xhmnNIgy0ZIGyCKSgl6XM1iK9MEeD5TIL_zclXo4aFyCFE73Q-3JnXxhmt8uGiR8PrDU0-IA9Gwc9rv10osNdiD_0GQUvGGj8qbLcb9vvmlUz9PtpVvujOOt81Ds2pjNhodiq8KgOz6X4NT6c6tY9ivetiVPdQE2qG6qRdgTJYvY2kFENjnmO7F_sQ_8TQXYJ7E3sQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://knottstdermatology.com/microneedling-skinpen-lp/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fknottstdermatology.com%2Fmicroneedling-skinpen-lp%2F",
+      "source": "Knott Street Dermatology",
+      "read_more_link": "https://knottstdermatology.com/microneedling-skinpen-lp/#:~:text=At%20Knott%20Street%2C%20we%20now,effectively%20treat%20facial%20acne%20scars."
+    },
+    {
+      "position": 3,
+      "title": "SkinPen® Microneedling Portland",
+      "link": "https://www.allengabrielmd.com/non-surgical/skin-pen-microneedling/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.allengabrielmd.com/non-surgical/skin-pen-microneedling/&ved=2ahUKEwjCtNiY5J6WAxU1cvEDHWxBDhI4FBAWegQIHhAB",
+      "displayed_link": "https://www.allengabrielmd.com › non-surgical › skin-pe...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAXCAMAAABd273TAAAAP1BMVEVHcEz-_v79_f39_f39_f39_f3-_v7-_v7____9_f39_f3-_v7-_v7-_v7-_v7-_v77-_v-_v7-_v79_f3-_v6ubx6VAAAAFXRSTlMAQSA3XkuXi2sKKf_vpMnaBFK4FH3Um8CxAAAA6UlEQVR4AX3PBRIDIRBE0Y-sQK8v9z9roDJxeeXQY7xyHv77Hwjxe4euH4aRKlqXcQjOJciYXtKUwNHMUovHeV7ArJIWumz_2qiyHoFRld9oBmmy1xVMmCTt0CVSkOyDA3P6oqpwDiVn3Vs7TEdSc9rGC2zbxkMHh6rBFl7YQo5TbxlSgCDZcsVG1ORkCedCyNN9RrHAIc33CXZppNGKzdJTAFW9_VAlVYEqn9eY2vATmJWxtUc4_eETjatbEYF9Wnzu5_MaSNUGZvd2WAJmqdBs3A0Y26Ln1Rl55ifxKm682jMvHPx38uECfb8KbBhoAncAAAAASUVORK5CYII.png",
+      "snippet": "SkinPen is the first microneedling device to be cleared by the FDA, and it is highly regarded by top dermatologists, aestheticians, and skincare experts.",
+      "snippet_highlighted_words": [
+        "SkinPen is the first microneedling device to be cleared by the FDA"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "SkinPen is the first microneedling device to be cleared by the FDA, and it is highly regarded by top dermatologists, aestheticians, and skincare experts.",
+          "source_info_link": "https://www.allengabrielmd.com/non-surgical/skin-pen-microneedling/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAXCAMAAABd273TAAAAP1BMVEVHcEz-_v79_f39_f39_f39_f3-_v7-_v7____9_f39_f3-_v7-_v7-_v7-_v7-_v77-_v-_v7-_v79_f3-_v6ubx6VAAAAFXRSTlMAQSA3XkuXi2sKKf_vpMnaBFK4FH3Um8CxAAAA6UlEQVR4AX3PBRIDIRBE0Y-sQK8v9z9roDJxeeXQY7xyHv77Hwjxe4euH4aRKlqXcQjOJciYXtKUwNHMUovHeV7ArJIWumz_2qiyHoFRld9oBmmy1xVMmCTt0CVSkOyDA3P6oqpwDiVn3Vs7TEdSc9rGC2zbxkMHh6rBFl7YQo5TbxlSgCDZcsVG1ORkCedCyNN9RrHAIc33CXZppNGKzdJTAFW9_VAlVYEqn9eY2vATmJWxtUc4_eETjatbEYF9Wnzu5_MaSNUGZvd2WAJmqdBs3A0Y26Ln1Rl55ifxKm682jMvHPx38uECfb8KbBhoAncAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.allengabrielmd.com/non-surgical/skin-pen-microneedling/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.allengabrielmd.com%2Fnon-surgical%2Fskin-pen-microneedling%2F",
+      "source": "AG Aesthetic Center"
+    },
+    {
+      "position": 4,
+      "title": "The Best Microneedling Services in Portland & Beaverton",
+      "link": "https://www.balmpdx.com/treatment-pages/microneedling-in-portland-beaverton-copy",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.balmpdx.com/treatment-pages/microneedling-in-portland-beaverton-copy&ved=2ahUKEwjCtNiY5J6WAxU1cvEDHWxBDhI4FBAWegQIHRAB",
+      "displayed_link": "https://www.balmpdx.com › treatment-pages › microne...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAM1BMVEVHcEz5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8y2YXZ6AAAAEXRSTlMAC1ehyOjYN_8sth31RH1pjOpJHWMAAADvSURBVHgBXdIHkoQwEATBli9Ahv-_9mIxE8MlngZ5mRBTLjWnGPRfy5C08ZObPnagKm2Ry-6iowPERha3fljGRQlUeLxp56f8AlVeVt9PFp8w_7LBLYVvyJDscW5Q1DHVWgNrwC6cQ8vCCLPhTO08YoQ2cXZVH6riVBUXZuEVH_52r3-KVcar2rHWZvGxa2LhmH2dYKY2HuehrhYaZpO1KClW4eotkqLNQkYn2wkwToiykaerkBJjAlmF6hcCIQEcA7qmLYXxNLc987Q0YEg-7Ur0sFgjWfZzFIBkzSuHvNWBkipAX_qvnblDz2fT6w9e6RMCvCWGaQAAAABJRU5ErkJggg.png",
+      "snippet": "Our facial microneedling service focuses on improving skin texture by reducing pore size, smoothing fine lines, and minimizing scars, all while stimulating ...",
+      "snippet_highlighted_words": [
+        "improving skin texture by reducing pore size, smoothing fine lines, and minimizing scars"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Our facial microneedling service focuses on improving skin texture by reducing pore size, smoothing fine lines, and minimizing scars, all while stimulating ...",
+          "source_info_link": "https://www.balmpdx.com/treatment-pages/microneedling-in-portland-beaverton-copy",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAM1BMVEVHcEz5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8y2YXZ6AAAAEXRSTlMAC1ehyOjYN_8sth31RH1pjOpJHWMAAADvSURBVHgBXdIHkoQwEATBli9Ahv-_9mIxE8MlngZ5mRBTLjWnGPRfy5C08ZObPnagKm2Ry-6iowPERha3fljGRQlUeLxp56f8AlVeVt9PFp8w_7LBLYVvyJDscW5Q1DHVWgNrwC6cQ8vCCLPhTO08YoQ2cXZVH6riVBUXZuEVH_52r3-KVcar2rHWZvGxa2LhmH2dYKY2HuehrhYaZpO1KClW4eotkqLNQkYn2wkwToiykaerkBJjAlmF6hcCIQEcA7qmLYXxNLc987Q0YEg-7Ur0sFgjWfZzFIBkzSuHvNWBkipAX_qvnblDz2fT6w9e6RMCvCWGaQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.balmpdx.com/treatment-pages/microneedling-in-portland-beaverton-copy&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.balmpdx.com%2Ftreatment-pages%2Fmicroneedling-in-portland-beaverton-copy",
+      "source": "Balm PDX",
+      "read_more_link": "https://www.balmpdx.com/treatment-pages/microneedling-in-portland-beaverton-copy#:~:text=Our%20facial%20microneedling%20service%20focuses,minimizing%20scars%2C%20all%20while%20stimulating"
+    },
+    {
+      "position": 5,
+      "title": "SkinPen Microneedling McMinnville OR | Collagen Induction",
+      "link": "https://www.mcaestheticsclinic.com/skinpen",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.mcaestheticsclinic.com/skinpen&ved=2ahUKEwjCtNiY5J6WAxU1cvEDHWxBDhI4FBAWegQIIhAB",
+      "displayed_link": "https://www.mcaestheticsclinic.com › skinpen",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAQlBMVEVHcEwcQlkuVGYuVGa7ycsuVGYuVGYuVGYtVGW5xcm5xcm5xckuVGYuVGYuVGa5xsm5xcm5xckuVGa5xcm6xckuVGYTFhfBAAAAFnRSTlMAC2wZGeT9hUdjonQ3yydXZDBcNjusTavFxgAAAMZJREFUeAGNzwGPgyAMhuGvgKWbtd51x___qzcIcZlgtjcmEh7bRHwThXic-7GXUsLC6GWWetG73dcVum19zlj29b53_PkFIOCM-nawAI8DHw2tXlpGw78TwpkoY4IkAApXm05WDbicJItXGDah6MVGRCyMmiwTdHa0dIIbE3ojMuMaF444OmPhcI127A0jwnlBMxux_WnJIYxrhyZobcMZSU2VxFVVTC2-oQSPJs-8fkHhfZLaA1A70QtvexraOyKtkxI-9A87Dwxn9n1zxAAAAABJRU5ErkJggg.png",
+      "snippet": "FDA-cleared SkinPen microneedling in McMinnville, OR. Collagen induction therapy that smooths acne scars, fine lines & texture with little downtime.",
+      "snippet_highlighted_words": [
+        "FDA-cleared SkinPen microneedling in McMinnville, OR"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "FDA-cleared SkinPen microneedling in McMinnville, OR. Collagen induction therapy that smooths acne scars, fine lines & texture with little downtime.",
+          "source_info_link": "https://www.mcaestheticsclinic.com/skinpen",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAQlBMVEVHcEwcQlkuVGYuVGa7ycsuVGYuVGYuVGYtVGW5xcm5xcm5xckuVGYuVGYuVGa5xsm5xcm5xckuVGa5xcm6xckuVGYTFhfBAAAAFnRSTlMAC2wZGeT9hUdjonQ3yydXZDBcNjusTavFxgAAAMZJREFUeAGNzwGPgyAMhuGvgKWbtd51x___qzcIcZlgtjcmEh7bRHwThXic-7GXUsLC6GWWetG73dcVum19zlj29b53_PkFIOCM-nawAI8DHw2tXlpGw78TwpkoY4IkAApXm05WDbicJItXGDah6MVGRCyMmiwTdHa0dIIbE3ojMuMaF444OmPhcI127A0jwnlBMxux_WnJIYxrhyZobcMZSU2VxFVVTC2-oQSPJs-8fkHhfZLaA1A70QtvexraOyKtkxI-9A87Dwxn9n1zxAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.mcaestheticsclinic.com/skinpen&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.mcaestheticsclinic.com%2Fskinpen",
+      "source": "mcaestheticsclinic.com"
+    },
+    {
+      "position": 6,
+      "title": "Microneedling with SkinPen in Lake Oswego, OR",
+      "link": "https://beampdx.com/microneedling-skinpen/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://beampdx.com/microneedling-skinpen/&ved=2ahUKEwjCtNiY5J6WAxU1cvEDHWxBDhI4FBAWegQIIRAB",
+      "displayed_link": "https://beampdx.com › microneedling-skinpen",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAKlBMVEVHcEz9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHRQhe8RAAAADXRSTlMAIxhQrMlCeIg2B5ZoSbGawwAAAPVJREFUeAFjwASMioJAIKQA5ZqEGZsXG6c6Q7kNohM4J3AGckB4HAs2pGhOcuPmagBzdbgXdB7xmcG14RCYu6GRRYFrAZODBDeIxzZn4gYQzS15MgGkdbI5xIxiS5DmY8cTGNhOFgCV1eQAuTs2AVkJB4Es7W6glmiQ_sMHQMq3bmDQLQBxDYxBXPZLDJ4MYK432LQUKDfzCJg7BaKY08Ycqpg7AsRQAruodQMDF8gihgSeCSCLFkCcwTCBoQDqDI5kmCPNNqB6wQDswSaIBzW4Ub1_EBY4UzQneXIzbIAFXQLnBLZAjgUoAesDC3ZBcLALYEYIAPodRHs_lBz2AAAAAElFTkSuQmCC.png",
+      "snippet": "Stimulate collagen & smooth skin with SkinPen microneedling at Beam Aesthetics in Lake Oswego. Improve texture, scars & fine lines naturally.",
+      "snippet_highlighted_words": [
+        "SkinPen microneedling at Beam Aesthetics in Lake Oswego"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Stimulate collagen & smooth skin with SkinPen microneedling at Beam Aesthetics in Lake Oswego. Improve texture, scars & fine lines naturally.",
+          "source_info_link": "https://beampdx.com/microneedling-skinpen/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAKlBMVEVHcEz9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHRQhe8RAAAADXRSTlMAIxhQrMlCeIg2B5ZoSbGawwAAAPVJREFUeAFjwASMioJAIKQA5ZqEGZsXG6c6Q7kNohM4J3AGckB4HAs2pGhOcuPmagBzdbgXdB7xmcG14RCYu6GRRYFrAZODBDeIxzZn4gYQzS15MgGkdbI5xIxiS5DmY8cTGNhOFgCV1eQAuTs2AVkJB4Es7W6glmiQ_sMHQMq3bmDQLQBxDYxBXPZLDJ4MYK432LQUKDfzCJg7BaKY08Ycqpg7AsRQAruodQMDF8gihgSeCSCLFkCcwTCBoQDqDI5kmCPNNqB6wQDswSaIBzW4Ub1_EBY4UzQneXIzbIAFXQLnBLZAjgUoAesDC3ZBcLALYEYIAPodRHs_lBz2AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://beampdx.com/microneedling-skinpen/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fbeampdx.com%2Fmicroneedling-skinpen%2F",
+      "source": "Beam Aesthetics"
+    },
+    {
+      "position": 7,
+      "title": "Find Best Skin Care Near Me In Beaverton, OR",
+      "link": "https://www.vagaro.com/listings/skin-care/beaverton--or",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.vagaro.com/listings/skin-care/beaverton--or&ved=2ahUKEwjCtNiY5J6WAxU1cvEDHWxBDhI4FBAWegQIGxAB",
+      "displayed_link": "https://www.vagaro.com › listings › beaverton--or",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAVFBMVEVHcEz________ks7P_______________________-_NDbYjo3OZGTMb3Dw1dXITk7--vrfpaX57u7GVljBPj_sx8fdmpn25OTnvb779PTXfXvz3N0Jw5ODAAAACnRSTlMA6f__68HoS7C7LsyGbgAAAPdJREFUKJF9k9mShCAMRfEy3dIsiiiL-v__ORLUcejSPESSk7UqMsZYKxpU0oiWkXxqUuT1wIDPVvOOAS0T91CwMgtfVDx8US3c5scPI3vRPMiusE4GrjU9CfqeFIVjTFnxE4aQtRmoASUN6oTFsU4OcFP3F0jQ9j5_1BaultJ3PiFSbpqzYs4-Wu4Qmpfye98RV7jKnGE1TTwfW-2Q-sHSGlAG_6GT67YATR1lrGAGrpQzATXc1qHS8NP8BeFl7_w2bJ_wDWFGGGmPNSq4ymhnd6xRQQwT51O4ONj7YiRj0sVsns_k8cDuT_PpcF_l5Fvxrkn5HX4Bh5QOdOCYk4sAAAAASUVORK5CYII.png",
+      "snippet": "View the top locations where Skin Care is offered by Vagaro's businesses and find services offered near you.",
+      "snippet_highlighted_words": [
+        "Skin Care is offered by Vagaro's businesses"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "View the top locations where Skin Care is offered by Vagaro's businesses and find services offered near you.",
+          "source_info_link": "https://www.vagaro.com/listings/skin-care/beaverton--or",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAVFBMVEVHcEz________ks7P_______________________-_NDbYjo3OZGTMb3Dw1dXITk7--vrfpaX57u7GVljBPj_sx8fdmpn25OTnvb779PTXfXvz3N0Jw5ODAAAACnRSTlMA6f__68HoS7C7LsyGbgAAAPdJREFUKJF9k9mShCAMRfEy3dIsiiiL-v__ORLUcejSPESSk7UqMsZYKxpU0oiWkXxqUuT1wIDPVvOOAS0T91CwMgtfVDx8US3c5scPI3vRPMiusE4GrjU9CfqeFIVjTFnxE4aQtRmoASUN6oTFsU4OcFP3F0jQ9j5_1BaultJ3PiFSbpqzYs4-Wu4Qmpfye98RV7jKnGE1TTwfW-2Q-sHSGlAG_6GT67YATR1lrGAGrpQzATXc1qHS8NP8BeFl7_w2bJ_wDWFGGGmPNSq4ymhnd6xRQQwT51O4ONj7YiRj0sVsns_k8cDuT_PpcF_l5Fvxrkn5HX4Bh5QOdOCYk4sAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.vagaro.com/listings/skin-care/beaverton--or&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.vagaro.com%2Flistings%2Fskin-care%2Fbeaverton--or",
+      "source": "Vagaro"
+    },
+    {
+      "position": 8,
+      "title": "Microneedling with SkinPen: Real Treatment, Benefits & ...",
+      "link": "https://www.youtube.com/shorts/UPjympC_7I0",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.youtube.com/shorts/UPjympC_7I0&ved=2ahUKEwjCtNiY5J6WAxU1cvEDHWxBDhI4FBAWegQIHxAB",
+      "displayed_link": "1.4K+ views · 8 months ago",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "Experience a real SkinPen microneedling treatment at Cascade Medical Spa and Tattoo Removal Center in Portland, OR.",
+      "snippet_highlighted_words": [
+        "SkinPen microneedling treatment"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Experience a real SkinPen microneedling treatment at Cascade Medical Spa and Tattoo Removal Center in Portland, OR.",
+          "source_info_link": "https://www.youtube.com/shorts/UPjympC_7I0",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.youtube.com/shorts/UPjympC_7I0&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.youtube.com%2Fshorts%2FUPjympC_7I0",
+      "source": "YouTube · Cascade Medical Spa & Tattoo Removal Center"
+    },
+    {
+      "position": 9,
+      "title": "Microneedling for Clackamas & Portland, OR",
+      "link": "https://www.revianceportland.com/medical-spa/skin-rejuvenation/microneedling/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.revianceportland.com/medical-spa/skin-rejuvenation/microneedling/&ved=2ahUKEwjCtNiY5J6WAxU1cvEDHWxBDhI4FBAWegQIHBAB",
+      "displayed_link": "https://www.revianceportland.com › skin-rejuvenation",
+      "favicon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OkMBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3LTc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3NzU3Nzc3Nzc3Ny03Ny4tN__AABEIACAAIAMBIgACEQEDEQH_xAAWAAEBAQAAAAAAAAAAAAAAAAAFBgT_xAAuEAABAwMDAgQEBwAAAAAAAAABAgMEBQYRACExE1ESQWFxIoKy8AcUIzJCRIH_xAAXAQADAQAAAAAAAAAAAAAAAAABAgUD_8QAIBEAAQIGAwEAAAAAAAAAAAAAAQAhAgMRIlGBYXHBEv_aAAwDAQACEQMRAD8A02w807WYsWQwy8y-4EKDiMnfseRpC4J8WmVuTDZpEBTLKgPjQrxHYHnPrqetN3NzUwZ5kJ1ovp3F21IZ4Wn6E6oF49KQGlV58TtQpkCfbxrdFQpnpHEiOVFQT3wT2yD7alet66cptQFMsCf1tl1F8tR0n-Q8ICle3I99SXW9dGCrhLNAYjC1WgpSbspKVgpP5lOx01fFeVGu2cwunU19LK0AF6MCpQ8KTurnz1PWC6VXLBcfktMxI7ocdW88lCUgAkcnuPLW_wDEJ5AuSbOjiBMhvFCkPNupWf2gEHBzyD5aU0MzS0FRKbKavOG1W6NFueiZMRtkMvxh_Wx2HkBnB_w6g-trfQ7qcpyyw2pyJEfV-v0PiyOM-E7HS1Yo8GMy1IokulVRhY3AfQ04j5FHf720YbWKEQ-7gO1__9k.jpeg",
+      "snippet": "Unlock a healthier, more radiant complexion with SkinPen microneedling today by requesting a consultation online or calling (503) 953-1230. Back to Top ...",
+      "snippet_highlighted_words": [
+        "503) 953-1230"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Unlock a healthier, more radiant complexion with SkinPen microneedling today by requesting a consultation online or calling (503) 953-1230. Back to Top ...",
+          "source_info_link": "https://www.revianceportland.com/medical-spa/skin-rejuvenation/microneedling/",
+          "icon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OkMBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3LTc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3NzU3Nzc3Nzc3Ny03Ny4tN__AABEIACAAIAMBIgACEQEDEQH_xAAWAAEBAQAAAAAAAAAAAAAAAAAFBgT_xAAuEAABAwMDAgQEBwAAAAAAAAABAgMEBQYRACExE1ESQWFxIoKy8AcUIzJCRIH_xAAXAQADAQAAAAAAAAAAAAAAAAABAgUD_8QAIBEAAQIGAwEAAAAAAAAAAAAAAQAhAgMRIlGBYXHBEv_aAAwDAQACEQMRAD8A02w807WYsWQwy8y-4EKDiMnfseRpC4J8WmVuTDZpEBTLKgPjQrxHYHnPrqetN3NzUwZ5kJ1ovp3F21IZ4Wn6E6oF49KQGlV58TtQpkCfbxrdFQpnpHEiOVFQT3wT2yD7alet66cptQFMsCf1tl1F8tR0n-Q8ICle3I99SXW9dGCrhLNAYjC1WgpSbspKVgpP5lOx01fFeVGu2cwunU19LK0AF6MCpQ8KTurnz1PWC6VXLBcfktMxI7ocdW88lCUgAkcnuPLW_wDEJ5AuSbOjiBMhvFCkPNupWf2gEHBzyD5aU0MzS0FRKbKavOG1W6NFueiZMRtkMvxh_Wx2HkBnB_w6g-trfQ7qcpyyw2pyJEfV-v0PiyOM-E7HS1Yo8GMy1IokulVRhY3AfQ04j5FHf720YbWKEQ-7gO1__9k.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.revianceportland.com/medical-spa/skin-rejuvenation/microneedling/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.revianceportland.com%2Fmedical-spa%2Fskin-rejuvenation%2Fmicroneedling%2F",
+      "source": "Réviance® Plastic Surgery & Aesthetic Center",
+      "read_more_link": "https://www.revianceportland.com/medical-spa/skin-rejuvenation/microneedling/#:~:text=Get%20the%20Latest%20News%20%26"
+    },
+    {
+      "position": 10,
+      "title": "SkinPen Microneedling Bend OR | Natural Collagen ...",
+      "link": "https://centraloregonaesthetics.com/skinpen-microneedling/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://centraloregonaesthetics.com/skinpen-microneedling/&ved=2ahUKEwjCtNiY5J6WAxU1cvEDHWxBDhI4FBAWegQIIxAB",
+      "displayed_link": "https://centraloregonaesthetics.com › skinpen-micronee...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAJFBMVEVHcEyvjUC3jDGxjDywjTyvjEGyjTizjy6ujju0jTO3jC6tjEZ1o_vAAAAADHRSTlMAOmuqm0dawiKH5wxWl8wBAAAAuElEQVR4AWMAASElIFBkgAETENcZzjUFESK4uelGyFwWx5YJSFxhFMWGU1H1qqFy24UUG5CNWrXKANmordGGSEZNY2CIRDU5BNko7g0VSFwmy8kKyG6WWojiBZGpcO5uINfIa9ViDwhXlMEtsmRKYnJVApi7TW1mcgKbgwhjNUwv2w5uoMlpcIuUGoBGhcG4EP9OhHLNjYuNzYsZJ0C5HaaNgoISkRtg7miW3rBDMoEBDpKU1AJANADxASjx79QrzgAAAABJRU5ErkJggg.png",
+      "snippet": "SkinPen microneedling in Bend, OR at Central Oregon Aesthetics helps rejuvenate skin texture, reduce fine lines, and enhance radiance. Book your treatment.",
+      "snippet_highlighted_words": [
+        "SkinPen microneedling in Bend, OR at Central Oregon Aesthetics"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "SkinPen microneedling in Bend, OR at Central Oregon Aesthetics helps rejuvenate skin texture, reduce fine lines, and enhance radiance. Book your treatment.",
+          "source_info_link": "https://centraloregonaesthetics.com/skinpen-microneedling/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAJFBMVEVHcEyvjUC3jDGxjDywjTyvjEGyjTizjy6ujju0jTO3jC6tjEZ1o_vAAAAADHRSTlMAOmuqm0dawiKH5wxWl8wBAAAAuElEQVR4AWMAASElIFBkgAETENcZzjUFESK4uelGyFwWx5YJSFxhFMWGU1H1qqFy24UUG5CNWrXKANmordGGSEZNY2CIRDU5BNko7g0VSFwmy8kKyG6WWojiBZGpcO5uINfIa9ViDwhXlMEtsmRKYnJVApi7TW1mcgKbgwhjNUwv2w5uoMlpcIuUGoBGhcG4EP9OhHLNjYuNzYsZJ0C5HaaNgoISkRtg7miW3rBDMoEBDpKU1AJANADxASjx79QrzgAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://centraloregonaesthetics.com/skinpen-microneedling/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcentraloregonaesthetics.com%2Fskinpen-microneedling%2F",
+      "source": "Central Oregon Aesthetics"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Skinpen microneedling beaverton reddit",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntAkqvlErOBArA7Z3JDIaHZhVpgTA:1786664570991&q=Skinpen+microneedling+beaverton+reddit&sa=X&ved=2ahUKEwjCtNiY5J6WAxU1cvEDHWxBDhI4FBDVAnoECCAQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Skinpen+microneedling+beaverton+reddit&start=20"
+    },
+    {
+      "block_position": 1,
+      "query": "Skinpen microneedling beaverton oregon prices",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntAkqvlErOBArA7Z3JDIaHZhVpgTA:1786664570991&q=Skinpen+microneedling+beaverton+oregon+prices&sa=X&ved=2ahUKEwjCtNiY5J6WAxU1cvEDHWxBDhI4FBDVAnoECDoQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Skinpen+microneedling+beaverton+oregon+prices&start=20"
+    },
+    {
+      "block_position": 1,
+      "query": "Best microneedling Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntAkqvlErOBArA7Z3JDIaHZhVpgTA:1786664570991&q=Best+microneedling+Portland&sa=X&ved=2ahUKEwjCtNiY5J6WAxU1cvEDHWxBDhI4FBDVAnoECDgQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Best+microneedling+Portland&start=20"
+    },
+    {
+      "block_position": 1,
+      "query": "Microneedling Portland cost",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntAkqvlErOBArA7Z3JDIaHZhVpgTA:1786664570991&q=Microneedling+Portland+cost&sa=X&ved=2ahUKEwjCtNiY5J6WAxU1cvEDHWxBDhI4FBDVAnoECDQQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Microneedling+Portland+cost&start=20"
+    },
+    {
+      "block_position": 1,
+      "query": "Microneedling Portland reddit",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntAkqvlErOBArA7Z3JDIaHZhVpgTA:1786664570991&q=Microneedling+Portland+reddit&sa=X&ved=2ahUKEwjCtNiY5J6WAxU1cvEDHWxBDhI4FBDVAnoECDEQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Microneedling+Portland+reddit&start=20"
+    },
+    {
+      "block_position": 1,
+      "query": "Microneedling before and after",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntAkqvlErOBArA7Z3JDIaHZhVpgTA:1786664570991&q=Microneedling+before+and+after&sa=X&ved=2ahUKEwjCtNiY5J6WAxU1cvEDHWxBDhI4FBDVAnoECCsQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Microneedling+before+and+after&start=20"
+    },
+    {
+      "block_position": 1,
+      "query": "Microneedling near me",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntAkqvlErOBArA7Z3JDIaHZhVpgTA:1786664570991&q=Microneedling+near+me&sa=X&ved=2ahUKEwjCtNiY5J6WAxU1cvEDHWxBDhI4FBDVAnoECCUQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Microneedling+near+me&start=20"
+    },
+    {
+      "block_position": 1,
+      "query": "Celebrity tan beaverton",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntAkqvlErOBArA7Z3JDIaHZhVpgTA:1786664570991&q=Celebrity+tan+beaverton&sa=X&ved=2ahUKEwjCtNiY5J6WAxU1cvEDHWxBDhI4FBDVAnoECCQQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Celebrity+tan+beaverton&start=20"
+    }
+  ],
+  "pagination": {
+    "current": 3,
+    "next": "https://www.google.com/search?q=skinpen+microneedling+beaverton&oq=skinpen+microneedling+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=30&sourceid=chrome&ie=UTF-8",
+    "previous": "https://www.google.com/search?q=skinpen+microneedling+beaverton&oq=skinpen+microneedling+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "1": "https://www.google.com/search?q=skinpen+microneedling+beaverton&oq=skinpen+microneedling+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+      "2": "https://www.google.com/search?q=skinpen+microneedling+beaverton&oq=skinpen+microneedling+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+      "4": "https://www.google.com/search?q=skinpen+microneedling+beaverton&oq=skinpen+microneedling+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=30&sourceid=chrome&ie=UTF-8",
+      "5": "https://www.google.com/search?q=skinpen+microneedling+beaverton&oq=skinpen+microneedling+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 3,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+beaverton&start=10",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+beaverton&start=10",
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+beaverton&start=30",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+beaverton&start=30",
+    "other_pages": {
+      "1": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+beaverton&start=20",
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+beaverton&start=10",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+beaverton&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+beaverton&start=40"
+    }
+  }
+}

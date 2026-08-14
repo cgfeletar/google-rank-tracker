@@ -1,0 +1,381 @@
+{
+  "search_metadata": {
+    "id": "6a7e5c19bca7e5936b2418cc",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/KXSE4WDS3F3TSAKJkwEUjg/6a7e5c19bca7e5936b2418cc.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/KXSE4WDS3F3TSAKJkwEUjg/6a7e5c19bca7e5936b2418cc.json_with_pixel_position",
+    "created_at": "2026-08-14 00:06:49 UTC",
+    "processed_at": "2026-08-14 00:06:49 UTC",
+    "google_url": "https://www.google.com/search?q=broadband+light+portland&oq=broadband+light+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=80&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/KXSE4WDS3F3TSAKJkwEUjg/6a7e5c19bca7e5936b2418cc.html",
+    "total_time_taken": 14.07
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "broadband light portland",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 80,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "broadband light portland",
+    "total_results": 125,
+    "page_number": 9,
+    "time_taken_displayed": 0.36,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "The MOXI laser + Broadband Light combo is . My skin ...",
+      "link": "https://www.instagram.com/reel/DRug2f-lbZ5/?hl=en",
+      "displayed_link": "310+ likes · 8 months ago",
+      "thumbnail": "https://serpapi.com/searches/6a7e5c19bca7e5936b2418cc/images/whaFeColyCM1IilPycjqnqPMVfV9xSg49rdlXcPWUW8.jpeg",
+      "favicon": "https://serpapi.com/searches/6a7e5c19bca7e5936b2418cc/images/whaFeColyCM1IilPycjqngvxUklj7kIYZDNUvfaBlnE.png",
+      "snippet": "BBL (BroadBand Light): – Reduces facial redness, rosacea, and broken capillaries – Corrects brown spots caused by sun damage and aging – ...",
+      "duration": "0:19",
+      "about_this_result": {
+        "source": {
+          "description": "BBL (BroadBand Light): – Reduces facial redness, rosacea, and broken capillaries – Corrects brown spots caused by sun damage and aging – ...",
+          "icon": "https://serpapi.com/searches/6a7e5c19bca7e5936b2418cc/images/whaFeColyCM1IilPycjqnhIpZng0x3YKsSc2Knk_gJd8keIGfivTLNGHylOVV1Zq.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.instagram.com/reel/DRug2f-lbZ5/?hl=en&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.instagram.com%2Freel%2FDRug2f-lbZ5%2F%3Fhl%3Den",
+      "source": "Instagram · juliamoralesclark"
+    },
+    {
+      "position": 2,
+      "title": "Laser Skin Solutions - Portland in Portland - Medical spa",
+      "link": "https://www.atly.com/location/Laser-Skin-Solutions---Portland",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.atly.com/location/Laser-Skin-Solutions---Portland&ved=2ahUKEwiw9YbN6Z6WAxXIM9AFHbbXBlM4UBAWegQIFRAB",
+      "displayed_link": "https://www.atly.com › location › Laser-Skin-Solutions--...",
+      "favicon": "https://serpapi.com/searches/6a7e5c19bca7e5936b2418cc/images/whaFeColyCM1IilPycjqnjoycg6mEfbhyMQrsZthfOw.png",
+      "snippet": "Medical spa offers a clean, modern space with a calm and inviting atmosphere. The environment feels professional and comfortable, supporting a relaxing ...",
+      "about_this_result": {
+        "source": {
+          "description": "Medical spa offers a clean, modern space with a calm and inviting atmosphere. The environment feels professional and comfortable, supporting a relaxing ...",
+          "source_info_link": "https://www.atly.com/location/Laser-Skin-Solutions---Portland",
+          "icon": "https://serpapi.com/searches/6a7e5c19bca7e5936b2418cc/images/whaFeColyCM1IilPycjqnhLrdCPJ7FCsUlre5WwohVRTVYutV9B1drmK7rVNyW6F.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.atly.com/location/Laser-Skin-Solutions---Portland&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.atly.com%2Flocation%2FLaser-Skin-Solutions---Portland",
+      "source": "Atly",
+      "read_more_link": "https://www.atly.com/location/Laser-Skin-Solutions---Portland#:~:text=Medical%20spa%20offers%20a%20clean%2C,comfortable%2C%20supporting%20a%20relaxing%20experience."
+    },
+    {
+      "position": 3,
+      "title": "Laser Skin Solutions - Portland",
+      "link": "https://www.realself.com/practices/laser-skin-solutions-portland-portland-oregon",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.realself.com/practices/laser-skin-solutions-portland-portland-oregon&ved=2ahUKEwiw9YbN6Z6WAxXIM9AFHbbXBlM4UBAWegQIHBAB",
+      "displayed_link": "https://www.realself.com › ... › Oregon › Portland",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAeGBg0Kytra2tFRUVfX195eXlTU1P____BwcGRkZH5-fmrq6vs7OxtOTfT09PS0tLmd3P_i4b_h4KlVlPPz89DYIn5AAAACnRSTlMAQKre9v_BwuD3RZH6pQAAAK9JREFUeAF9k0UChDAQBANL4-7-_2duJydsppBIxcUQz_8FuBH8fM84QnwSWhdBIGKbEPGML0vfxLKMTSLLxEDByTTLgLwAKav6IaumqdumqWyEdE9ZMLO1v54Fv2rmAwshrfCUJcoClG0BfEjLyHbHSpDorB4ECRTUwJS-ZDYXwEK5blv2lKxkmbHt-_GUlbMnbjW5fCkcWZ4zdutTQt0yfbPVY6IeMPVo6odauQ5_Ln4VrxseWq8AAAAASUVORK5CYII.png",
+      "snippet": "Explore Non-Ablative Alternatives: Discuss gentler options—such as LED light therapy, targeted hydration protocols, or very mild superficial peels—rather ...",
+      "snippet_highlighted_words": [
+        "light"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Explore Non-Ablative Alternatives: Discuss gentler options—such as LED light therapy, targeted hydration protocols, or very mild superficial peels—rather ...",
+          "source_info_link": "https://www.realself.com/practices/laser-skin-solutions-portland-portland-oregon",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAeGBg0Kytra2tFRUVfX195eXlTU1P____BwcGRkZH5-fmrq6vs7OxtOTfT09PS0tLmd3P_i4b_h4KlVlPPz89DYIn5AAAACnRSTlMAQKre9v_BwuD3RZH6pQAAAK9JREFUeAF9k0UChDAQBANL4-7-_2duJydsppBIxcUQz_8FuBH8fM84QnwSWhdBIGKbEPGML0vfxLKMTSLLxEDByTTLgLwAKav6IaumqdumqWyEdE9ZMLO1v54Fv2rmAwshrfCUJcoClG0BfEjLyHbHSpDorB4ECRTUwJS-ZDYXwEK5blv2lKxkmbHt-_GUlbMnbjW5fCkcWZ4zdutTQt0yfbPVY6IeMPVo6odauQ5_Ln4VrxseWq8AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.realself.com/practices/laser-skin-solutions-portland-portland-oregon&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.realself.com%2Fpractices%2Flaser-skin-solutions-portland-portland-oregon",
+      "source": "Realself",
+      "read_more_link": "https://www.realself.com/practices/laser-skin-solutions-portland-portland-oregon#:~:text=Explore%20Non%2DAblative%20Alternatives%3A%20Discuss%20gentler,still%20resolving%20the%20previous%20injury."
+    },
+    {
+      "position": 4,
+      "title": "BroadBand Light (BBL) Treatment",
+      "link": "https://shop.neamanplasticsurgery.com/products/sciton-bbl?srsltid=AfmBOopYfI-p8rOM_tayU9TzoIive8ZpOkOj-gYYfm_JcOn-ZI4YH68k",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://shop.neamanplasticsurgery.com/products/sciton-bbl%3Fsrsltid%3DAfmBOopYfI-p8rOM_tayU9TzoIive8ZpOkOj-gYYfm_JcOn-ZI4YH68k&ved=2ahUKEwiw9YbN6Z6WAxXIM9AFHbbXBlM4UBAWegQIGxAB",
+      "displayed_link": "https://shop.neamanplasticsurgery.com › sciton-bbl",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAWlBMVEV2kpp1kZlyj5d3k5t-mKCLoqjO19ri5-mWq7FsipPn7O2EnaSMo6r____t8PKdsbZxjZZxjpf-_v53kpr3-fm4xsva4eOTqbCsvMHR2t27yczDztLF0dOgs7iZH936AAAA9ElEQVR4AaXSR4LDIAwFUCTcKN_d6bn_NQcYy30X7aRHR-qnIGZWtMljYc5JZ1m2UUqFOee8KMvKaFFtKlsWjnVCb4HaBxVsAOvbhF3AHtbNSmEmepu3g2BU3yZUJ-xHoMyZtqgFMdXAzXWXM-GbqBkPV3g3jxF4mi7i_YCVoWnsURgSXPbsA2p-9X3_NiQ4bJFM0m44YWO0IvNBP06CeoeKzRMYH8ZfzFQD66hfd4VhrrsB9QvY4fcfiV0JjP12T8GouUUvyx5RGRd0ixBM3-nr9bPZFaWtIorey7Jw3dJgLnaBqGozl0mBOmYSTNpxR-qX-APghhSlkFKOFgAAAABJRU5ErkJggg.png",
+      "snippet": "BroadBand Light (BBL) Treatment ... Shipping calculated at checkout. ... Rejuvenate your skin with Sciton BBL Laser Treatment with BBL HERO, the most advanced ...",
+      "snippet_highlighted_words": [
+        "BroadBand Light"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "unknown": 30
+          },
+          "extensions": [
+            "30",
+            "day returns"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "BroadBand Light (BBL) Treatment ... Shipping calculated at checkout. ... Rejuvenate your skin with Sciton BBL Laser Treatment with BBL HERO, the most advanced ...",
+          "source_info_link": "https://shop.neamanplasticsurgery.com/products/sciton-bbl?srsltid=AfmBOopYfI-p8rOM_tayU9TzoIive8ZpOkOj-gYYfm_JcOn-ZI4YH68k",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAWlBMVEV2kpp1kZlyj5d3k5t-mKCLoqjO19ri5-mWq7FsipPn7O2EnaSMo6r____t8PKdsbZxjZZxjpf-_v53kpr3-fm4xsva4eOTqbCsvMHR2t27yczDztLF0dOgs7iZH936AAAA9ElEQVR4AaXSR4LDIAwFUCTcKN_d6bn_NQcYy30X7aRHR-qnIGZWtMljYc5JZ1m2UUqFOee8KMvKaFFtKlsWjnVCb4HaBxVsAOvbhF3AHtbNSmEmepu3g2BU3yZUJ-xHoMyZtqgFMdXAzXWXM-GbqBkPV3g3jxF4mi7i_YCVoWnsURgSXPbsA2p-9X3_NiQ4bJFM0m44YWO0IvNBP06CeoeKzRMYH8ZfzFQD66hfd4VhrrsB9QvY4fcfiV0JjP12T8GouUUvyx5RGRd0ixBM3-nr9bPZFaWtIorey7Jw3dJgLnaBqGozl0mBOmYSTNpxR-qX-APghhSlkFKOFgAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://shop.neamanplasticsurgery.com/products/sciton-bbl?srsltid=AfmBOopYfI-p8rOM_tayU9TzoIive8ZpOkOj-gYYfm_JcOn-ZI4YH68k&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fshop.neamanplasticsurgery.com%2Fproducts%2Fsciton-bbl%3Fsrsltid%3DAfmBOopYfI-p8rOM_tayU9TzoIive8ZpOkOj-gYYfm_JcOn-ZI4YH68k",
+      "source": "Neaman Plastic Surgery",
+      "read_more_link": "https://shop.neamanplasticsurgery.com/products/sciton-bbl?srsltid=AfmBOopYfI-p8rOM_tayU9TzoIive8ZpOkOj-gYYfm_JcOn-ZI4YH68k#:~:text=BroadBand%20Light%20(BBL)%20Treatment&text=Shipping%20calculated%20at%20checkout.&text=Rejuvenate%20your%20skin%20with%20Sciton,BBL%20HERO%2C%20the%20most%20advanced"
+    },
+    {
+      "position": 5,
+      "title": "Aesthetic Lasers & Devices - Beaverton",
+      "link": "https://renewaestheticclinic.com/treatments/lasers-devices/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://renewaestheticclinic.com/treatments/lasers-devices/&ved=2ahUKEwiw9YbN6Z6WAxXIM9AFHbbXBlM4UBAWegQIGhAB",
+      "displayed_link": "https://renewaestheticclinic.com › treatments › lasers-de...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAP1BMVEVHcEzQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3j____Pl3Lgvajkx7XUpIXs2MzLj2basZj16-X79vMTVrVaAAAACnRSTlMAhhaF_GAX5zfCeXmY0AAAAORJREFUKJGFkwcOgzAMRUMbyLCzc_-z1qEZpkXtl7CEnvzxQoghvRklpTKbFp_alZ1S-wUdDJ34WExbaT-kF7tRp8cds_btrO6hOuvsLyEEiogDyn0mogMAT08JuFJ7NQ1m8IVwHlSLbcLiasJYy4SbMBP6AD6RcujQjFoJuuSgehdhQCUky6TcpmErGYypxkwsLrhsAbFExsh2FQQeU60xzRkZ1kpLjaxN--RDoK9GVk9bDBsf5BYLrsn3wQdPcthi73NnK8OmM777UL-W_fh_JreUHe_jeiqSn-bvoz69n1-_wwvcNxpmcQ4KgQAAAABJRU5ErkJggg.png",
+      "snippet": "Brilliantly Removing Unwanted Pigment In addition to the Hollywood Laser Peel®, the no downtime skin brightening treatments, Spectra offers the best in ...",
+      "about_this_result": {
+        "source": {
+          "description": "Brilliantly Removing Unwanted Pigment In addition to the Hollywood Laser Peel®, the no downtime skin brightening treatments, Spectra offers the best in ...",
+          "source_info_link": "https://renewaestheticclinic.com/treatments/lasers-devices/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAP1BMVEVHcEzQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3jQm3j____Pl3Lgvajkx7XUpIXs2MzLj2basZj16-X79vMTVrVaAAAACnRSTlMAhhaF_GAX5zfCeXmY0AAAAORJREFUKJGFkwcOgzAMRUMbyLCzc_-z1qEZpkXtl7CEnvzxQoghvRklpTKbFp_alZ1S-wUdDJ34WExbaT-kF7tRp8cds_btrO6hOuvsLyEEiogDyn0mogMAT08JuFJ7NQ1m8IVwHlSLbcLiasJYy4SbMBP6AD6RcujQjFoJuuSgehdhQCUky6TcpmErGYypxkwsLrhsAbFExsh2FQQeU60xzRkZ1kpLjaxN--RDoK9GVk9bDBsf5BYLrsn3wQdPcthi73NnK8OmM777UL-W_fh_JreUHe_jeiqSn-bvoz69n1-_wwvcNxpmcQ4KgQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://renewaestheticclinic.com/treatments/lasers-devices/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Frenewaestheticclinic.com%2Ftreatments%2Flasers-devices%2F",
+      "source": "Renew Aesthetic",
+      "read_more_link": "https://renewaestheticclinic.com/treatments/lasers-devices/#:~:text=Brilliantly%20Removing%20Unwanted%20Pigment%20In,continually%20expands%20its%20treatment%20applications."
+    },
+    {
+      "position": 6,
+      "title": "BBL or broad band light treatment with Dr. Gupta at the ...",
+      "link": "https://www.youtube.com/watch?v=8KeF-4PS9UA",
+      "displayed_link": "390+ views · 4 years ago",
+      "thumbnail": "https://serpapi.com/searches/6a7e5c19bca7e5936b2418cc/images/whaFeColyCM1IilPycjqnn9Q53EHnDERFz1K59_rCj4.jpeg",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "BBL or broad band light treatment uses specific filters to select a group of wavelengths that target different chromophores in the skin such ...",
+      "duration": "1:47",
+      "about_this_result": {
+        "source": {
+          "description": "BBL or broad band light treatment uses specific filters to select a group of wavelengths that target different chromophores in the skin such ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.youtube.com/watch?v=8KeF-4PS9UA&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D8KeF-4PS9UA",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRv287kp4liupcRlRGVVgX2V45Uo1F1cYK0Ig",
+      "source": "YouTube · The Dermatology, Laser & Vein Center"
+    },
+    {
+      "position": 7,
+      "title": "Cosmetic Dermatology | Michelle Bonta MD | Portland, OR",
+      "link": "https://michellebonta.dr-leonardo.com/cosmetic-dermatology.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://michellebonta.dr-leonardo.com/cosmetic-dermatology.html&ved=2ahUKEwiw9YbN6Z6WAxXIM9AFHbbXBlM4UBAWegQIHxAB",
+      "displayed_link": "https://michellebonta.dr-leonardo.com › cosmetic-dermat...",
+      "snippet": "Blu-U Light Treatments; Laser Treatments. Photodynamic Therapy/Blue Light. Photodynamic therapy (PDT) is a treatment for mild or serious conditions of the skin ...",
+      "snippet_highlighted_words": [
+        "Light",
+        "Light"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Blu-U Light Treatments; Laser Treatments. Photodynamic Therapy/Blue Light. Photodynamic therapy (PDT) is a treatment for mild or serious conditions of the skin ...",
+          "source_info_link": "https://michellebonta.dr-leonardo.com/cosmetic-dermatology.html"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://michellebonta.dr-leonardo.com/cosmetic-dermatology.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fmichellebonta.dr-leonardo.com%2Fcosmetic-dermatology.html",
+      "source": "Dr Leonardo",
+      "read_more_link": "https://michellebonta.dr-leonardo.com/cosmetic-dermatology.html#:~:text=Blu%2DU%20Light%20Treatments,light%20source%20to%20activate%20it."
+    },
+    {
+      "position": 8,
+      "title": "Oregon Derma Center: Med Spa & Laser Center in ...",
+      "link": "https://oregondermacenter.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://oregondermacenter.com/&ved=2ahUKEwiw9YbN6Z6WAxXIM9AFHbbXBlM4UBAWegQIIBAB",
+      "displayed_link": "https://oregondermacenter.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAA81BMVEX-_v7-_vv-_P3__P_7__38______v___n____w6vDgy-Pawt7n2On5-vnx-_Xa6O3h9fH0__z9_PPy9N_r7dXw8eT-9v6zmraCRox4MoJ3NYF7PYqWZ5ekq7dAmZJFlpVLlo54r6jb7Ozc7sGqz3mlxWmhx1Kkv1mpja-nhayEZpZxaZNuqKmRt7thpaBHlou52LijzGi30pTF36C4zIRwPoB8TILj2-RoZ4yuycr3_fxhnoTb6cm6psFueJbHt82ChqC81Ki8pMWzmrFyY5WTi6B4pa-v1qy02pOLYJCZobbaz-Dh8dTC2NHK4Nm41Mro8O2BzPxUAAABR0lEQVR4Ae1RRXbDMBCVZJqQOZyYw8yM5Qbvf5rKRfv1BIW_GOZBvxsYozAIwzCUEsJy1MsL3_yA_RwAoGEsJjQoFINxJBqLJ0RJkmQFCKianvzyEy6RSmeyuXyhaBimZTvI9UrlivYVgKGaz9TS9XzDarbanU633OsPhhp8BAh8fDSegADpqTGD-cxa9JYAgQkEWOXTgBg2sqYBSGlbfYElgQlZSOc3HO1EtjQAg23s0ByFAla5PWAMkQYNIPOm1ee5cEA8m5kAwM0tDYC3GSgCIXCXH1f3hdHaaLbuDeuh0nvcDZfBKkxtnMvmnp4N0zTaDl56vXLFhcAeAhuJbQ5EdBxH4vxLHo-6QAIBoqoKmBIWJ-aJhJqgr0uogUfNT6czxUU-n0-Xs-z4inzivn4xv74h8UUpAjNwc_ApRxAApZShMP7xAidAKWCIoXxjAAAAAElFTkSuQmCC.png",
+      "snippet": "Our Core Treatment Categories · Injectables & Facial Contouring · Laser & Light-Based Treatments · Regenerative & Microneedling Therapies · Medical Wellness.",
+      "snippet_highlighted_words": [
+        "Light"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Our Core Treatment Categories · Injectables & Facial Contouring · Laser & Light-Based Treatments · Regenerative & Microneedling Therapies · Medical Wellness.",
+          "source_info_link": "https://oregondermacenter.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAA81BMVEX-_v7-_vv-_P3__P_7__38______v___n____w6vDgy-Pawt7n2On5-vnx-_Xa6O3h9fH0__z9_PPy9N_r7dXw8eT-9v6zmraCRox4MoJ3NYF7PYqWZ5ekq7dAmZJFlpVLlo54r6jb7Ozc7sGqz3mlxWmhx1Kkv1mpja-nhayEZpZxaZNuqKmRt7thpaBHlou52LijzGi30pTF36C4zIRwPoB8TILj2-RoZ4yuycr3_fxhnoTb6cm6psFueJbHt82ChqC81Ki8pMWzmrFyY5WTi6B4pa-v1qy02pOLYJCZobbaz-Dh8dTC2NHK4Nm41Mro8O2BzPxUAAABR0lEQVR4Ae1RRXbDMBCVZJqQOZyYw8yM5Qbvf5rKRfv1BIW_GOZBvxsYozAIwzCUEsJy1MsL3_yA_RwAoGEsJjQoFINxJBqLJ0RJkmQFCKianvzyEy6RSmeyuXyhaBimZTvI9UrlivYVgKGaz9TS9XzDarbanU633OsPhhp8BAh8fDSegADpqTGD-cxa9JYAgQkEWOXTgBg2sqYBSGlbfYElgQlZSOc3HO1EtjQAg23s0ByFAla5PWAMkQYNIPOm1ee5cEA8m5kAwM0tDYC3GSgCIXCXH1f3hdHaaLbuDeuh0nvcDZfBKkxtnMvmnp4N0zTaDl56vXLFhcAeAhuJbQ5EdBxH4vxLHo-6QAIBoqoKmBIWJ-aJhJqgr0uogUfNT6czxUU-n0-Xs-z4inzivn4xv74h8UUpAjNwc_ApRxAApZShMP7xAidAKWCIoXxjAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://oregondermacenter.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Foregondermacenter.com%2F",
+      "source": "Oregon Derma Center",
+      "read_more_link": "https://oregondermacenter.com/#:~:text=Our%20Core%20Treatment%20Categories&text=Injectables%20%26%20Facial%20Contouring&text=Laser%20%26%20Light%2DBased%20Treatments&text=Regenerative%20%26%20Microneedling%20Therapies&text=Medical%20Wellness"
+    },
+    {
+      "position": 9,
+      "title": "Our Beauty Blogs",
+      "link": "https://www.balmpdx.com/blog",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.balmpdx.com/blog&ved=2ahUKEwiw9YbN6Z6WAxXIM9AFHbbXBlM4UBAWegQIHhAB",
+      "displayed_link": "https://www.balmpdx.com › blog",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAM1BMVEVHcEz5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8y2YXZ6AAAAEXRSTlMAC1ehyOjYN_8sth31RH1pjOpJHWMAAADvSURBVHgBXdIHkoQwEATBli9Ahv-_9mIxE8MlngZ5mRBTLjWnGPRfy5C08ZObPnagKm2Ry-6iowPERha3fljGRQlUeLxp56f8AlVeVt9PFp8w_7LBLYVvyJDscW5Q1DHVWgNrwC6cQ8vCCLPhTO08YoQ2cXZVH6riVBUXZuEVH_52r3-KVcar2rHWZvGxa2LhmH2dYKY2HuehrhYaZpO1KClW4eotkqLNQkYn2wkwToiykaerkBJjAlmF6hcCIQEcA7qmLYXxNLc987Q0YEg-7Ur0sFgjWfZzFIBkzSuHvNWBkipAX_qvnblDz2fT6w9e6RMCvCWGaQAAAABJRU5ErkJggg.png",
+      "snippet": "Visit us at The Pearl District or The Progress Ridge Location! Locations. Balm Pearl | Portlandbalm west | beaverton.",
+      "snippet_highlighted_words": [
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Visit us at The Pearl District or The Progress Ridge Location! Locations. Balm Pearl | Portlandbalm west | beaverton.",
+          "source_info_link": "https://www.balmpdx.com/blog",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAM1BMVEVHcEz5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8z5v8y2YXZ6AAAAEXRSTlMAC1ehyOjYN_8sth31RH1pjOpJHWMAAADvSURBVHgBXdIHkoQwEATBli9Ahv-_9mIxE8MlngZ5mRBTLjWnGPRfy5C08ZObPnagKm2Ry-6iowPERha3fljGRQlUeLxp56f8AlVeVt9PFp8w_7LBLYVvyJDscW5Q1DHVWgNrwC6cQ8vCCLPhTO08YoQ2cXZVH6riVBUXZuEVH_52r3-KVcar2rHWZvGxa2LhmH2dYKY2HuehrhYaZpO1KClW4eotkqLNQkYn2wkwToiykaerkBJjAlmF6hcCIQEcA7qmLYXxNLc987Q0YEg-7Ur0sFgjWfZzFIBkzSuHvNWBkipAX_qvnblDz2fT6w9e6RMCvCWGaQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.balmpdx.com/blog&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.balmpdx.com%2Fblog",
+      "source": "Balm PDX",
+      "read_more_link": "https://www.balmpdx.com/blog#:~:text=Visit%20us%20at%20The%20Pearl,or%20The%20Progress%20Ridge%20Location!"
+    },
+    {
+      "position": 10,
+      "title": "PICO Genesis Portland, Oregon - Skin",
+      "link": "https://www.bridgetownaesthetics.com/plastic-surgery-portland/skin/pico-genesis/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.bridgetownaesthetics.com/plastic-surgery-portland/skin/pico-genesis/&ved=2ahUKEwiw9YbN6Z6WAxXIM9AFHbbXBlM4UBAWegQIIRAB",
+      "displayed_link": "https://www.bridgetownaesthetics.com › Services › Skin",
+      "snippet": "Bridgetown Aesthetics is Top Rated in Cosmetic Surgery in Portland, Oregon specializing in PICO Genesis. Click to learn more ... PICO Genesis uses laser light to ...",
+      "snippet_highlighted_words": [
+        "Portland",
+        "light"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Bridgetown Aesthetics is Top Rated in Cosmetic Surgery in Portland, Oregon specializing in PICO Genesis. Click to learn more ... PICO Genesis uses laser light to ...",
+          "source_info_link": "https://www.bridgetownaesthetics.com/plastic-surgery-portland/skin/pico-genesis/"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.bridgetownaesthetics.com/plastic-surgery-portland/skin/pico-genesis/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.bridgetownaesthetics.com%2Fplastic-surgery-portland%2Fskin%2Fpico-genesis%2F",
+      "source": "Bridgetown Aesthetics",
+      "read_more_link": "https://www.bridgetownaesthetics.com/plastic-surgery-portland/skin/pico-genesis/#:~:text=PICO%20Genesis%20uses%20laser%20light,to"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Broadband light portland reddit",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnupjpnXJXV0DvI4rjUVoz2t1dv7ow:1786666022982&q=Broadband+light+portland+reddit&sa=X&ved=2ahUKEwiw9YbN6Z6WAxXIM9AFHbbXBlM4UBDVAnoECB0QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Broadband+light+portland+reddit&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Broadband light portland price",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnupjpnXJXV0DvI4rjUVoz2t1dv7ow:1786666022982&q=Broadband+light+portland+price&sa=X&ved=2ahUKEwiw9YbN6Z6WAxXIM9AFHbbXBlM4UBDVAnoECDYQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Broadband+light+portland+price&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Broadband light portland reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnupjpnXJXV0DvI4rjUVoz2t1dv7ow:1786666022982&q=Broadband+light+portland+reviews&sa=X&ved=2ahUKEwiw9YbN6Z6WAxXIM9AFHbbXBlM4UBDVAnoECDcQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Broadband+light+portland+reviews&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Broadband light portland cost",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnupjpnXJXV0DvI4rjUVoz2t1dv7ow:1786666022982&q=Broadband+light+portland+cost&sa=X&ved=2ahUKEwiw9YbN6Z6WAxXIM9AFHbbXBlM4UBDVAnoECDQQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Broadband+light+portland+cost&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Best broadband light portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnupjpnXJXV0DvI4rjUVoz2t1dv7ow:1786666022982&q=Best+broadband+light+portland&sa=X&ved=2ahUKEwiw9YbN6Z6WAxXIM9AFHbbXBlM4UBDVAnoECC4QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Best+broadband+light+portland&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "BBL laser Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnupjpnXJXV0DvI4rjUVoz2t1dv7ow:1786666022982&q=BBL+laser+Portland&sa=X&ved=2ahUKEwiw9YbN6Z6WAxXIM9AFHbbXBlM4UBDVAnoECCcQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=BBL+laser+Portland&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Moxi broadband light portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnupjpnXJXV0DvI4rjUVoz2t1dv7ow:1786666022982&q=Moxi+broadband+light+portland&sa=X&ved=2ahUKEwiw9YbN6Z6WAxXIM9AFHbbXBlM4UBDVAnoECCMQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Moxi+broadband+light+portland&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Halo laser Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnupjpnXJXV0DvI4rjUVoz2t1dv7ow:1786666022982&q=Halo+laser+Portland&sa=X&ved=2ahUKEwiw9YbN6Z6WAxXIM9AFHbbXBlM4UBDVAnoECCIQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Halo+laser+Portland&start=80"
+    }
+  ],
+  "pagination": {
+    "current": 9,
+    "next": "https://www.google.com/search?q=broadband+light+portland&oq=broadband+light+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=90&sourceid=chrome&ie=UTF-8",
+    "previous": "https://www.google.com/search?q=broadband+light+portland&oq=broadband+light+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=70&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "7": "https://www.google.com/search?q=broadband+light+portland&oq=broadband+light+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=60&sourceid=chrome&ie=UTF-8",
+      "8": "https://www.google.com/search?q=broadband+light+portland&oq=broadband+light+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=70&sourceid=chrome&ie=UTF-8",
+      "10": "https://www.google.com/search?q=broadband+light+portland&oq=broadband+light+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=90&sourceid=chrome&ie=UTF-8",
+      "11": "https://www.google.com/search?q=broadband+light+portland&oq=broadband+light+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=100&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 9,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=broadband+light+portland&start=70",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=broadband+light+portland&start=70",
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=broadband+light+portland&start=90",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=broadband+light+portland&start=90",
+    "other_pages": {
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=broadband+light+portland&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=broadband+light+portland&start=70",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=broadband+light+portland&start=90",
+      "11": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=broadband+light+portland&start=100"
+    }
+  }
+}

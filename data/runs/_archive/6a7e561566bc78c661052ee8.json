@@ -1,0 +1,477 @@
+{
+  "search_metadata": {
+    "id": "6a7e561566bc78c661052ee8",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/keedVlPbogl4kE2QzHZtFQ/6a7e561566bc78c661052ee8.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/keedVlPbogl4kE2QzHZtFQ/6a7e561566bc78c661052ee8.json_with_pixel_position",
+    "created_at": "2026-08-13 23:41:09 UTC",
+    "processed_at": "2026-08-13 23:41:09 UTC",
+    "google_url": "https://www.google.com/search?q=medical+aesthetics+portland&oq=medical+aesthetics+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/keedVlPbogl4kE2QzHZtFQ/6a7e561566bc78c661052ee8.html",
+    "total_time_taken": 3.8
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "medical aesthetics portland",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 0,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "medical aesthetics portland",
+    "total_results": 108,
+    "time_taken_displayed": 0.3,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "local_map": {
+    "image": "https://www.google.com/maps/vt/data=1k3bo3rW3btJqkEYP-kKN7vQCpMKBwZjtdwJivgORXdKGF_giJ-kzJPGHqtn5iUlsLxKtoIG5dZ6mwVFTe3GLQ9nrB-PBmsTSGGPFBaiiW8gHo1G7nupR3oB5wcn5eLeWuEYrI3yYYIQEWKhj6DK2pNHayuOkWikkP7qboPz4X4rtPExsOtk4RZBuMRE36Py1J07fxWNWFegG8ZvYeEzI2DTdOAqFzS0b_7oL1lrstHt03SwEhm83DwaqTPLAD0TW4_9BfLiHO9NrEZxZRaEzVOdtWLMDiIHVvAwR6P15WYSVidgL3Kod2ZU9UBr8EboyTtHd8wU-c-FLfmAdrBqLwsdm9hguLY_3xQdegMm7swUfUx4zLfAGqRowmLZIE8V-oJZnmtjawM9v_bl4ADZnmo27cb6fgo8qoswbPndGUuBJ9vVRnL8buBpvskw3YJ8l9vFm55uKvgCGIAX_667aJIT7onkHNQd37FLHMfCQs_zj_JnXSBfckj8vXiWS4y6Jl82KgoYrl_Nf3Eom0MNtjAAe6ckBOD_8b6-tecz2vcXfWbPMVJJc3yus4ouvHmHF8Ex6-hCTlLr0r5xVki6xajQ8BSWFL1MjRagZf2YQDPC7hVrAoLwWLdPNG8em1xN04IZBOopLMBBepSMAsOEbI4kyOqve36ZUa04AorXF4PU0O9SUY2yauC9_J_WiPkJYDNhOqJndPTcv7n2m3Tx7x8I1Q1q3XvwXBDEkIl55KLShn5KW10rReUs7KoCq3qIMYUMFpNZlChkP35H-HZt_r9pwbD6XwhD7A8Ont_d8qAMDaZttrDO2gZ9QKCKHW5ObQcjDsoD885p59GqyP5mvqKSkoybJmQCTXTR_VW1kSmhGTD91gH9CHzNOPtyXKiMgWLb48UDd6Crv5LEcymU84YfvqYPCo-4lhZRC8y7BQbYIUpqDw8cSd2VrQzZQe2v9ZM1wN63yDY3BJE9gTV58_1U_Z4cpDaKHu-vfo69rh9FhFwIhx6kyvWGLZtyzgaDuAqTIVO11IdU2l1B0q6vaGUexlcbIL_b-Pm1h6PX38tIUlSCcSpIELW8WAxNpJApYl2wCLA70h1lLHltOxbr6OsDXgK8AVEF5KVMXusfYY-GNIyhxpKVEWaghn38rd6Cj7u3vyXgonOmD-M85Wxi6LiJJ-lNcrD5nixtRlyOfH33XB2pa-An_g0g2g8CoACXa_11GBrNcEwgPaQLwSL4IGjWLufE7r6Rpgwe1TgkKRg1jEfEk4o_f-rj3QBf5_c0TbVbNZt6NCmnzHTtBThC4DC-dR-f9z65D3IdKQM3Un21nJqw4WxTLLrx6kSBPg9HtzSD1kD1hVXKdWSsGfz3Farx-A-jPk6ZxizJqr8MKxrM5IzoF_aSC8Z4rd8BZAbbCH2U9IRvs-Z4MNCfRlRsdH7B7_bumxs3K1FSqyJOz9Ct9OLZzv2GBfIESY3E85eQ3J-mYolFoxw3L76_NHpaZvpGciP0Uj4A1DY7ydXCv8zW1nZh5zTnIgZ1Tqe2QwU8oVrCHmNSQYmk0jQArVD7CexyRPoDLzIcoe9fKeA6TDr09OvEULS99FnptfQRbF3yDc4oJX5GWamgEO5CNtMh0UEfIq3jKSMTAPyuJs3ddqTwnpmy60Lve1nN8zXOTV0UhcOn2f_If--iWQ6y964NR2uXWaxkb2WWUdwvYkehjNczrGNEpjGNMtm6niNyn6aywJug_uSLhqIE3uzIeTC1ZxmjPcEXDuLzvI318Ax_SLqH1ai600MgJSRkIopPnI2kTVB1eiMkvlWesagpH9llzw2dswPHSbEn_4uourcEMGhcW0ueAnQMxal_ioTFoJPsw-YUpiC6KKf2JzgIK273xMFigFoo2VbIeAQgb1MxnHfBoKdvLI84cxyCV6zCzUXo8w3iE4K1tKNq1CP11ZasIwOegFkWs6G-dNYBB9bP5k_8wtbKWcWJeMlrpHVf28alY6ob9YvPGjDo8xxce3ZVEhj_1RVTv2U3ym2eIAcYgtpYQlLq6MSS4gep6gxgxuyYenXlbULzS2lO-Lvryat5KIE7f2zTDp0S0BQTuaKOBFzfyQYXnGCvx5ClFZxXCPzHFdC5HTiaxYzr8vR5isIwU54Zw9FEXozunDoWcAs-wYc_HkkHp6daR6tGsKwlV0V2iP6Lr98O3jRTYveyUTdmeSwd8HfAXvVQVLeHUCe9HZdVdNhQi1maR5NJ4cJjdvdZwn9TTYyHiKwxO409HEkiqIKAH7ebiExb7LOc8vqz_QLhTjafx7Pja5tsyc22kbWa8tYoFVSzXblMKbtVe9k0FfxjSg61tqPhMQoMxcQ-koBz2jP9mQkeGSuPcZKkAJaUX7zWWr95LisSZIndEPL1FDjMNQpCuPqeCv6UhFoji90KmzZd_Hh7ewRYGJcsZrMqZ0FqE6bL3WooFWchUkmgdqDL37HgGVagaUz_3GjiXzZvYTVvqD23pU-F6dU8i220T00vQ4Fzr9fd8LeymDGhJ1Bf6oV4MgypJ4spy1LkxEgFTqFaXX8VvLNb9N-LePcjPbWrfYn7MZIKapOsOUmRNgS1dqly0b_3Jz813C86kb_VU1hVFHIlJSEgdn05Q_wsWy8rNSaDcpkSxA-dyLkrkOm8wGUmDXDf4i4",
+    "gps_coordinates": {
+      "latitude": 45.52547222328921,
+      "longitude": -122.67093658447266
+    }
+  },
+  "local_results": {
+    "places": [
+      {
+        "position": 1,
+        "rating": 5,
+        "reviews": 160,
+        "reviews_original": "(160)",
+        "description": "\"Brooke is extremely professional, knowledgeable, and super kind.\"",
+        "links": {
+          "website": "https://www.theskinsuiteaesthetics.com/",
+          "directions": "https://www.google.com/maps/dir//The+Skin+Suite+Medical+Aesthetics,+656+SE+Morrison+St,+Portland,+OR+97214/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x5495a1fa4e9a1719:0xf469918002fd34f8?sa=X&ved=2ahUKEwjziI3p456WAxUxRv4FHRFnH5wQ48ADegQIFhAA&hl=en&gl=us"
+        },
+        "place_id": "17611767796801025272",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=17611767796801025272&q=medical+aesthetics+portland&start=0",
+        "provider_id": "/g/11y7dtj9r8",
+        "gps_coordinates": {
+          "latitude": 45.517105,
+          "longitude": -122.659168
+        },
+        "title": "The Skin Suite Medical Aesthetics",
+        "type": "Medical spa",
+        "address": "Portland, OR",
+        "phone": "(971) 990-2748",
+        "hours": "Closes soon · 5 PM"
+      },
+      {
+        "position": 2,
+        "rating": 5,
+        "reviews": 109,
+        "reviews_original": "(109)",
+        "description": "\"Elana, the medical director and owner is absolutely amazing!\"",
+        "links": {
+          "website": "https://elevatedwithelana.com/?utm_source=Google&utm_medium=GBP&utm_campaign=website_clicks",
+          "directions": "https://www.google.com/maps/dir//Elevated+Aesthetics+with+Elana,+107+SE+Washington+St+%23145,+Portland,+OR+97214/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x5495a1188cfd1a4f:0x4d60ff035f919f4d?sa=X&ved=2ahUKEwjziI3p456WAxUxRv4FHRFnH5wQ48ADegQIFxAA&hl=en&gl=us"
+        },
+        "place_id": "5575736728638037837",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=5575736728638037837&q=medical+aesthetics+portland&start=0",
+        "provider_id": "/g/11y73mmwxr",
+        "gps_coordinates": {
+          "latitude": 45.519026,
+          "longitude": -122.664296
+        },
+        "title": "Elevated Aesthetics with Elana",
+        "type": "Medical spa",
+        "years_in_business": "7+ years in business",
+        "address": "Portland, OR",
+        "phone": "(971) 266-3205",
+        "hours": "Open · Closes 6 PM"
+      },
+      {
+        "position": 3,
+        "rating": 4.9,
+        "reviews": 66,
+        "reviews_original": "(66)",
+        "description": "\"Dr.Tyler has corrected my migrated lip filler and transformed my face.\"",
+        "links": {
+          "website": "https://www.limelightmedicalaesthetics.com/",
+          "directions": "https://www.google.com/maps/dir//Limelight+Medical+Aesthetics,+2100+NE+Broadway+%23309,+Portland,+OR+97232/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x80d57e905ce894d1:0xb4235f58a2273fb?sa=X&ved=2ahUKEwjziI3p456WAxUxRv4FHRFnH5wQ48ADegQIGBAA&hl=en&gl=us"
+        },
+        "place_id": "811270211580883963",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=811270211580883963&q=medical+aesthetics+portland&start=0",
+        "provider_id": "/g/11t4gl04y_",
+        "gps_coordinates": {
+          "latitude": 45.5348,
+          "longitude": -122.644288
+        },
+        "title": "Limelight Medical Aesthetics",
+        "type": "Medical spa",
+        "years_in_business": "3+ years in business",
+        "address": "Portland, OR",
+        "phone": "(971) 808-4759",
+        "hours": "Open · Closes 6 PM"
+      }
+    ],
+    "more_locations_link": "https://www.google.com/search?q=medical+aesthetics+portland&sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntXAXEApBxvufXG8-wp9Cfwp-pBfw:1786664471212&udm=1&lsack=F1Z-arOhC7GM-d8Pkc794Ak&sa=X&ved=2ahUKEwjziI3p456WAxUxRv4FHRFnH5wQjGp6BAggEAA"
+  },
+  "related_questions": [
+    {
+      "question": "Is there a difference between an esthetician and a medical esthetician?",
+      "type": "ai_overview",
+      "page_token": "ccpbe3icHdFdbpswAABg7TJ9bDCUbIkUTSL8xQsmdowd_DI5pokLdswKLSVvvcued6CdZtK-K3yfv83Lrfv75Y8ex35YLxbTND1enbua50fl7EIO800tlDTmLFW3Xn5dgu8XtUnctN0OU4Srvmcx8Y7APdWWkCMVr9zoA8rIHntsVrnJSICI6Po3DGAq7IoK_zrRvO-q2ORlkuYyM1J0KDrdG1HYsWWAEJmbENHUsgy81VzNNcNBuQWnMtO1jNXImdgTGz6pe6RF0LvCIwUNIqqqsKh81KKYLM_-N3DOxEzSPkNWQx43SFoY0Zz5Ddd7DExXcbLDrN_XrRCs1QPP4Kji-kOZxJMtLDiHAzkJn_NhPvor92zYDpvmIAB6Z4mehU39kmNfMXE7JowkuskK5sb6BA8yKQLieaOINZZ-EZSURPLDveCK3FVrbMVhKSovFD78caYoRKzZFRXc1tUqOPOUUqB_YfxwUe-b4OH_w-bnxY7r_tVd_wGjJZST",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=ccpbe3icHdFdbpswAABg7TJ9bDCUbIkUTSL8xQsmdowd_DI5pokLdswKLSVvvcued6CdZtK-K3yfv83Lrfv75Y8ex35YLxbTND1enbua50fl7EIO800tlDTmLFW3Xn5dgu8XtUnctN0OU4Srvmcx8Y7APdWWkCMVr9zoA8rIHntsVrnJSICI6Po3DGAq7IoK_zrRvO-q2ORlkuYyM1J0KDrdG1HYsWWAEJmbENHUsgy81VzNNcNBuQWnMtO1jNXImdgTGz6pe6RF0LvCIwUNIqqqsKh81KKYLM_-N3DOxEzSPkNWQx43SFoY0Zz5Ddd7DExXcbLDrN_XrRCs1QPP4Kji-kOZxJMtLDiHAzkJn_NhPvor92zYDpvmIAB6Z4mehU39kmNfMXE7JowkuskK5sb6BA8yKQLieaOINZZ-EZSURPLDveCK3FVrbMVhKSovFD78caYoRKzZFRXc1tUqOPOUUqB_YfxwUe-b4OH_w-bnxY7r_tVd_wGjJZST",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS1UwaGFiVE5mY1VFMVFWa3lZV1JpV1VOT01FVk1PVzF5YTJkcmMydGlaRnByVGxKNU1rdEJNbXhqVlRod1lXNDFVRUV6YTFGM01ERTRSMVZQYVVoTmQyOWFOMWQwYlhsVVREaERORXBuWTJKcmNVeHdha2htWlhaSlFSSVhSakZhTFdGeVQyaEROMGROTFdRNFVHdGpOemswUVdzYUlrRkVjM0k1WmxSTlIyazRhVk5WYVRrMVlYTjViVGx0U1VZNFVEbEJabDlyT0VFIiwiZmN2IjoiMyIsImVpIjoiRjFaLWFyT2hDN0dNLWQ4UGtjNzk0QWsiLCJxYyI6IkNodHRaV1JwWTJGc0lHRmxjM1JvWlhScFkzTWdjRzl5ZEd4aGJtUVFBQmdCZlFJckp6OCIsInF1ZXN0aW9uIjoiSXMgdGhlcmUgYSBkaWZmZXJlbmNlIGJldHdlZW4gYW4gZXN0aGV0aWNpYW4gYW5kIGEgbWVkaWNhbCBlc3RoZXRpY2lhbj8iLCJsayI6ImM1Tnl5eXhXS01sSUxVcFZTRlJJeVV4TEE3THlrbE1Wa2xKTHlsTlQ4eFFTOHhSU2k0SHlKWm5KbVlrZ2JncFFYVzVxU21aeVlnNnlEQUEiLCJicyI6ImM2MlFQUTdDTUF5RjFkVVRjNFNLRDhCQ0wxQi1KSDRta0JnNnA2bExnMHBTTlpIS0RUZ0FGeVp0Q1JTSkRiWTRfdno4bnVFZXdHWm4wQlpVRTNMTVpKNjdseEtFS2RtR1NDRlhTTWIxclJTU3QyWG11QXRsVXZCeTJJbWpMVnZMdjBqQkVXWkp3UzMyY203ZTJCZG5LbzVTNFVIWHRuUUtVOXpYZE5KdWZjakdIdXlnNmttZzdnQzRCYkFZcW40ejZFMll6cHhmLWY2T295V2JOei1Ld0FvbVNhRlJ1QnRJZFNaaGNhbXR2cmF4ZkJoa1lmT0pwQjdwNDR5Q0J3IiwiaWQiOiJmY19GMVotYXJPaEM3R00tZDhQa2M3OTRBa182In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS1UwaGFiVE5mY1VFMVFWa3lZV1JpV1VOT01FVk1PVzF5YTJkcmMydGlaRnByVGxKNU1rdEJNbXhqVlRod1lXNDFVRUV6YTFGM01ERTRSMVZQYVVoTmQyOWFOMWQwYlhsVVREaERORXBuWTJKcmNVeHdha2htWlhaSlFSSVhSakZhTFdGeVQyaEROMGROTFdRNFVHdGpOemswUVdzYUlrRkVjM0k1WmxSTlIyazRhVk5WYVRrMVlYTjViVGx0U1VZNFVEbEJabDlyT0VFIiwiZmN2IjoiMyIsImVpIjoiRjFaLWFyT2hDN0dNLWQ4UGtjNzk0QWsiLCJxYyI6IkNodHRaV1JwWTJGc0lHRmxjM1JvWlhScFkzTWdjRzl5ZEd4aGJtUVFBQmdCZlFJckp6OCIsInF1ZXN0aW9uIjoiSXMgdGhlcmUgYSBkaWZmZXJlbmNlIGJldHdlZW4gYW4gZXN0aGV0aWNpYW4gYW5kIGEgbWVkaWNhbCBlc3RoZXRpY2lhbj8iLCJsayI6ImM1Tnl5eXhXS01sSUxVcFZTRlJJeVV4TEE3THlrbE1Wa2xKTHlsTlQ4eFFTOHhSU2k0SHlKWm5KbVlrZ2JncFFYVzVxU21aeVlnNnlEQUEiLCJicyI6ImM2MlFQUTdDTUF5RjFkVVRjNFNLRDhCQ0wxQi1KSDRta0JnNnA2bExnMHBTTlpIS0RUZ0FGeVp0Q1JTSkRiWTRfdno4bnVFZXdHWm4wQlpVRTNMTVpKNjdseEtFS2RtR1NDRlhTTWIxclJTU3QyWG11QXRsVXZCeTJJbWpMVnZMdjBqQkVXWkp3UzMyY203ZTJCZG5LbzVTNFVIWHRuUUtVOXpYZE5KdWZjakdIdXlnNmttZzdnQzRCYkFZcW40ejZFMll6cHhmLWY2T295V2JOei1Ld0FvbVNhRlJ1QnRJZFNaaGNhbXR2cmF4ZkJoa1lmT0pwQjdwNDR5Q0J3IiwiaWQiOiJmY19GMVotYXJPaEM3R00tZDhQa2M3OTRBa182In0%3D"
+    },
+    {
+      "question": "What is the best medical spa in Portland, Oregon?",
+      "type": "ai_overview",
+      "page_token": "lS7N8HicHdDPbpswAIBx7WV6bAx0nRopquQBIVkxwfhP7EvlmCYEbHATK1BufYU9w55qT7Nq9-_y-z7_mHPf_f32u_HeXZeLxTiO96dhOJm3ez3Yhbp-9HqhlTEHpbvl44_H4PmoV8lNw58XDUvqHIsxqPjGS4ZDamohLE5o3AT1DHPdm53sITtEcCP2rJVgahltXA2-8swFiBomZxnitQcVKwE3J39Irh8qnN5lui25RROncldztKtIei4S9o5MOtPMhMrgm4gk15b9Qtx1mrD-bZ1azL9z0lJQzywgiSz1Xg44ZROjbs6zbayJWXPaXPN443EVPFQ8FS_sqcV7CA_WVIj7lyKRhnK84e1W8q6ZMBEjDmBQZBokTb3O2eDFfrtTSR5h8IWJm1KFeVQQDNU0nEuKZ90ay7ImKjsU0R6hgqQXCZ5GHCIlbDqL3kliUUHLu6O-raK7_69Xr0frl-4ynP4BkXyN0g",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=lS7N8HicHdDPbpswAIBx7WV6bAx0nRopquQBIVkxwfhP7EvlmCYEbHATK1BufYU9w55qT7Nq9-_y-z7_mHPf_f32u_HeXZeLxTiO96dhOJm3ez3Yhbp-9HqhlTEHpbvl44_H4PmoV8lNw58XDUvqHIsxqPjGS4ZDamohLE5o3AT1DHPdm53sITtEcCP2rJVgahltXA2-8swFiBomZxnitQcVKwE3J39Irh8qnN5lui25RROncldztKtIei4S9o5MOtPMhMrgm4gk15b9Qtx1mrD-bZ1azL9z0lJQzywgiSz1Xg44ZROjbs6zbayJWXPaXPN443EVPFQ8FS_sqcV7CA_WVIj7lyKRhnK84e1W8q6ZMBEjDmBQZBokTb3O2eDFfrtTSR5h8IWJm1KFeVQQDNU0nEuKZ90ay7ImKjsU0R6hgqQXCZ5GHCIlbDqL3kliUUHLu6O-raK7_69Xr0frl-4ynP4BkXyN0g",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS1UwaGFiVE5mY1VFMVFWa3lZV1JpV1VOT01FVk1PVzF5YTJkcmMydGlaRnByVGxKNU1rdEJNbXhqVlRod1lXNDFVRUV6YTFGM01ERTRSMVZQYVVoTmQyOWFOMWQwYlhsVVREaERORXBuWTJKcmNVeHdha2htWlhaSlFSSVhSakZhTFdGeVQyaEROMGROTFdRNFVHdGpOemswUVdzYUlrRkVjM0k1WmxSTlIyazRhVk5WYVRrMVlYTjViVGx0U1VZNFVEbEJabDlyT0VFIiwiZmN2IjoiMyIsImVpIjoiRjFaLWFyT2hDN0dNLWQ4UGtjNzk0QWsiLCJxYyI6IkNodHRaV1JwWTJGc0lHRmxjM1JvWlhScFkzTWdjRzl5ZEd4aGJtUVFBQmdCZlFJckp6OCIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgYmVzdCBtZWRpY2FsIHNwYSBpbiBQb3J0bGFuZCwgT3JlZ29uPyIsImxrIjoiR2h4aVpYTjBJRzFsWkNCemNHRWdjRzl5ZEd4aGJtUWdiM0psWjI5dSIsImJzIjoiYzYyUVBRN0NNQXlGMWRVVGM0U0tEOEJDTDFCLUpING1rQmc2cDZsTGcwcFNOWkhLRFRnQUZ5WnRDUlNKRGJZNF92ejhudUVld0dabjBCWlVFM0xNWko2N2x4S0VLZG1HU0NGWFNNYjFyUlNTdDJYbXVBdGxVdkJ5MkltakxWdkx2MGpCRVdaSndTMzJjbTdlMkJkbktvNVM0VUhYdG5RS1U5elhkTkp1ZmNqR0h1eWc2a21nN2dDNEJiQVlxbjR6NkUyWXpweGYtZjZPb3lXYk56LUt3QW9tU2FGUnVCdElkU1poY2FtdHZyYXhmQmhrWWZPSnBCN3A0NHlDQnciLCJpZCI6ImZjX0YxWi1hck9oQzdHTS1kOFBrYzc5NEFrXzYifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS1UwaGFiVE5mY1VFMVFWa3lZV1JpV1VOT01FVk1PVzF5YTJkcmMydGlaRnByVGxKNU1rdEJNbXhqVlRod1lXNDFVRUV6YTFGM01ERTRSMVZQYVVoTmQyOWFOMWQwYlhsVVREaERORXBuWTJKcmNVeHdha2htWlhaSlFSSVhSakZhTFdGeVQyaEROMGROTFdRNFVHdGpOemswUVdzYUlrRkVjM0k1WmxSTlIyazRhVk5WYVRrMVlYTjViVGx0U1VZNFVEbEJabDlyT0VFIiwiZmN2IjoiMyIsImVpIjoiRjFaLWFyT2hDN0dNLWQ4UGtjNzk0QWsiLCJxYyI6IkNodHRaV1JwWTJGc0lHRmxjM1JvWlhScFkzTWdjRzl5ZEd4aGJtUVFBQmdCZlFJckp6OCIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgYmVzdCBtZWRpY2FsIHNwYSBpbiBQb3J0bGFuZCwgT3JlZ29uPyIsImxrIjoiR2h4aVpYTjBJRzFsWkNCemNHRWdjRzl5ZEd4aGJtUWdiM0psWjI5dSIsImJzIjoiYzYyUVBRN0NNQXlGMWRVVGM0U0tEOEJDTDFCLUpING1rQmc2cDZsTGcwcFNOWkhLRFRnQUZ5WnRDUlNKRGJZNF92ejhudUVld0dabjBCWlVFM0xNWko2N2x4S0VLZG1HU0NGWFNNYjFyUlNTdDJYbXVBdGxVdkJ5MkltakxWdkx2MGpCRVdaSndTMzJjbTdlMkJkbktvNVM0VUhYdG5RS1U5elhkTkp1ZmNqR0h1eWc2a21nN2dDNEJiQVlxbjR6NkUyWXpweGYtZjZPb3lXYk56LUt3QW9tU2FGUnVCdElkU1poY2FtdHZyYXhmQmhrWWZPSnBCN3A0NHlDQnciLCJpZCI6ImZjX0YxWi1hck9oQzdHTS1kOFBrYzc5NEFrXzYifQ%3D%3D"
+    },
+    {
+      "question": "What is the difference between aesthetics and medical aesthetics?",
+      "type": "ai_overview",
+      "page_token": "ha8bTnicHdFdbpswAABg7TJ9bAw0nRopmkQwJFQ4w2ADfpn808TBBrPGGoW33mXPO9BOM2nfFb7P3_Y2mr9f_mjvp_tus5nn-fHq3NW-PUo3bPh9GeVGcmsFl2b3_PU5-HaRe-jmw-E-xyWZJppgUEP1irLrk1y7BVE9kDZ2coyHKsOxNDJgkVlQQC1egr6CcC5NGWLAGDZX31m3iub0JBJ8L8Z8oFD5soULJ9gIm09VGntCX3oJ0CsnDFGrJtTnazecljPUaWfxfIYvM8pYQwBrxBgfVIIp6_GJgmBb3EAoWt0ga9-7kfZ4TTEiSos0ZwJ8cFKrgxxZrABcKuA7dLSwjmTI7URpYnUbBpdm1D8Lo7Qi1NAjwmWQ5zLE_I0UK0_zRVmboRVvoVZZQZ3v2vw7h0WEAfAs0SUPi-hc45h_uFtJ8Cp7O9CjdTzTTERFVKVky6Efit7GVaNobadMGODV_HCRv_bRw_-H_Y_L4HfTu7v-A2evmIw",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=ha8bTnicHdFdbpswAABg7TJ9bAw0nRopmkQwJFQ4w2ADfpn808TBBrPGGoW33mXPO9BOM2nfFb7P3_Y2mr9f_mjvp_tus5nn-fHq3NW-PUo3bPh9GeVGcmsFl2b3_PU5-HaRe-jmw-E-xyWZJppgUEP1irLrk1y7BVE9kDZ2coyHKsOxNDJgkVlQQC1egr6CcC5NGWLAGDZX31m3iub0JBJ8L8Z8oFD5soULJ9gIm09VGntCX3oJ0CsnDFGrJtTnazecljPUaWfxfIYvM8pYQwBrxBgfVIIp6_GJgmBb3EAoWt0ga9-7kfZ4TTEiSos0ZwJ8cFKrgxxZrABcKuA7dLSwjmTI7URpYnUbBpdm1D8Lo7Qi1NAjwmWQ5zLE_I0UK0_zRVmboRVvoVZZQZ3v2vw7h0WEAfAs0SUPi-hc45h_uFtJ8Cp7O9CjdTzTTERFVKVky6Efit7GVaNobadMGODV_HCRv_bRw_-H_Y_L4HfTu7v-A2evmIw",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS1UwaGFiVE5mY1VFMVFWa3lZV1JpV1VOT01FVk1PVzF5YTJkcmMydGlaRnByVGxKNU1rdEJNbXhqVlRod1lXNDFVRUV6YTFGM01ERTRSMVZQYVVoTmQyOWFOMWQwYlhsVVREaERORXBuWTJKcmNVeHdha2htWlhaSlFSSVhSakZhTFdGeVQyaEROMGROTFdRNFVHdGpOemswUVdzYUlrRkVjM0k1WmxSTlIyazRhVk5WYVRrMVlYTjViVGx0U1VZNFVEbEJabDlyT0VFIiwiZmN2IjoiMyIsImVpIjoiRjFaLWFyT2hDN0dNLWQ4UGtjNzk0QWsiLCJxYyI6IkNodHRaV1JwWTJGc0lHRmxjM1JvWlhScFkzTWdjRzl5ZEd4aGJtUVFBQmdCZlFJckp6OCIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgZGlmZmVyZW5jZSBiZXR3ZWVuIGFlc3RoZXRpY3MgYW5kIG1lZGljYWwgYWVzdGhldGljcz8iLCJsayI6ImMwM0pzUTNBSUF3RXdEMm9maFJXY2V4SFdBb3VzQ1hXSjJYYXU5YlBsSUluYWhMbVkzQXpsSGhZaHd3STg1dHlUVWdZRnMxVjNoOWYiLCJicyI6ImM2MlFQUTdDTUF5RjFkVVRjNFNLRDhCQ0wxQi1KSDRta0JnNnA2bExnMHBTTlpIS0RUZ0FGeVp0Q1JTSkRiWTRfdno4bnVFZXdHWm4wQlpVRTNMTVpKNjdseEtFS2RtR1NDRlhTTWIxclJTU3QyWG11QXRsVXZCeTJJbWpMVnZMdjBqQkVXWkp3UzMyY203ZTJCZG5LbzVTNFVIWHRuUUtVOXpYZE5KdWZjakdIdXlnNmttZzdnQzRCYkFZcW40ejZFMll6cHhmLWY2T295V2JOei1Ld0FvbVNhRlJ1QnRJZFNaaGNhbXR2cmF4ZkJoa1lmT0pwQjdwNDR5Q0J3IiwiaWQiOiJmY19GMVotYXJPaEM3R00tZDhQa2M3OTRBa182In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS1UwaGFiVE5mY1VFMVFWa3lZV1JpV1VOT01FVk1PVzF5YTJkcmMydGlaRnByVGxKNU1rdEJNbXhqVlRod1lXNDFVRUV6YTFGM01ERTRSMVZQYVVoTmQyOWFOMWQwYlhsVVREaERORXBuWTJKcmNVeHdha2htWlhaSlFSSVhSakZhTFdGeVQyaEROMGROTFdRNFVHdGpOemswUVdzYUlrRkVjM0k1WmxSTlIyazRhVk5WYVRrMVlYTjViVGx0U1VZNFVEbEJabDlyT0VFIiwiZmN2IjoiMyIsImVpIjoiRjFaLWFyT2hDN0dNLWQ4UGtjNzk0QWsiLCJxYyI6IkNodHRaV1JwWTJGc0lHRmxjM1JvWlhScFkzTWdjRzl5ZEd4aGJtUVFBQmdCZlFJckp6OCIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgZGlmZmVyZW5jZSBiZXR3ZWVuIGFlc3RoZXRpY3MgYW5kIG1lZGljYWwgYWVzdGhldGljcz8iLCJsayI6ImMwM0pzUTNBSUF3RXdEMm9maFJXY2V4SFdBb3VzQ1hXSjJYYXU5YlBsSUluYWhMbVkzQXpsSGhZaHd3STg1dHlUVWdZRnMxVjNoOWYiLCJicyI6ImM2MlFQUTdDTUF5RjFkVVRjNFNLRDhCQ0wxQi1KSDRta0JnNnA2bExnMHBTTlpIS0RUZ0FGeVp0Q1JTSkRiWTRfdno4bnVFZXdHWm4wQlpVRTNMTVpKNjdseEtFS2RtR1NDRlhTTWIxclJTU3QyWG11QXRsVXZCeTJJbWpMVnZMdjBqQkVXWkp3UzMyY203ZTJCZG5LbzVTNFVIWHRuUUtVOXpYZE5KdWZjakdIdXlnNmttZzdnQzRCYkFZcW40ejZFMll6cHhmLWY2T295V2JOei1Ld0FvbVNhRlJ1QnRJZFNaaGNhbXR2cmF4ZkJoa1lmT0pwQjdwNDR5Q0J3IiwiaWQiOiJmY19GMVotYXJPaEM3R00tZDhQa2M3OTRBa182In0%3D"
+    },
+    {
+      "question": "Who can inject Botox in Oregon?",
+      "type": "ai_overview",
+      "page_token": "9MSI0HicHdBdbqMwFEBhdTN9bPhJOyJSVMnFLjBjUwxcAi8jxxCcYAJtXUJ46166qlnNVF3B-XQ-v_Tx3P27mZQx4_tmtbpcLnftMLS6uZNDvxLv17NcSaH1Xshu8_DrwX48yC3-CNHTa4iSfBzB51bqAt07Hs5zHUHOruWuCkTH3uoTT7OrZXIbrbPUdnkWGrC9SRBEAJOkIeTAz62hGamA6LAs1rYoaifvWQzEi1igJobrqNyR31WnaKY1BfDCymkN74xT4fk1zdp7UdwrGoxximdF_QiBr0Ba60UGfCoXFDUn9sJ8qIpnL657z6Q-nxsMTgZ82S-a0byiIihNfYr-UBshrOpnCoMpd9GLwNTllmUqXyXCoW6ccSTm4ZjkfJEn3X-3KF1QCTb69o6zWFhBC4jqMxwbX4c7V8VJcnuQ09a9_fm5_XvozWZ8G9r_0LWB2A",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=9MSI0HicHdBdbqMwFEBhdTN9bPhJOyJSVMnFLjBjUwxcAi8jxxCcYAJtXUJ46166qlnNVF3B-XQ-v_Tx3P27mZQx4_tmtbpcLnftMLS6uZNDvxLv17NcSaH1Xshu8_DrwX48yC3-CNHTa4iSfBzB51bqAt07Hs5zHUHOruWuCkTH3uoTT7OrZXIbrbPUdnkWGrC9SRBEAJOkIeTAz62hGamA6LAs1rYoaifvWQzEi1igJobrqNyR31WnaKY1BfDCymkN74xT4fk1zdp7UdwrGoxximdF_QiBr0Ba60UGfCoXFDUn9sJ8qIpnL657z6Q-nxsMTgZ82S-a0byiIihNfYr-UBshrOpnCoMpd9GLwNTllmUqXyXCoW6ccSTm4ZjkfJEn3X-3KF1QCTb69o6zWFhBC4jqMxwbX4c7V8VJcnuQ09a9_fm5_XvozWZ8G9r_0LWB2A",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS1UwaGFiVE5mY1VFMVFWa3lZV1JpV1VOT01FVk1PVzF5YTJkcmMydGlaRnByVGxKNU1rdEJNbXhqVlRod1lXNDFVRUV6YTFGM01ERTRSMVZQYVVoTmQyOWFOMWQwYlhsVVREaERORXBuWTJKcmNVeHdha2htWlhaSlFSSVhSakZhTFdGeVQyaEROMGROTFdRNFVHdGpOemswUVdzYUlrRkVjM0k1WmxSTlIyazRhVk5WYVRrMVlYTjViVGx0U1VZNFVEbEJabDlyT0VFIiwiZmN2IjoiMyIsImVpIjoiRjFaLWFyT2hDN0dNLWQ4UGtjNzk0QWsiLCJxYyI6IkNodHRaV1JwWTJGc0lHRmxjM1JvWlhScFkzTWdjRzl5ZEd4aGJtUVFBQmdCZlFJckp6OCIsInF1ZXN0aW9uIjoiV2hvIGNhbiBpbmplY3QgQm90b3ggaW4gT3JlZ29uPyIsImxrIjoiR2g1M2FHOGdZMkZ1SUdsdWFtVmpkQ0JpYjNSdmVDQnBiaUJ2Y21WbmIyNCIsImJzIjoiYzYyUVBRN0NNQXlGMWRVVGM0U0tEOEJDTDFCLUpING1rQmc2cDZsTGcwcFNOWkhLRFRnQUZ5WnRDUlNKRGJZNF92ejhudUVld0dabjBCWlVFM0xNWko2N2x4S0VLZG1HU0NGWFNNYjFyUlNTdDJYbXVBdGxVdkJ5MkltakxWdkx2MGpCRVdaSndTMzJjbTdlMkJkbktvNVM0VUhYdG5RS1U5elhkTkp1ZmNqR0h1eWc2a21nN2dDNEJiQVlxbjR6NkUyWXpweGYtZjZPb3lXYk56LUt3QW9tU2FGUnVCdElkU1poY2FtdHZyYXhmQmhrWWZPSnBCN3A0NHlDQnciLCJpZCI6ImZjX0YxWi1hck9oQzdHTS1kOFBrYzc5NEFrXzYifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS1UwaGFiVE5mY1VFMVFWa3lZV1JpV1VOT01FVk1PVzF5YTJkcmMydGlaRnByVGxKNU1rdEJNbXhqVlRod1lXNDFVRUV6YTFGM01ERTRSMVZQYVVoTmQyOWFOMWQwYlhsVVREaERORXBuWTJKcmNVeHdha2htWlhaSlFSSVhSakZhTFdGeVQyaEROMGROTFdRNFVHdGpOemswUVdzYUlrRkVjM0k1WmxSTlIyazRhVk5WYVRrMVlYTjViVGx0U1VZNFVEbEJabDlyT0VFIiwiZmN2IjoiMyIsImVpIjoiRjFaLWFyT2hDN0dNLWQ4UGtjNzk0QWsiLCJxYyI6IkNodHRaV1JwWTJGc0lHRmxjM1JvWlhScFkzTWdjRzl5ZEd4aGJtUVFBQmdCZlFJckp6OCIsInF1ZXN0aW9uIjoiV2hvIGNhbiBpbmplY3QgQm90b3ggaW4gT3JlZ29uPyIsImxrIjoiR2g1M2FHOGdZMkZ1SUdsdWFtVmpkQ0JpYjNSdmVDQnBiaUJ2Y21WbmIyNCIsImJzIjoiYzYyUVBRN0NNQXlGMWRVVGM0U0tEOEJDTDFCLUpING1rQmc2cDZsTGcwcFNOWkhLRFRnQUZ5WnRDUlNKRGJZNF92ejhudUVld0dabjBCWlVFM0xNWko2N2x4S0VLZG1HU0NGWFNNYjFyUlNTdDJYbXVBdGxVdkJ5MkltakxWdkx2MGpCRVdaSndTMzJjbTdlMkJkbktvNVM0VUhYdG5RS1U5elhkTkp1ZmNqR0h1eWc2a21nN2dDNEJiQVlxbjR6NkUyWXpweGYtZjZPb3lXYk56LUt3QW9tU2FGUnVCdElkU1poY2FtdHZyYXhmQmhrWWZPSnBCN3A0NHlDQnciLCJpZCI6ImZjX0YxWi1hck9oQzdHTS1kOFBrYzc5NEFrXzYifQ%3D%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Limelight Medical Aesthetics: Medical Aesthetics | Portland, OR",
+      "link": "https://www.limelightmedicalaesthetics.com/?srsltid=AfmBOoqiukQw8Mt49Q1xEnWbsWl8XhoQ1KihtRjUSBHQwFKiSc-W4U8i",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.limelightmedicalaesthetics.com/%3Fsrsltid%3DAfmBOoqiukQw8Mt49Q1xEnWbsWl8XhoQ1KihtRjUSBHQwFKiSc-W4U8i&ved=2ahUKEwjziI3p456WAxUxRv4FHRFnH5wQFnoECCgQAQ",
+      "displayed_link": "https://www.limelightmedicalaesthetics.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAbCAMAAABY1h8eAAAAXVBMVEVHcEz____________7-_v-_v7____9_f3___________________________8mNykHJQ8YLR0AHQLq6-re396Nk47P0tDEx8SytrM8Sj9-hYCeo6BZY1ttdW4ABQAfAe4WAAAADnRSTlMA18ZU9f0t-Wc6jqFzjMCMTgYAAAEZSURBVCiRfVLpGoIgEMTUTC32AFS83v8x45A8-mp-KOzsOawQCfXrVkhZ3F61uOJZyg_K54m6V_KE6r5zj2DR_YF-nLkVrfxm63ibAdWRjX1tl4HAbEer_ddzTXIF4GBUFrBz_yYG9sHYMdCgtGEAUDE09zEIg_dxLCIAznGyXLRuhhWArJNHjYjIcxqpFZmTrB-dPwSD0rsemYjnaiQa5QVVGqQ0wFFePS3zYrrQUcpSIgXDwuRK0Bois5QEyXdsidAC8xJqthunkVyXI-EQZu5Ct7lM0rKSimnaG8qTtBPB7PU9ip-0ndAHSgNYfLgmvYpB9rXM8dn29zRTTB7n8aiPm-DRMyedLnsSdNLlhfu_ff_39sfGvwF90iOYruuz9QAAAABJRU5ErkJggg.png",
+      "snippet": "Experience expert medical aesthetics in Portland, OR at Limelight Medical Aesthetics. Call (971) 808-4759 to book your personalized treatment today!",
+      "snippet_highlighted_words": [
+        "expert medical aesthetics in Portland, OR"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Experience expert medical aesthetics in Portland, OR at Limelight Medical Aesthetics. Call (971) 808-4759 to book your personalized treatment today!",
+          "source_info_link": "https://www.limelightmedicalaesthetics.com/?srsltid=AfmBOoqiukQw8Mt49Q1xEnWbsWl8XhoQ1KihtRjUSBHQwFKiSc-W4U8i",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAbCAMAAABY1h8eAAAAXVBMVEVHcEz____________7-_v-_v7____9_f3___________________________8mNykHJQ8YLR0AHQLq6-re396Nk47P0tDEx8SytrM8Sj9-hYCeo6BZY1ttdW4ABQAfAe4WAAAADnRSTlMA18ZU9f0t-Wc6jqFzjMCMTgYAAAEZSURBVCiRfVLpGoIgEMTUTC32AFS83v8x45A8-mp-KOzsOawQCfXrVkhZ3F61uOJZyg_K54m6V_KE6r5zj2DR_YF-nLkVrfxm63ibAdWRjX1tl4HAbEer_ddzTXIF4GBUFrBz_yYG9sHYMdCgtGEAUDE09zEIg_dxLCIAznGyXLRuhhWArJNHjYjIcxqpFZmTrB-dPwSD0rsemYjnaiQa5QVVGqQ0wFFePS3zYrrQUcpSIgXDwuRK0Bois5QEyXdsidAC8xJqthunkVyXI-EQZu5Ct7lM0rKSimnaG8qTtBPB7PU9ip-0ndAHSgNYfLgmvYpB9rXM8dn29zRTTB7n8aiPm-DRMyedLnsSdNLlhfu_ff_39sfGvwF90iOYruuz9QAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.limelightmedicalaesthetics.com/?srsltid=AfmBOoqiukQw8Mt49Q1xEnWbsWl8XhoQ1KihtRjUSBHQwFKiSc-W4U8i&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.limelightmedicalaesthetics.com%2F%3Fsrsltid%3DAfmBOoqiukQw8Mt49Q1xEnWbsWl8XhoQ1KihtRjUSBHQwFKiSc-W4U8i",
+      "source": "Limelight Medical Aesthetics"
+    },
+    {
+      "position": 2,
+      "title": "J.A. Medical Aesthetics",
+      "link": "https://www.jamedicalaesthetics.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.jamedicalaesthetics.com/&ved=2ahUKEwjziI3p456WAxUxRv4FHRFnH5wQFnoECCQQAQ",
+      "displayed_link": "https://www.jamedicalaesthetics.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAx0lEQVR4Ac2SIQzDIBREz6vNy3lTTb3GTtWQVOBqUZX1vm62pqqG4CVyuklFHQbHBi3JIO3s9hP-hXvJ5RKA-zI_g8ZYa2y0HinsakCozVhusFksqmhogimHLBrNCpbDOhp3x2EzyPf7ODmJ8QRS5yzYMVzFe3Ecw56yilHIBF52SPyyqFPYBNHd1hg2gSIIm4MMGBPY-m2uey2USSGfx0hBBx9eFgURH1Cdv-fi87SUUoUTRAfYoue-yPxMZg5QEb7-2e87mxdF08Ug-W8NxwAAAABJRU5ErkJggg.png",
+      "snippet": "JA Medical Aesthetics is a boutique medical aesthetics owned and (503) 208-4432 Portland, OR. PORTLAND 7579 Southwest 80th Place Portland, OR 97223",
+      "snippet_highlighted_words": [
+        "Medical Aesthetics",
+        "medical aesthetics",
+        "Portland",
+        "PORTLAND",
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "JA Medical Aesthetics is a boutique medical aesthetics owned and (503) 208-4432 Portland, OR. PORTLAND 7579 Southwest 80th Place Portland, OR 97223",
+          "source_info_link": "https://www.jamedicalaesthetics.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAx0lEQVR4Ac2SIQzDIBREz6vNy3lTTb3GTtWQVOBqUZX1vm62pqqG4CVyuklFHQbHBi3JIO3s9hP-hXvJ5RKA-zI_g8ZYa2y0HinsakCozVhusFksqmhogimHLBrNCpbDOhp3x2EzyPf7ODmJ8QRS5yzYMVzFe3Ecw56yilHIBF52SPyyqFPYBNHd1hg2gSIIm4MMGBPY-m2uey2USSGfx0hBBx9eFgURH1Cdv-fi87SUUoUTRAfYoue-yPxMZg5QEb7-2e87mxdF08Ug-W8NxwAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.jamedicalaesthetics.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.jamedicalaesthetics.com%2F",
+      "source": "J.A. Medical Aesthetics"
+    },
+    {
+      "position": 3,
+      "title": "TOP 10 BEST Medical Aesthetics in Portland, OR",
+      "link": "https://www.yelp.com/search?find_desc=Medical+Aesthetics&find_loc=Portland%2C+OR",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.yelp.com/search%3Ffind_desc%3DMedical%2BAesthetics%26find_loc%3DPortland%252C%2BOR&ved=2ahUKEwjziI3p456WAxUxRv4FHRFnH5wQFnoECCsQAQ",
+      "displayed_link": "https://www.yelp.com › Health & Medical",
+      "favicon": "https://serpapi.com/searches/6a7e561566bc78c661052ee8/images/TGas1XlcDrRrpTmTKF59PpMJTrRsCzkbgQ86NvY0BSw.png",
+      "snippet": "These are some highly rated aestheticians in Portland, OR: Renew Aesthetic & Laser Clinic (5/5) The Skin Suite Medical Aesthetics (5/5) Bohley Cosmetic Surgery ...",
+      "snippet_highlighted_words": [
+        "Renew Aesthetic & Laser Clinic"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "These are some highly rated aestheticians in Portland, OR: Renew Aesthetic & Laser Clinic (5/5) The Skin Suite Medical Aesthetics (5/5) Bohley Cosmetic Surgery ...",
+          "source_info_link": "https://www.yelp.com/search?find_desc=Medical+Aesthetics&find_loc=Portland%2C+OR",
+          "icon": "https://serpapi.com/searches/6a7e561566bc78c661052ee8/images/TGas1XlcDrRrpTmTKF59PpiRGU2mbew9Tn26K2rTflF0R3jzUmJDcR3DH0Yh6hu3.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.yelp.com/search?find_desc=Medical+Aesthetics&find_loc=Portland%2C+OR&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.yelp.com%2Fsearch%3Ffind_desc%3DMedical%2BAesthetics%26find_loc%3DPortland%252C%2BOR",
+      "source": "Yelp"
+    },
+    {
+      "position": 4,
+      "title": "SANTÉ Aesthetics & Regenerative Medicine - SANTÉ Aesthetics",
+      "link": "https://santepdx.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://santepdx.com/&ved=2ahUKEwjziI3p456WAxUxRv4FHRFnH5wQFnoECCYQAQ",
+      "displayed_link": "https://santepdx.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAALVBMVEVHcEwzMjEuLSwkIyI1NDMnJyUkJCIzMzEgHx4cGxqnp6dDQ0IaGhhvb28ZGBYsITZvAAAAD3RSTlMAFDxmLkpWIHOHCgueFbjhX73LAAABO0lEQVR4AVTPAUQDYQBA4Xd3d9td22ZbBqVcEgA3aRZwiKqGqwGQU7ESrGlaUX4iI-WQAggLCWYIVA4KtIFAYFOIAAAVdYr0AQ_w-CHxz_AEf7Rs9XTJ4df0MX2X5AUB9hyIncFWjYCYv3ZVW_FvFIDIodSh6XBbKjQAI2FaTUWYhpwUQUqvc924N3h-hAcUo6SIvsVmI34RsDSpM5rpLcRx04CLinMyroRtUiAPMBlehRr9bJa48h4rbQUOHpZ3dFN2n3h5T8PH51CrDvI6UEuoK0C5QY-F7Li5fU22SQNCpzUmqtldRJAj0YRKXMRKspcBDJ7Xuoa_EGrjA7qGF64IW1dDJqAuNrtsOORnLghYGN_7ulfWCeTuoKcBU1kIhO6T2_WviXcmwIKSPSjGXBUoDwfM4iixwA2lAQUIS1JqTCvWAAAAAElFTkSuQmCC.png",
+      "snippet": "Medical aesthetics & regenerative medicine: body contouring, dermal fillers, neuromodulators, massage, facial, threads, weight loss, core strengthening.",
+      "snippet_highlighted_words": [
+        "Medical aesthetics"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Medical aesthetics & regenerative medicine: body contouring, dermal fillers, neuromodulators, massage, facial, threads, weight loss, core strengthening.",
+          "source_info_link": "https://santepdx.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAALVBMVEVHcEwzMjEuLSwkIyI1NDMnJyUkJCIzMzEgHx4cGxqnp6dDQ0IaGhhvb28ZGBYsITZvAAAAD3RSTlMAFDxmLkpWIHOHCgueFbjhX73LAAABO0lEQVR4AVTPAUQDYQBA4Xd3d9td22ZbBqVcEgA3aRZwiKqGqwGQU7ESrGlaUX4iI-WQAggLCWYIVA4KtIFAYFOIAAAVdYr0AQ_w-CHxz_AEf7Rs9XTJ4df0MX2X5AUB9hyIncFWjYCYv3ZVW_FvFIDIodSh6XBbKjQAI2FaTUWYhpwUQUqvc924N3h-hAcUo6SIvsVmI34RsDSpM5rpLcRx04CLinMyroRtUiAPMBlehRr9bJa48h4rbQUOHpZ3dFN2n3h5T8PH51CrDvI6UEuoK0C5QY-F7Li5fU22SQNCpzUmqtldRJAj0YRKXMRKspcBDJ7Xuoa_EGrjA7qGF64IW1dDJqAuNrtsOORnLghYGN_7ulfWCeTuoKcBU1kIhO6T2_WviXcmwIKSPSjGXBUoDwfM4iixwA2lAQUIS1JqTCvWAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://santepdx.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fsantepdx.com%2F",
+      "source": "SANTÉ Aesthetics"
+    },
+    {
+      "position": 5,
+      "title": "Fresh Faces RX Med Spa | Portland & Lake Oswego -",
+      "link": "https://freshfacesrx.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://freshfacesrx.com/&ved=2ahUKEwjziI3p456WAxUxRv4FHRFnH5wQFnoECCkQAQ",
+      "displayed_link": "https://freshfacesrx.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAJ1BMVEVHcEy_qny_q3y_qny_qny_q3y_q3y_qny_q3y_q3y_qXy_qny_q3xQHUNAAAAADHRSTlMAS5EZbeqoXNS6Dy1j2Hk4AAAAl0lEQVQokX2R2RJDIQhDFVFc-P_vrb2LUoHmxRnPJBIMQWpQcEXM4DHkqWKzyJdMb-JH0YD1heyG2sFtQ20VjIc3zlfnKv7Cn1hVpgqoBsLN5AYTAlAPWRgjAF4jl_umrS0g3GeVhufVfcGBCjtqeFZUfYbF8J3XSM6rTHdDTes2TuUDJvdT1OZT9tkUrPJdsSmC1goK9AHUxBFtOVjf1QAAAABJRU5ErkJggg.png",
+      "snippet": "Our lead provider, Dr. JoDee Anderson, has been recognized as among the Best Aesthetic Injectors in America, chosen based on peer nominations, patient votes, ...",
+      "snippet_highlighted_words": [
+        "Aesthetic"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Our lead provider, Dr. JoDee Anderson, has been recognized as among the Best Aesthetic Injectors in America, chosen based on peer nominations, patient votes, ...",
+          "source_info_link": "https://freshfacesrx.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAJ1BMVEVHcEy_qny_q3y_qny_qny_q3y_q3y_qny_q3y_q3y_qXy_qny_q3xQHUNAAAAADHRSTlMAS5EZbeqoXNS6Dy1j2Hk4AAAAl0lEQVQokX2R2RJDIQhDFVFc-P_vrb2LUoHmxRnPJBIMQWpQcEXM4DHkqWKzyJdMb-JH0YD1heyG2sFtQ20VjIc3zlfnKv7Cn1hVpgqoBsLN5AYTAlAPWRgjAF4jl_umrS0g3GeVhufVfcGBCjtqeFZUfYbF8J3XSM6rTHdDTes2TuUDJvdT1OZT9tkUrPJdsSmC1goK9AHUxBFtOVjf1QAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://freshfacesrx.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ffreshfacesrx.com%2F",
+      "source": "Fresh Faces RX",
+      "read_more_link": "https://freshfacesrx.com/#:~:text=Our%20lead%20provider%2C%20Dr.%20JoDee,demonstrated%20expertise%20in%20aesthetic%20medicine."
+    },
+    {
+      "position": 6,
+      "title": "West Hills Medical Aesthetics | Portland Med Spa",
+      "link": "https://westhillsma.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://westhillsma.com/&ved=2ahUKEwjziI3p456WAxUxRv4FHRFnH5wQFnoECCMQAQ",
+      "displayed_link": "https://westhillsma.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAAB8AAAAgBAMAAAAYrL5yAAAAMFBMVEVHcEzVrzbUrzbUrzbUrzbUrzbUrzbUrzbUrzbUrzbUsDbUrzbUrzbUrzbUrzfUrzcEJaSlAAAAEHRSTlMACFdeZW1FFDSLIXpPnML0QmLxOgAAARxJREFUeAFdwQFHA1EAwPH_vV23bbtmSrOElqEgtpIkuLEU4JUAYsASOKopxIhqCY8AyIGhxKEowYWCkqFPEIL6EDneQ_f7AVZ1bqUF6WZzQ_gAmSL0oAq5Bw9Die7one9NEUtDsJN3JItem5i7etOyGwDyjBilLin5Cnh9DHs9UtDoYHSkOoL6CEaj_elIQoERZHutGQYCMNSa8JWLNha6964fSYFWeNw6j55FRaANAdK1BjZazisyTlRPoW1-vPj54MDOBMzHZt-uLn8ZZMqVGtex29PD5SfK1C4qQOx96TiixL6ooe12sb4YEgrNgWFFfxIjBT_AN8YeBQWEGNvOAuCCMVGfBtoARgiWx3_piASPhJCEExKyJIgif77ZQjB5Oc5ZAAAAAElFTkSuQmCC.png",
+      "snippet": "Physician-led medical spa in Portland offering HydraFacial, Keravive & skincare for radiant skin. See results & book your consultation today.",
+      "snippet_highlighted_words": [
+        "Physician-led medical spa in Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Physician-led medical spa in Portland offering HydraFacial, Keravive & skincare for radiant skin. See results & book your consultation today.",
+          "source_info_link": "https://westhillsma.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAAB8AAAAgBAMAAAAYrL5yAAAAMFBMVEVHcEzVrzbUrzbUrzbUrzbUrzbUrzbUrzbUrzbUrzbUsDbUrzbUrzbUrzbUrzfUrzcEJaSlAAAAEHRSTlMACFdeZW1FFDSLIXpPnML0QmLxOgAAARxJREFUeAFdwQFHA1EAwPH_vV23bbtmSrOElqEgtpIkuLEU4JUAYsASOKopxIhqCY8AyIGhxKEowYWCkqFPEIL6EDneQ_f7AVZ1bqUF6WZzQ_gAmSL0oAq5Bw9Die7one9NEUtDsJN3JItem5i7etOyGwDyjBilLin5Cnh9DHs9UtDoYHSkOoL6CEaj_elIQoERZHutGQYCMNSa8JWLNha6964fSYFWeNw6j55FRaANAdK1BjZazisyTlRPoW1-vPj54MDOBMzHZt-uLn8ZZMqVGtex29PD5SfK1C4qQOx96TiixL6ooe12sb4YEgrNgWFFfxIjBT_AN8YeBQWEGNvOAuCCMVGfBtoARgiWx3_piASPhJCEExKyJIgif77ZQjB5Oc5ZAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://westhillsma.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwesthillsma.com%2F",
+      "source": "West Hills Medical Aesthetics"
+    },
+    {
+      "position": 7,
+      "title": "Aura Aesthetics: Best Med Spa in Portland | Botox & Lip Fillers",
+      "link": "https://www.aurapdx.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.aurapdx.com/&ved=2ahUKEwjziI3p456WAxUxRv4FHRFnH5wQFnoECE4QAQ",
+      "displayed_link": "https://www.aurapdx.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA3ElEQVR4AWL4jwcMM8kHmwF00CEMAjEMBdB5L9B4j8JLJF7hvbjgkPMKe-IU8tzU1JKJJZU1VZfMLJmp-GwHCUDAVPzXbG0BnVohT9fk557L-MRhLRegJjYKewRgja6Y1LgHgjqGDcC6va3oW-8LWcfYs3HfUVIms6yoDeVogSXk1tbQCS8Hi9sOCMpGq4nwLTsNMLmPdb1UTHZmxLMgDNyzaSife6qGv0co4iqUfmGmMJbKXsonuhhpJnKUUpRE0ckb1lKVuCwZUYtmrt_PNum__h5I7wMTQzgNAQBzx97L4h964QAAAABJRU5ErkJggg.png",
+      "snippet": "Aura Aesthetics is a woman-owned medspa in Portland, OR offers Botox, fillers and more. Your beauty, your way. Book your customized treatment today.",
+      "snippet_highlighted_words": [
+        "Aura Aesthetics is a woman-owned medspa in Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Aura Aesthetics is a woman-owned medspa in Portland, OR offers Botox, fillers and more. Your beauty, your way. Book your customized treatment today.",
+          "source_info_link": "https://www.aurapdx.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA3ElEQVR4AWL4jwcMM8kHmwF00CEMAjEMBdB5L9B4j8JLJF7hvbjgkPMKe-IU8tzU1JKJJZU1VZfMLJmp-GwHCUDAVPzXbG0BnVohT9fk557L-MRhLRegJjYKewRgja6Y1LgHgjqGDcC6va3oW-8LWcfYs3HfUVIms6yoDeVogSXk1tbQCS8Hi9sOCMpGq4nwLTsNMLmPdb1UTHZmxLMgDNyzaSife6qGv0co4iqUfmGmMJbKXsonuhhpJnKUUpRE0ckb1lKVuCwZUYtmrt_PNum__h5I7wMTQzgNAQBzx97L4h964QAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.aurapdx.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.aurapdx.com%2F",
+      "source": "Aura Aesthetics"
+    },
+    {
+      "position": 8,
+      "title": "Portland Med Spa | Botox Fillers XERF GLP-1 Lasers",
+      "link": "https://cosmetiqmedicine.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://cosmetiqmedicine.com/&ved=2ahUKEwjziI3p456WAxUxRv4FHRFnH5wQFnoECCUQAQ",
+      "displayed_link": "https://cosmetiqmedicine.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAACJ0lEQVR4AZXPA3AcQBQG4K1t27Zt27Zt24rtTGMbZyu2bfsQJ3-v4_Jy38wb7D6S_6nJpovkORQzoo64gKfbuIYrXVqAGWHuZ6QBX2YGA-gX6nxWHBP4cjv5XZjvuykeT3qMF9ieOskx2ULh6c6EQGskYnxuV8fQNVtFTnfTBabrGUKdMeBoTQFFY74t1-rwEYdrZDTNcPdwkiBxv8i1OplL-zoNrE-DIdIdB67GaIi1hoGnNx1srWkINpwIgfZ4CLXHgvlpCKjKXP73syUijy8byE8A-iayDZ4mM79E-WlvxLPDQ_HxzGBQNeaA8mU63p7oj1cnx4FptK4pgfY-LIGp-wDAJPI3GlemPLB7twVWzxaBa7YJfIstsHm1GHT9tc0U82O6RJVqRevrMDEjR2S5oohvMA8OL6bB4-taJEWyq4kqpaWlXcrKy-sKy2Ub7D5uzwphOUNCs4bQaktheWU1vbKyer-qBhOUUVHdjPkSn9eINB0PvuZo0G3v1MgacU75p6mqQR9lNFU3YL677pFihuN7UOzfQGx_orG8pvFNWVnZ_bac4VYla4jxMT4bEGW7BhG2m0CzfcivqWv9rGwwmqiiTOpQI6t35AdY1nkanAbN-goifW74ABhE1KHxYOc6juGqZrHJElCtz-0n6upNuvZx1jzYzLA605ISbLeEqCsl0n-80OFSA9viQH5WuNN4oq5Ips6USK6dRqSYfi87xGYM-Ycfs0dQwlKijpYAAAAASUVORK5CYII.png",
+      "snippet": "Cosmetiq Medicine is a Portland, Oregon med spa offering Botox, dermal fillers, GLP-1 weight loss, skin rejuvenation, and advanced wellness care.",
+      "snippet_highlighted_words": [
+        "Botox, dermal fillers, GLP-1 weight loss, skin rejuvenation, and advanced wellness care"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Cosmetiq Medicine is a Portland, Oregon med spa offering Botox, dermal fillers, GLP-1 weight loss, skin rejuvenation, and advanced wellness care.",
+          "source_info_link": "https://cosmetiqmedicine.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAACJ0lEQVR4AZXPA3AcQBQG4K1t27Zt27Zt24rtTGMbZyu2bfsQJ3-v4_Jy38wb7D6S_6nJpovkORQzoo64gKfbuIYrXVqAGWHuZ6QBX2YGA-gX6nxWHBP4cjv5XZjvuykeT3qMF9ieOskx2ULh6c6EQGskYnxuV8fQNVtFTnfTBabrGUKdMeBoTQFFY74t1-rwEYdrZDTNcPdwkiBxv8i1OplL-zoNrE-DIdIdB67GaIi1hoGnNx1srWkINpwIgfZ4CLXHgvlpCKjKXP73syUijy8byE8A-iayDZ4mM79E-WlvxLPDQ_HxzGBQNeaA8mU63p7oj1cnx4FptK4pgfY-LIGp-wDAJPI3GlemPLB7twVWzxaBa7YJfIstsHm1GHT9tc0U82O6RJVqRevrMDEjR2S5oohvMA8OL6bB4-taJEWyq4kqpaWlXcrKy-sKy2Ub7D5uzwphOUNCs4bQaktheWU1vbKyer-qBhOUUVHdjPkSn9eINB0PvuZo0G3v1MgacU75p6mqQR9lNFU3YL677pFihuN7UOzfQGx_orG8pvFNWVnZ_bac4VYla4jxMT4bEGW7BhG2m0CzfcivqWv9rGwwmqiiTOpQI6t35AdY1nkanAbN-goifW74ABhE1KHxYOc6juGqZrHJElCtz-0n6upNuvZx1jzYzLA605ISbLeEqCsl0n-80OFSA9viQH5WuNN4oq5Ips6USK6dRqSYfi87xGYM-Ycfs0dQwlKijpYAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://cosmetiqmedicine.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcosmetiqmedicine.com%2F",
+      "source": "Cosmetiq Medicine"
+    },
+    {
+      "position": 9,
+      "title": "West Linn Aesthetics: The Premier Med Spa Near Portland",
+      "link": "https://westlinnaesthetics.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://westlinnaesthetics.com/&ved=2ahUKEwjziI3p456WAxUxRv4FHRFnH5wQFnoECCcQAQ",
+      "displayed_link": "https://westlinnaesthetics.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAbFBMVEVHcEy6mAC5mAC5mAC7mQC6mAC5mAC5mAC5mAC5mAC5mAC6mQC5mAC4lwC5mAC5mAC7mQC5mAC6mQAAACG5mAC5mAAAACYCCCG5mACkhwVQRRq0lAKafwlyYBOvkAAyLhyegwhSRhiihga5mAAZeVEfAAAAJHRSTlMACEzuw_-zMeX2U55gaSOTzj8TQYh8CyeotGTb9f___v__1nIVPPnDAAABJElEQVR4AWKgHWDELQgoXi4MG4aBAIp-wZkUny3V7HD237ENJxP0CY-s8yJZzoc8E_HOAkVpqUQCL0GkwpYFsJGyVtNIeNcao3UpG4A2i6lCJf4A_ERRqhSzlqumCz0JdcMI4-CURB-6hqt8Aqug7TgMY3v9WZhyrggAxtjZL4ufrTHP5FXPlcZ1u9tt16hcdfD5prA_HPYhfSXVN2DyuB6Pp9PxuMbcQOOVu7bP0XKW8-l0lrlUYt_yZMTCRep1t1truUAlhpeNrwrJoyyLxFyKym94M4W4ZPoCit4kJ4XhrZlyo_QTTD1q8qnhrZ-yCyYLEDLDJZt63lK_UlNcJwtq1j7xwflOO7kW5e_jHZ9i6byIBSviXRn5kqSoFUDrQhL_5xdEmg_IxXwKEwAAAABJRU5ErkJggg.png",
+      "snippet": "As the top med spa near Portland, West Linn Aesthetics offers a wide range of treatments to help you embrace your beauty!",
+      "snippet_highlighted_words": [
+        "West Linn Aesthetics"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "As the top med spa near Portland, West Linn Aesthetics offers a wide range of treatments to help you embrace your beauty!",
+          "source_info_link": "https://westlinnaesthetics.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAbFBMVEVHcEy6mAC5mAC5mAC7mQC6mAC5mAC5mAC5mAC5mAC5mAC6mQC5mAC4lwC5mAC5mAC7mQC5mAC6mQAAACG5mAC5mAAAACYCCCG5mACkhwVQRRq0lAKafwlyYBOvkAAyLhyegwhSRhiihga5mAAZeVEfAAAAJHRSTlMACEzuw_-zMeX2U55gaSOTzj8TQYh8CyeotGTb9f___v__1nIVPPnDAAABJElEQVR4AWKgHWDELQgoXi4MG4aBAIp-wZkUny3V7HD237ENJxP0CY-s8yJZzoc8E_HOAkVpqUQCL0GkwpYFsJGyVtNIeNcao3UpG4A2i6lCJf4A_ERRqhSzlqumCz0JdcMI4-CURB-6hqt8Aqug7TgMY3v9WZhyrggAxtjZL4ufrTHP5FXPlcZ1u9tt16hcdfD5prA_HPYhfSXVN2DyuB6Pp9PxuMbcQOOVu7bP0XKW8-l0lrlUYt_yZMTCRep1t1truUAlhpeNrwrJoyyLxFyKym94M4W4ZPoCit4kJ4XhrZlyo_QTTD1q8qnhrZ-yCyYLEDLDJZt63lK_UlNcJwtq1j7xwflOO7kW5e_jHZ9i6byIBSviXRn5kqSoFUDrQhL_5xdEmg_IxXwKEwAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://westlinnaesthetics.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwestlinnaesthetics.com%2F",
+      "source": "West Linn Aesthetics"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Medical aesthetics portland services",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntXAXEApBxvufXG8-wp9Cfwp-pBfw:1786664471212&q=Medical+aesthetics+portland+services&sa=X&ved=2ahUKEwjziI3p456WAxUxRv4FHRFnH5wQ1QJ6BAhLEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medical+aesthetics+portland+services&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Medical aesthetics portland reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntXAXEApBxvufXG8-wp9Cfwp-pBfw:1786664471212&q=Medical+aesthetics+portland+reviews&sa=X&ved=2ahUKEwjziI3p456WAxUxRv4FHRFnH5wQ1QJ6BAhNEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medical+aesthetics+portland+reviews&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Best medical aesthetics portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntXAXEApBxvufXG8-wp9Cfwp-pBfw:1786664471212&q=Best+medical+aesthetics+portland&sa=X&ved=2ahUKEwjziI3p456WAxUxRv4FHRFnH5wQ1QJ6BAhMEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Best+medical+aesthetics+portland&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Medical aesthetics portland prices",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntXAXEApBxvufXG8-wp9Cfwp-pBfw:1786664471212&q=Medical+aesthetics+portland+prices&sa=X&ved=2ahUKEwjziI3p456WAxUxRv4FHRFnH5wQ1QJ6BAhKEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medical+aesthetics+portland+prices&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Medical aesthetics portland cost",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntXAXEApBxvufXG8-wp9Cfwp-pBfw:1786664471212&q=Medical+aesthetics+portland+cost&sa=X&ved=2ahUKEwjziI3p456WAxUxRv4FHRFnH5wQ1QJ6BAhIEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medical+aesthetics+portland+cost&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Cheap medical aesthetics portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntXAXEApBxvufXG8-wp9Cfwp-pBfw:1786664471212&q=Cheap+medical+aesthetics+portland&sa=X&ved=2ahUKEwjziI3p456WAxUxRv4FHRFnH5wQ1QJ6BAhJEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Cheap+medical+aesthetics+portland&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "J.A. Medical Aesthetics",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntXAXEApBxvufXG8-wp9Cfwp-pBfw:1786664471212&q=J.A.+Medical+Aesthetics&sa=X&ved=2ahUKEwjziI3p456WAxUxRv4FHRFnH5wQ1QJ6BAhGEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=J.A.+Medical+Aesthetics&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Aura Aesthetics portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntXAXEApBxvufXG8-wp9Cfwp-pBfw:1786664471212&q=Aura+Aesthetics+portland&sa=X&ved=2ahUKEwjziI3p456WAxUxRv4FHRFnH5wQ1QJ6BAhHEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Aura+Aesthetics+portland&start=0"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=medical+aesthetics+portland&oq=medical+aesthetics+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=medical+aesthetics+portland&oq=medical+aesthetics+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+      "3": "https://www.google.com/search?q=medical+aesthetics+portland&oq=medical+aesthetics+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=20&sourceid=chrome&ie=UTF-8",
+      "4": "https://www.google.com/search?q=medical+aesthetics+portland&oq=medical+aesthetics+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=30&sourceid=chrome&ie=UTF-8",
+      "5": "https://www.google.com/search?q=medical+aesthetics+portland&oq=medical+aesthetics+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+aesthetics+portland&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+aesthetics+portland&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+aesthetics+portland&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+aesthetics+portland&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+aesthetics+portland&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+aesthetics+portland&start=40"
+    }
+  }
+}

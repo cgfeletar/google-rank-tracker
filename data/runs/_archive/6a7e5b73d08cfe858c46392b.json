@@ -1,0 +1,448 @@
+{
+  "search_metadata": {
+    "id": "6a7e5b73d08cfe858c46392b",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/oUl4B_gKLhHUW2dLoQedvg/6a7e5b73d08cfe858c46392b.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/oUl4B_gKLhHUW2dLoQedvg/6a7e5b73d08cfe858c46392b.json_with_pixel_position",
+    "created_at": "2026-08-14 00:04:03 UTC",
+    "processed_at": "2026-08-14 00:04:03 UTC",
+    "google_url": "https://www.google.com/search?q=sculptra+portland&oq=sculptra+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=80&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/oUl4B_gKLhHUW2dLoQedvg/6a7e5b73d08cfe858c46392b.html",
+    "total_time_taken": 1.05
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "sculptra portland",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 80,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "sculptra portland",
+    "total_results": 121,
+    "page_number": 9,
+    "time_taken_displayed": 0.45,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_images": [
+    {
+      "source": "https://www.ameliemedspa.com/med-spa-services/injectables/sculptra/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQowxPzsr4USJhqYTeHqnJ8jZ1dcV-9N9pZV1FAepaPbfaVxywOM3hQaGk&s",
+      "original": "x-raw-image:///430223502cf82c88a0a500e78c3ebef02929e43c09252d5cb0bd2d25d421953b",
+      "title": "Sculptra Treatment in Vancouver, WA & Tigard, OR",
+      "source_name": "Amelie Med Spa"
+    },
+    {
+      "source": "https://www.lagomaesthetics.com/services/sculptra/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7NSXA9peZCRuW7dZgRk767-bWooAnH__U0YvkZlTw9lT0zU9LFWcCO1E&s",
+      "original": "https://www.lagomaesthetics.com/wp-content/uploads/2026/02/sculptra.png",
+      "title": "Sculptra Portland | Vancouver, OR | LAGŌM Functional Aesthetics",
+      "source_name": "LAGŌM Functional Aesthetics"
+    },
+    {
+      "source": "https://www.ageless-md.com/sculptra-aesthetic/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL6UqK1eul-SH4wPKyD8iCA8KlnV4Qx5DYpHG370jqGd0hEl_ibmqbc5Y&s",
+      "original": "https://www.ageless-md.com/wp-content/uploads/2026/01/Sculptra-1.png",
+      "title": "Sculptra Injections Orange County | Ageless MD Tustin, CA",
+      "source_name": "Ageless MD"
+    },
+    {
+      "source": "https://www.komalaestheticsandwellness.com/sculptra/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpu0wshSIqD2iKZHMyObczv75e_46D31XzLF4dsAEwHAh4GOdsRVIRMZw&s",
+      "original": "https://www.komalaestheticsandwellness.com/wp-content/uploads/2024/06/9f989fa6-6839-4356-acac-ea2a8d9e2952.png",
+      "title": "Sculptra | Komal Aesthetics | Portland, Oregon Sculptra ...",
+      "source_name": "Komal Aesthetics & Wellness"
+    },
+    {
+      "source": "https://www.aurapdx.com/sculptra",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsnKF0ft59GTrt87vlxz5SsPRAcvEXVIoSE26f_m1486brDpVMZYEXyMU&s",
+      "original": "https://static.wixstatic.com/media/4c3231_34240cc642214077ab6fe77ae589c916~mv2.jpg/v1/fill/w_2500,h_3750,al_c/4c3231_34240cc642214077ab6fe77ae589c916~mv2.jpg",
+      "title": "Sculptra in Portland, OR | Sculptra Practice | Aura Aesthetics",
+      "source_name": "Aura Aesthetics"
+    },
+    {
+      "source": "https://santepdx.com/body-contouring-portland/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3ZJcgyctJytlVzRijztZ1JhjeNUC8xEhdz_2OGZ9AHtbtTjqLksGIsMM&s",
+      "original": "https://santepdx.com/wp-content/uploads/2023/12/body_contouring_before_after_sante_sculptra_2-300x300.webp",
+      "title": "Body Contouring in PortlandBody Contouring - SANTÉ Aesthetics",
+      "source_name": "SANTÉ Aesthetics"
+    },
+    {
+      "source": "https://facialesthetics.org/what-is-sculptra/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmv-Fa081NMTTSlLIVjDVYs1Pj_xY8Eyksd3zpn-c5hUTNzXdKZmfYvY8&s",
+      "original": "https://facialesthetics.org/wp-content/uploads/2025/05/Sculptra_Kara_Tanner_2-1024x1024.jpg",
+      "title": "What Is Sculptra? Benefits, Results & How It Works",
+      "source_name": "AAFE"
+    },
+    {
+      "source": "https://www.instagram.com/p/DLXlOqjsq77/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0-578YA12lRb6lofnLC1XDeG2_1IatDnB_WldYD4d3_pgINl5H6Qsupc&s",
+      "original": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3663560552496687325",
+      "title": "✨ Sculptra Before & After: 4-Weeks Apart ✨ Check out these ...",
+      "source_name": "Instagram"
+    },
+    {
+      "source": "https://www.portlandplasticsurgerygroup.com/mdbeautylab/sculptra-aesthetic/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4-GB69agD_MWON4ADXiIvV4qRX_b887VTXRh1rx4jdjB5oISMmWrpz3M&s",
+      "original": "https://www.datocms-assets.com/134382/1719604088-sculptra-before-after-photos-1.jpg",
+      "title": "SCULPTRA® Aesthetic",
+      "source_name": "Portland Plastic Surgery Group"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Sculptra Aesthetic Eugene, Florence & Roseburg, OR",
+      "link": "https://www.reviveskinhealth.com/facial-injections/sculptra-aesthetic/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.reviveskinhealth.com/facial-injections/sculptra-aesthetic/&ved=2ahUKEwjQ3Ob36J6WAxVW0gIHHUukHvU4UBAWegQIFRAB",
+      "displayed_link": "https://www.reviveskinhealth.com › facial-injections › s...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAWlBMVEVHcEwUlJYUlJYUlJY8sbEUlJYUlJYUlJZBtrQUlJYUlJYUlJZSwr9Swr9Swr9Swr9Swr8UlJZSwr8UlJZSwr9Swr8UlJZSwr8wqKcUlJZSwr9Swr8UlJZSwr-tM6MoAAAAHnRSTlMAEko5BL3_agwk1sZSZ_Sd__4_o8jh7S4bYHuueIgImtiJAAAA40lEQVR4AYXQRQLDMAwEwA2Yggrz_79ZlcFyM1evRXiK4iTCX2mitDIW_7hM6zxBUAEYzZFgq5ITTrMYARVOEnUNINEsCQxBKe5zNBC1VIJlnOgCFXo8x3DiDDSAQYVKVPdAmnBgFDtQhZuRExaegYgmsLQTN-UCrAQz4rEqupkfx1rwY6WbGiwSApbutmcg8W7wUyGSC5AFm_07rM9ACxb7lxy-AjuPIHTYjrVswZB7Hdr7AZ78M5W38Z8WrYQzT3gZmxQ_JqLPAg6ej0AqvaN8t-hmCNKtx12EgHVLcaKd4LsAqywNJ40JEHIAAAAASUVORK5CYII.png",
+      "snippet": "Sculptra – the treatment that activates your skin's natural power to revitalize collagen production for a more youthful appearance. Sculptra is a unique A&C ...",
+      "snippet_highlighted_words": [
+        "Sculptra",
+        "Sculptra"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Sculptra – the treatment that activates your skin's natural power to revitalize collagen production for a more youthful appearance. Sculptra is a unique A&C ...",
+          "source_info_link": "https://www.reviveskinhealth.com/facial-injections/sculptra-aesthetic/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAWlBMVEVHcEwUlJYUlJYUlJY8sbEUlJYUlJYUlJZBtrQUlJYUlJYUlJZSwr9Swr9Swr9Swr9Swr8UlJZSwr8UlJZSwr9Swr8UlJZSwr8wqKcUlJZSwr9Swr8UlJZSwr-tM6MoAAAAHnRSTlMAEko5BL3_agwk1sZSZ_Sd__4_o8jh7S4bYHuueIgImtiJAAAA40lEQVR4AYXQRQLDMAwEwA2Yggrz_79ZlcFyM1evRXiK4iTCX2mitDIW_7hM6zxBUAEYzZFgq5ITTrMYARVOEnUNINEsCQxBKe5zNBC1VIJlnOgCFXo8x3DiDDSAQYVKVPdAmnBgFDtQhZuRExaegYgmsLQTN-UCrAQz4rEqupkfx1rwY6WbGiwSApbutmcg8W7wUyGSC5AFm_07rM9ACxb7lxy-AjuPIHTYjrVswZB7Hdr7AZ78M5W38Z8WrYQzT3gZmxQ_JqLPAg6ej0AqvaN8t-hmCNKtx12EgHVLcaKd4LsAqywNJ40JEHIAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.reviveskinhealth.com/facial-injections/sculptra-aesthetic/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.reviveskinhealth.com%2Ffacial-injections%2Fsculptra-aesthetic%2F",
+      "source": "Revive Skin Health and Wellness",
+      "read_more_link": "https://www.reviveskinhealth.com/facial-injections/sculptra-aesthetic/#:~:text=Sculptra%20%E2%80%93%20the%20treatment%20that,its%20ability%20to%20stimulate%20collagen."
+    },
+    {
+      "position": 2,
+      "title": "Sculptra in Portland, OR | Skinny BBL Near Me",
+      "link": "https://skinnybbl.com/oregon/portland/sculptra",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://skinnybbl.com/oregon/portland/sculptra&ved=2ahUKEwjQ3Ob36J6WAxVW0gIHHUukHvU4UBAWegQIFBAB",
+      "displayed_link": "https://skinnybbl.com › oregon › portland › sculptra",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAA4VBMVEUAAABLQydhVjFeVjNiWTZLRS0zKxNiUiZhVCspIxEsJxVlWzdnXTcxLRtmUiBDNhZrXjMgGQkYGBIzLyFzYzQZFQoVDQJcRxhvWCB-aTFZTipDOh6NekIpJRduXCsNCwaGZyAiHg3UtlbXtU9KNxDXpDE0Jw3LqERWRRx2Vxa7jyuqhjF1YChgTR5FMQ14XiDLkyGqjDqtfB_yuzaegDKwkzuCayuxiy7JoTYuHwc6LhH_y0G1gRvhtUHpuDzhqy0_LQ1hRQ-BWRCEWQ2RaR2OXw0mGANRQB9JLgAfHx8wMDBB-iyeAAABIElEQVR4AWIgFgDqIqclhmIoiu7atm3bxsX_f1AnJ83VtOvhYFYcm93hcLp-GbfH62PZHwiGrC4cMawQNalYmOd4gudkSnfpDKVsLl8IFkt-AOUKBNxVqzWW6g0wK1yzQku32gVqOyykukJS7PUzAyqGFEcgxuCyhQldogKia5TN6QCRGQRmifliuVpbZLoNTmqz3SzdgPEku5hod6394bAS3d5nkjjmR6fDef-VNeOywPgwRPUyNV7wCn3qYYTe9PZb3i8DYH43S5EebNadZGUMg30CldeLFTcxkWSFxeke7wc9Bl16bLrvcyBBZvmt_yIhUeyWPXlPGBaHigQTmQqMSBG9jjRhISVJBZYLkpSCQFFVUcYkSerGYKCiKPjHB6wJIAaET-N1AAAAAElFTkSuQmCC.png",
+      "snippet": "The FDA first approved Sculptra in 2004 for facial fat loss (lipoatrophy) in people with HIV, expanded it in 2009 to nasolabial folds and other facial wrinkles ...",
+      "snippet_highlighted_words": [
+        "Sculptra"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The FDA first approved Sculptra in 2004 for facial fat loss (lipoatrophy) in people with HIV, expanded it in 2009 to nasolabial folds and other facial wrinkles ...",
+          "source_info_link": "https://skinnybbl.com/oregon/portland/sculptra",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAA4VBMVEUAAABLQydhVjFeVjNiWTZLRS0zKxNiUiZhVCspIxEsJxVlWzdnXTcxLRtmUiBDNhZrXjMgGQkYGBIzLyFzYzQZFQoVDQJcRxhvWCB-aTFZTipDOh6NekIpJRduXCsNCwaGZyAiHg3UtlbXtU9KNxDXpDE0Jw3LqERWRRx2Vxa7jyuqhjF1YChgTR5FMQ14XiDLkyGqjDqtfB_yuzaegDKwkzuCayuxiy7JoTYuHwc6LhH_y0G1gRvhtUHpuDzhqy0_LQ1hRQ-BWRCEWQ2RaR2OXw0mGANRQB9JLgAfHx8wMDBB-iyeAAABIElEQVR4AWIgFgDqIqclhmIoiu7atm3bxsX_f1AnJ83VtOvhYFYcm93hcLp-GbfH62PZHwiGrC4cMawQNalYmOd4gudkSnfpDKVsLl8IFkt-AOUKBNxVqzWW6g0wK1yzQku32gVqOyykukJS7PUzAyqGFEcgxuCyhQldogKia5TN6QCRGQRmifliuVpbZLoNTmqz3SzdgPEku5hod6394bAS3d5nkjjmR6fDef-VNeOywPgwRPUyNV7wCn3qYYTe9PZb3i8DYH43S5EebNadZGUMg30CldeLFTcxkWSFxeke7wc9Bl16bLrvcyBBZvmt_yIhUeyWPXlPGBaHigQTmQqMSBG9jjRhISVJBZYLkpSCQFFVUcYkSerGYKCiKPjHB6wJIAaET-N1AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://skinnybbl.com/oregon/portland/sculptra&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fskinnybbl.com%2Foregon%2Fportland%2Fsculptra",
+      "source": "skinnybbl.com",
+      "read_more_link": "https://skinnybbl.com/oregon/portland/sculptra#:~:text=The%20FDA%20first%20approved%20Sculptra,lines%20and%20wrinkles%20in%202023."
+    },
+    {
+      "position": 3,
+      "title": "Sculptra® Aesthetic | Petroff Center Lake Oswego OR",
+      "link": "https://store.petroffcenter.com/sculptrar-aesthetic.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://store.petroffcenter.com/sculptrar-aesthetic.html&ved=2ahUKEwjQ3Ob36J6WAxVW0gIHHUukHvU4UBAWegQILRAB",
+      "displayed_link": "https://store.petroffcenter.com › sculptrar-aesthetic",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAvVBMVEVHcEy8nmrVuorMr3_cvpK-onK6nW2vkmKxlWSxmWewlWW5nWzHq3rIq3vStoXavo7dwZHnzZviyJXcwZDgwpLMsYC-onG-onKwlWW0l2bjx5bfxJPbv47EqHixlGTky5rmy5nZvoyZg1bavozfxZPYvIvDp3fIq3rCpnXVvYu2l2jNsX_dwZGzmW3StoXdwZDPsoG1mWq5nm25nW7Zvo3JrXzYvIzgx5jCpnWskGC_pHNjQgC_o3KtkWHnzJxlnwv-AAAAP3RSTlMADCxECCuLmyIUNYOxxdnS9996TjeN5af9O1S5qFNlGlwiA5FFb3dmh4Yde65Gwd2gxbidXK51l555XA3Jua3oniNSAAABIklEQVR4AdXNBVIjARAAwI7b4sTdPcEd_v-rE0jtxj5Al42PXyQWT8STQCqdzmRtyWXzheAkOD07v7i8ui6WgnKlUomJVKs5P2r1eqMJrQzQvha66sTt6Xake0C22L9ODvpxtiWGCj20WqNxDIwnzUzexnTWbZj70U5itsiJCRWzvcXgGrHlZFVf35Ru7wZjG_cPWWVWtehpb1a9jZLEeV6ZYmpoS_NB6IEyo9TctsuYLY-MnroizyX7A_25Lf07WxPV-Il4bWTLwwuvMxu956o3RVsWb_Tu_Eiu3ql6aoucQ_UReFogZ3AtlG-A-RQkYkgqirx0gf4zPmag1xO5tdE5La6bMoXRVdu2jFC8x2dpPP1aj0SWjngrC8Uckyv4Ff4CTl4XW2fEFZIAAAAASUVORK5CYII.png",
+      "snippet": "Sculptra® Aesthetic is an FDA-approved injectable that helps gradually replace lost collagen—the most common protein in the body that is used to form a ...",
+      "snippet_highlighted_words": [
+        "Sculptra"
+      ],
+      "rich_snippet": {
+        "bottom": {
+          "detected_extensions": {
+            "price": 2000,
+            "currency": "$",
+            "free_delivery_over": 250
+          },
+          "extensions": [
+            "$2,000.00",
+            "Free delivery over $250"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Sculptra® Aesthetic is an FDA-approved injectable that helps gradually replace lost collagen—the most common protein in the body that is used to form a ...",
+          "source_info_link": "https://store.petroffcenter.com/sculptrar-aesthetic.html",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAvVBMVEVHcEy8nmrVuorMr3_cvpK-onK6nW2vkmKxlWSxmWewlWW5nWzHq3rIq3vStoXavo7dwZHnzZviyJXcwZDgwpLMsYC-onG-onKwlWW0l2bjx5bfxJPbv47EqHixlGTky5rmy5nZvoyZg1bavozfxZPYvIvDp3fIq3rCpnXVvYu2l2jNsX_dwZGzmW3StoXdwZDPsoG1mWq5nm25nW7Zvo3JrXzYvIzgx5jCpnWskGC_pHNjQgC_o3KtkWHnzJxlnwv-AAAAP3RSTlMADCxECCuLmyIUNYOxxdnS9996TjeN5af9O1S5qFNlGlwiA5FFb3dmh4Yde65Gwd2gxbidXK51l555XA3Jua3oniNSAAABIklEQVR4AdXNBVIjARAAwI7b4sTdPcEd_v-rE0jtxj5Al42PXyQWT8STQCqdzmRtyWXzheAkOD07v7i8ui6WgnKlUomJVKs5P2r1eqMJrQzQvha66sTt6Xake0C22L9ODvpxtiWGCj20WqNxDIwnzUzexnTWbZj70U5itsiJCRWzvcXgGrHlZFVf35Ru7wZjG_cPWWVWtehpb1a9jZLEeV6ZYmpoS_NB6IEyo9TctsuYLY-MnroizyX7A_25Lf07WxPV-Il4bWTLwwuvMxu956o3RVsWb_Tu_Eiu3ql6aoucQ_UReFogZ3AtlG-A-RQkYkgqirx0gf4zPmag1xO5tdE5La6bMoXRVdu2jFC8x2dpPP1aj0SWjngrC8Uckyv4Ff4CTl4XW2fEFZIAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://store.petroffcenter.com/sculptrar-aesthetic.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fstore.petroffcenter.com%2Fsculptrar-aesthetic.html",
+      "source": "Dr. Mark A. Petroff",
+      "read_more_link": "https://store.petroffcenter.com/sculptrar-aesthetic.html#:~:text=Sculptra%C2%AE%20Aesthetic%20is%20an%20FDA%2Dapproved,last%20more%20than%20two%20years."
+    },
+    {
+      "position": 4,
+      "title": "@sculptrausa works differently than ...",
+      "link": "https://www.instagram.com/p/DPO3oxGkS7G/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.instagram.com/p/DPO3oxGkS7G/&ved=2ahUKEwjQ3Ob36J6WAxVW0gIHHUukHvU4UBAWegQIKxAB",
+      "displayed_link": "10+ likes · 10 months ago",
+      "favicon": "https://serpapi.com/searches/6a7e5b73d08cfe858c46392b/images/8I4ROGD30T5WzLSjT3qty3KNyUZkU5rVCxK51PjyfuE.png",
+      "snippet": "Sculptra is a collagen stimulating treatment that works gradually beneath the skin to restore lost volume, improve skin quality and create a ...",
+      "snippet_highlighted_words": [
+        "Sculptra"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Sculptra is a collagen stimulating treatment that works gradually beneath the skin to restore lost volume, improve skin quality and create a ...",
+          "source_info_link": "https://www.instagram.com/p/DPO3oxGkS7G/",
+          "icon": "https://serpapi.com/searches/6a7e5b73d08cfe858c46392b/images/8I4ROGD30T5WzLSjT3qtyzy_7bmF7ee5NQKxjzDQDCiDVPKQVXfJhuGCht8Owc_t.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.instagram.com/p/DPO3oxGkS7G/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.instagram.com%2Fp%2FDPO3oxGkS7G%2F",
+      "source": "Instagram · freshfacesrx",
+      "read_more_link": "https://www.instagram.com/p/DPO3oxGkS7G/#:~:text=Sculptra%20is%20a%20collagen%20stimulating,naturally%20refreshed%20appearance%20over%20time."
+    },
+    {
+      "position": 5,
+      "title": "Cellulite Solution in Portland, OR - Style Aesthetics",
+      "link": "https://styleaesthetics.com/cellulite-solution",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://styleaesthetics.com/cellulite-solution&ved=2ahUKEwjQ3Ob36J6WAxVW0gIHHUukHvU4UBAWegQIKhAB",
+      "displayed_link": "https://styleaesthetics.com › cellulite-solution",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABsAAAAcCAMAAACnDzTfAAAAM1BMVEVHcEwzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzOy3qQoAAAAEXRSTlMAT3ibqWIV4f-7jjLT9iDqBhxjf88AAACWSURBVHgBrZJFAgQhDATRpAn6_8-uC3qbviAFcXWRtLHOWU8L8IwgxhjLkInAxe8-wvco5d6QSd3BsupVcndAHFhMPSsj092hGnWUhzqL7Zk16DPUoDN0WZ2Vw5kR_IEUbRhlcy8MBNFpseorgm7v3kyJVZifx8lo4D7HKXLqAp38Wfc1LuClHnDvAap-U2YvzokndY3uYNwDwe31tLIAAAAASUVORK5CYII.png",
+      "snippet": "At Style Aesthetics, we use Sculptra® to target the underlying causes of cellulite by stimulating collagen, thickening the skin, and breaking up fibrous bands ...",
+      "snippet_highlighted_words": [
+        "Sculptra"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "At Style Aesthetics, we use Sculptra® to target the underlying causes of cellulite by stimulating collagen, thickening the skin, and breaking up fibrous bands ...",
+          "source_info_link": "https://styleaesthetics.com/cellulite-solution",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABsAAAAcCAMAAACnDzTfAAAAM1BMVEVHcEwzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzOy3qQoAAAAEXRSTlMAT3ibqWIV4f-7jjLT9iDqBhxjf88AAACWSURBVHgBrZJFAgQhDATRpAn6_8-uC3qbviAFcXWRtLHOWU8L8IwgxhjLkInAxe8-wvco5d6QSd3BsupVcndAHFhMPSsj092hGnWUhzqL7Zk16DPUoDN0WZ2Vw5kR_IEUbRhlcy8MBNFpseorgm7v3kyJVZifx8lo4D7HKXLqAp38Wfc1LuClHnDvAap-U2YvzokndY3uYNwDwe31tLIAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://styleaesthetics.com/cellulite-solution&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fstyleaesthetics.com%2Fcellulite-solution",
+      "source": "styleaesthetics.com",
+      "read_more_link": "https://styleaesthetics.com/cellulite-solution#:~:text=At%20Style%20Aesthetics%2C%20we%20use,bands%20that%20create%20surface%20dimpling."
+    },
+    {
+      "position": 6,
+      "title": "Spa Services & Skin Care",
+      "link": "https://www.portlandplasticsurgerygroup.com/mdbeautylab/spa-services/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.portlandplasticsurgerygroup.com/mdbeautylab/spa-services/&ved=2ahUKEwjQ3Ob36J6WAxVW0gIHHUukHvU4UBAWegQIKBAB",
+      "displayed_link": "https://www.portlandplasticsurgerygroup.com › spa-servi...",
+      "snippet": "Injectables · Wrinkle relaxers: BOTOX & Jeuveau · Dermal fillers: Juvéderm & Restylane product lines · Fat dissolver: KYBELLA · Collagen builder: Sculptra ...",
+      "snippet_highlighted_words": [
+        "Sculptra"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Injectables · Wrinkle relaxers: BOTOX & Jeuveau · Dermal fillers: Juvéderm & Restylane product lines · Fat dissolver: KYBELLA · Collagen builder: Sculptra ...",
+          "source_info_link": "https://www.portlandplasticsurgerygroup.com/mdbeautylab/spa-services/"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.portlandplasticsurgerygroup.com/mdbeautylab/spa-services/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.portlandplasticsurgerygroup.com%2Fmdbeautylab%2Fspa-services%2F",
+      "source": "Portland Plastic Surgery Group",
+      "read_more_link": "https://www.portlandplasticsurgerygroup.com/mdbeautylab/spa-services/#:~:text=Injectables&text=Wrinkle%20relaxers%3A%20BOTOX%20%26%20Jeuveau&text=Dermal%20fillers%3A%20Juv%C3%A9derm%20%26%20Restylane,product%20lines&text=Fat%20dissolver%3A%20KYBELLA&text=Collagen%20builder%3A%20Sculptra"
+    },
+    {
+      "position": 7,
+      "title": "Thrive Aesthetic & Wellness Portland, OR",
+      "link": "https://www.thriveportland.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.thriveportland.com/&ved=2ahUKEwjQ3Ob36J6WAxVW0gIHHUukHvU4UBAWegQIJhAB",
+      "displayed_link": "https://www.thriveportland.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAqFBMVEX_______3-___y6NrawojYtnPTsG3XuX3hy6H8-fT__v_9_Pnt38b59u7KnTvMnj_LmS348eHv4sz-__vy8OHLmjPXvYL39uzPmjDTtHXv6tnRqVrHljPUrmPZtn7dyZrInjfKn0DNpUvn3cDs5s3o1rzHlR_InSzRplLm1rPRqmLcvorewZPdyqHJpVDLoEjHoDvVwH3l2bfFlR3Rs2zRmT_Hp0zx6Mn_rcQSAAAB50lEQVR4AW2S52KCMBRGv1wHBEhuFGMcoASQ4epu3__Jund7snN-3YEvBEBvxz8MhqPxOAglfhFRnChKNJvxBJMpUhGJTylmyth57BZLrNZZjgFSfLLZqsLrMq1kvdB6DL_DO0TLJpStZztEWrJ_ll1T0but8ryXe9-yR50VtjwgyMcOACjCCymozhvXN8cZKAUAEREIJ3--2Lr182_gwgTJMkBelpcDAgg7yzpAZ01PUlFgsm2smbWCQKpi9p7Tk70wK8LWejNLrLcHkgS6ihPLtkduiw1Jqxchci68qyoA3RzVhWlqcSyMuG7OFQ5NmyvFISAubKCwmlYx4jp2M5Cqaof6InuR3uYKalXHECp1CpjVqxiJt1sA65d8mpsd9WWTJje3NTaNvYpntgcwVwPDRYhbw0sow-0Oa767j64TApQombU4ZWwfgIPlzCXWZ8PIAQKJ8XqELjMhxTIdW3uS7FlL8SJPmvVWcrDCwYVT9PsRdcWFnoAAgEAQwGTZqN68tQl9VnswCq7l6N7eMdXW8n6L4eYqwjvDJnTtBRcHijV7naNrpvTeXSmGR6k583KaVgvmMc4JffarwEuD3TrpA9SdyeEIAl_E_Qz1hTVLmSZT_EIQuTAIgvm1IIFfUCTo_SY-5RNfwys3orQCagAAAABJRU5ErkJggg.png",
+      "snippet": "Enhance your natural beauty with FDA-approved treatments at Thrive Aesthetic & Wellness in Portland, OR. Schedule your consultation today ... Sculptra · Kybella ...",
+      "snippet_highlighted_words": [
+        "Portland",
+        "Sculptra"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Enhance your natural beauty with FDA-approved treatments at Thrive Aesthetic & Wellness in Portland, OR. Schedule your consultation today ... Sculptra · Kybella ...",
+          "source_info_link": "https://www.thriveportland.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAqFBMVEX_______3-___y6NrawojYtnPTsG3XuX3hy6H8-fT__v_9_Pnt38b59u7KnTvMnj_LmS348eHv4sz-__vy8OHLmjPXvYL39uzPmjDTtHXv6tnRqVrHljPUrmPZtn7dyZrInjfKn0DNpUvn3cDs5s3o1rzHlR_InSzRplLm1rPRqmLcvorewZPdyqHJpVDLoEjHoDvVwH3l2bfFlR3Rs2zRmT_Hp0zx6Mn_rcQSAAAB50lEQVR4AW2S52KCMBRGv1wHBEhuFGMcoASQ4epu3__Jund7snN-3YEvBEBvxz8MhqPxOAglfhFRnChKNJvxBJMpUhGJTylmyth57BZLrNZZjgFSfLLZqsLrMq1kvdB6DL_DO0TLJpStZztEWrJ_ll1T0but8ryXe9-yR50VtjwgyMcOACjCCymozhvXN8cZKAUAEREIJ3--2Lr182_gwgTJMkBelpcDAgg7yzpAZ01PUlFgsm2smbWCQKpi9p7Tk70wK8LWejNLrLcHkgS6ihPLtkduiw1Jqxchci68qyoA3RzVhWlqcSyMuG7OFQ5NmyvFISAubKCwmlYx4jp2M5Cqaof6InuR3uYKalXHECp1CpjVqxiJt1sA65d8mpsd9WWTJje3NTaNvYpntgcwVwPDRYhbw0sow-0Oa767j64TApQombU4ZWwfgIPlzCXWZ8PIAQKJ8XqELjMhxTIdW3uS7FlL8SJPmvVWcrDCwYVT9PsRdcWFnoAAgEAQwGTZqN68tQl9VnswCq7l6N7eMdXW8n6L4eYqwjvDJnTtBRcHijV7naNrpvTeXSmGR6k583KaVgvmMc4JffarwEuD3TrpA9SdyeEIAl_E_Qz1hTVLmSZT_EIQuTAIgvm1IIFfUCTo_SY-5RNfwys3orQCagAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.thriveportland.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.thriveportland.com%2F",
+      "source": "Thrive Aesthetic & Wellness",
+      "read_more_link": "https://www.thriveportland.com/#:~:text=Thrive."
+    },
+    {
+      "position": 8,
+      "title": "Sculptra in Portland",
+      "link": "https://www.tiktok.com/discover/sculptra-in-portland",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.tiktok.com/discover/sculptra-in-portland&ved=2ahUKEwjQ3Ob36J6WAxVW0gIHHUukHvU4UBAWegQIKRAB",
+      "displayed_link": "https://www.tiktok.com › Discover",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAw1BMVEUAAAAAAAAFT1IAQUNBub6u5eexxcpyQ0wIAABaxsv5____9_nGj5oyAAD____84eeEYmvm4uN4f4A5P0MAFBXx-vu019khAAD60tr37vDlmqpXAAsALzAKc3gpo6hjpqr_6O3idYqcbHTSrLP6iJ9rABOc5Ofi-vvJYnXLbn8_AAI9HyWWIDhRz9TH9PffY3oDAAC99vjhSGe7KEenACiF4-f_1961PVaB09bFkZswjJGwuLr__f7xqbYYHh_9tsTiL1Yh8R0_AAAAAXRSTlP-GuMHfQAAANJJREFUeAG90kUCg1AMBNDiPtTd3d2V-5-quMOS2b6vSXI5IjnZIElSyUgzLMcnoSBKspKMUPMpiEKxVE5EVKr5WgTLBkr1BtBsBbHd6fZKOvYHw1F9PAkgSU9njXlNx8Vyxa2XfmxvtoC0M1GH_d6P3QPU8fFkY_Ar7Q0ag3ONIOKQvOB60i0WqSnUG6FnI6rzMJbvkB76zo5-wk0JIf8EGq9ndzN7f9bRrlQBcTYTcT22iAh-X9Ib7_dPm8Q1u5Zvfpq7c4uIQ56otVrLjEYzJX-4mxcG80U-CwAAAABJRU5ErkJggg.png",
+      "date": "Jun 8, 2026",
+      "snippet": "Discover the benefits of Sculptra treatments in Portland, Maine. Restore collagen and achieve natural, beautiful results with expert care.",
+      "snippet_highlighted_words": [
+        "Sculptra",
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Discover the benefits of Sculptra treatments in Portland, Maine. Restore collagen and achieve natural, beautiful results with expert care.",
+          "source_info_link": "https://www.tiktok.com/discover/sculptra-in-portland",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAw1BMVEUAAAAAAAAFT1IAQUNBub6u5eexxcpyQ0wIAABaxsv5____9_nGj5oyAAD____84eeEYmvm4uN4f4A5P0MAFBXx-vu019khAAD60tr37vDlmqpXAAsALzAKc3gpo6hjpqr_6O3idYqcbHTSrLP6iJ9rABOc5Ofi-vvJYnXLbn8_AAI9HyWWIDhRz9TH9PffY3oDAAC99vjhSGe7KEenACiF4-f_1961PVaB09bFkZswjJGwuLr__f7xqbYYHh_9tsTiL1Yh8R0_AAAAAXRSTlP-GuMHfQAAANJJREFUeAG90kUCg1AMBNDiPtTd3d2V-5-quMOS2b6vSXI5IjnZIElSyUgzLMcnoSBKspKMUPMpiEKxVE5EVKr5WgTLBkr1BtBsBbHd6fZKOvYHw1F9PAkgSU9njXlNx8Vyxa2XfmxvtoC0M1GH_d6P3QPU8fFkY_Ar7Q0ag3ONIOKQvOB60i0WqSnUG6FnI6rzMJbvkB76zo5-wk0JIf8EGq9ndzN7f9bRrlQBcTYTcT22iAh-X9Ib7_dPm8Q1u5Zvfpq7c4uIQ56otVrLjEYzJX-4mxcG80U-CwAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.tiktok.com/discover/sculptra-in-portland&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.tiktok.com%2Fdiscover%2Fsculptra-in-portland",
+      "source": "TikTok",
+      "read_more_link": "https://www.tiktok.com/discover/sculptra-in-portland#:~:text=Discover%20the%20benefits%20of%20Sculptra,beautiful%20results%20with%20expert%20care."
+    },
+    {
+      "position": 9,
+      "title": "Dermal Fillers in Portland - Lips & Cheeks",
+      "link": "https://www.aurapdx.com/dermal-filler",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.aurapdx.com/dermal-filler&ved=2ahUKEwjQ3Ob36J6WAxVW0gIHHUukHvU4UBAWegQIJxAB",
+      "displayed_link": "https://www.aurapdx.com › dermal-filler",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA3ElEQVR4AWL4jwcMM8kHmwF00CEMAjEMBdB5L9B4j8JLJF7hvbjgkPMKe-IU8tzU1JKJJZU1VZfMLJmp-GwHCUDAVPzXbG0BnVohT9fk557L-MRhLRegJjYKewRgja6Y1LgHgjqGDcC6va3oW-8LWcfYs3HfUVIms6yoDeVogSXk1tbQCS8Hi9sOCMpGq4nwLTsNMLmPdb1UTHZmxLMgDNyzaSife6qGv0co4iqUfmGmMJbKXsonuhhpJnKUUpRE0ckb1lKVuCwZUYtmrt_PNum__h5I7wMTQzgNAQBzx97L4h964QAAAABJRU5ErkJggg.png",
+      "snippet": "Are you looking for a way to improve the look of your skin and help make it look decades younger? Dermal fillers and collagen-stimulating Sculptra at our ...",
+      "snippet_highlighted_words": [
+        "Sculptra"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Are you looking for a way to improve the look of your skin and help make it look decades younger? Dermal fillers and collagen-stimulating Sculptra at our ...",
+          "source_info_link": "https://www.aurapdx.com/dermal-filler",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA3ElEQVR4AWL4jwcMM8kHmwF00CEMAjEMBdB5L9B4j8JLJF7hvbjgkPMKe-IU8tzU1JKJJZU1VZfMLJmp-GwHCUDAVPzXbG0BnVohT9fk557L-MRhLRegJjYKewRgja6Y1LgHgjqGDcC6va3oW-8LWcfYs3HfUVIms6yoDeVogSXk1tbQCS8Hi9sOCMpGq4nwLTsNMLmPdb1UTHZmxLMgDNyzaSife6qGv0co4iqUfmGmMJbKXsonuhhpJnKUUpRE0ckb1lKVuCwZUYtmrt_PNum__h5I7wMTQzgNAQBzx97L4h964QAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.aurapdx.com/dermal-filler&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.aurapdx.com%2Fdermal-filler",
+      "source": "Aura Aesthetics",
+      "read_more_link": "https://www.aurapdx.com/dermal-filler#:~:text=Are%20you%20looking%20for%20a,help%20you%20achieve%20this%20look."
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Sculptra portland price",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQntVcvnfa7VkHAJ2-9Gi5RL5GecLrA:1786665844226&q=Sculptra+portland+price&sa=X&ved=2ahUKEwjQ3Ob36J6WAxVW0gIHHUukHvU4UBDVAnoECCQQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Sculptra+portland+price&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Sculptra portland reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQntVcvnfa7VkHAJ2-9Gi5RL5GecLrA:1786665844226&q=Sculptra+portland+reviews&sa=X&ved=2ahUKEwjQ3Ob36J6WAxVW0gIHHUukHvU4UBDVAnoECEAQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Sculptra+portland+reviews&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Sculptra portland oregon reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQntVcvnfa7VkHAJ2-9Gi5RL5GecLrA:1786665844226&q=Sculptra+portland+oregon+reviews&sa=X&ved=2ahUKEwjQ3Ob36J6WAxVW0gIHHUukHvU4UBDVAnoECDcQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Sculptra+portland+oregon+reviews&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Sculptra before and after",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQntVcvnfa7VkHAJ2-9Gi5RL5GecLrA:1786665844226&q=Sculptra+before+and+after&sa=X&ved=2ahUKEwjQ3Ob36J6WAxVW0gIHHUukHvU4UBDVAnoECDEQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Sculptra+before+and+after&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Sculptra near me",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQntVcvnfa7VkHAJ2-9Gi5RL5GecLrA:1786665844226&q=Sculptra+near+me&sa=X&ved=2ahUKEwjQ3Ob36J6WAxVW0gIHHUukHvU4UBDVAnoECC8QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Sculptra+near+me&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Microneedling Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQntVcvnfa7VkHAJ2-9Gi5RL5GecLrA:1786665844226&q=Microneedling+Portland&sa=X&ved=2ahUKEwjQ3Ob36J6WAxVW0gIHHUukHvU4UBDVAnoECC4QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Microneedling+Portland&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Sculptra sauna",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQntVcvnfa7VkHAJ2-9Gi5RL5GecLrA:1786665844226&q=Sculptra+sauna&sa=X&ved=2ahUKEwjQ3Ob36J6WAxVW0gIHHUukHvU4UBDVAnoECCwQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Sculptra+sauna&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Thermage Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQntVcvnfa7VkHAJ2-9Gi5RL5GecLrA:1786665844226&q=Thermage+Portland&sa=X&ved=2ahUKEwjQ3Ob36J6WAxVW0gIHHUukHvU4UBDVAnoECCUQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Thermage+Portland&start=80"
+    }
+  ],
+  "pagination": {
+    "current": 9,
+    "next": "https://www.google.com/search?q=sculptra+portland&oq=sculptra+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=90&sourceid=chrome&ie=UTF-8",
+    "previous": "https://www.google.com/search?q=sculptra+portland&oq=sculptra+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=70&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "7": "https://www.google.com/search?q=sculptra+portland&oq=sculptra+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=60&sourceid=chrome&ie=UTF-8",
+      "8": "https://www.google.com/search?q=sculptra+portland&oq=sculptra+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=70&sourceid=chrome&ie=UTF-8",
+      "10": "https://www.google.com/search?q=sculptra+portland&oq=sculptra+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=90&sourceid=chrome&ie=UTF-8",
+      "11": "https://www.google.com/search?q=sculptra+portland&oq=sculptra+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=100&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 9,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=sculptra+portland&start=70",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=sculptra+portland&start=70",
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=sculptra+portland&start=90",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=sculptra+portland&start=90",
+    "other_pages": {
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=sculptra+portland&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=sculptra+portland&start=70",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=sculptra+portland&start=90",
+      "11": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=sculptra+portland&start=100"
+    }
+  }
+}

@@ -1,0 +1,381 @@
+{
+  "search_metadata": {
+    "id": "6a7e561059eb37388151b0e7",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/hXchbTwEGPCgsbOsmFLJ0g/6a7e561059eb37388151b0e7.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/hXchbTwEGPCgsbOsmFLJ0g/6a7e561059eb37388151b0e7.json_with_pixel_position",
+    "created_at": "2026-08-13 23:41:04 UTC",
+    "processed_at": "2026-08-13 23:41:04 UTC",
+    "google_url": "https://www.google.com/search?q=med+spa+beaverton&oq=med+spa+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/hXchbTwEGPCgsbOsmFLJ0g/6a7e561059eb37388151b0e7.html",
+    "total_time_taken": 2.47
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "med spa beaverton",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 10,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "med spa beaverton",
+    "total_results": 93,
+    "page_number": 2,
+    "time_taken_displayed": 0.36,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Le Spa Medical Spa (@lespamedicalspa) · Beaverton, OR",
+      "link": "https://www.instagram.com/lespamedicalspa/?hl=en",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.instagram.com/lespamedicalspa/%3Fhl%3Den&ved=2ahUKEwiavMTm456WAxWoEzQIHVw5A244ChAWegQIFhAB",
+      "displayed_link": "3.9K+ followers",
+      "favicon": "https://serpapi.com/searches/6a7e561059eb37388151b0e7/images/U0O3QMN463gtiwwcsr4rL-8V5m2D-BFeNBkSJPIeaeY.png",
+      "snippet": "WE'RE HIRING! ✨ Le Spa Medical Spa is looking for an experienced Advanced Aesthetician to join our growing team in Beaverton, Oregon.",
+      "snippet_highlighted_words": [
+        "Le Spa Medical Spa is looking for an experienced Advanced Aesthetician"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "WE'RE HIRING! ✨ Le Spa Medical Spa is looking for an experienced Advanced Aesthetician to join our growing team in Beaverton, Oregon.",
+          "source_info_link": "https://www.instagram.com/lespamedicalspa/?hl=en",
+          "icon": "https://serpapi.com/searches/6a7e561059eb37388151b0e7/images/U0O3QMN463gtiwwcsr4rLw8_gkd5yIKB6x4If1Z8skXNTjbWe4yZabANDu7B50Qz.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.instagram.com/lespamedicalspa/?hl=en&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.instagram.com%2Flespamedicalspa%2F%3Fhl%3Den",
+      "source": "Instagram · lespamedicalspa"
+    },
+    {
+      "position": 2,
+      "title": "Top Med Spa in Portland | Comprehensive Treatments for All ...",
+      "link": "https://rivierespa.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://rivierespa.com/&ved=2ahUKEwiavMTm456WAxWoEzQIHVw5A244ChAWegQIFBAB",
+      "displayed_link": "https://rivierespa.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAJ1BMVEVHcEw4NTI6NjM6NjM5NTI6NjM6NjM2MzA6NjM6NjM6NjM6NjM6NjMEgS-uAAAADXRSTlMAGKG_L7BLCt-IzF1u2pm5eAAAAGRJREFUeAFjGDyAUdnIAYmr6sAYhOCxJDAUsDQyMEgIQPicS6MmFEdvNYdqbWNgyBCQ3sgCkWVnkD7CsIaB4RRUs5daZgvPYqsNUKMMGBiYDwCNQLJtlgPLGiS72SdbFgyegAEA770RYD14RlkAAAAASUVORK5CYII.png",
+      "snippet": "Discover Riviére Med Spa in Portland, Oregon, providing expert care for all skin types. Experience the top medspa Portland Oregon has to offer. Call now !",
+      "snippet_highlighted_words": [
+        "Riviére Med Spa in Portland, Oregon"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Discover Riviére Med Spa in Portland, Oregon, providing expert care for all skin types. Experience the top medspa Portland Oregon has to offer. Call now !",
+          "source_info_link": "https://rivierespa.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAJ1BMVEVHcEw4NTI6NjM6NjM5NTI6NjM6NjM2MzA6NjM6NjM6NjM6NjM6NjMEgS-uAAAADXRSTlMAGKG_L7BLCt-IzF1u2pm5eAAAAGRJREFUeAFjGDyAUdnIAYmr6sAYhOCxJDAUsDQyMEgIQPicS6MmFEdvNYdqbWNgyBCQ3sgCkWVnkD7CsIaB4RRUs5daZgvPYqsNUKMMGBiYDwCNQLJtlgPLGiS72SdbFgyegAEA770RYD14RlkAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://rivierespa.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Frivierespa.com%2F",
+      "source": "Rivière Med Spa"
+    },
+    {
+      "position": 3,
+      "title": "Foxy Allure Aesthetics | Med Spa in Beaverton, OR | Botox ...",
+      "link": "https://foxyallureaesthetics.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://foxyallureaesthetics.com/&ved=2ahUKEwiavMTm456WAxWoEzQIHVw5A244ChAWegQIIRAB",
+      "displayed_link": "https://foxyallureaesthetics.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAS1BMVEVHcEz-sr7-orD-pbP-qbf-rrr-sb3-wsv-wMr-sb3-pLL-tsL-u8b-usX-wcv-o7L-xs_-wsz-tsH-y9P-wMr-n67-lqX_tcD-09nJKSXOAAAAGHRSTlMASpvI____ypca____q__j_-Ms_3r_DGRd90P-AAABiklEQVR4AW2TBwKDIAxFwxSFsqne_6QliXa_TvXxw4Q3hFTaWLM4AX9Y5aa1mVjvfbit8IXUxocQJwGFENxn80QNycg5RzTKW0id2fbNaC3gv_psr0mwFD0FNCL-uzLSpr8iyIixACE3EtAorndXqAgZjgpsE4pQZ9G6kHEVkaegOzzpbMR4A4Ax2OjwRr-KAAgWNgUfLGeEADnIGPVTqDwb0YEiYST4ovBkLJAGIb8FNyNyCAUGI76FjoIPgQXqwX1XCVFSsJBJoBIrwKo0sSFpBxdR8AUU5_cwE3PG7WDN9FKJEYUFh6kA-nG0dhoBHaN9zNF6BwI7IA4U0IhoeG-tNT4H62c4TkFB4Xg3aO3nNy6WhHogHJGvCB-CtbhYdYf9YEoXooobGybEaGlP3bGLiBlJ7rtMJnBGzAswlNAGwptrlkejtcrCisI4N8bGBhVpDhh3HHacBgmWIkxrcLJgABt6Yiwa8-tYL0NeAkfowUWO_e3wskEZm7wvWMTk_ev4p227lvtGiAc4WiVy2GcytgAAAABJRU5ErkJggg.png",
+      "snippet": "Foxy Allure Aesthetics – your trusted provider for expert Botox and Fillers in Beaverton, OR. Personalized treatments to help you look and feel your best.",
+      "snippet_highlighted_words": [
+        "Foxy Allure Aesthetics"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Foxy Allure Aesthetics – your trusted provider for expert Botox and Fillers in Beaverton, OR. Personalized treatments to help you look and feel your best.",
+          "source_info_link": "https://foxyallureaesthetics.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAS1BMVEVHcEz-sr7-orD-pbP-qbf-rrr-sb3-wsv-wMr-sb3-pLL-tsL-u8b-usX-wcv-o7L-xs_-wsz-tsH-y9P-wMr-n67-lqX_tcD-09nJKSXOAAAAGHRSTlMASpvI____ypca____q__j_-Ms_3r_DGRd90P-AAABiklEQVR4AW2TBwKDIAxFwxSFsqne_6QliXa_TvXxw4Q3hFTaWLM4AX9Y5aa1mVjvfbit8IXUxocQJwGFENxn80QNycg5RzTKW0id2fbNaC3gv_psr0mwFD0FNCL-uzLSpr8iyIixACE3EtAorndXqAgZjgpsE4pQZ9G6kHEVkaegOzzpbMR4A4Ax2OjwRr-KAAgWNgUfLGeEADnIGPVTqDwb0YEiYST4ovBkLJAGIb8FNyNyCAUGI76FjoIPgQXqwX1XCVFSsJBJoBIrwKo0sSFpBxdR8AUU5_cwE3PG7WDN9FKJEYUFh6kA-nG0dhoBHaN9zNF6BwI7IA4U0IhoeG-tNT4H62c4TkFB4Xg3aO3nNy6WhHogHJGvCB-CtbhYdYf9YEoXooobGybEaGlP3bGLiBlJ7rtMJnBGzAswlNAGwptrlkejtcrCisI4N8bGBhVpDhh3HHacBgmWIkxrcLJgABt6Yiwa8-tYL0NeAkfowUWO_e3wskEZm7wvWMTk_ev4p227lvtGiAc4WiVy2GcytgAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://foxyallureaesthetics.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ffoxyallureaesthetics.com%2F",
+      "source": "Foxy Allure Aesthetics"
+    },
+    {
+      "position": 4,
+      "title": "Skincare | HeadSpa | Beaverton | AMOURA SKIN & BODY",
+      "link": "https://www.amoura.skin/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.amoura.skin/&ved=2ahUKEwiavMTm456WAxWoEzQIHVw5A244ChAWegQIIhAB",
+      "displayed_link": "https://www.amoura.skin",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAiElEQVR4Ae3BAQcDIRiA4RfgAB-EEEIEh4gAceAABiEC4EBAAAHYvx4sg2ED4J6H2080GlCIAMaAYUEPWkaekZ7xXQblZHHplI4dhTnxI2ZD581EN3SutEE7cNdF8jUDAAq8JhLEi7dEEhBYxCrZ3MYBYdvFKc2HLdWGlqgnM7T9kR1fCP-4vQBnexb28B6liQAAAABJRU5ErkJggg.png",
+      "snippet": "Experience personalized skin revision or relaxation at Amoura Skin & Body in Beaverton—where ethics, inclusion, education, and transformative results meet.",
+      "snippet_highlighted_words": [
+        "Amoura Skin & Body in Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Experience personalized skin revision or relaxation at Amoura Skin & Body in Beaverton—where ethics, inclusion, education, and transformative results meet.",
+          "source_info_link": "https://www.amoura.skin/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAiElEQVR4Ae3BAQcDIRiA4RfgAB-EEEIEh4gAceAABiEC4EBAAAHYvx4sg2ED4J6H2080GlCIAMaAYUEPWkaekZ7xXQblZHHplI4dhTnxI2ZD581EN3SutEE7cNdF8jUDAAq8JhLEi7dEEhBYxCrZ3MYBYdvFKc2HLdWGlqgnM7T9kR1fCP-4vQBnexb28B6liQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.amoura.skin/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.amoura.skin%2F",
+      "source": "amoura skin & body"
+    },
+    {
+      "position": 5,
+      "title": "104 Best Med Spas in Beaverton, Oregon (2026)",
+      "link": "https://www.medicalspalocator.com/city/beaverton/chemical-peels",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.medicalspalocator.com/city/beaverton/chemical-peels&ved=2ahUKEwiavMTm456WAxWoEzQIHVw5A244ChAWegQIHRAB",
+      "displayed_link": "https://www.medicalspalocator.com › Beaverton",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABo0lEQVR4Ac3XAWcCcRgG8Au2PkGxJoCyDgj6BgnM1AAEkAB9g4umJIDtU1T6HAWmL5A7LBLchUqePea10Wr_3urmHn6Q3t435727v6XMDdn0TA59CEc-s-U7V88Dteid1oQj1vKdltRcnHt6JZ-g5EvtPZ2VJ5oRLjST31KlQVvClWypoWmOcJiHeNT_c5Wt9DiYO3IJIfMoRb_yRtDI5_OoVqvQD8Fee8lQQNAYjUZYLBZIJpPaAVaUpe-8EDSKxSJ2ux0Y9Ho9Ta1gT8ktTTXF8Xgc4_EYkARBANu2tQNMpbeVo42muFarYT_D4RCxWEwzwEZ6WxVN80QiAdd1sR9eDpRKJc0AxN6Moynqdrs4lslkAl4ezQBNsuanFuRyOfi-j79Sr9c1A8xVA_T7fZjieR64lqoBmpq1M0S7lg5ZFcXaGaJey4p5DWXttBkMBieuoeFGlE6nsVwucU7K5bL5RmS6FRcKha_Va7fbKp1Ox_SgYs-fZGlF-CcBZQyP4zCx14GkyCOEzKVUJF_JIvFSGv5refQPJhE6mkXicBr68fwTVWYuwEfZOWcAAAAASUVORK5CYII.png",
+      "snippet": "MedicalSpaLocator tracks 102 verified medical spas in Beaverton as of 2026, offering treatments including Botox, dermal fillers, laser hair removal, HydraFacial ...",
+      "snippet_highlighted_words": [
+        "102 verified medical spas in Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "MedicalSpaLocator tracks 102 verified medical spas in Beaverton as of 2026, offering treatments including Botox, dermal fillers, laser hair removal, HydraFacial ...",
+          "source_info_link": "https://www.medicalspalocator.com/city/beaverton/chemical-peels",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABo0lEQVR4Ac3XAWcCcRgG8Au2PkGxJoCyDgj6BgnM1AAEkAB9g4umJIDtU1T6HAWmL5A7LBLchUqePea10Wr_3urmHn6Q3t435727v6XMDdn0TA59CEc-s-U7V88Dteid1oQj1vKdltRcnHt6JZ-g5EvtPZ2VJ5oRLjST31KlQVvClWypoWmOcJiHeNT_c5Wt9DiYO3IJIfMoRb_yRtDI5_OoVqvQD8Fee8lQQNAYjUZYLBZIJpPaAVaUpe-8EDSKxSJ2ux0Y9Ho9Ta1gT8ktTTXF8Xgc4_EYkARBANu2tQNMpbeVo42muFarYT_D4RCxWEwzwEZ6WxVN80QiAdd1sR9eDpRKJc0AxN6Moynqdrs4lslkAl4ezQBNsuanFuRyOfi-j79Sr9c1A8xVA_T7fZjieR64lqoBmpq1M0S7lg5ZFcXaGaJey4p5DWXttBkMBieuoeFGlE6nsVwucU7K5bL5RmS6FRcKha_Va7fbKp1Ox_SgYs-fZGlF-CcBZQyP4zCx14GkyCOEzKVUJF_JIvFSGv5refQPJhE6mkXicBr68fwTVWYuwEfZOWcAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.medicalspalocator.com/city/beaverton/chemical-peels&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.medicalspalocator.com%2Fcity%2Fbeaverton%2Fchemical-peels",
+      "source": "Medical Spa Locator",
+      "read_more_link": "https://www.medicalspalocator.com/city/beaverton/chemical-peels#:~:text=MedicalSpaLocator%20tracks%20102%20verified%20medical,removal%2C%20HydraFacial%2C%20and%20body%20contouring."
+    },
+    {
+      "position": 6,
+      "title": "Promotions | Celebrity Med Spa Beaverton, OR",
+      "link": "https://celebritymedspa.com/promotions/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://celebritymedspa.com/promotions/&ved=2ahUKEwiavMTm456WAxWoEzQIHVw5A244ChAWegQIIBAB",
+      "displayed_link": "https://celebritymedspa.com › promotions",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAMFBMVEWPOIOPOIOPOIOMMICJKHzCmrzVu9GjYpm4ibCyf6rLqsaVRImqcKGaUI_j0eCFGXhq-HI3AAAAAnRSTlP5_AfmKfsAAABwSURBVHgBY0ADQkpIQACVq0BPrrKzkhEQGkO5rukuTcYtKjOMlUFclRV7OlevfbVrzsudRiDue9t3y1alp55MygJz031TY9LTTtbEPwLrNXvxe_f1LdXVTsFgroqz5ZoZU2KOFhtB7UWxCAYGlIsKAJpLRkQq4SKrAAAAAElFTkSuQmCC.png",
+      "snippet": "Save at Celebrity Med Spa in Beaverton. See our latest promotions and take advantage of the health benefits of our Beaverton medical spa!",
+      "snippet_highlighted_words": [
+        "Save at Celebrity Med Spa in Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Save at Celebrity Med Spa in Beaverton. See our latest promotions and take advantage of the health benefits of our Beaverton medical spa!",
+          "source_info_link": "https://celebritymedspa.com/promotions/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAMFBMVEWPOIOPOIOPOIOMMICJKHzCmrzVu9GjYpm4ibCyf6rLqsaVRImqcKGaUI_j0eCFGXhq-HI3AAAAAnRSTlP5_AfmKfsAAABwSURBVHgBY0ADQkpIQACVq0BPrrKzkhEQGkO5rukuTcYtKjOMlUFclRV7OlevfbVrzsudRiDue9t3y1alp55MygJz031TY9LTTtbEPwLrNXvxe_f1LdXVTsFgroqz5ZoZU2KOFhtB7UWxCAYGlIsKAJpLRkQq4SKrAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://celebritymedspa.com/promotions/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcelebritymedspa.com%2Fpromotions%2F",
+      "source": "Celebrity Med Spa"
+    },
+    {
+      "position": 7,
+      "title": "Tanya's Medspa | Health & Beauty in Beaverton, OR",
+      "link": "https://tanyamedspa.glossgenius.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://tanyamedspa.glossgenius.com/&ved=2ahUKEwiavMTm456WAxWoEzQIHVw5A244ChAWegQIHxAB",
+      "displayed_link": "https://tanyamedspa.glossgenius.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAACCklEQVR4Ae2RAWRVYRTHf-d7927RAhgVIIRUIUIBEFkRMDIpJNAECQlrWxEECBFIFkQhQAooAhCIClLeWvVWm94937-Pj7dnM7z7cMX7uT_nHC7nf89lxIimMcisXL1lFCqsVLBxYWPZ1ENf3197fQEtAj2E5CZViL5anFwUmygAli_P71fFeQscQpQIkCAXTGS0jVvpAJ-BT31-7D6_8aM8PS_6KNoXFo4RuY90BMGGhiJYniECW_v8ThQE-lkB3gM7AZEDfcHYQkG0OWJaHnkl8QBYRYB6y7dbbEQwB4Wc14wM_AU6WX6RqpLl1LzYTHtmca19ceHn8qWFEzRAILKDaL9xvjYSQNEggpJNXYCsNRNADnIDpxECvV9g1GVtaXZsfWl2z_qTK-XgATT8BYialvRaUWcGDwAQQZVRG48Hcd9HjAcYkAIAZWvjbhhgot4FhkQehTvJZgJQVcirBgO4k60aC2DDBFgDJoDd1GD17kxJFfcmkccOA1IAL4FTwOK3s3ceAh3MzVpdbKxKdgnjFZRVnkvHig1xPypjiqDvBN7UCXATmASOZwEjE5UEubCWwIEgkijm2cyQ9Mda3KPg7cABJp9ef5e-fBo4BxwGShBALt5nACUxMEAA0LYWzyR7MXHtcVXnAqQQH4C5FKQFCgbqPQ5UQABMGD0MIXXNd91-JP5XRoz4B6fZMEK2B1zMAAAAAElFTkSuQmCC.png",
+      "snippet": "Tanya's Medspa offers microblading eyebrows, microblading touch up (4-6 weeks), and microshading eyebrows in Beaverton, OR. Tanya Nguyen (Full Specialist ...",
+      "snippet_highlighted_words": [
+        "Medspa",
+        "Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Tanya's Medspa offers microblading eyebrows, microblading touch up (4-6 weeks), and microshading eyebrows in Beaverton, OR. Tanya Nguyen (Full Specialist ...",
+          "source_info_link": "https://tanyamedspa.glossgenius.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAACCklEQVR4Ae2RAWRVYRTHf-d7927RAhgVIIRUIUIBEFkRMDIpJNAECQlrWxEECBFIFkQhQAooAhCIClLeWvVWm94937-Pj7dnM7z7cMX7uT_nHC7nf89lxIimMcisXL1lFCqsVLBxYWPZ1ENf3197fQEtAj2E5CZViL5anFwUmygAli_P71fFeQscQpQIkCAXTGS0jVvpAJ-BT31-7D6_8aM8PS_6KNoXFo4RuY90BMGGhiJYniECW_v8ThQE-lkB3gM7AZEDfcHYQkG0OWJaHnkl8QBYRYB6y7dbbEQwB4Wc14wM_AU6WX6RqpLl1LzYTHtmca19ceHn8qWFEzRAILKDaL9xvjYSQNEggpJNXYCsNRNADnIDpxECvV9g1GVtaXZsfWl2z_qTK-XgATT8BYialvRaUWcGDwAQQZVRG48Hcd9HjAcYkAIAZWvjbhhgot4FhkQehTvJZgJQVcirBgO4k60aC2DDBFgDJoDd1GD17kxJFfcmkccOA1IAL4FTwOK3s3ceAh3MzVpdbKxKdgnjFZRVnkvHig1xPypjiqDvBN7UCXATmASOZwEjE5UEubCWwIEgkijm2cyQ9Mda3KPg7cABJp9ef5e-fBo4BxwGShBALt5nACUxMEAA0LYWzyR7MXHtcVXnAqQQH4C5FKQFCgbqPQ5UQABMGD0MIXXNd91-JP5XRoz4B6fZMEK2B1zMAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://tanyamedspa.glossgenius.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ftanyamedspa.glossgenius.com%2F",
+      "source": "GlossGenius"
+    },
+    {
+      "position": 8,
+      "title": "Komal Aesthetics & Wellness | Medical Spa | Portland, OR, USA",
+      "link": "https://www.komalaestheticsandwellness.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.komalaestheticsandwellness.com/&ved=2ahUKEwiavMTm456WAxWoEzQIHVw5A244ChAWegQIIxAB",
+      "displayed_link": "https://www.komalaestheticsandwellness.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAKlBMVEVHcEx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7VyyPaT2qAAAADnRSTlMAOAUsEUaKVXH-mKm-38BIJsMAAADGSURBVHgBTc-BRsRgAADg77ZdubtiCQisEg34JQiIFIAJeo0gGlAEPUA7uxWhB0igBwiXQIB7mwzZD_gAH2yxGwCcIzkASHJQAdauKtKbW8Bje4r2LYCk7mCpAqNJg_TOfsQLRuC47PlKWkDec4YkQOj5Afk_pyGmezHXl2LupF8Rn99thIEtfgd2mFTkkJcLZE8EOCobqKu0GApm85GIVg8gO1mAsgPqDmSrOdhswXjaNgHZzzVcOvx--cQZjAuAvW3SHPgDHyArau0tkrsAAAAASUVORK5CYII.png",
+      "snippet": "Using ultrasound-guided techniques for precision and safety, we offer high-quality injectables, laser treatments, medical-grade skincare, and holistic wellness ...",
+      "snippet_highlighted_words": [
+        "Using ultrasound-guided techniques for precision and safety"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Using ultrasound-guided techniques for precision and safety, we offer high-quality injectables, laser treatments, medical-grade skincare, and holistic wellness ...",
+          "source_info_link": "https://www.komalaestheticsandwellness.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAKlBMVEVHcEx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7Vyx7VyyPaT2qAAAADnRSTlMAOAUsEUaKVXH-mKm-38BIJsMAAADGSURBVHgBTc-BRsRgAADg77ZdubtiCQisEg34JQiIFIAJeo0gGlAEPUA7uxWhB0igBwiXQIB7mwzZD_gAH2yxGwCcIzkASHJQAdauKtKbW8Bje4r2LYCk7mCpAqNJg_TOfsQLRuC47PlKWkDec4YkQOj5Afk_pyGmezHXl2LupF8Rn99thIEtfgd2mFTkkJcLZE8EOCobqKu0GApm85GIVg8gO1mAsgPqDmSrOdhswXjaNgHZzzVcOvx--cQZjAuAvW3SHPgDHyArau0tkrsAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.komalaestheticsandwellness.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.komalaestheticsandwellness.com%2F",
+      "source": "Komal Aesthetics & Wellness",
+      "read_more_link": "https://www.komalaestheticsandwellness.com/#:~:text=Using%20ultrasound%2Dguided%20techniques%20for%20precision,weight%20loss%20and%20pain%20management."
+    },
+    {
+      "position": 9,
+      "title": "Medical Spa Promotions Beaverton | Monthly Deals",
+      "link": "https://www.lespamedicalspa.com/promotions",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.lespamedicalspa.com/promotions&ved=2ahUKEwiavMTm456WAxWoEzQIHVw5A244ChAWegQIHhAB",
+      "displayed_link": "https://www.lespamedicalspa.com › promotions",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAANlBMVEX8-_v8-_v8_Pz-_f_7-fbn06vu4cfjzJ3____q2rr08e3fxYvz69zXtmrh4eHU09OysrLGxsaQGnknAAAAAnRSTlMl46djrh0AAACtSURBVHgBzZNXAgMhCEQTRnBEtt3_stE1vX3v2H1g93Q6yw-d_7BO5Y-OCgEZQtcrTGoYbVPt9SeIzOK7UXWAUfAMlTZKoBf-8ASoaEWIeDZPQIJgQJiasrGWCd2KRs3UQIdJqdkQtWSIOxk2lWqtNTydrkZN0hsaPuUwS2NO99n3tNdILRwb73BZ12XZlnXzedlWh-rTVkCyp2a_Z9We4LsCx73sP_r_qP99hwtaEwn5aMXB0wAAAABJRU5ErkJggg.png",
+      "snippet": "Check out this month's specials at Le Spa Medical Spa Beaverton. Save on Botox, HydraFacials, CoolSculpting & more. Limited time offers!",
+      "snippet_highlighted_words": [
+        "Le Spa Medical Spa Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Check out this month's specials at Le Spa Medical Spa Beaverton. Save on Botox, HydraFacials, CoolSculpting & more. Limited time offers!",
+          "source_info_link": "https://www.lespamedicalspa.com/promotions",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAANlBMVEX8-_v8-_v8_Pz-_f_7-fbn06vu4cfjzJ3____q2rr08e3fxYvz69zXtmrh4eHU09OysrLGxsaQGnknAAAAAnRSTlMl46djrh0AAACtSURBVHgBzZNXAgMhCEQTRnBEtt3_stE1vX3v2H1g93Q6yw-d_7BO5Y-OCgEZQtcrTGoYbVPt9SeIzOK7UXWAUfAMlTZKoBf-8ASoaEWIeDZPQIJgQJiasrGWCd2KRs3UQIdJqdkQtWSIOxk2lWqtNTydrkZN0hsaPuUwS2NO99n3tNdILRwb73BZ12XZlnXzedlWh-rTVkCyp2a_Z9We4LsCx73sP_r_qP99hwtaEwn5aMXB0wAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.lespamedicalspa.com/promotions&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.lespamedicalspa.com%2Fpromotions",
+      "source": "Le Spa Medical Spa"
+    },
+    {
+      "position": 10,
+      "title": "Campbell Dermatology & Aesthetics",
+      "link": "https://www.facebook.com/Campbelldermdoc/posts/something-exciting-is-taking-shape-in-beaverton-heres-a-first-look-as-our-new-sp/1076754021560851/",
+      "displayed_link": "6 reactions · 1 week ago",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgcEp5VjntZMo8oFDcDzktFy9qHKwYT8h1OGhPlGBrbg9ehJ9laIbQCw&s",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwHZv8HaP8IZ_8IZ_8IZv8IaP8IZ_8HZv8Haf8IZ_8IaP8IZ_8AXv8AV_8AYv-SqP_P1__m6__e5f9wlP____-tvP9jiv82c_8IZ_8Iaf-fsf________8AW_-wrobhAAAAH3RSTlMAM4bC6v1h7v8Z3UL_______7_________wRiFwenBhp_Z0gAAAOhJREFUeAFtk0UWwzAMBWWHFHOZe_9bBn9Nr7Mdg5AiQjZt17WNFFTTDxwZ-kKNigvUmJw2XGF0dByx1jlnPTPDjiYqDofj8XQ4L9bsL6vozpedq13_3eJk4G-XXPIac8zBHUs5EIl48Q4Tws3ziiAZ5f7j3Vq7O5b0iOGE1Z0cRxpqS3mwSbbU4VHndukW8GwHiQ_BzUO2KceIw7MIqJBHyIZk_WwKSv6KcD_frlsqt_P5joBELJ-3iNZD8YDC_82zz1pWS5U1u5bmmY1JLdMQmVoaOIxmIdVYDXWUxVAD8Xp_FvnN1mEG0f0e5ixC4ikAAAAASUVORK5CYII.png",
+      "snippet": "We will begin by offering injectable treatments, such as Botox and dermal fillers as well as aethetic services and skin care in our first weeks ...",
+      "duration": "0:09",
+      "about_this_result": {
+        "source": {
+          "description": "We will begin by offering injectable treatments, such as Botox and dermal fillers as well as aethetic services and skin care in our first weeks ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwHZv8HaP8IZ_8IZ_8IZv8IaP8IZ_8HZv8Haf8IZ_8IaP8IZ_8AXv8AV_8AYv-SqP_P1__m6__e5f9wlP____-tvP9jiv82c_8IZ_8Iaf-fsf________8AW_-wrobhAAAAH3RSTlMAM4bC6v1h7v8Z3UL_______7_________wRiFwenBhp_Z0gAAAOhJREFUeAFtk0UWwzAMBWWHFHOZe_9bBn9Nr7Mdg5AiQjZt17WNFFTTDxwZ-kKNigvUmJw2XGF0dByx1jlnPTPDjiYqDofj8XQ4L9bsL6vozpedq13_3eJk4G-XXPIac8zBHUs5EIl48Q4Tws3ziiAZ5f7j3Vq7O5b0iOGE1Z0cRxpqS3mwSbbU4VHndukW8GwHiQ_BzUO2KceIw7MIqJBHyIZk_WwKSv6KcD_frlsqt_P5joBELJ-3iNZD8YDC_82zz1pWS5U1u5bmmY1JLdMQmVoaOIxmIdVYDXWUxVAD8Xp_FvnN1mEG0f0e5ixC4ikAAAAASUVORK5CYII.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.facebook.com/Campbelldermdoc/posts/something-exciting-is-taking-shape-in-beaverton-heres-a-first-look-as-our-new-sp/1076754021560851/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.facebook.com%2FCampbelldermdoc%2Fposts%2Fsomething-exciting-is-taking-shape-in-beaverton-heres-a-first-look-as-our-new-sp%2F1076754021560851%2F",
+      "source": "Facebook · Campbell Dermatology & Aesthetics"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Med spa beaverton reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsqedd_GTcQCocCZoQtBh5Tc2Vcbw:1786664465814&q=Med+spa+beaverton+reviews&sa=X&ved=2ahUKEwiavMTm456WAxWoEzQIHVw5A244ChDVAnoECBwQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Med+spa+beaverton+reviews&start=10"
+    },
+    {
+      "block_position": 1,
+      "query": "Med spa beaverton prices",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsqedd_GTcQCocCZoQtBh5Tc2Vcbw:1786664465814&q=Med+spa+beaverton+prices&sa=X&ved=2ahUKEwiavMTm456WAxWoEzQIHVw5A244ChDVAnoECDkQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Med+spa+beaverton+prices&start=10"
+    },
+    {
+      "block_position": 1,
+      "query": "Med spa beaverton services",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsqedd_GTcQCocCZoQtBh5Tc2Vcbw:1786664465814&q=Med+spa+beaverton+services&sa=X&ved=2ahUKEwiavMTm456WAxWoEzQIHVw5A244ChDVAnoECDgQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Med+spa+beaverton+services&start=10"
+    },
+    {
+      "block_position": 1,
+      "query": "Med spa beaverton groupon",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsqedd_GTcQCocCZoQtBh5Tc2Vcbw:1786664465814&q=Med+spa+beaverton+groupon&sa=X&ved=2ahUKEwiavMTm456WAxWoEzQIHVw5A244ChDVAnoECC8QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Med+spa+beaverton+groupon&start=10"
+    },
+    {
+      "block_position": 1,
+      "query": "Med spa near me",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsqedd_GTcQCocCZoQtBh5Tc2Vcbw:1786664465814&q=Med+spa+near+me&sa=X&ved=2ahUKEwiavMTm456WAxWoEzQIHVw5A244ChDVAnoECCcQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Med+spa+near+me&start=10"
+    },
+    {
+      "block_position": 1,
+      "query": "Plump med spa",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsqedd_GTcQCocCZoQtBh5Tc2Vcbw:1786664465814&q=Plump+med+spa&sa=X&ved=2ahUKEwiavMTm456WAxWoEzQIHVw5A244ChDVAnoECCYQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Plump+med+spa&start=10"
+    },
+    {
+      "block_position": 1,
+      "query": "Celebrity Med Spa",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsqedd_GTcQCocCZoQtBh5Tc2Vcbw:1786664465814&q=Celebrity+Med+Spa&sa=X&ved=2ahUKEwiavMTm456WAxWoEzQIHVw5A244ChDVAnoECCUQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Celebrity+Med+Spa&start=10"
+    },
+    {
+      "block_position": 1,
+      "query": "Le Spa Medical Spa",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsqedd_GTcQCocCZoQtBh5Tc2Vcbw:1786664465814&q=Le+Spa+Medical+Spa&sa=X&ved=2ahUKEwiavMTm456WAxWoEzQIHVw5A244ChDVAnoECCQQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Le+Spa+Medical+Spa&start=10"
+    }
+  ],
+  "pagination": {
+    "current": 2,
+    "next": "https://www.google.com/search?q=med+spa+beaverton&oq=med+spa+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=20&sourceid=chrome&ie=UTF-8",
+    "previous": "https://www.google.com/search?q=med+spa+beaverton&oq=med+spa+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "1": "https://www.google.com/search?q=med+spa+beaverton&oq=med+spa+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+      "3": "https://www.google.com/search?q=med+spa+beaverton&oq=med+spa+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=20&sourceid=chrome&ie=UTF-8",
+      "4": "https://www.google.com/search?q=med+spa+beaverton&oq=med+spa+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=30&sourceid=chrome&ie=UTF-8",
+      "5": "https://www.google.com/search?q=med+spa+beaverton&oq=med+spa+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 2,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=med+spa+beaverton&start=10",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=med+spa+beaverton&start=10",
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=med+spa+beaverton&start=20",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=med+spa+beaverton&start=20",
+    "other_pages": {
+      "1": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=med+spa+beaverton&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=med+spa+beaverton&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=med+spa+beaverton&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=med+spa+beaverton&start=40"
+    }
+  }
+}

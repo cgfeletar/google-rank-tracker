@@ -1,0 +1,395 @@
+{
+  "search_metadata": {
+    "id": "6a7e5af83b93e3e652c3d8b8",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/zIpSvEL_ANvC5H9iGpHgGQ/6a7e5af83b93e3e652c3d8b8.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/zIpSvEL_ANvC5H9iGpHgGQ/6a7e5af83b93e3e652c3d8b8.json_with_pixel_position",
+    "created_at": "2026-08-14 00:02:00 UTC",
+    "processed_at": "2026-08-14 00:02:00 UTC",
+    "google_url": "https://www.google.com/search?q=lip+filler+portland&oq=lip+filler+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/zIpSvEL_ANvC5H9iGpHgGQ/6a7e5af83b93e3e652c3d8b8.html",
+    "total_time_taken": 4.97
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "lip filler portland",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 40,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "lip filler portland",
+    "total_results": 129,
+    "page_number": 5,
+    "time_taken_displayed": 0.3,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Lip Lift Portland, OR",
+      "link": "https://www.denizgereccimd.com/facial-plastic-surgery-services/lip-lift-lip-surgery",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.denizgereccimd.com/facial-plastic-surgery-services/lip-lift-lip-surgery&ved=2ahUKEwjHlKC-6J6WAxVfP_sDHV6FNfI4KBAWegQIFxAB",
+      "displayed_link": "https://www.denizgereccimd.com › lip-lift-lip-surgery",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAQlBMVEX9_f3__f77-_j9_Pvm9-v4_Pny-vTX9ODr-e_N8tj8_fz05eT____x8fHe39_V1tfp6urU19bl5ubQ0dLT1NP5-flnPvUzAAAAdUlEQVR4AeyMxQEDMRADdWZUNob-Sw0zF5B5CgZ_fmcBlFZvOmM1tH7dOW8X9aZdQvRJvXlisX5BUnjTOuTnZzmColUqF05d5YqUNSits7Umlb3Vci4pu7KQdbBJq7v1rrxq5z4UkSpsbV61J-bcDoaGY_QDAAJaBh3UjE3mAAAAAElFTkSuQmCC.png",
+      "snippet": "Enhance your smile with a lip lift by Portland facial plastic surgeon Dr. Deniz Gerecci. At our Lake Oswego practice, we offer results tailored to you.",
+      "snippet_highlighted_words": [
+        "Portland facial plastic surgeon Dr. Deniz Gerecci"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Enhance your smile with a lip lift by Portland facial plastic surgeon Dr. Deniz Gerecci. At our Lake Oswego practice, we offer results tailored to you.",
+          "source_info_link": "https://www.denizgereccimd.com/facial-plastic-surgery-services/lip-lift-lip-surgery",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAQlBMVEX9_f3__f77-_j9_Pvm9-v4_Pny-vTX9ODr-e_N8tj8_fz05eT____x8fHe39_V1tfp6urU19bl5ubQ0dLT1NP5-flnPvUzAAAAdUlEQVR4AeyMxQEDMRADdWZUNob-Sw0zF5B5CgZ_fmcBlFZvOmM1tH7dOW8X9aZdQvRJvXlisX5BUnjTOuTnZzmColUqF05d5YqUNSits7Umlb3Vci4pu7KQdbBJq7v1rrxq5z4UkSpsbV61J-bcDoaGY_QDAAJaBh3UjE3mAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.denizgereccimd.com/facial-plastic-surgery-services/lip-lift-lip-surgery&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.denizgereccimd.com%2Ffacial-plastic-surgery-services%2Flip-lift-lip-surgery",
+      "source": "Dr. Deniz Gerecci"
+    },
+    {
+      "position": 2,
+      "title": "Dermal Fillers | Portland, Oregon | The Waldorf Center",
+      "link": "https://www.waldorfcenter.com/non-surgical/injectables/dermal-fillers-portland/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.waldorfcenter.com/non-surgical/injectables/dermal-fillers-portland/&ved=2ahUKEwjHlKC-6J6WAxVfP_sDHV6FNfI4KBAWegQIFBAB",
+      "displayed_link": "https://www.waldorfcenter.com › injectables › dermal-fi...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABQAAAAcCAMAAABWBG9SAAAAYFBMVEX____4-PjJycmtrKz-_v7c3NzX19fR0dG_vr7t7e2pqKi9vLyZmJijoqLg39_FxcXp6emqqamdnJzy8vKJiIiWlJW3trZ8entycHFnZWWNjI0sKSpfXl7S0tKAf394dndOnNs4AAABHklEQVR4AWIgBABV0AWWxSAMQFEaCgmShFoqY_tf5Xy3d6znFu8cON9_UohIKX9gcdVxiO8oom1w40TDC9HNbumIXX6tOU25HzQxCr-QUKCksST_GuknBG0LiOXhgcEZBPVi7F_YMzQOxOZ9rnyzLksahcGGMdd1vqH0YgDeD2PdlnW_YadWYrG8HNu-bV83pFIQCs38XUUEbxilBfXFtoxFIf70F0xN0Mbfv71pHY3054KgisVgnqMdfGT6SWcMqkBQ62-s0RYu1Nw5obPmulEZsbKGy8iuxYJm-di98h-Tgjv3kwiJrNZ1q2wKyV2yBqrFjDkTAXS3F0GIUHwY7EwY3K3UVAHBgml82FmDICrFiNK5Vy3ECB90q-8fXyfhThAt1LApigAAAABJRU5ErkJggg.png",
+      "snippet": "Restore volume with dermal fillers in Portland, Oregon, at the Waldorf Center for Plastic Surgery, which offers options to smooth wrinkles and improve ...",
+      "snippet_highlighted_words": [
+        "dermal fillers in Portland, Oregon"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Restore volume with dermal fillers in Portland, Oregon, at the Waldorf Center for Plastic Surgery, which offers options to smooth wrinkles and improve ...",
+          "source_info_link": "https://www.waldorfcenter.com/non-surgical/injectables/dermal-fillers-portland/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABQAAAAcCAMAAABWBG9SAAAAYFBMVEX____4-PjJycmtrKz-_v7c3NzX19fR0dG_vr7t7e2pqKi9vLyZmJijoqLg39_FxcXp6emqqamdnJzy8vKJiIiWlJW3trZ8entycHFnZWWNjI0sKSpfXl7S0tKAf394dndOnNs4AAABHklEQVR4AWIgBABV0AWWxSAMQFEaCgmShFoqY_tf5Xy3d6znFu8cON9_UohIKX9gcdVxiO8oom1w40TDC9HNbumIXX6tOU25HzQxCr-QUKCksST_GuknBG0LiOXhgcEZBPVi7F_YMzQOxOZ9rnyzLksahcGGMdd1vqH0YgDeD2PdlnW_YadWYrG8HNu-bV83pFIQCs38XUUEbxilBfXFtoxFIf70F0xN0Mbfv71pHY3054KgisVgnqMdfGT6SWcMqkBQ62-s0RYu1Nw5obPmulEZsbKGy8iuxYJm-di98h-Tgjv3kwiJrNZ1q2wKyV2yBqrFjDkTAXS3F0GIUHwY7EwY3K3UVAHBgml82FmDICrFiNK5Vy3ECB90q-8fXyfhThAt1LApigAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.waldorfcenter.com/non-surgical/injectables/dermal-fillers-portland/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.waldorfcenter.com%2Fnon-surgical%2Finjectables%2Fdermal-fillers-portland%2F",
+      "source": "The Waldorf Center for Plastic Surgery"
+    },
+    {
+      "position": 3,
+      "title": "Lip Fillers Portland, Oregon",
+      "link": "https://tattooremovalportlandor.com/lip-fillers-portland/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://tattooremovalportlandor.com/lip-fillers-portland/&ved=2ahUKEwjHlKC-6J6WAxVfP_sDHV6FNfI4KBAWegQIIxAB",
+      "displayed_link": "https://tattooremovalportlandor.com › lip-fillers-portland",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAmVBMVEX9-vjl5_Lw8PX9-vnx8fX___s-Z8dWd8wAKbmqt-Cfr90AOrz___zGzuils9_19PbV2u3____f6POQpNqzvuLR1uva3u5aesz8mb5EbMj___rm8Pf4QZP1AHv5TZhxi9KCl9Waqtx7k9T0AHT1EoJmhNApW8P7ocO6xeYsXcWJndewu-Hf4u9uidEAQr4ASsAUUcEAMrpNccnZ2gY6AAABGklEQVR4AWKgBwCwQRaKEoJAFAXhYg0i64Lb3a3__2-vE5dmzjSPngjF22SSQcUQ8pkVkhSRRJajywhci6wQmoNCZvLSZkWvV_Wty0VIK18LMxiYaOirkI0IfjyZTmdjDhoFbL5Yrth6s1nTNl2tAupKQ_bd0sI4FxYC7PRov6eDIiCEx6Xhc2nmkTwNO9Bx0mXRdw7cdRs0KrYURRSf_2cDY94vfyBV0-Hy0eufMq63OwMYiEkDAoO9e-DTrv8A-XoxqrZUxHx7NYf4fllu-YfhYgUm3S5tvH5cjGurRuwqdarxYXlno9Wp1v6xim2xXaxyu1so7T4cY5U_lkplQ8XbW3ocnrfHXdkOD6PPjIDPxb4fH4O9bvABAPaFFohgk2sMAAAAAElFTkSuQmCC.png",
+      "date": "May 19, 2026",
+      "snippet": "Award-winning RHA® Lip Filler Collection. Soft, balanced results that move your lips naturally. Come see our lip injection specialists at ...",
+      "snippet_highlighted_words": [
+        "Lip Filler",
+        "lip injection"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Award-winning RHA® Lip Filler Collection. Soft, balanced results that move your lips naturally. Come see our lip injection specialists at ...",
+          "source_info_link": "https://tattooremovalportlandor.com/lip-fillers-portland/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAmVBMVEX9-vjl5_Lw8PX9-vnx8fX___s-Z8dWd8wAKbmqt-Cfr90AOrz___zGzuils9_19PbV2u3____f6POQpNqzvuLR1uva3u5aesz8mb5EbMj___rm8Pf4QZP1AHv5TZhxi9KCl9Waqtx7k9T0AHT1EoJmhNApW8P7ocO6xeYsXcWJndewu-Hf4u9uidEAQr4ASsAUUcEAMrpNccnZ2gY6AAABGklEQVR4AWKgBwCwQRaKEoJAFAXhYg0i64Lb3a3__2-vE5dmzjSPngjF22SSQcUQ8pkVkhSRRJajywhci6wQmoNCZvLSZkWvV_Wty0VIK18LMxiYaOirkI0IfjyZTmdjDhoFbL5Yrth6s1nTNl2tAupKQ_bd0sI4FxYC7PRov6eDIiCEx6Xhc2nmkTwNO9Bx0mXRdw7cdRs0KrYURRSf_2cDY94vfyBV0-Hy0eufMq63OwMYiEkDAoO9e-DTrv8A-XoxqrZUxHx7NYf4fllu-YfhYgUm3S5tvH5cjGurRuwqdarxYXlno9Wp1v6xim2xXaxyu1so7T4cY5U_lkplQ8XbW3ocnrfHXdkOD6PPjIDPxb4fH4O9bvABAPaFFohgk2sMAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://tattooremovalportlandor.com/lip-fillers-portland/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ftattooremovalportlandor.com%2Flip-fillers-portland%2F",
+      "source": "Cascade Medical Spa and Tattoo Removal Center | Portland"
+    },
+    {
+      "position": 4,
+      "title": "Exploring the Latest Lip Filler Trends in Portland, Oregon",
+      "link": "https://www.gilsonplasticsurgery.com/blog/exploring-the-latest-lip-filler-trends-in-portland-oregon/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.gilsonplasticsurgery.com/blog/exploring-the-latest-lip-filler-trends-in-portland-oregon/&ved=2ahUKEwjHlKC-6J6WAxVfP_sDHV6FNfI4KBAWegQIJxAB",
+      "displayed_link": "https://www.gilsonplasticsurgery.com › blog › explorin...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAOVBMVEX____5-vv2-Pnw8vXe5OrGz9rAy9fK093j6O3M1d6vvczn6_C5xdK2wtCtu8q8yNTi5-zV3eTW3eX7vYMjAAAA1UlEQVR4AWKgCgDUQQcqEIMgGIBZmi3VrN7_YW807li1EyDhK7T_CBCOu9kIIxGlM8CZ82IhMqGgWopWfMHMEa4DnNMpMhuw1tEgx21iY4L7lhus2B8oK-IXRXV7CXbPPDpT2BLIZWxbjXGPJ3Sz3FOx3a4SyqTU4NVY_ofuGv4isGMYdbygGcU0qp-bIhmPMrW2aY699auieoFlIfLvQqjcZ_RSf33iPBkUl0eSOKEUxd9F5TCPVItwd0Jb9KJGHc-KybTuKWAkV6dUw1u6gr01fH7xA0owCCDsNIUyAAAAAElFTkSuQmCC.png",
+      "snippet": "\"Discover the latest trends in lip fillers for 2025 in Portland, Oregon. Learn about popular styles like natural lips and Russian Doll lips, cutting-edge ...",
+      "snippet_highlighted_words": [
+        "lip fillers",
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "\"Discover the latest trends in lip fillers for 2025 in Portland, Oregon. Learn about popular styles like natural lips and Russian Doll lips, cutting-edge ...",
+          "source_info_link": "https://www.gilsonplasticsurgery.com/blog/exploring-the-latest-lip-filler-trends-in-portland-oregon/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAOVBMVEX____5-vv2-Pnw8vXe5OrGz9rAy9fK093j6O3M1d6vvczn6_C5xdK2wtCtu8q8yNTi5-zV3eTW3eX7vYMjAAAA1UlEQVR4AWKgCgDUQQcqEIMgGIBZmi3VrN7_YW807li1EyDhK7T_CBCOu9kIIxGlM8CZ82IhMqGgWopWfMHMEa4DnNMpMhuw1tEgx21iY4L7lhus2B8oK-IXRXV7CXbPPDpT2BLIZWxbjXGPJ3Sz3FOx3a4SyqTU4NVY_ofuGv4isGMYdbygGcU0qp-bIhmPMrW2aY699auieoFlIfLvQqjcZ_RSf33iPBkUl0eSOKEUxd9F5TCPVItwd0Jb9KJGHc-KybTuKWAkV6dUw1u6gr01fH7xA0owCCDsNIUyAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.gilsonplasticsurgery.com/blog/exploring-the-latest-lip-filler-trends-in-portland-oregon/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.gilsonplasticsurgery.com%2Fblog%2Fexploring-the-latest-lip-filler-trends-in-portland-oregon%2F",
+      "source": "Gilson Plastic Surgery"
+    },
+    {
+      "position": 5,
+      "title": "Top Med Spa in Portland | Comprehensive Treatments for All ...",
+      "link": "https://rivierespa.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://rivierespa.com/&ved=2ahUKEwjHlKC-6J6WAxVfP_sDHV6FNfI4KBAWegQIHRAB",
+      "displayed_link": "https://rivierespa.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAJ1BMVEVHcEw4NTI6NjM6NjM5NTI6NjM6NjM2MzA6NjM6NjM6NjM6NjM6NjMEgS-uAAAADXRSTlMAGKG_L7BLCt-IzF1u2pm5eAAAAGRJREFUeAFjGDyAUdnIAYmr6sAYhOCxJDAUsDQyMEgIQPicS6MmFEdvNYdqbWNgyBCQ3sgCkWVnkD7CsIaB4RRUs5daZgvPYqsNUKMMGBiYDwCNQLJtlgPLGiS72SdbFgyegAEA770RYD14RlkAAAAASUVORK5CYII.png",
+      "snippet": "Lip Dermal Filler Portland. Lip Filler Portland, OR. Lip Dermal Filler Portland. Lip Filler in Portland, OR. Botox Filler client in Portland OR Before and After.",
+      "snippet_highlighted_words": [
+        "Dermal Filler Portland",
+        "Lip Filler Portland",
+        "Dermal Filler Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Lip Dermal Filler Portland. Lip Filler Portland, OR. Lip Dermal Filler Portland. Lip Filler in Portland, OR. Botox Filler client in Portland OR Before and After.",
+          "source_info_link": "https://rivierespa.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAJ1BMVEVHcEw4NTI6NjM6NjM5NTI6NjM6NjM2MzA6NjM6NjM6NjM6NjM6NjMEgS-uAAAADXRSTlMAGKG_L7BLCt-IzF1u2pm5eAAAAGRJREFUeAFjGDyAUdnIAYmr6sAYhOCxJDAUsDQyMEgIQPicS6MmFEdvNYdqbWNgyBCQ3sgCkWVnkD7CsIaB4RRUs5daZgvPYqsNUKMMGBiYDwCNQLJtlgPLGiS72SdbFgyegAEA770RYD14RlkAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://rivierespa.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Frivierespa.com%2F",
+      "source": "Rivière Med Spa",
+      "read_more_link": "https://rivierespa.com/#:~:text=OUR%20VIDEOS"
+    },
+    {
+      "position": 6,
+      "title": "Lip Augmentation Implants & Injections Portland, Oregon",
+      "link": "https://www.revianceportland.com/facial-plastic-surgery/lip-augmentation/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.revianceportland.com/facial-plastic-surgery/lip-augmentation/&ved=2ahUKEwjHlKC-6J6WAxVfP_sDHV6FNfI4KBAWegQIIhAB",
+      "displayed_link": "https://www.revianceportland.com › facial-plastic-surgery",
+      "favicon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OkMBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3LTc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3NzU3Nzc3Nzc3Ny03Ny4tN__AABEIACAAIAMBIgACEQEDEQH_xAAWAAEBAQAAAAAAAAAAAAAAAAAFBgT_xAAuEAABAwMDAgQEBwAAAAAAAAABAgMEBQYRACExE1ESQWFxIoKy8AcUIzJCRIH_xAAXAQADAQAAAAAAAAAAAAAAAAABAgUD_8QAIBEAAQIGAwEAAAAAAAAAAAAAAQAhAgMRIlGBYXHBEv_aAAwDAQACEQMRAD8A02w807WYsWQwy8y-4EKDiMnfseRpC4J8WmVuTDZpEBTLKgPjQrxHYHnPrqetN3NzUwZ5kJ1ovp3F21IZ4Wn6E6oF49KQGlV58TtQpkCfbxrdFQpnpHEiOVFQT3wT2yD7alet66cptQFMsCf1tl1F8tR0n-Q8ICle3I99SXW9dGCrhLNAYjC1WgpSbspKVgpP5lOx01fFeVGu2cwunU19LK0AF6MCpQ8KTurnz1PWC6VXLBcfktMxI7ocdW88lCUgAkcnuPLW_wDEJ5AuSbOjiBMhvFCkPNupWf2gEHBzyD5aU0MzS0FRKbKavOG1W6NFueiZMRtkMvxh_Wx2HkBnB_w6g-trfQ7qcpyyw2pyJEfV-v0PiyOM-E7HS1Yo8GMy1IokulVRhY3AfQ04j5FHf720YbWKEQ-7gO1__9k.jpeg",
+      "snippet": "Réviance® Plastic Surgery & Aesthetic Center offers lip augmentation treatments to enhance the shape and volume of the lips for clients in Portland.",
+      "snippet_highlighted_words": [
+        "lip",
+        "lips",
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Réviance® Plastic Surgery & Aesthetic Center offers lip augmentation treatments to enhance the shape and volume of the lips for clients in Portland.",
+          "source_info_link": "https://www.revianceportland.com/facial-plastic-surgery/lip-augmentation/",
+          "icon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OkMBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3LTc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3NzU3Nzc3Nzc3Ny03Ny4tN__AABEIACAAIAMBIgACEQEDEQH_xAAWAAEBAQAAAAAAAAAAAAAAAAAFBgT_xAAuEAABAwMDAgQEBwAAAAAAAAABAgMEBQYRACExE1ESQWFxIoKy8AcUIzJCRIH_xAAXAQADAQAAAAAAAAAAAAAAAAABAgUD_8QAIBEAAQIGAwEAAAAAAAAAAAAAAQAhAgMRIlGBYXHBEv_aAAwDAQACEQMRAD8A02w807WYsWQwy8y-4EKDiMnfseRpC4J8WmVuTDZpEBTLKgPjQrxHYHnPrqetN3NzUwZ5kJ1ovp3F21IZ4Wn6E6oF49KQGlV58TtQpkCfbxrdFQpnpHEiOVFQT3wT2yD7alet66cptQFMsCf1tl1F8tR0n-Q8ICle3I99SXW9dGCrhLNAYjC1WgpSbspKVgpP5lOx01fFeVGu2cwunU19LK0AF6MCpQ8KTurnz1PWC6VXLBcfktMxI7ocdW88lCUgAkcnuPLW_wDEJ5AuSbOjiBMhvFCkPNupWf2gEHBzyD5aU0MzS0FRKbKavOG1W6NFueiZMRtkMvxh_Wx2HkBnB_w6g-trfQ7qcpyyw2pyJEfV-v0PiyOM-E7HS1Yo8GMy1IokulVRhY3AfQ04j5FHf720YbWKEQ-7gO1__9k.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.revianceportland.com/facial-plastic-surgery/lip-augmentation/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.revianceportland.com%2Ffacial-plastic-surgery%2Flip-augmentation%2F",
+      "source": "Réviance® Plastic Surgery & Aesthetic Center"
+    },
+    {
+      "position": 7,
+      "title": "Lip Filler in Portland Maine – Natural Lip Enhancement",
+      "link": "https://motoxskinscience.com/lip-filler",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://motoxskinscience.com/lip-filler&ved=2ahUKEwjHlKC-6J6WAxVfP_sDHV6FNfI4KBAWegQIIBAB",
+      "displayed_link": "https://motoxskinscience.com › lip-filler",
+      "favicon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDQwNGg8PGDclHxs3LDUvNzUtKzcyNzctKzc4Mis1NystKzctNys4Nzc3Kzc3NzcrLS0tKzcyKysrODIrK__AABEIABwAFwMBIgACEQEDEQH_xAAaAAACAgMAAAAAAAAAAAAAAAABBQAEAgMH_8QAKRAAAgEDBAADCQAAAAAAAAAAAQIRAAMSBCExUTJBcQUTFSJhgZHR4f_EABYBAQEBAAAAAAAAAAAAAAAAAAADAf_EABcRAQEBAQAAAAAAAAAAAAAAAAABEQL_2gAMAwEAAhEDEQA_AO23nwSQJJ2peL9wOrA5HGI76_tXNZae6oNsiV3pcMluYx7pzAYYyZmTA644rKrxJhvbcOsj0oUNOmFlFiIA26oVqVLvjQnE6Zw2QUgnzNwID6bhp6NBPaqFTqRpiJ09u74t4YkAHbgGd-t6tS5ZhmYyA4HGR24-1AlyW-c-IDgcZER-KDDTe1Be1SWDawzD4sW5KsymNvoCOxJ8jUrdpixYBmyhfMDofs1KD__Z.jpeg",
+      "snippet": "Get natural, balanced lip filler results in Portland and South Portland Maine at MOTOX skin science. Expert lip injections for soft, beautiful lips.",
+      "snippet_highlighted_words": [
+        "lip filler",
+        "Portland",
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Get natural, balanced lip filler results in Portland and South Portland Maine at MOTOX skin science. Expert lip injections for soft, beautiful lips.",
+          "source_info_link": "https://motoxskinscience.com/lip-filler",
+          "icon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDQwNGg8PGDclHxs3LDUvNzUtKzcyNzctKzc4Mis1NystKzctNys4Nzc3Kzc3NzcrLS0tKzcyKysrODIrK__AABEIABwAFwMBIgACEQEDEQH_xAAaAAACAgMAAAAAAAAAAAAAAAABBQAEAgMH_8QAKRAAAgEDBAADCQAAAAAAAAAAAQIRAAMSBCExUTJBcQUTFSJhgZHR4f_EABYBAQEBAAAAAAAAAAAAAAAAAAADAf_EABcRAQEBAQAAAAAAAAAAAAAAAAABEQL_2gAMAwEAAhEDEQA_AO23nwSQJJ2peL9wOrA5HGI76_tXNZae6oNsiV3pcMluYx7pzAYYyZmTA644rKrxJhvbcOsj0oUNOmFlFiIA26oVqVLvjQnE6Zw2QUgnzNwID6bhp6NBPaqFTqRpiJ09u74t4YkAHbgGd-t6tS5ZhmYyA4HGR24-1AlyW-c-IDgcZER-KDDTe1Be1SWDawzD4sW5KsymNvoCOxJ8jUrdpixYBmyhfMDofs1KD__Z.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://motoxskinscience.com/lip-filler&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fmotoxskinscience.com%2Flip-filler",
+      "source": "MOTOX skin science"
+    },
+    {
+      "position": 8,
+      "title": "Portland, Oregon Lip Lift Surgery",
+      "link": "https://www.drmichaelkim.com/facial-surgery/lip-lift/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.drmichaelkim.com/facial-surgery/lip-lift/&ved=2ahUKEwjHlKC-6J6WAxVfP_sDHV6FNfI4KBAWegQIHhAB",
+      "displayed_link": "https://www.drmichaelkim.com › facial-surgery › lip-lift",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAKlBMVEUjHyAjHyAjHyAjHyAjHyAjHyAjHyBHcEwmIiUjHyAjHyAjHyAlICEjHyAlRP0RAAAADnRSTlP_5b0j1DurAAlQmYgV8_0jzsEAAACkSURBVHgBY0ADjLQSYDJ2AJLBCnABtvIAINmegCRQhC5QzMCggCxQXJ7AGIAsUDm9gRVVgL3KfQKKAHeF-QaQwO4EqABDew3IFtaKCzAB9SKQwPQDDDAB5gCgAGcNA1yARQAoMN0AJlAKMr49qdwBKsDrCBZICD8A9z5EgKMSTYClfAGqAMP2QjQB1ho0AYbyCUgC5UAB9yq0QGZRolJECaICEQCMhy4epztpJQAAAABJRU5ErkJggg.png",
+      "snippet": "The white portion of the upper lip can elongate with age or have increased length naturally. Therefore, filler injections to the lips may not be adequate to ...",
+      "snippet_highlighted_words": [
+        "lip",
+        "filler",
+        "lips"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The white portion of the upper lip can elongate with age or have increased length naturally. Therefore, filler injections to the lips may not be adequate to ...",
+          "source_info_link": "https://www.drmichaelkim.com/facial-surgery/lip-lift/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAKlBMVEUjHyAjHyAjHyAjHyAjHyAjHyAjHyBHcEwmIiUjHyAjHyAjHyAlICEjHyAlRP0RAAAADnRSTlP_5b0j1DurAAlQmYgV8_0jzsEAAACkSURBVHgBY0ADjLQSYDJ2AJLBCnABtvIAINmegCRQhC5QzMCggCxQXJ7AGIAsUDm9gRVVgL3KfQKKAHeF-QaQwO4EqABDew3IFtaKCzAB9SKQwPQDDDAB5gCgAGcNA1yARQAoMN0AJlAKMr49qdwBKsDrCBZICD8A9z5EgKMSTYClfAGqAMP2QjQB1ho0AYbyCUgC5UAB9yq0QGZRolJECaICEQCMhy4epztpJQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.drmichaelkim.com/facial-surgery/lip-lift/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.drmichaelkim.com%2Ffacial-surgery%2Flip-lift%2F",
+      "source": "Dr. Michael Kim",
+      "read_more_link": "https://www.drmichaelkim.com/facial-surgery/lip-lift/#:~:text=The%20white%20portion%20of%20the,to%20create%20an%20attractive%20shape."
+    },
+    {
+      "position": 9,
+      "title": "Natural Lip Filler IS possible Not all lips are the alike, not all ...",
+      "link": "https://www.instagram.com/reel/DOujMlykacs/",
+      "displayed_link": "30+ likes · 11 months ago",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsR4Pvk8EdhWs-aP-bwG-UBliKC9i3Nc-SnXTF0vykIjUL4lTz6EbZwQ&s",
+      "favicon": "https://serpapi.com/searches/6a7e5af83b93e3e652c3d8b8/images/YCiF7Qbpcr4jNosgC2UpfD0GCJwHl6dZL8p6RpBQgPE.png",
+      "snippet": "That's the beauty of filler being an artistry. Provider: Emma, RN Location: Plump Medspa Portland Service: Lip Filler Cost: Pricing on website * ...",
+      "duration": "0:11",
+      "about_this_result": {
+        "source": {
+          "description": "That's the beauty of filler being an artistry. Provider: Emma, RN Location: Plump Medspa Portland Service: Lip Filler Cost: Pricing on website * ...",
+          "icon": "https://serpapi.com/searches/6a7e5af83b93e3e652c3d8b8/images/YCiF7Qbpcr4jNosgC2UpfFxXv8jCZq7WT6V23PNpOWUDYqZXK3HfbyDJ0J3oTH5_.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.instagram.com/reel/DOujMlykacs/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.instagram.com%2Freel%2FDOujMlykacs%2F",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcT-yZlELCQ8QNtSVIGIVzpZSFkFqjDXdxFpyw",
+      "source": "Instagram · plumpmedspa"
+    },
+    {
+      "position": 10,
+      "title": "12 Lip Fillers Providers in Portland, OR | DiscoverMedSpa",
+      "link": "https://www.discovermedspa.com/portland/lip-fillers",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.discovermedspa.com/portland/lip-fillers&ved=2ahUKEwjHlKC-6J6WAxVfP_sDHV6FNfI4KBAWegQIIRAB",
+      "displayed_link": "https://www.discovermedspa.com › ... › Lip Fillers",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABo0lEQVR4Ac3XAWcCcRgG8Au2PkGxJoCyDgj6BgnM1AAEkAB9g4umJIDtU1T6HAWmL5A7LBLchUqePea10Wr_3urmHn6Q3t435727v6XMDdn0TA59CEc-s-U7V88Dteid1oQj1vKdltRcnHt6JZ-g5EvtPZ2VJ5oRLjST31KlQVvClWypoWmOcJiHeNT_c5Wt9DiYO3IJIfMoRb_yRtDI5_OoVqvQD8Fee8lQQNAYjUZYLBZIJpPaAVaUpe-8EDSKxSJ2ux0Y9Ho9Ta1gT8ktTTXF8Xgc4_EYkARBANu2tQNMpbeVo42muFarYT_D4RCxWEwzwEZ6WxVN80QiAdd1sR9eDpRKJc0AxN6Moynqdrs4lslkAl4ezQBNsuanFuRyOfi-j79Sr9c1A8xVA_T7fZjieR64lqoBmpq1M0S7lg5ZFcXaGaJey4p5DWXttBkMBieuoeFGlE6nsVwucU7K5bL5RmS6FRcKha_Va7fbKp1Ox_SgYs-fZGlF-CcBZQyP4zCx14GkyCOEzKVUJF_JIvFSGv5refQPJhE6mkXicBr68fwTVWYuwEfZOWcAAAAASUVORK5CYII.png",
+      "snippet": "Portland has 12 med spas offering Lip Fillers. Lip Fillers typically costs $500–$1,000 per syringe in this market. Top-rated providers include Refreshed M.D., ...",
+      "snippet_highlighted_words": [
+        "Portland",
+        "Lip Fillers",
+        "Lip Fillers"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Portland has 12 med spas offering Lip Fillers. Lip Fillers typically costs $500–$1,000 per syringe in this market. Top-rated providers include Refreshed M.D., ...",
+          "source_info_link": "https://www.discovermedspa.com/portland/lip-fillers",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABo0lEQVR4Ac3XAWcCcRgG8Au2PkGxJoCyDgj6BgnM1AAEkAB9g4umJIDtU1T6HAWmL5A7LBLchUqePea10Wr_3urmHn6Q3t435727v6XMDdn0TA59CEc-s-U7V88Dteid1oQj1vKdltRcnHt6JZ-g5EvtPZ2VJ5oRLjST31KlQVvClWypoWmOcJiHeNT_c5Wt9DiYO3IJIfMoRb_yRtDI5_OoVqvQD8Fee8lQQNAYjUZYLBZIJpPaAVaUpe-8EDSKxSJ2ux0Y9Ho9Ta1gT8ktTTXF8Xgc4_EYkARBANu2tQNMpbeVo42muFarYT_D4RCxWEwzwEZ6WxVN80QiAdd1sR9eDpRKJc0AxN6Moynqdrs4lslkAl4ezQBNsuanFuRyOfi-j79Sr9c1A8xVA_T7fZjieR64lqoBmpq1M0S7lg5ZFcXaGaJey4p5DWXttBkMBieuoeFGlE6nsVwucU7K5bL5RmS6FRcKha_Va7fbKp1Ox_SgYs-fZGlF-CcBZQyP4zCx14GkyCOEzKVUJF_JIvFSGv5refQPJhE6mkXicBr68fwTVWYuwEfZOWcAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.discovermedspa.com/portland/lip-fillers&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.discovermedspa.com%2Fportland%2Flip-fillers",
+      "source": "discovermedspa.com",
+      "read_more_link": "https://www.discovermedspa.com/portland/lip-fillers#:~:text=Portland%20has%2012%20med%20spas,Soleil%20Medical%20%26%20Beauty%20Spa."
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Lip filler portland price",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvcIL0BEM83vOvBoh8dl7ZnjA0XfA:1786665723518&q=Lip+filler+portland+price&sa=X&ved=2ahUKEwjHlKC-6J6WAxVfP_sDHV6FNfI4KBDVAnoECBwQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Lip+filler+portland+price&start=40"
+    },
+    {
+      "block_position": 1,
+      "query": "Lip filler portland oregon",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvcIL0BEM83vOvBoh8dl7ZnjA0XfA:1786665723518&q=Lip+filler+portland+oregon&sa=X&ved=2ahUKEwjHlKC-6J6WAxVfP_sDHV6FNfI4KBDVAnoECDIQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Lip+filler+portland+oregon&start=40"
+    },
+    {
+      "block_position": 1,
+      "query": "Lip filler portland oregon cost",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvcIL0BEM83vOvBoh8dl7ZnjA0XfA:1786665723518&q=Lip+filler+portland+oregon+cost&sa=X&ved=2ahUKEwjHlKC-6J6WAxVfP_sDHV6FNfI4KBDVAnoECDMQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Lip+filler+portland+oregon+cost&start=40"
+    },
+    {
+      "block_position": 1,
+      "query": "Lip filler Portland reddit",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvcIL0BEM83vOvBoh8dl7ZnjA0XfA:1786665723518&q=Lip+filler+Portland+reddit&sa=X&ved=2ahUKEwjHlKC-6J6WAxVfP_sDHV6FNfI4KBDVAnoECC0QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Lip+filler+Portland+reddit&start=40"
+    },
+    {
+      "block_position": 1,
+      "query": "Best lip filler Portland reddit",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvcIL0BEM83vOvBoh8dl7ZnjA0XfA:1786665723518&q=Best+lip+filler+Portland+reddit&sa=X&ved=2ahUKEwjHlKC-6J6WAxVfP_sDHV6FNfI4KBDVAnoECCwQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Best+lip+filler+Portland+reddit&start=40"
+    },
+    {
+      "block_position": 1,
+      "query": "Lip filler near me",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvcIL0BEM83vOvBoh8dl7ZnjA0XfA:1786665723518&q=Lip+filler+near+me&sa=X&ved=2ahUKEwjHlKC-6J6WAxVfP_sDHV6FNfI4KBDVAnoECCYQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Lip+filler+near+me&start=40"
+    },
+    {
+      "block_position": 1,
+      "query": "Lip filler Vancouver, wa",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvcIL0BEM83vOvBoh8dl7ZnjA0XfA:1786665723518&q=Lip+filler+Vancouver,+wa&sa=X&ved=2ahUKEwjHlKC-6J6WAxVfP_sDHV6FNfI4KBDVAnoECCQQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Lip+filler+Vancouver%2C+wa&start=40"
+    },
+    {
+      "block_position": 1,
+      "query": "Russian Lip Filler Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvcIL0BEM83vOvBoh8dl7ZnjA0XfA:1786665723518&q=Russian+Lip+Filler+Portland&sa=X&ved=2ahUKEwjHlKC-6J6WAxVfP_sDHV6FNfI4KBDVAnoECB8QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Russian+Lip+Filler+Portland&start=40"
+    }
+  ],
+  "pagination": {
+    "current": 5,
+    "next": "https://www.google.com/search?q=lip+filler+portland&oq=lip+filler+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=50&sourceid=chrome&ie=UTF-8",
+    "previous": "https://www.google.com/search?q=lip+filler+portland&oq=lip+filler+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=30&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "3": "https://www.google.com/search?q=lip+filler+portland&oq=lip+filler+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=20&sourceid=chrome&ie=UTF-8",
+      "4": "https://www.google.com/search?q=lip+filler+portland&oq=lip+filler+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=30&sourceid=chrome&ie=UTF-8",
+      "6": "https://www.google.com/search?q=lip+filler+portland&oq=lip+filler+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=50&sourceid=chrome&ie=UTF-8",
+      "7": "https://www.google.com/search?q=lip+filler+portland&oq=lip+filler+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=60&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 5,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=lip+filler+portland&start=30",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=lip+filler+portland&start=30",
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=lip+filler+portland&start=50",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=lip+filler+portland&start=50",
+    "other_pages": {
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=lip+filler+portland&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=lip+filler+portland&start=30",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=lip+filler+portland&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=lip+filler+portland&start=60"
+    }
+  }
+}

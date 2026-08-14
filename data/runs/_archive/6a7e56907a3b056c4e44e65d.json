@@ -1,0 +1,480 @@
+{
+  "search_metadata": {
+    "id": "6a7e56907a3b056c4e44e65d",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/_JJ7Vx9TLfA_6IzvTB6Deg/6a7e56907a3b056c4e44e65d.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/_JJ7Vx9TLfA_6IzvTB6Deg/6a7e56907a3b056c4e44e65d.json_with_pixel_position",
+    "created_at": "2026-08-13 23:43:12 UTC",
+    "processed_at": "2026-08-13 23:43:12 UTC",
+    "google_url": "https://www.google.com/search?q=prp+facial+portland&oq=prp+facial+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/_JJ7Vx9TLfA_6IzvTB6Deg/6a7e56907a3b056c4e44e65d.html",
+    "total_time_taken": 7.24
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "prp facial portland",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 0,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "prp facial portland",
+    "total_results": 119,
+    "time_taken_displayed": 0.43,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "local_map": {
+    "image": "https://www.google.com/maps/vt/data=UUjiZ2P89rv90D55qMQx7HHJuqzxsdwPWLvc5PFgjKmBn4K-M3EJJcXlfTeIprXXwCZfcDodLNGKCcHfRCWVpdfhPbUYFQZuUxXmgxBWvuxH5ihyYFzCmvOixudkg-uT6H-4GQBWdc588oD5wx-fZpdJHmDEq8iTGBu1FIDKeu8IIY32XgpRngIrY_zIOv8Z60LV98tmNjpQpNyVOyvZkME4w7iPQYxQX7sjYVZOInw2ew-ZREyQXtNWOIggH9D0q3ydLzvJpFDPEgLkiG_O5PNe5t3YimPe1yrwK11ewQkR3HLhgIs-nNVmeNaof7W4WyIQcENmkYqWzHSoQV2VAFe_IM10P6T7mZWxdXR-Nu46NP26jt4AOk0uQRquM2pCbENrL-4QiQMvRbR_rihTAvQYQQSEiKzjGftMyL1XMhskGfCC52Z_k4RzZTBcRpFFGvmDTTH9coApLf6lmJDMfiYCdLYys-NuvEUYFEQEg4LWshUjJVLTZtZL4UsZlk3-N2LGsKsnDyu-Rscx0XWc0im0Yq2DUBrw_4-BpWmWTANYj5RAxDBHIz7cdlZrx8Czzy4r60-QkEO0Q7RxbW2VvMKFzGBoMleGPgvmoMyy9QccDV8gDdYtmUH399N4iGJdBJHSyCyY9DpRGGGRT8uJhERKUM5lCssjppBv-ZZbB65E1dBwHHptPaZ0uHBsRTmCU6z4XI_ssfPIKQINEp36K5gI3-xm9VTAv07IVqwwV1xGLVUIZ-jwQCDXehhhYoeYyZfqNVktp6-_Ht-7SVuZN61JFC4WjY2MEfpW890VS3DCZTSwggLwxaMqtdm1IF3nGUNhKrkG0HegYaWTCYDp6237eorT_INCF9bRtIosuOzoitP1OdWu6QgL4QH4d1F2rASbCfmHHzkZHnVcWcRRiusHE3gwZuxuJzNLCVaPxEDDcl0OVF_hmxKwkVrCOf5x4q4ZGjh1F9JH30ITcnRAaaMrGyZg3PeRDbFk96u2DhJbDKdtI-CM8lynQ61zx5VyL7QUAn2nEzpBz6-hP9qNw-RiY4N1jPKGcxCeNirSAiSEZoNiZUHXfREPLhtBousZW5kyOyVh4esKatB8KUsTJRqUvW-dKFbusw2Oi6PWEZLPTXp_fmLTrhz3OMBnVq1Dd6rNv-WgMtnxZqYkgRe6QObNpQ6QmKGC65IYgShO5Kh2FB5AYQ4ZO4nX7GkkDEcOZ9bokSAF-9_joqQOW3mi-YrGAYO7pt6S8uAubGkSYf-US7bnsXKIeGG1T1FbzY0vpNbYPb1Io6PCu6fQryjVESsfUvFEKlo6RtTICxk9_3JwbNcqRypbw4LTfXpqvabEErnkAGCXSZpnNgefHYiZw-XyxMeKMQTaPkCxv1_adxx4IXS0r_ArQM8lR74aoeH11DzErS5bTA0vdpQk--4Q6Be6U37M2mHrHIgenV1iXvs9OJ8",
+    "gps_coordinates": {
+      "latitude": 45.52697551076455,
+      "longitude": -122.67934799194337
+    }
+  },
+  "local_results": {
+    "places": [
+      {
+        "position": 1,
+        "rating": 4.9,
+        "reviews": 167,
+        "reviews_original": "(167)",
+        "description": "\"My skin always feels incredible afterwards and for days to come.\"",
+        "links": {
+          "website": "https://www.skinspirit.com/locations/portland/",
+          "directions": "https://www.google.com/maps/dir//SkinSpirit+Portland,+26+NW+23rd+Pl,+Portland,+OR+97210/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x549509f5cab4ffa5:0xfa5105f7d4d0a34c?sa=X&ved=2ahUKEwjNj8ul5J6WAxXzk-EIHSw9AHgQ48ADegQIGBAA&hl=en&gl=us",
+          "schedule": "https://booking.skinspirit.com/webstoreNew/services/6e469f6c-4868-4358-8468-7562fc6d84b6?merchantId=6e469f6c-4868-4358-8468-7562fc6d84b6&booking_source=booknow&booking_medium=google&rwg_token=AE37R_jPWrFm6NM3KyNM0P9-wgYt1oh27EmIeK7EJsp0ZPr6km0GxMMawwQxEJTlbEdmUYmD_8LMsZNtOpjx1HXROHIrI2IvAg%3D%3D&source=cat"
+        },
+        "place_id": "18037204544581051212",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=18037204544581051212&q=prp+facial+portland&start=0",
+        "provider_id": "/g/11spr308qh",
+        "gps_coordinates": {
+          "latitude": 45.524066,
+          "longitude": -122.699532
+        },
+        "title": "SkinSpirit Portland",
+        "type": "Medical spa",
+        "years_in_business": "3+ years in business",
+        "address": "Portland, OR",
+        "phone": "(971) 369-7400",
+        "hours": "Open · Closes 6 PM"
+      },
+      {
+        "position": 2,
+        "rating": 5,
+        "reviews": 109,
+        "reviews_original": "(109)",
+        "links": {
+          "website": "https://elevatedwithelana.com/?utm_source=Google&utm_medium=GBP&utm_campaign=website_clicks",
+          "directions": "https://www.google.com/maps/dir//Elevated+Aesthetics+with+Elana,+107+SE+Washington+St+%23145,+Portland,+OR+97214/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x5495a1188cfd1a4f:0x4d60ff035f919f4d?sa=X&ved=2ahUKEwjNj8ul5J6WAxXzk-EIHSw9AHgQ48ADegQIFhAA&hl=en&gl=us"
+        },
+        "place_id": "5575736728638037837",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=5575736728638037837&q=prp+facial+portland&start=0",
+        "provider_id": "/g/11y73mmwxr",
+        "gps_coordinates": {
+          "latitude": 45.519026,
+          "longitude": -122.664296
+        },
+        "title": "Elevated Aesthetics with Elana",
+        "type": "Medical spa",
+        "years_in_business": "7+ years in business",
+        "address": "Portland, OR",
+        "phone": "(971) 266-3205",
+        "hours": "Open · Closes 6 PM",
+        "extensions": [
+          "Provides: Prp facial"
+        ]
+      },
+      {
+        "position": 3,
+        "rating": 5,
+        "reviews": 210,
+        "reviews_original": "(210)",
+        "description": "\"My skin felt wonderful afterwards and my whole body felt so relaxed.\"",
+        "links": {
+          "website": "http://www.refreshedmd.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+          "directions": "https://www.google.com/maps/dir//Refreshed+M.D.,+1306+NW+Hoyt+St+%23302,+Portland,+OR+97209/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x54950958a433d755:0x53675869fd013465?sa=X&ved=2ahUKEwjNj8ul5J6WAxXzk-EIHSw9AHgQ48ADegQIFxAA&hl=en&gl=us",
+          "schedule": "https://dashboard.boulevard.io/booking/businesses/8893ab5f-5769-438b-841e-51869d300c48/widget?location_wl=4df6f263-9c64-4062-a118-1dd8cf1928ee&rwg_token=AE37R_gyrXTQqbWGJlxqEuiM-ik46YoMV0PnPW-f1L0MUfHEf6qenCu_9H3Z-Hugvjdhtg3bCMCcmwrP6rBoSQ-1KTAozgNIwA%3D%3D&source=cat"
+        },
+        "place_id": "6009869439988741221",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=6009869439988741221&q=prp+facial+portland&start=0",
+        "provider_id": "/g/11s37sv3h5",
+        "gps_coordinates": {
+          "latitude": 45.527117,
+          "longitude": -122.684421
+        },
+        "title": "Refreshed M.D.",
+        "type": "Medical spa",
+        "years_in_business": "3+ years in business",
+        "address": "Portland, OR",
+        "phone": "(503) 208-6479",
+        "hours": "Closes soon · 5 PM"
+      }
+    ],
+    "more_locations_link": "https://www.google.com/search?q=prp+facial+portland&sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvQfWetC-3wObYA7zhVxUG0CZURyg:1786664598061&udm=1&lsack=llZ-as3sAfOnhvcPrPqAwAc&sa=X&ved=2ahUKEwjNj8ul5J6WAxXzk-EIHSw9AHgQjGp6BAggEAA"
+  },
+  "related_questions": [
+    {
+      "question": "Is a PRP facial worth the money?",
+      "type": "ai_overview",
+      "page_token": "Xcqst3icHdBdboIwAADg7DJ7VIq6BROzBKXoknaj2h_6skALOttCB0ycb7vLTrXTLNl3hO_7x7435vfuchoG3y-n03EcJ8e2Pdpqolo3LfqvRk1VYW1ZKLN8eHwAT7VaJZ-7eP2xizPqPduQYA8wQoGPM4t76jAvwakmNjrvgwHQrcyomV-ZwIwwspbUi8K0AafDRgYk5lByyQEUASkUj3xJ-1FCkuN0UbNQXZFAY7XFzWEjRSFQmIe4ZtRvWENBTqOFFmYmZnq3b0hauighYXSWCbT7VC8ojzqVAJ6HasgdTKnRDBndVQa-4sB3JaMjTscZcgOQTEsB7IE1z01y0n0J2yEX6KYC6A7hotUOZ8rG10zoOL-27xklN3W2jq3BWibSvMBnXjErKopCbPI5PWNEDOwOjZ3L8b5Wl9Xs_v9z9Va7Yem79vgHaZKDFg",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=Xcqst3icHdBdboIwAADg7DJ7VIq6BROzBKXoknaj2h_6skALOttCB0ycb7vLTrXTLNl3hO_7x7435vfuchoG3y-n03EcJ8e2Pdpqolo3LfqvRk1VYW1ZKLN8eHwAT7VaJZ-7eP2xizPqPduQYA8wQoGPM4t76jAvwakmNjrvgwHQrcyomV-ZwIwwspbUi8K0AafDRgYk5lByyQEUASkUj3xJ-1FCkuN0UbNQXZFAY7XFzWEjRSFQmIe4ZtRvWENBTqOFFmYmZnq3b0hauighYXSWCbT7VC8ojzqVAJ6HasgdTKnRDBndVQa-4sB3JaMjTscZcgOQTEsB7IE1z01y0n0J2yEX6KYC6A7hotUOZ8rG10zoOL-27xklN3W2jq3BWibSvMBnXjErKopCbPI5PWNEDOwOjZ3L8b5Wl9Xs_v9z9Va7Yem79vgHaZKDFg",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSSlgzaERSelpxUWpaTFNqTTJSVEkzUlRFMlYxbFJXamhPV25Oa1FuWk1UbEIyUzBGemJua3ljbk5ST0U1elJGSnljbWhCTW5wdlNVUXpSbkZWYVVseGFtWlllRUpzVWtaeGRIbzNhMU5rZVVOMk1FUlZlR3g1WHpaZlFSSVhiR3hhTFdGek0zTkJaazl1YUhaalVISlFjVUYzUVdNYUlrRkVjM0k1WmxOWWVVeG1iblE1VkdaWk5XaFVTSE0wZGpVNGRXeEZTVXRzY21jIiwiZmN2IjoiMyIsImVpIjoibGxaLWFzM3NBZk9uaHZjUHJQcUF3QWMiLCJxYyI6IkNoTndjbkFnWm1GamFXRnNJSEJ2Y25Sc1lXNWtFQUFZQVgyNldpY18iLCJxdWVzdGlvbiI6IklzIGEgUFJQIGZhY2lhbCB3b3J0aCB0aGUgbW9uZXk/IiwibGsiOiJHaDFwY3lCd2NuQWdabUZqYVdGc0lIZHZjblJvSUhSb1pTQnRiMjVsZVEiLCJicyI6ImMzWE1zUXJDTUJTRllWenZKT29VRUs4Vko3ZThRSWE2QkpmaUc0UjZRNk94S1VtdzlPMXRza2lFcm9mX2ZGQUR5b0FLbTN1RFdyVkdXUnlkangzR2p2RHRlcG9FUDdDOUNUajRZYUVBQ2RYVlVjaUlKMlh0bEpJWGF1ZHpOZDlJOEJNN1BsS1ZvS1VLYm5DV0JVUmFVeHZOaF82MGlxRXByRExNMkFXMnRlcXpabzJPLUhTakRZTHYyS2FkNV9UOXpldlZGdyIsImlkIjoiZmNfbGxaLWFzM3NBZk9uaHZjUHJQcUF3QWNfNiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSSlgzaERSelpxUWpaTFNqTTJSVEkzUlRFMlYxbFJXamhPV25Oa1FuWk1UbEIyUzBGemJua3ljbk5ST0U1elJGSnljbWhCTW5wdlNVUXpSbkZWYVVseGFtWlllRUpzVWtaeGRIbzNhMU5rZVVOMk1FUlZlR3g1WHpaZlFSSVhiR3hhTFdGek0zTkJaazl1YUhaalVISlFjVUYzUVdNYUlrRkVjM0k1WmxOWWVVeG1iblE1VkdaWk5XaFVTSE0wZGpVNGRXeEZTVXRzY21jIiwiZmN2IjoiMyIsImVpIjoibGxaLWFzM3NBZk9uaHZjUHJQcUF3QWMiLCJxYyI6IkNoTndjbkFnWm1GamFXRnNJSEJ2Y25Sc1lXNWtFQUFZQVgyNldpY18iLCJxdWVzdGlvbiI6IklzIGEgUFJQIGZhY2lhbCB3b3J0aCB0aGUgbW9uZXk%2FIiwibGsiOiJHaDFwY3lCd2NuQWdabUZqYVdGc0lIZHZjblJvSUhSb1pTQnRiMjVsZVEiLCJicyI6ImMzWE1zUXJDTUJTRllWenZKT29VRUs4Vko3ZThRSWE2QkpmaUc0UjZRNk94S1VtdzlPMXRza2lFcm9mX2ZGQUR5b0FLbTN1RFdyVkdXUnlkangzR2p2RHRlcG9FUDdDOUNUajRZYUVBQ2RYVlVjaUlKMlh0bEpJWGF1ZHpOZDlJOEJNN1BsS1ZvS1VLYm5DV0JVUmFVeHZOaF82MGlxRXByRExNMkFXMnRlcXpabzJPLUhTakRZTHYyS2FkNV9UOXpldlZGdyIsImlkIjoiZmNfbGxaLWFzM3NBZk9uaHZjUHJQcUF3QWNfNiJ9"
+    },
+    {
+      "question": "Does PRP really work for the face?",
+      "type": "ai_overview",
+      "page_token": "fpkA8HicHdBRboIwGADg7DI-jhbULSZmGRMUF4j9oQX6spRWBSkFlQnzbXfZqXaaJfuO8H3_6MrUvw-3su-768KyhmF4PLbtUe8fZdtY4vplpCWF1oWQ9WL-NMcvB7n0PgP37Ry4hHYdWwGKbYgBaye0-U3RsYrxax85ARIxmibrmb_3dE01F6zuwjBlA09LlGGC6N29gFZOsR5B0FlYNDClFPPIqFYxfguxrmO7zAmGdeFNp_GmNIXxeZjVI2zcMrdnQX6CCjy9SzJ24YYMymeEbSCNVzwArd9pok-5Kbcig4oYviPs2REZO6c-NLkTASQMCQSNpKzk3jgnqe96pboWftvnWXiXyG8Se9aqJiJSuyPJlJuPbUUo3OVJN9QBFNXdBRAO0hR4TLcmXHPDEx9LBofEVg4lk4O8LZ3J_-fy49D0i-7SHv8AWYaCfQ",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=fpkA8HicHdBRboIwGADg7DI-jhbULSZmGRMUF4j9oQX6spRWBSkFlQnzbXfZqXaaJfuO8H3_6MrUvw-3su-768KyhmF4PLbtUe8fZdtY4vplpCWF1oWQ9WL-NMcvB7n0PgP37Ry4hHYdWwGKbYgBaye0-U3RsYrxax85ARIxmibrmb_3dE01F6zuwjBlA09LlGGC6N29gFZOsR5B0FlYNDClFPPIqFYxfguxrmO7zAmGdeFNp_GmNIXxeZjVI2zcMrdnQX6CCjy9SzJ24YYMymeEbSCNVzwArd9pok-5Kbcig4oYviPs2REZO6c-NLkTASQMCQSNpKzk3jgnqe96pboWftvnWXiXyG8Se9aqJiJSuyPJlJuPbUUo3OVJN9QBFNXdBRAO0hR4TLcmXHPDEx9LBofEVg4lk4O8LZ3J_-fy49D0i-7SHv8AWYaCfQ",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSSlgzaERSelpxUWpaTFNqTTJSVEkzUlRFMlYxbFJXamhPV25Oa1FuWk1UbEIyUzBGemJua3ljbk5ST0U1elJGSnljbWhCTW5wdlNVUXpSbkZWYVVseGFtWlllRUpzVWtaeGRIbzNhMU5rZVVOMk1FUlZlR3g1WHpaZlFSSVhiR3hhTFdGek0zTkJaazl1YUhaalVISlFjVUYzUVdNYUlrRkVjM0k1WmxOWWVVeG1iblE1VkdaWk5XaFVTSE0wZGpVNGRXeEZTVXRzY21jIiwiZmN2IjoiMyIsImVpIjoibGxaLWFzM3NBZk9uaHZjUHJQcUF3QWMiLCJxYyI6IkNoTndjbkFnWm1GamFXRnNJSEJ2Y25Sc1lXNWtFQUFZQVgyNldpY18iLCJxdWVzdGlvbiI6IkRvZXMgUFJQIHJlYWxseSB3b3JrIGZvciB0aGUgZmFjZT8iLCJsayI6IkdpRmtiMlZ6SUhCeWNDQnlaV0ZzYkhrZ2QyOXlheUJtYjNJZ2RHaGxJR1poWTJVIiwiYnMiOiJjM1hNc1FyQ01CU0ZZVnp2Sk9vVUVLOFZKN2U4UUlhNkJKZmlHNFI2UTZPeEtVbXc5TzF0c2tpRXJvZl9mRkFEeW9BS20zdURXclZHV1J5ZGp4M0dqdkR0ZXBvRVA3QzlDVGo0WWFFQUNkWFZVY2lJSjJYdGxKSVhhdWR6TmQ5SThCTTdQbEtWb0tVS2JuQ1dCVVJhVXh2TmhfNjBpcUVwckRMTTJBVzJ0ZXF6Wm8yTy1IU2pEWUx2MkthZDVfVDl6ZXZWRnciLCJpZCI6ImZjX2xsWi1hczNzQWZPbmh2Y1ByUHFBd0FjXzYifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSSlgzaERSelpxUWpaTFNqTTJSVEkzUlRFMlYxbFJXamhPV25Oa1FuWk1UbEIyUzBGemJua3ljbk5ST0U1elJGSnljbWhCTW5wdlNVUXpSbkZWYVVseGFtWlllRUpzVWtaeGRIbzNhMU5rZVVOMk1FUlZlR3g1WHpaZlFSSVhiR3hhTFdGek0zTkJaazl1YUhaalVISlFjVUYzUVdNYUlrRkVjM0k1WmxOWWVVeG1iblE1VkdaWk5XaFVTSE0wZGpVNGRXeEZTVXRzY21jIiwiZmN2IjoiMyIsImVpIjoibGxaLWFzM3NBZk9uaHZjUHJQcUF3QWMiLCJxYyI6IkNoTndjbkFnWm1GamFXRnNJSEJ2Y25Sc1lXNWtFQUFZQVgyNldpY18iLCJxdWVzdGlvbiI6IkRvZXMgUFJQIHJlYWxseSB3b3JrIGZvciB0aGUgZmFjZT8iLCJsayI6IkdpRmtiMlZ6SUhCeWNDQnlaV0ZzYkhrZ2QyOXlheUJtYjNJZ2RHaGxJR1poWTJVIiwiYnMiOiJjM1hNc1FyQ01CU0ZZVnp2Sk9vVUVLOFZKN2U4UUlhNkJKZmlHNFI2UTZPeEtVbXc5TzF0c2tpRXJvZl9mRkFEeW9BS20zdURXclZHV1J5ZGp4M0dqdkR0ZXBvRVA3QzlDVGo0WWFFQUNkWFZVY2lJSjJYdGxKSVhhdWR6TmQ5SThCTTdQbEtWb0tVS2JuQ1dCVVJhVXh2TmhfNjBpcUVwckRMTTJBVzJ0ZXF6Wm8yTy1IU2pEWUx2MkthZDVfVDl6ZXZWRnciLCJpZCI6ImZjX2xsWi1hczNzQWZPbmh2Y1ByUHFBd0FjXzYifQ%3D%3D"
+    },
+    {
+      "question": "Is PRP really effective for the face?",
+      "type": "ai_overview",
+      "page_token": "2VXpxHicHZDdToMwAEbjy-zSIbgZlywmuHZQBSzQUnpjSmE_Umh1bDDufBefyqeReHuSc77k-_5Rx7b-vbkcus6cVvN53_e3e633qrqVupmL07WVcymUKoSsV8uH5d3TTq7B2XefP30XE2PoJraSVmlMw0O6fcyzGl-LUb2IzLCMIZ6A4Tzxtso6MXWsaIsI8cLTKy3dipRvQY0G_qHSgtZD4SDNbYNCj19fGY1CSKzEM_eVF_aTE9Lt_cgBHJOab4rJ59tFK2pIgsxAmqpWbpDALAYRje9ihuyIlX614QtqaScBKA1s1DDrscM2wkELVT7SmI_Up8oFNIXnIDtkAnQtOJSnAuouZ8EoLdik9kKXTYilcgfMSjcf9BGTeJQfqiEKPRPIL8W0H3n-UDQKCcc9BoDYuTUYopTD-9lOXtbO7P_P9fuu6VbmS-__AEfShNU",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=2VXpxHicHZDdToMwAEbjy-zSIbgZlywmuHZQBSzQUnpjSmE_Umh1bDDufBefyqeReHuSc77k-_5Rx7b-vbkcus6cVvN53_e3e633qrqVupmL07WVcymUKoSsV8uH5d3TTq7B2XefP30XE2PoJraSVmlMw0O6fcyzGl-LUb2IzLCMIZ6A4Tzxtso6MXWsaIsI8cLTKy3dipRvQY0G_qHSgtZD4SDNbYNCj19fGY1CSKzEM_eVF_aTE9Lt_cgBHJOab4rJ59tFK2pIgsxAmqpWbpDALAYRje9ihuyIlX614QtqaScBKA1s1DDrscM2wkELVT7SmI_Up8oFNIXnIDtkAnQtOJSnAuouZ8EoLdik9kKXTYilcgfMSjcf9BGTeJQfqiEKPRPIL8W0H3n-UDQKCcc9BoDYuTUYopTD-9lOXtbO7P_P9fuu6VbmS-__AEfShNU",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSSlgzaERSelpxUWpaTFNqTTJSVEkzUlRFMlYxbFJXamhPV25Oa1FuWk1UbEIyUzBGemJua3ljbk5ST0U1elJGSnljbWhCTW5wdlNVUXpSbkZWYVVseGFtWlllRUpzVWtaeGRIbzNhMU5rZVVOMk1FUlZlR3g1WHpaZlFSSVhiR3hhTFdGek0zTkJaazl1YUhaalVISlFjVUYzUVdNYUlrRkVjM0k1WmxOWWVVeG1iblE1VkdaWk5XaFVTSE0wZGpVNGRXeEZTVXRzY21jIiwiZmN2IjoiMyIsImVpIjoibGxaLWFzM3NBZk9uaHZjUHJQcUF3QWMiLCJxYyI6IkNoTndjbkFnWm1GamFXRnNJSEJ2Y25Sc1lXNWtFQUFZQVgyNldpY18iLCJxdWVzdGlvbiI6IklzIFBSUCByZWFsbHkgZWZmZWN0aXZlIGZvciB0aGUgZmFjZT8iLCJsayI6IkdpQnBjeUJ3Y25BZ2NtVmhiR3g1SUdWbVptVmpkR2wyWlNCbWIzSWdabUZqWlEiLCJicyI6ImMzWE1zUXJDTUJTRllWenZKT29VRUs4Vko3ZThRSWE2QkpmaUc0UjZRNk94S1VtdzlPMXRza2lFcm9mX2ZGQUR5b0FLbTN1RFdyVkdXUnlkangzR2p2RHRlcG9FUDdDOUNUajRZYUVBQ2RYVlVjaUlKMlh0bEpJWGF1ZHpOZDlJOEJNN1BsS1ZvS1VLYm5DV0JVUmFVeHZOaF82MGlxRXByRExNMkFXMnRlcXpabzJPLUhTakRZTHYyS2FkNV9UOXpldlZGdyIsImlkIjoiZmNfbGxaLWFzM3NBZk9uaHZjUHJQcUF3QWNfNiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSSlgzaERSelpxUWpaTFNqTTJSVEkzUlRFMlYxbFJXamhPV25Oa1FuWk1UbEIyUzBGemJua3ljbk5ST0U1elJGSnljbWhCTW5wdlNVUXpSbkZWYVVseGFtWlllRUpzVWtaeGRIbzNhMU5rZVVOMk1FUlZlR3g1WHpaZlFSSVhiR3hhTFdGek0zTkJaazl1YUhaalVISlFjVUYzUVdNYUlrRkVjM0k1WmxOWWVVeG1iblE1VkdaWk5XaFVTSE0wZGpVNGRXeEZTVXRzY21jIiwiZmN2IjoiMyIsImVpIjoibGxaLWFzM3NBZk9uaHZjUHJQcUF3QWMiLCJxYyI6IkNoTndjbkFnWm1GamFXRnNJSEJ2Y25Sc1lXNWtFQUFZQVgyNldpY18iLCJxdWVzdGlvbiI6IklzIFBSUCByZWFsbHkgZWZmZWN0aXZlIGZvciB0aGUgZmFjZT8iLCJsayI6IkdpQnBjeUJ3Y25BZ2NtVmhiR3g1SUdWbVptVmpkR2wyWlNCbWIzSWdabUZqWlEiLCJicyI6ImMzWE1zUXJDTUJTRllWenZKT29VRUs4Vko3ZThRSWE2QkpmaUc0UjZRNk94S1VtdzlPMXRza2lFcm9mX2ZGQUR5b0FLbTN1RFdyVkdXUnlkangzR2p2RHRlcG9FUDdDOUNUajRZYUVBQ2RYVlVjaUlKMlh0bEpJWGF1ZHpOZDlJOEJNN1BsS1ZvS1VLYm5DV0JVUmFVeHZOaF82MGlxRXByRExNMkFXMnRlcXpabzJPLUhTakRZTHYyS2FkNV9UOXpldlZGdyIsImlkIjoiZmNfbGxaLWFzM3NBZk9uaHZjUHJQcUF3QWNfNiJ9"
+    },
+    {
+      "question": "Can PRP lift jowls?",
+      "type": "ai_overview",
+      "page_token": "1KOR9XicHdBRboIwAADQ7DJ-SovipolZwqAwJiAtLdifBQqKUgpOJujf7rJT7TRbdoH38b6-5VHVPw9p1ffdZaVpwzBMD217kOVUtI2WXW5KaCKTMs9EvVo8LuDzXqzty2C-tIMZ0a5jFgYE9KSITSBc_sZc6UdNMWeUxYSyc3kqlD-TG668wQfS2kHEEqvabuhImN7PSN3q5A_ME26HtAipwxeZClo_NcMcjDR3uBOrAEa6l1EpHWpzPVbSx44BseqMFHYpPvEztYosp8zjadXm7GmOk9GI7yaK2XIjIPrMKGIlkwDrS8XtV4L08ZIcYSXuwT1K-DZvKn0HzRt1kVkAdHKOnond4BYmHOcOvIYuNQo72BGAIl8hGMRMDyyZlDVjwq3UZC-u69nkf2z9vm_6VffRHn4By1l3Uw",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=1KOR9XicHdBRboIwAADQ7DJ-SovipolZwqAwJiAtLdifBQqKUgpOJujf7rJT7TRbdoH38b6-5VHVPw9p1ffdZaVpwzBMD217kOVUtI2WXW5KaCKTMs9EvVo8LuDzXqzty2C-tIMZ0a5jFgYE9KSITSBc_sZc6UdNMWeUxYSyc3kqlD-TG668wQfS2kHEEqvabuhImN7PSN3q5A_ME26HtAipwxeZClo_NcMcjDR3uBOrAEa6l1EpHWpzPVbSx44BseqMFHYpPvEztYosp8zjadXm7GmOk9GI7yaK2XIjIPrMKGIlkwDrS8XtV4L08ZIcYSXuwT1K-DZvKn0HzRt1kVkAdHKOnond4BYmHOcOvIYuNQo72BGAIl8hGMRMDyyZlDVjwq3UZC-u69nkf2z9vm_6VffRHn4By1l3Uw",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSSlgzaERSelpxUWpaTFNqTTJSVEkzUlRFMlYxbFJXamhPV25Oa1FuWk1UbEIyUzBGemJua3ljbk5ST0U1elJGSnljbWhCTW5wdlNVUXpSbkZWYVVseGFtWlllRUpzVWtaeGRIbzNhMU5rZVVOMk1FUlZlR3g1WHpaZlFSSVhiR3hhTFdGek0zTkJaazl1YUhaalVISlFjVUYzUVdNYUlrRkVjM0k1WmxOWWVVeG1iblE1VkdaWk5XaFVTSE0wZGpVNGRXeEZTVXRzY21jIiwiZmN2IjoiMyIsImVpIjoibGxaLWFzM3NBZk9uaHZjUHJQcUF3QWMiLCJxYyI6IkNoTndjbkFnWm1GamFXRnNJSEJ2Y25Sc1lXNWtFQUFZQVgyNldpY18iLCJxdWVzdGlvbiI6IkNhbiBQUlAgbGlmdCBqb3dscz8iLCJsayI6IkdoSmpZVzRnY0hKd0lHeHBablFnYW05M2JITSIsImJzIjoiYzNYTXNRckNNQlNGWVZ6dkpPb1VFSzhWSjdlOFFJYTZCSmZpRzRSNlE2T3hLVW13OU8xdHNraUVyb2ZfZkZBRHlvQUttM3VEV3JWR1dSeWRqeDNHanZEdGVwb0VQN0M5Q1RqNFlhRUFDZFhWVWNpSUoyWHRsSklYYXVkek5kOUk4Qk03UGxLVm9LVUtibkNXQlVSYVV4dk5oXzYwaXFFcHJETE0yQVcydGVxelpvMk8tSFNqRFlMdjJLYWQ1X1Q5emV2VkZ3IiwiaWQiOiJmY19sbFotYXMzc0FmT25odmNQclBxQXdBY182In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSSlgzaERSelpxUWpaTFNqTTJSVEkzUlRFMlYxbFJXamhPV25Oa1FuWk1UbEIyUzBGemJua3ljbk5ST0U1elJGSnljbWhCTW5wdlNVUXpSbkZWYVVseGFtWlllRUpzVWtaeGRIbzNhMU5rZVVOMk1FUlZlR3g1WHpaZlFSSVhiR3hhTFdGek0zTkJaazl1YUhaalVISlFjVUYzUVdNYUlrRkVjM0k1WmxOWWVVeG1iblE1VkdaWk5XaFVTSE0wZGpVNGRXeEZTVXRzY21jIiwiZmN2IjoiMyIsImVpIjoibGxaLWFzM3NBZk9uaHZjUHJQcUF3QWMiLCJxYyI6IkNoTndjbkFnWm1GamFXRnNJSEJ2Y25Sc1lXNWtFQUFZQVgyNldpY18iLCJxdWVzdGlvbiI6IkNhbiBQUlAgbGlmdCBqb3dscz8iLCJsayI6IkdoSmpZVzRnY0hKd0lHeHBablFnYW05M2JITSIsImJzIjoiYzNYTXNRckNNQlNGWVZ6dkpPb1VFSzhWSjdlOFFJYTZCSmZpRzRSNlE2T3hLVW13OU8xdHNraUVyb2ZfZkZBRHlvQUttM3VEV3JWR1dSeWRqeDNHanZEdGVwb0VQN0M5Q1RqNFlhRUFDZFhWVWNpSUoyWHRsSklYYXVkek5kOUk4Qk03UGxLVm9LVUtibkNXQlVSYVV4dk5oXzYwaXFFcHJETE0yQVcydGVxelpvMk8tSFNqRFlMdjJLYWQ1X1Q5emV2VkZ3IiwiaWQiOiJmY19sbFotYXMzc0FmT25odmNQclBxQXdBY182In0%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Platelet Rich Plasma Portland | PRP Therapy Portland",
+      "link": "https://www.drheatherfriedman.com/prp",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.drheatherfriedman.com/prp&ved=2ahUKEwjNj8ul5J6WAxXzk-EIHSw9AHgQFnoECCkQAQ",
+      "displayed_link": "https://www.drheatherfriedman.com › prp",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAAAAABWESUoAAAA_0lEQVR4AazSIQzDIBAF0O-rJ-fmVeVUzVxNFT5TtSj0VN10FT5BNqmdQuJq8KYzJJgmJCykWQoTYIYidy8_BwBfWP8D5p0HK2Cz4DZdVQ5oeOgcYHxBdga4_hkVV6pToIjDdvQtCEvB8BqGKIA9GpWCZoU7-uYyknQG0_ZTFMD7yqZAgsRz36B8CkaYqGJwxLkd1LO3x1NQyO-JXtABuMpS4LHXtjvuHdBSRjvUiw_A4Eq9hwhtjvHMvddyEkKG1AAUWLi9U8M69KvD8_eq53rfSiFt4PQXuC0ucNbmvxyd6jxo5DkPsFQFoEtAXQpgJgXQic_wK9hWQv28SQAAALYmpbZ0fxJpAAAAAElFTkSuQmCC.png",
+      "snippet": "At our Portland, OR office, Dr. Heather Friedman offers platelet-rich plasma (PRP) therapy to bring significant improvement to your skin and hair.",
+      "snippet_highlighted_words": [
+        "offers platelet-rich plasma (PRP) therapy"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "At our Portland, OR office, Dr. Heather Friedman offers platelet-rich plasma (PRP) therapy to bring significant improvement to your skin and hair.",
+          "source_info_link": "https://www.drheatherfriedman.com/prp",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAAAAABWESUoAAAA_0lEQVR4AazSIQzDIBAF0O-rJ-fmVeVUzVxNFT5TtSj0VN10FT5BNqmdQuJq8KYzJJgmJCykWQoTYIYidy8_BwBfWP8D5p0HK2Cz4DZdVQ5oeOgcYHxBdga4_hkVV6pToIjDdvQtCEvB8BqGKIA9GpWCZoU7-uYyknQG0_ZTFMD7yqZAgsRz36B8CkaYqGJwxLkd1LO3x1NQyO-JXtABuMpS4LHXtjvuHdBSRjvUiw_A4Eq9hwhtjvHMvddyEkKG1AAUWLi9U8M69KvD8_eq53rfSiFt4PQXuC0ucNbmvxyd6jxo5DkPsFQFoEtAXQpgJgXQic_wK9hWQv28SQAAALYmpbZ0fxJpAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.drheatherfriedman.com/prp&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.drheatherfriedman.com%2Fprp",
+      "source": "Dr. Heather Friedman"
+    },
+    {
+      "position": 2,
+      "title": "PRP Facial in Portland, OR",
+      "link": "https://knottstdermatology.com/prp-facial/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://knottstdermatology.com/prp-facial/&ved=2ahUKEwjNj8ul5J6WAxXzk-EIHSw9AHgQFnoECCgQAQ",
+      "displayed_link": "https://knottstdermatology.com › prp-facial",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAKlBMVEVHcExXZDxXZDxXZDtXZDxXZDxXZDxXZDxXYztXZDxXZDtXZDxWZDxXZDzBMv3gAAAADXRSTlMAfR2fLWyySOTKiVYMbWNd-QAAALRJREFUKJHVkQsOAyEIRAHF_9z_ugXWavcIJTGgD5RBor-yyqrKShS-xhmnNIgy0ZIGyCKSgl6XM1iK9MEeD5TIL_zclXo4aFyCFE73Q-3JnXxhmt8uGiR8PrDU0-IA9Gwc9rv10osNdiD_0GQUvGGj8qbLcb9vvmlUz9PtpVvujOOt81Ds2pjNhodiq8KgOz6X4NT6c6tY9ivetiVPdQE2qG6qRdgTJYvY2kFENjnmO7F_sQ_8TQXYJ7E3sQAAAABJRU5ErkJggg.png",
+      "snippet": "The PRP facial, sometimes called the vampire facial, uses your own platelet-rich plasma to improve texture, tone, and radiance. (503) 253-3910 PRP Facial in ...",
+      "snippet_highlighted_words": [
+        "uses your own platelet-rich plasma to improve texture, tone, and radiance"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The PRP facial, sometimes called the vampire facial, uses your own platelet-rich plasma to improve texture, tone, and radiance. (503) 253-3910 PRP Facial in  ...",
+          "source_info_link": "https://knottstdermatology.com/prp-facial/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAKlBMVEVHcExXZDxXZDxXZDtXZDxXZDxXZDxXZDxXYztXZDxXZDtXZDxWZDxXZDzBMv3gAAAADXRSTlMAfR2fLWyySOTKiVYMbWNd-QAAALRJREFUKJHVkQsOAyEIRAHF_9z_ugXWavcIJTGgD5RBor-yyqrKShS-xhmnNIgy0ZIGyCKSgl6XM1iK9MEeD5TIL_zclXo4aFyCFE73Q-3JnXxhmt8uGiR8PrDU0-IA9Gwc9rv10osNdiD_0GQUvGGj8qbLcb9vvmlUz9PtpVvujOOt81Ds2pjNhodiq8KgOz6X4NT6c6tY9ivetiVPdQE2qG6qRdgTJYvY2kFENjnmO7F_sQ_8TQXYJ7E3sQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://knottstdermatology.com/prp-facial/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fknottstdermatology.com%2Fprp-facial%2F",
+      "source": "Knott Street Dermatology"
+    },
+    {
+      "position": 3,
+      "title": "PRP Facial Specialist - Downtown Portland, OR",
+      "link": "https://www.holistichealthpc.com/services/prp-facial",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.holistichealthpc.com/services/prp-facial&ved=2ahUKEwjNj8ul5J6WAxXzk-EIHSw9AHgQFnoECCYQAQ",
+      "displayed_link": "https://www.holistichealthpc.com › services › prp-facial",
+      "snippet": "Trusted PRP Facial Specialist serving Downtown Portland, OR. Contact us at 503-294-7070 or visit us at 833 Southwest 11th Avenue, Suite 525, Portland, ...",
+      "snippet_highlighted_words": [
+        "Trusted PRP Facial Specialist serving Downtown Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Trusted PRP Facial Specialist serving Downtown Portland, OR. Contact us at 503-294-7070 or visit us at 833 Southwest 11th Avenue, Suite 525, Portland, ...",
+          "source_info_link": "https://www.holistichealthpc.com/services/prp-facial"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.holistichealthpc.com/services/prp-facial&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.holistichealthpc.com%2Fservices%2Fprp-facial",
+      "source": "Portland Clinic of Holistic Health"
+    },
+    {
+      "position": 4,
+      "title": "PRP Treatments Portland, Oregon",
+      "link": "https://gorinplasticsurgery.com/medspa-portland/skin-body-laser/prp/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://gorinplasticsurgery.com/medspa-portland/skin-body-laser/prp/&ved=2ahUKEwjNj8ul5J6WAxXzk-EIHSw9AHgQFnoECCUQAQ",
+      "displayed_link": "https://gorinplasticsurgery.com › ... › Skin & Body Laser",
+      "favicon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDAwNGg0PGjclHyU3NzcrNzc3Nzc3NzcrKysrNzc3KzcrKzcrKzcrKysrNzc3Nys3KysrKzcrNzc3Kzc3N__AABEIABAAEAMBIgACEQEDEQH_xAAWAAADAAAAAAAAAAAAAAAAAAACAwf_xAAhEAACAQMDBQAAAAAAAAAAAAABAhEAAzEEEiFRYpGx8P_EABUBAQEAAAAAAAAAAAAAAAAAAAIB_8QAFREBAQAAAAAAAAAAAAAAAAAAQQD_2gAMAwEAAhEDEQA_ALZeYKDvMLHmk6NQLjFQUAWNmBnp9mi1QLMqAqDIPMmg04u2ySUVx2nmZ5PqqRb_2Q.jpeg",
+      "snippet": "Reducing Fine lines and wrinkles on the face and cheeks are one of the core strengths of the PRP procedure now offered at Dr. Gorin Plastic Surgery and Medspa.",
+      "snippet_highlighted_words": [
+        "Reducing Fine lines and wrinkles on the face and cheeks"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Reducing Fine lines and wrinkles on the face and cheeks are one of the core strengths of the PRP procedure now offered at Dr. Gorin Plastic Surgery and Medspa.",
+          "source_info_link": "https://gorinplasticsurgery.com/medspa-portland/skin-body-laser/prp/",
+          "icon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDAwNGg0PGjclHyU3NzcrNzc3Nzc3NzcrKysrNzc3KzcrKzcrKzcrKysrNzc3Nys3KysrKzcrNzc3Kzc3N__AABEIABAAEAMBIgACEQEDEQH_xAAWAAADAAAAAAAAAAAAAAAAAAACAwf_xAAhEAACAQMDBQAAAAAAAAAAAAABAhEAAzEEEiFRYpGx8P_EABUBAQEAAAAAAAAAAAAAAAAAAAIB_8QAFREBAQAAAAAAAAAAAAAAAAAAQQD_2gAMAwEAAhEDEQA_ALZeYKDvMLHmk6NQLjFQUAWNmBnp9mi1QLMqAqDIPMmg04u2ySUVx2nmZ5PqqRb_2Q.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://gorinplasticsurgery.com/medspa-portland/skin-body-laser/prp/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fgorinplasticsurgery.com%2Fmedspa-portland%2Fskin-body-laser%2Fprp%2F",
+      "source": "Gorin Plastic Surgery",
+      "read_more_link": "https://gorinplasticsurgery.com/medspa-portland/skin-body-laser/prp/#:~:text=Reducing%20Fine%20lines%20and%20wrinkles,Gorin%20Plastic%20Surgery%20and%20Medspa."
+    },
+    {
+      "position": 5,
+      "title": "Platelet Rich Plasma (PRP) Portland Oregon",
+      "link": "https://www.basisbiologic.com/platelet-rich-plasma-prp-portland-oregon",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.basisbiologic.com/platelet-rich-plasma-prp-portland-oregon&ved=2ahUKEwjNj8ul5J6WAxXzk-EIHSw9AHgQFnoECCMQAQ",
+      "displayed_link": "https://www.basisbiologic.com › platelet-rich-plasma-pr...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAKlBMVEVHcEzglYzglYzglYzglYzglYzglYzglYzglYzglYzglYzglYzglYzglYzsbNhNAAAADnRSTlMACS_o_4NXb88al0SrvSNlOskAAAEJSURBVHgBTdABR8RgHIDxZ6tdd-8OFxHAqKBEaSKKXXu3dgdeFAHECGDUBzgsghgFAUMQYVgEWNQnKIL7MDHnb79P8HgQq0DXho7osqNRuk_HckYvoeMG0B6CQ8A3iEEA-CXC3QNLG4TTQE9XCFVCXyNQBuoYwdCAP6PF-0XFMEOFI1qP-l4bZUgnALQ5rr9V2mFBy00AJ2nqGbRUBFDfTcF6BlBTAEd7bM_fTjxwdQHrB7r5eAU7Bn7Pdi7D7Dv_BNgEVnL9V1A_HAE8jVh48dIM-JL0ubF-KnYjOWgH2LkvRwZjYrCur1hYyrilK4W1ko5jUDGiDRxoD-GcAudjxDAA-hOE5SH-ATkaNSLMYfB_AAAAAElFTkSuQmCC.png",
+      "snippet": "The PRP Facelift is a treatment offered at our clinic in Portland, Oregon that stimulates collagen production with the infusion of your own PRP via a fractional ...",
+      "snippet_highlighted_words": [
+        "PRP",
+        "Portland",
+        "PRP"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The PRP Facelift is a treatment offered at our clinic in Portland, Oregon that stimulates collagen production with the infusion of your own PRP via a fractional ...",
+          "source_info_link": "https://www.basisbiologic.com/platelet-rich-plasma-prp-portland-oregon",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAKlBMVEVHcEzglYzglYzglYzglYzglYzglYzglYzglYzglYzglYzglYzglYzglYzsbNhNAAAADnRSTlMACS_o_4NXb88al0SrvSNlOskAAAEJSURBVHgBTdABR8RgHIDxZ6tdd-8OFxHAqKBEaSKKXXu3dgdeFAHECGDUBzgsghgFAUMQYVgEWNQnKIL7MDHnb79P8HgQq0DXho7osqNRuk_HckYvoeMG0B6CQ8A3iEEA-CXC3QNLG4TTQE9XCFVCXyNQBuoYwdCAP6PF-0XFMEOFI1qP-l4bZUgnALQ5rr9V2mFBy00AJ2nqGbRUBFDfTcF6BlBTAEd7bM_fTjxwdQHrB7r5eAU7Bn7Pdi7D7Dv_BNgEVnL9V1A_HAE8jVh48dIM-JL0ubF-KnYjOWgH2LkvRwZjYrCur1hYyrilK4W1ko5jUDGiDRxoD-GcAudjxDAA-hOE5SH-ATkaNSLMYfB_AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.basisbiologic.com/platelet-rich-plasma-prp-portland-oregon&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.basisbiologic.com%2Fplatelet-rich-plasma-prp-portland-oregon",
+      "source": "Basis Biologic",
+      "read_more_link": "https://www.basisbiologic.com/platelet-rich-plasma-prp-portland-oregon#:~:text=The%20PRP%20Facelift%20is%20a,a%20fractional%20micro%2Dneedling%20pen%20device."
+    },
+    {
+      "position": 6,
+      "title": "PRP - Platelet-Rich Fibrin (PRF)",
+      "link": "https://ortho-rejuv.com/injectables/prp-and-prf-therapy/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://ortho-rejuv.com/injectables/prp-and-prf-therapy/&ved=2ahUKEwjNj8ul5J6WAxXzk-EIHSw9AHgQFnoECCcQAQ",
+      "displayed_link": "https://ortho-rejuv.com › injectables › prp-and-prf-therapy",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAV1BMVEVHcEz09PS5ubnw8PDZ2dkICAgBAQHp6ekLCwsMDAzY2Njt7e0HBwfc3NyhoaHc3NwFBQXY2NjNzc29vb3MzMzGxsaVlZVvb2-8vLyhoaGvr6-6urqkpKROkO8QAAAAHXRSTlMAZwtWFQ4DJRMkP0MJYi1sGZRXOmF0RSeDVF5pdCjrPVwAAAHHSURBVHgBfZIHoqMwDEQHsIQgwgzGdO5_ziW_kWx7dOa5G-8UZYH_UQUpK_yJ1nX4rMAau6v4eQtVWz-qIqBuza3TPwSouwPVo40O7fz7b_-dO58I6iEC6P1ZZxVeBHVF3_XRU_cpFI9Si0tQ3FRAFzkAj6hF6RIfaMdXIZPacwpwhkpog6GwF0Hn1plsHmBSkW1xPaLhRi23Oo9L6oHYVzWkeyyOF0zqbo3zXBYtDZKHIqWqKD9DbVNq6TBJDVHnPAxRrRGgqHGRUgBC3tj4ZKTomK64aUhDoUAOEDPRUjxFUSEnNnFRVZfYA9ij8YmjHUUBZDam1TXxjz7TobLvuNBxWI8jBSBbDABCHeCNQykhpXQMI9yAlHB43_aLiQgpCghNUR7w-Tx30ZB3zUC_kDT_Xkxb2ayz6GGUuOIgtYPqvZr70pzmtuwQctVtFGa8spvtYrJSJzRXnGs98EKYJZ7zdpiNEcLBfMyr4mZe3JdYKn0XVR4TXU3eBBjFaNhNIacfG_m2GRY4SVGcDvhJjdecpTx-G8sMqCqAbQHiTAre-GlPuQOnuZA0u7th9i3YPB5mChW78HumbjU6Bf_GSZrif8bv-S8svhujlPl6MQAAAABJRU5ErkJggg.png",
+      "snippet": "We offer PRP & PRF therapy in Portland, OR. Experience the benefits of platelet-rich plasma (PRP) treatments and Platelet-Rich Fibrin (PRF) treatments.",
+      "snippet_highlighted_words": [
+        "PRP & PRF therapy in Portland, OR"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "We offer PRP & PRF therapy in Portland, OR. Experience the benefits of platelet-rich plasma (PRP) treatments and Platelet-Rich Fibrin (PRF) treatments.",
+          "source_info_link": "https://ortho-rejuv.com/injectables/prp-and-prf-therapy/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAV1BMVEVHcEz09PS5ubnw8PDZ2dkICAgBAQHp6ekLCwsMDAzY2Njt7e0HBwfc3NyhoaHc3NwFBQXY2NjNzc29vb3MzMzGxsaVlZVvb2-8vLyhoaGvr6-6urqkpKROkO8QAAAAHXRSTlMAZwtWFQ4DJRMkP0MJYi1sGZRXOmF0RSeDVF5pdCjrPVwAAAHHSURBVHgBfZIHoqMwDEQHsIQgwgzGdO5_ziW_kWx7dOa5G-8UZYH_UQUpK_yJ1nX4rMAau6v4eQtVWz-qIqBuza3TPwSouwPVo40O7fz7b_-dO58I6iEC6P1ZZxVeBHVF3_XRU_cpFI9Si0tQ3FRAFzkAj6hF6RIfaMdXIZPacwpwhkpog6GwF0Hn1plsHmBSkW1xPaLhRi23Oo9L6oHYVzWkeyyOF0zqbo3zXBYtDZKHIqWqKD9DbVNq6TBJDVHnPAxRrRGgqHGRUgBC3tj4ZKTomK64aUhDoUAOEDPRUjxFUSEnNnFRVZfYA9ij8YmjHUUBZDam1TXxjz7TobLvuNBxWI8jBSBbDABCHeCNQykhpXQMI9yAlHB43_aLiQgpCghNUR7w-Tx30ZB3zUC_kDT_Xkxb2ayz6GGUuOIgtYPqvZr70pzmtuwQctVtFGa8spvtYrJSJzRXnGs98EKYJZ7zdpiNEcLBfMyr4mZe3JdYKn0XVR4TXU3eBBjFaNhNIacfG_m2GRY4SVGcDvhJjdecpTx-G8sMqCqAbQHiTAre-GlPuQOnuZA0u7th9i3YPB5mChW78HumbjU6Bf_GSZrif8bv-S8svhujlPl6MQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://ortho-rejuv.com/injectables/prp-and-prf-therapy/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fortho-rejuv.com%2Finjectables%2Fprp-and-prf-therapy%2F",
+      "source": "Ortho Rejuv"
+    },
+    {
+      "position": 7,
+      "title": "Vampire Facial PRP in Portland, OR",
+      "link": "https://soleilmedicalspapdx.com/services/vampire-facial-prp-in-portland-or/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://soleilmedicalspapdx.com/services/vampire-facial-prp-in-portland-or/&ved=2ahUKEwjNj8ul5J6WAxXzk-EIHSw9AHgQFnoECE4QAQ",
+      "displayed_link": "https://soleilmedicalspapdx.com › Services",
+      "favicon": "https://serpapi.com/searches/6a7e56907a3b056c4e44e65d/images/vevBqsitGoYceekk7O5sqSo_ungGkmJl7DXdlX6K9ws.png",
+      "snippet": "Benefits of Vampire Facial PRP: · Boosts the turnover of skin cells · Improves skin tone & texture · Reduces fine lines & signs of aging · Treats acne scars & ...",
+      "snippet_highlighted_words": [
+        "Boosts the turnover of skin cells"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Benefits of Vampire Facial PRP: · Boosts the turnover of skin cells · Improves skin tone & texture · Reduces fine lines & signs of aging · Treats acne scars & ...",
+          "source_info_link": "https://soleilmedicalspapdx.com/services/vampire-facial-prp-in-portland-or/",
+          "icon": "https://serpapi.com/searches/6a7e56907a3b056c4e44e65d/images/vevBqsitGoYceekk7O5sqUF4JpwCAplVCCP726H3hej7kQ0SRxDlmcbtIrKR0C0k.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://soleilmedicalspapdx.com/services/vampire-facial-prp-in-portland-or/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fsoleilmedicalspapdx.com%2Fservices%2Fvampire-facial-prp-in-portland-or%2F",
+      "source": "Soleil Medical Spa",
+      "read_more_link": "https://soleilmedicalspapdx.com/services/vampire-facial-prp-in-portland-or/#:~:text=Benefits%20of%20Vampire%20Facial%20PRP%3A&text=Boosts%20the%20turnover%20of%20skin,cells&text=Improves%20skin%20tone%20%26%20texture&text=Reduces%20fine%20lines%20%26%20signs,of%20aging&text=Treats%20acne%20scars%20%26%20skin,damage"
+    },
+    {
+      "position": 8,
+      "title": "PRP For Hair Disorders in Portland OR",
+      "link": "https://pdxderm.com/dermatology/prp-for-hair-disorders/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://pdxderm.com/dermatology/prp-for-hair-disorders/&ved=2ahUKEwjNj8ul5J6WAxXzk-EIHSw9AHgQFnoECCoQAQ",
+      "displayed_link": "https://pdxderm.com › Dermatology",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAolBMVEVHcEzDycHHzcXAyMTCzMy_yMO-yMbLzbzCzMzCzMzCzMzKzsTCzMyboZvHzsbSzreCjIp_iYiAiojFy8V9h4aBi4qBi4pQW1mAiomBi4rCw7KvtKmzt6jM0ceDjIvUzKz02aHw2KDl06WBi4qBi4ri0aLFzs6Bi4p_iYh_iYjl0qPczqSBi4q1t6eCjIq-vafUyaSBi4rAv6bNxaOCi4qCi4rQ7BI1AAAANnRSTlMAOJG2z5xAVu__-GPiBi0LKjlTgR7Z6xR5_xT-1yMSHNv_MqTx93GxZ4Kjych4ROnqtf__X4tp3npWAAABc0lEQVR4AY3PA7bsQBRA0dMIKvbLjdq25j-135X17b1QvOI_DYaj8XhkmPzKstVnjstPxkrZQ2swsIaeUmOf79nKG_BZ4CknhM8iPDVEixO0VNlE9LIsVSm9vKDnKuMjQitRI8IQ8EUy0HtDVSVAlKQKqrpp6UQiJtPZHNQwjoEFXgo0dV2xFMLZbAWsHTZAjqqASV2P2O7Yz3QgKHLw89BB64yaYMD0MEHz2mNHlE_GQFgBnms5wETvR8ExJi7CEYN3xfrUumCZ7upd1cJo8zORMMK86Mfg-8cRcqaTDwOoWvq0CphMAMOXCKR0K4DQuBCYXPcTAH-9FeAmuEB1v4-wUoar1RxwWR6Bs5QAzf0-4frAX62uAFt5Aiwlg_B-CQgfj4DJQYd2ItCHyuc5_cejBcJQR2zpLWTZ0Ttc6XWFHPksl74ADCy0RKSA716LhM8SfeI7L3nLF6_XIte7BXwvu8lXx5ifdeUmXy7zW5nxXz4BYCghTfqkiUcAAAAASUVORK5CYII.png",
+      "snippet": "Rich Plasma (PRP) is a treatment used alone and in conjunction with other treatment modalities for hair loss. Portland 2525 NW Lovejoy St, Suite 400 Portland, ...",
+      "snippet_highlighted_words": [
+        "2525 NW Lovejoy St, Suite 400 Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Rich Plasma (PRP) is a treatment used alone and in conjunction with other treatment modalities for hair loss. Portland 2525 NW Lovejoy St, Suite 400 Portland, ...",
+          "source_info_link": "https://pdxderm.com/dermatology/prp-for-hair-disorders/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAolBMVEVHcEzDycHHzcXAyMTCzMy_yMO-yMbLzbzCzMzCzMzCzMzKzsTCzMyboZvHzsbSzreCjIp_iYiAiojFy8V9h4aBi4qBi4pQW1mAiomBi4rCw7KvtKmzt6jM0ceDjIvUzKz02aHw2KDl06WBi4qBi4ri0aLFzs6Bi4p_iYh_iYjl0qPczqSBi4q1t6eCjIq-vafUyaSBi4rAv6bNxaOCi4qCi4rQ7BI1AAAANnRSTlMAOJG2z5xAVu__-GPiBi0LKjlTgR7Z6xR5_xT-1yMSHNv_MqTx93GxZ4Kjych4ROnqtf__X4tp3npWAAABc0lEQVR4AY3PA7bsQBRA0dMIKvbLjdq25j-135X17b1QvOI_DYaj8XhkmPzKstVnjstPxkrZQ2swsIaeUmOf79nKG_BZ4CknhM8iPDVEixO0VNlE9LIsVSm9vKDnKuMjQitRI8IQ8EUy0HtDVSVAlKQKqrpp6UQiJtPZHNQwjoEFXgo0dV2xFMLZbAWsHTZAjqqASV2P2O7Yz3QgKHLw89BB64yaYMD0MEHz2mNHlE_GQFgBnms5wETvR8ExJi7CEYN3xfrUumCZ7upd1cJo8zORMMK86Mfg-8cRcqaTDwOoWvq0CphMAMOXCKR0K4DQuBCYXPcTAH-9FeAmuEB1v4-wUoar1RxwWR6Bs5QAzf0-4frAX62uAFt5Aiwlg_B-CQgfj4DJQYd2ItCHyuc5_cejBcJQR2zpLWTZ0Ttc6XWFHPksl74ADCy0RKSA716LhM8SfeI7L3nLF6_XIte7BXwvu8lXx5ifdeUmXy7zW5nxXz4BYCghTfqkiUcAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://pdxderm.com/dermatology/prp-for-hair-disorders/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fpdxderm.com%2Fdermatology%2Fprp-for-hair-disorders%2F",
+      "source": "NW Dermatology Institute"
+    },
+    {
+      "position": 9,
+      "title": "PRP Treatment Near Portland",
+      "link": "https://westlinnaesthetics.com/procedure/prp-treatment-near-portland/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://westlinnaesthetics.com/procedure/prp-treatment-near-portland/&ved=2ahUKEwjNj8ul5J6WAxXzk-EIHSw9AHgQFnoECCQQAQ",
+      "displayed_link": "https://westlinnaesthetics.com › Procedures",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAbFBMVEVHcEy6mAC5mAC5mAC7mQC6mAC5mAC5mAC5mAC5mAC5mAC6mQC5mAC4lwC5mAC5mAC7mQC5mAC6mQAAACG5mAC5mAAAACYCCCG5mACkhwVQRRq0lAKafwlyYBOvkAAyLhyegwhSRhiihga5mAAZeVEfAAAAJHRSTlMACEzuw_-zMeX2U55gaSOTzj8TQYh8CyeotGTb9f___v__1nIVPPnDAAABJElEQVR4AWKgHWDELQgoXi4MG4aBAIp-wZkUny3V7HD237ENJxP0CY-s8yJZzoc8E_HOAkVpqUQCL0GkwpYFsJGyVtNIeNcao3UpG4A2i6lCJf4A_ERRqhSzlqumCz0JdcMI4-CURB-6hqt8Aqug7TgMY3v9WZhyrggAxtjZL4ufrTHP5FXPlcZ1u9tt16hcdfD5prA_HPYhfSXVN2DyuB6Pp9PxuMbcQOOVu7bP0XKW8-l0lrlUYt_yZMTCRep1t1truUAlhpeNrwrJoyyLxFyKym94M4W4ZPoCit4kJ4XhrZlyo_QTTD1q8qnhrZ-yCyYLEDLDJZt63lK_UlNcJwtq1j7xwflOO7kW5e_jHZ9i6byIBSviXRn5kqSoFUDrQhL_5xdEmg_IxXwKEwAAAABJRU5ErkJggg.png",
+      "snippet": "Did you know you can rejuvenate your skin with your body's own platelets? Come to West Linn Aesthetics for the best PRP treatment near Portland!",
+      "snippet_highlighted_words": [
+        "best PRP treatment near Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Did you know you can rejuvenate your skin with your body's own platelets? Come to West Linn Aesthetics for the best PRP treatment near Portland!",
+          "source_info_link": "https://westlinnaesthetics.com/procedure/prp-treatment-near-portland/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAbFBMVEVHcEy6mAC5mAC5mAC7mQC6mAC5mAC5mAC5mAC5mAC5mAC6mQC5mAC4lwC5mAC5mAC7mQC5mAC6mQAAACG5mAC5mAAAACYCCCG5mACkhwVQRRq0lAKafwlyYBOvkAAyLhyegwhSRhiihga5mAAZeVEfAAAAJHRSTlMACEzuw_-zMeX2U55gaSOTzj8TQYh8CyeotGTb9f___v__1nIVPPnDAAABJElEQVR4AWKgHWDELQgoXi4MG4aBAIp-wZkUny3V7HD237ENJxP0CY-s8yJZzoc8E_HOAkVpqUQCL0GkwpYFsJGyVtNIeNcao3UpG4A2i6lCJf4A_ERRqhSzlqumCz0JdcMI4-CURB-6hqt8Aqug7TgMY3v9WZhyrggAxtjZL4ufrTHP5FXPlcZ1u9tt16hcdfD5prA_HPYhfSXVN2DyuB6Pp9PxuMbcQOOVu7bP0XKW8-l0lrlUYt_yZMTCRep1t1truUAlhpeNrwrJoyyLxFyKym94M4W4ZPoCit4kJ4XhrZlyo_QTTD1q8qnhrZ-yCyYLEDLDJZt63lK_UlNcJwtq1j7xwflOO7kW5e_jHZ9i6byIBSviXRn5kqSoFUDrQhL_5xdEmg_IxXwKEwAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://westlinnaesthetics.com/procedure/prp-treatment-near-portland/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwestlinnaesthetics.com%2Fprocedure%2Fprp-treatment-near-portland%2F",
+      "source": "West Linn Aesthetics"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Prp facial portland price",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvQfWetC-3wObYA7zhVxUG0CZURyg:1786664598061&q=Prp+facial+portland+price&sa=X&ved=2ahUKEwjNj8ul5J6WAxXzk-EIHSw9AHgQ1QJ6BAhIEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Prp+facial+portland+price&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Prp facial portland cost",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvQfWetC-3wObYA7zhVxUG0CZURyg:1786664598061&q=Prp+facial+portland+cost&sa=X&ved=2ahUKEwjNj8ul5J6WAxXzk-EIHSw9AHgQ1QJ6BAhNEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Prp+facial+portland+cost&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Prp facial portland reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvQfWetC-3wObYA7zhVxUG0CZURyg:1786664598061&q=Prp+facial+portland+reviews&sa=X&ved=2ahUKEwjNj8ul5J6WAxXzk-EIHSw9AHgQ1QJ6BAhKEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Prp+facial+portland+reviews&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Prp facial portland oregon cost",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvQfWetC-3wObYA7zhVxUG0CZURyg:1786664598061&q=Prp+facial+portland+oregon+cost&sa=X&ved=2ahUKEwjNj8ul5J6WAxXzk-EIHSw9AHgQ1QJ6BAhGEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Prp+facial+portland+oregon+cost&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "PRP Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvQfWetC-3wObYA7zhVxUG0CZURyg:1786664598061&q=PRP+Portland&sa=X&ved=2ahUKEwjNj8ul5J6WAxXzk-EIHSw9AHgQ1QJ6BAhHEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=PRP+Portland&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Under eye PRP Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvQfWetC-3wObYA7zhVxUG0CZURyg:1786664598061&q=Under+eye+PRP+Portland&sa=X&ved=2ahUKEwjNj8ul5J6WAxXzk-EIHSw9AHgQ1QJ6BAhMEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Under+eye+PRP+Portland&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "PRP microneedling Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvQfWetC-3wObYA7zhVxUG0CZURyg:1786664598061&q=PRP+microneedling+Portland&sa=X&ved=2ahUKEwjNj8ul5J6WAxXzk-EIHSw9AHgQ1QJ6BAhJEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=PRP+microneedling+Portland&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "MOXI laser Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvQfWetC-3wObYA7zhVxUG0CZURyg:1786664598061&q=MOXI+laser+Portland&sa=X&ved=2ahUKEwjNj8ul5J6WAxXzk-EIHSw9AHgQ1QJ6BAhLEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=MOXI+laser+Portland&start=0"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=prp+facial+portland&oq=prp+facial+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=prp+facial+portland&oq=prp+facial+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+      "3": "https://www.google.com/search?q=prp+facial+portland&oq=prp+facial+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=20&sourceid=chrome&ie=UTF-8",
+      "4": "https://www.google.com/search?q=prp+facial+portland&oq=prp+facial+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=30&sourceid=chrome&ie=UTF-8",
+      "5": "https://www.google.com/search?q=prp+facial+portland&oq=prp+facial+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=prp+facial+portland&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=prp+facial+portland&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=prp+facial+portland&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=prp+facial+portland&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=prp+facial+portland&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=prp+facial+portland&start=40"
+    }
+  }
+}

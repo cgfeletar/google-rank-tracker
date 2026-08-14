@@ -1,0 +1,374 @@
+{
+  "search_metadata": {
+    "id": "6a7e5b9e88de9229562e4d98",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/4xlXNCDAZ7oMMED6Hguovw/6a7e5b9e88de9229562e4d98.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/4xlXNCDAZ7oMMED6Hguovw/6a7e5b9e88de9229562e4d98.json_with_pixel_position",
+    "created_at": "2026-08-14 00:04:46 UTC",
+    "processed_at": "2026-08-14 00:04:46 UTC",
+    "google_url": "https://www.google.com/search?q=skinpen+microneedling+beaverton&oq=skinpen+microneedling+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/4xlXNCDAZ7oMMED6Hguovw/6a7e5b9e88de9229562e4d98.html",
+    "total_time_taken": 9.73
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "skinpen microneedling beaverton",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 40,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "skinpen microneedling beaverton",
+    "total_results": 7280,
+    "page_number": 5,
+    "time_taken_displayed": 0.37,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Frontier Dermatology to Bring Expert Skin Care to the ...",
+      "link": "https://www.frontierdermatology.com/frontier-dermatology-to-bring-expert-skin-care-to-the-beaverton-or-community-in-2026/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.frontierdermatology.com/frontier-dermatology-to-bring-expert-skin-care-to-the-beaverton-or-community-in-2026/&ved=2ahUKEwjn7KKQ6Z6WAxXdoCsGHS4GE3A4KBAWegQIFBAB",
+      "displayed_link": "https://www.frontierdermatology.com › frontier-dermat...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAABP0lEQVR4Aa3SgWYEQQyA4X3_JyiAggIOOCywWDAgCEHMIowgQAjDTDpX1cJdQX9g5gOSbPOP_glz9RJllS_Q-KrkTzEHWqbRMxzu3Hoafr16_8ExZgaQsaZCtz6zaX5jus_pQEI6DPXDM-UXzTKY9CJzYTgXqv2gSNqxqJ1n5QqReUnmAzOzSTogVsRyP4i0LzQecxsSKVcG46XasFSl4utHUcY2LulSM6jVsCoxlE83qaIwthlkCx2tIEiPxg2cm7DywinCV8TFtIMIFjUOQkZS28aczFKzizvtt6MgR-ABjHJu3mcI0OhUAJt7RB9w3wshx8bVp9NZu51qBFR5xPvb_STvc3Pjyx126wr7fhbgbgeox8y5ZffGiOVm3ZqamY_-kO_xZVgTuB068qu55HefmRmLbbw4sHz0_3f7vE_j9eSD_P5NkAAAAABJRU5ErkJggg.png",
+      "date": "Jan 13, 2026",
+      "snippet": "SkinPen Microneedling · Spider Veins · Tattoo Removal · Trusculpt Fat ... Beaverton location in March 2026. This expansion reflects Frontier ...",
+      "snippet_highlighted_words": [
+        "SkinPen Microneedling",
+        "Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "SkinPen Microneedling · Spider Veins · Tattoo Removal · Trusculpt Fat ... Beaverton location in March 2026. This expansion reflects Frontier ...",
+          "source_info_link": "https://www.frontierdermatology.com/frontier-dermatology-to-bring-expert-skin-care-to-the-beaverton-or-community-in-2026/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAABP0lEQVR4Aa3SgWYEQQyA4X3_JyiAggIOOCywWDAgCEHMIowgQAjDTDpX1cJdQX9g5gOSbPOP_glz9RJllS_Q-KrkTzEHWqbRMxzu3Hoafr16_8ExZgaQsaZCtz6zaX5jus_pQEI6DPXDM-UXzTKY9CJzYTgXqv2gSNqxqJ1n5QqReUnmAzOzSTogVsRyP4i0LzQecxsSKVcG46XasFSl4utHUcY2LulSM6jVsCoxlE83qaIwthlkCx2tIEiPxg2cm7DywinCV8TFtIMIFjUOQkZS28aczFKzizvtt6MgR-ABjHJu3mcI0OhUAJt7RB9w3wshx8bVp9NZu51qBFR5xPvb_STvc3Pjyx126wr7fhbgbgeox8y5ZffGiOVm3ZqamY_-kO_xZVgTuB068qu55HefmRmLbbw4sHz0_3f7vE_j9eSD_P5NkAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.frontierdermatology.com/frontier-dermatology-to-bring-expert-skin-care-to-the-beaverton-or-community-in-2026/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.frontierdermatology.com%2Ffrontier-dermatology-to-bring-expert-skin-care-to-the-beaverton-or-community-in-2026%2F",
+      "source": "Frontier Dermatology",
+      "read_more_link": "https://www.frontierdermatology.com/frontier-dermatology-to-bring-expert-skin-care-to-the-beaverton-or-community-in-2026/#:~:text=Frontier%20Dermatology%20to%20Bring%20Expert&text=Beaverton%20location%20in%20March%202026.,throughout%20the%20Portland%20metropolitan%20area."
+    },
+    {
+      "position": 2,
+      "title": "Radio Frequency Microneedling Portland",
+      "link": "https://www.allengabrielmd.com/non-surgical/radio-frequency-microneedling/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.allengabrielmd.com/non-surgical/radio-frequency-microneedling/&ved=2ahUKEwjn7KKQ6Z6WAxXdoCsGHS4GE3A4KBAWegQIFxAB",
+      "displayed_link": "https://www.allengabrielmd.com › non-surgical › radio-f...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAXCAMAAABd273TAAAAP1BMVEVHcEz-_v79_f39_f39_f39_f3-_v7-_v7____9_f39_f3-_v7-_v7-_v7-_v7-_v77-_v-_v7-_v79_f3-_v6ubx6VAAAAFXRSTlMAQSA3XkuXi2sKKf_vpMnaBFK4FH3Um8CxAAAA6UlEQVR4AX3PBRIDIRBE0Y-sQK8v9z9roDJxeeXQY7xyHv77Hwjxe4euH4aRKlqXcQjOJciYXtKUwNHMUovHeV7ArJIWumz_2qiyHoFRld9oBmmy1xVMmCTt0CVSkOyDA3P6oqpwDiVn3Vs7TEdSc9rGC2zbxkMHh6rBFl7YQo5TbxlSgCDZcsVG1ORkCedCyNN9RrHAIc33CXZppNGKzdJTAFW9_VAlVYEqn9eY2vATmJWxtUc4_eETjatbEYF9Wnzu5_MaSNUGZvd2WAJmqdBs3A0Y26Ln1Rl55ifxKm682jMvHPx38uECfb8KbBhoAncAAAAASUVORK5CYII.png",
+      "snippet": "Explore Radio Frequency Microneedling in Portland performed by Dr. Allen Gabriel himself. This procedure goes deep below the surface of the skin for deep ...",
+      "snippet_highlighted_words": [
+        "Microneedling"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Explore Radio Frequency Microneedling in Portland performed by Dr. Allen Gabriel himself. This procedure goes deep below the surface of the skin for deep ...",
+          "source_info_link": "https://www.allengabrielmd.com/non-surgical/radio-frequency-microneedling/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAXCAMAAABd273TAAAAP1BMVEVHcEz-_v79_f39_f39_f39_f3-_v7-_v7____9_f39_f3-_v7-_v7-_v7-_v7-_v77-_v-_v7-_v79_f3-_v6ubx6VAAAAFXRSTlMAQSA3XkuXi2sKKf_vpMnaBFK4FH3Um8CxAAAA6UlEQVR4AX3PBRIDIRBE0Y-sQK8v9z9roDJxeeXQY7xyHv77Hwjxe4euH4aRKlqXcQjOJciYXtKUwNHMUovHeV7ArJIWumz_2qiyHoFRld9oBmmy1xVMmCTt0CVSkOyDA3P6oqpwDiVn3Vs7TEdSc9rGC2zbxkMHh6rBFl7YQo5TbxlSgCDZcsVG1ORkCedCyNN9RrHAIc33CXZppNGKzdJTAFW9_VAlVYEqn9eY2vATmJWxtUc4_eETjatbEYF9Wnzu5_MaSNUGZvd2WAJmqdBs3A0Y26Ln1Rl55ifxKm682jMvHPx38uECfb8KbBhoAncAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.allengabrielmd.com/non-surgical/radio-frequency-microneedling/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.allengabrielmd.com%2Fnon-surgical%2Fradio-frequency-microneedling%2F",
+      "source": "AG Aesthetic Center"
+    },
+    {
+      "position": 3,
+      "title": "BOOK ONLINE | Seasons Beauty",
+      "link": "https://www.seasonsbeautyaesthetics.com/book-online",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.seasonsbeautyaesthetics.com/book-online&ved=2ahUKEwjn7KKQ6Z6WAxXdoCsGHS4GE3A4KBAWegQIIRAB",
+      "displayed_link": "https://www.seasonsbeautyaesthetics.com › book-online",
+      "snippet": "Our Services · Skin care with treatment & plan · Wrinkle Relaxers · Filler Appointment · SkinPen Microneedling - Face · Botox Filler Facial · SkinPen Microneedling ...",
+      "snippet_highlighted_words": [
+        "SkinPen Microneedling",
+        "SkinPen Microneedling"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Our Services · Skin care with treatment & plan · Wrinkle Relaxers · Filler Appointment · SkinPen Microneedling - Face · Botox Filler Facial · SkinPen Microneedling ...",
+          "source_info_link": "https://www.seasonsbeautyaesthetics.com/book-online"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.seasonsbeautyaesthetics.com/book-online&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.seasonsbeautyaesthetics.com%2Fbook-online",
+      "source": "Seasons Beauty Aesthetics",
+      "read_more_link": "https://www.seasonsbeautyaesthetics.com/book-online#:~:text=Our%20Services&text=Skin%20care%20with%20treatment%20%26,plan&text=Wrinkle%20Relaxers&text=Filler%20Appointment&text=SkinPen%20Microneedling%20%2D%20Face&text=Botox%20Filler%20Facial&text=SkinPen%20Microneedling%20PRP%2FPRF"
+    },
+    {
+      "position": 4,
+      "title": "SkinPen - pdxaesthetic",
+      "link": "https://pdxaesthetic.com/skinpen/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://pdxaesthetic.com/skinpen/&ved=2ahUKEwjn7KKQ6Z6WAxXdoCsGHS4GE3A4KBAWegQIHxAB",
+      "displayed_link": "https://pdxaesthetic.com › skinpen",
+      "favicon": "https://serpapi.com/searches/6a7e5b9e88de9229562e4d98/images/MJDQCLw9Rps6R2ZfiI-x5ot6dYSo3DX2F_Zzs3kheEU.png",
+      "snippet": "SkinPen Microneedling works by creating a series of hundreds of microscopic channels into the dermis to stimulate the skin's natural production of new ...",
+      "snippet_highlighted_words": [
+        "SkinPen Microneedling"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "SkinPen Microneedling works by creating a series of hundreds of microscopic channels into the dermis to stimulate the skin's natural production of new ...",
+          "source_info_link": "https://pdxaesthetic.com/skinpen/",
+          "icon": "https://serpapi.com/searches/6a7e5b9e88de9229562e4d98/images/MJDQCLw9Rps6R2ZfiI-x5h07HkBN0i0uSfG6d3euvxYzsdw6Wb0ouPesGLatv2RN.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://pdxaesthetic.com/skinpen/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fpdxaesthetic.com%2Fskinpen%2F",
+      "source": "pdxaesthetic.com",
+      "read_more_link": "https://pdxaesthetic.com/skinpen/#:~:text=SkinPen%20Microneedling%20works%20by%20creating,skin's%20natural%20production%20of%20new"
+    },
+    {
+      "position": 5,
+      "title": "Luxus Happy Valley: Book Your Aesthetic Treatment Now",
+      "link": "https://luxus-happy-valley.square.site/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://luxus-happy-valley.square.site/&ved=2ahUKEwjn7KKQ6Z6WAxXdoCsGHS4GE3A4KBAWegQIHRAB",
+      "displayed_link": "https://luxus-happy-valley.square.site",
+      "favicon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDQwNFQ8PFS0ZFh0rKysrLSsrKy0rKzcrKysrKysrNzctKzcrLSsrKysrKysrKysrKysrKysrKysrKy0rK__AABEIABwAHAMBIgACEQEDEQH_xAAZAAEAAgMAAAAAAAAAAAAAAAAEAQMCBQf_xAAuEAACAQIDBwALAQAAAAAAAAABAgMAERIhUQQTIjFBYbEUI1JicYGCodHw8QX_xAAXAQEAAwAAAAAAAAAAAAAAAAAAAQID_8QAFBEBAAAAAAAAAAAAAAAAAAAAAP_aAAwDAQACEQMRAD8A7BtEywR4jmegHWqoZZJnIIwMliVvYi-vPzWcxUesYhVUElnGSgdft-9QbJtHo0IMkY38ymY45FDEtmFOluX01Ru2AlYSYHUhieHQ6281bQX2oSuVjRG4SUO9B4h7ov8AmkxNKUU7q2QyL5j496JH_wBSB9oh3QJETgrKFtxKSLrnry-Z62q2JYWAZXe49qRvBNIIBFiLjvUFQex1FAVpX3uGJcYGdyv8pMaFQSxuzG5IyqVUKLKLCpoP_9k.jpeg",
+      "snippet": "Microneedling with SkinPen uses fine needles to create micro-openings in the skin that naturally remodel the skin and promote collagen production by triggering ...",
+      "snippet_highlighted_words": [
+        "Microneedling",
+        "SkinPen"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Microneedling with SkinPen uses fine needles to create micro-openings in the skin that naturally remodel the skin and promote collagen production by triggering ...",
+          "source_info_link": "https://luxus-happy-valley.square.site/",
+          "icon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDQwNFQ8PFS0ZFh0rKysrLSsrKy0rKzcrKysrKysrNzctKzcrLSsrKysrKysrKysrKysrKysrKysrKy0rK__AABEIABwAHAMBIgACEQEDEQH_xAAZAAEAAgMAAAAAAAAAAAAAAAAEAQMCBQf_xAAuEAACAQIDBwALAQAAAAAAAAABAgMAERIhUQQTIjFBYbEUI1JicYGCodHw8QX_xAAXAQEAAwAAAAAAAAAAAAAAAAAAAQID_8QAFBEBAAAAAAAAAAAAAAAAAAAAAP_aAAwDAQACEQMRAD8A7BtEywR4jmegHWqoZZJnIIwMliVvYi-vPzWcxUesYhVUElnGSgdft-9QbJtHo0IMkY38ymY45FDEtmFOluX01Ru2AlYSYHUhieHQ6281bQX2oSuVjRG4SUO9B4h7ov8AmkxNKUU7q2QyL5j496JH_wBSB9oh3QJETgrKFtxKSLrnry-Z62q2JYWAZXe49qRvBNIIBFiLjvUFQex1FAVpX3uGJcYGdyv8pMaFQSxuzG5IyqVUKLKLCpoP_9k.jpeg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://luxus-happy-valley.square.site/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fluxus-happy-valley.square.site%2F",
+      "source": "Square",
+      "read_more_link": "https://luxus-happy-valley.square.site/#:~:text=Book%20now"
+    },
+    {
+      "position": 6,
+      "title": "If your provider doesn't microneedle your periorbital area ...",
+      "link": "https://www.instagram.com/reel/Da0iomRIWyP/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.instagram.com/reel/Da0iomRIWyP/&ved=2ahUKEwjn7KKQ6Z6WAxXdoCsGHS4GE3A4KBAWegQIJBAB",
+      "displayed_link": "30+ likes · 4 weeks ago",
+      "favicon": "https://serpapi.com/searches/6a7e5b9e88de9229562e4d98/images/MJDQCLw9Rps6R2ZfiI-x5mUGe3aHonAtRE6K1wcyohU.png",
+      "snippet": "... = better” situation. Amoura Skin & Body | Beaverton, Oregon SkinPen Ambassador | Advanced Microneedling\".",
+      "snippet_highlighted_words": [
+        "Beaverton",
+        "SkinPen",
+        "Microneedling"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "... = better” situation. Amoura Skin & Body | Beaverton, Oregon SkinPen Ambassador | Advanced Microneedling\".",
+          "source_info_link": "https://www.instagram.com/reel/Da0iomRIWyP/",
+          "icon": "https://serpapi.com/searches/6a7e5b9e88de9229562e4d98/images/MJDQCLw9Rps6R2ZfiI-x5rKmVc8BKlIQx7XfvCv94tkRipo0l_ZbgyhmUBW1xuhN.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.instagram.com/reel/Da0iomRIWyP/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.instagram.com%2Freel%2FDa0iomRIWyP%2F",
+      "source": "Instagram · amoura.skn"
+    },
+    {
+      "position": 7,
+      "title": "Beam Aesthetics - Skin & Laser Treatments in Lake Oswego, OR",
+      "link": "https://beampdx.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://beampdx.com/&ved=2ahUKEwjn7KKQ6Z6WAxXdoCsGHS4GE3A4KBAWegQIIhAB",
+      "displayed_link": "https://beampdx.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAKlBMVEVHcEz9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHRQhe8RAAAADXRSTlMAIxhQrMlCeIg2B5ZoSbGawwAAAPVJREFUeAFjwASMioJAIKQA5ZqEGZsXG6c6Q7kNohM4J3AGckB4HAs2pGhOcuPmagBzdbgXdB7xmcG14RCYu6GRRYFrAZODBDeIxzZn4gYQzS15MgGkdbI5xIxiS5DmY8cTGNhOFgCV1eQAuTs2AVkJB4Es7W6glmiQ_sMHQMq3bmDQLQBxDYxBXPZLDJ4MYK432LQUKDfzCJg7BaKY08Ycqpg7AsRQAruodQMDF8gihgSeCSCLFkCcwTCBoQDqDI5kmCPNNqB6wQDswSaIBzW4Ub1_EBY4UzQneXIzbIAFXQLnBLZAjgUoAesDC3ZBcLALYEYIAPodRHs_lBz2AAAAAElFTkSuQmCC.png",
+      "snippet": "From Sciton BBL HEROic™ laser therapy and microneedling to custom facials and chemical peels, our personalized services are tailored to support your skin's ...",
+      "snippet_highlighted_words": [
+        "microneedling"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "From Sciton BBL HEROic™ laser therapy and microneedling to custom facials and chemical peels, our personalized services are tailored to support your skin's ...",
+          "source_info_link": "https://beampdx.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAKlBMVEVHcEz9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHT9iHRQhe8RAAAADXRSTlMAIxhQrMlCeIg2B5ZoSbGawwAAAPVJREFUeAFjwASMioJAIKQA5ZqEGZsXG6c6Q7kNohM4J3AGckB4HAs2pGhOcuPmagBzdbgXdB7xmcG14RCYu6GRRYFrAZODBDeIxzZn4gYQzS15MgGkdbI5xIxiS5DmY8cTGNhOFgCV1eQAuTs2AVkJB4Es7W6glmiQ_sMHQMq3bmDQLQBxDYxBXPZLDJ4MYK432LQUKDfzCJg7BaKY08Ycqpg7AsRQAruodQMDF8gihgSeCSCLFkCcwTCBoQDqDI5kmCPNNqB6wQDswSaIBzW4Ub1_EBY4UzQneXIzbIAFXQLnBLZAjgUoAesDC3ZBcLALYEYIAPodRHs_lBz2AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://beampdx.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fbeampdx.com%2F",
+      "source": "Beam Aesthetics",
+      "read_more_link": "https://beampdx.com/#:~:text=From%20Sciton%20BBL%20HEROic%E2%84%A2%20laser,skin's%20optimal%20function%20and%20appearance."
+    },
+    {
+      "position": 8,
+      "title": "Microneedling in Portland Oregon",
+      "link": "https://www.basisbiologic.com/microneedling-portland-oregon",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.basisbiologic.com/microneedling-portland-oregon&ved=2ahUKEwjn7KKQ6Z6WAxXdoCsGHS4GE3A4KBAWegQIIBAB",
+      "displayed_link": "https://www.basisbiologic.com › microneedling-portlan...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAKlBMVEVHcEzglYzglYzglYzglYzglYzglYzglYzglYzglYzglYzglYzglYzglYzsbNhNAAAADnRSTlMACS_o_4NXb88al0SrvSNlOskAAAEJSURBVHgBTdABR8RgHIDxZ6tdd-8OFxHAqKBEaSKKXXu3dgdeFAHECGDUBzgsghgFAUMQYVgEWNQnKIL7MDHnb79P8HgQq0DXho7osqNRuk_HckYvoeMG0B6CQ8A3iEEA-CXC3QNLG4TTQE9XCFVCXyNQBuoYwdCAP6PF-0XFMEOFI1qP-l4bZUgnALQ5rr9V2mFBy00AJ2nqGbRUBFDfTcF6BlBTAEd7bM_fTjxwdQHrB7r5eAU7Bn7Pdi7D7Dv_BNgEVnL9V1A_HAE8jVh48dIM-JL0ubF-KnYjOWgH2LkvRwZjYrCur1hYyrilK4W1ko5jUDGiDRxoD-GcAudjxDAA-hOE5SH-ATkaNSLMYfB_AAAAAElFTkSuQmCC.png",
+      "date": "May 16, 2018",
+      "snippet": "... microneedling is a non-destructive, naturopathic ... Hamlett uses one of the most effective micro-needling pen on the market: the Dermapen.",
+      "snippet_highlighted_words": [
+        "microneedling",
+        "micro-needling",
+        "Dermapen"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "... microneedling is a non-destructive, naturopathic ... Hamlett uses one of the most effective micro-needling pen on the market: the Dermapen.",
+          "source_info_link": "https://www.basisbiologic.com/microneedling-portland-oregon",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAKlBMVEVHcEzglYzglYzglYzglYzglYzglYzglYzglYzglYzglYzglYzglYzglYzsbNhNAAAADnRSTlMACS_o_4NXb88al0SrvSNlOskAAAEJSURBVHgBTdABR8RgHIDxZ6tdd-8OFxHAqKBEaSKKXXu3dgdeFAHECGDUBzgsghgFAUMQYVgEWNQnKIL7MDHnb79P8HgQq0DXho7osqNRuk_HckYvoeMG0B6CQ8A3iEEA-CXC3QNLG4TTQE9XCFVCXyNQBuoYwdCAP6PF-0XFMEOFI1qP-l4bZUgnALQ5rr9V2mFBy00AJ2nqGbRUBFDfTcF6BlBTAEd7bM_fTjxwdQHrB7r5eAU7Bn7Pdi7D7Dv_BNgEVnL9V1A_HAE8jVh48dIM-JL0ubF-KnYjOWgH2LkvRwZjYrCur1hYyrilK4W1ko5jUDGiDRxoD-GcAudjxDAA-hOE5SH-ATkaNSLMYfB_AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.basisbiologic.com/microneedling-portland-oregon&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.basisbiologic.com%2Fmicroneedling-portland-oregon",
+      "source": "Basis Biologic",
+      "read_more_link": "https://www.basisbiologic.com/microneedling-portland-oregon#:~:text=Hamlett%20uses%20one%20of%20the,on%20the%20market%3A%20the%20Dermapen."
+    },
+    {
+      "position": 9,
+      "title": "Harmony Aesthetics and Wellness",
+      "link": "https://www.harmonyaestheticsandwellness.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.harmonyaestheticsandwellness.com/&ved=2ahUKEwjn7KKQ6Z6WAxXdoCsGHS4GE3A4KBAWegQIHhAB",
+      "displayed_link": "https://www.harmonyaestheticsandwellness.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAbCAMAAABY1h8eAAAAPFBMVEUM0swAz8ma6OWS5uOf6ebf-PfK9PN44d3___-u7Or8__677-30_f2D499u39v4_v7V9fQo1c_n-vlb3NcCoK_5AAAAW0lEQVR4AeVPRQEAMQxrxoz-tR5-42BlBjkP8EuAJZXGkzPWsawPBogpF5ZELUBqjSd9FwltDJKcNnywJukb4--kQ9P2HUieJntMEYihseRY5vtTCcsCv5Lj4Aa7iwJ5RFWIMQAAAABJRU5ErkJggg.png",
+      "snippet": "Microneedling. with SKINPEN®. Purpose of treatment is to generate new collagen and skin tissue for smoother, firmer, more toned skin. Treats various scars ...",
+      "snippet_highlighted_words": [
+        "Microneedling",
+        "SKINPEN"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Microneedling. with SKINPEN®. Purpose of treatment is to generate new collagen and skin tissue for smoother, firmer, more toned skin. Treats various scars ...",
+          "source_info_link": "https://www.harmonyaestheticsandwellness.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAbCAMAAABY1h8eAAAAPFBMVEUM0swAz8ma6OWS5uOf6ebf-PfK9PN44d3___-u7Or8__677-30_f2D499u39v4_v7V9fQo1c_n-vlb3NcCoK_5AAAAW0lEQVR4AeVPRQEAMQxrxoz-tR5-42BlBjkP8EuAJZXGkzPWsawPBogpF5ZELUBqjSd9FwltDJKcNnywJukb4--kQ9P2HUieJntMEYihseRY5vtTCcsCv5Lj4Aa7iwJ5RFWIMQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.harmonyaestheticsandwellness.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.harmonyaestheticsandwellness.com%2F",
+      "source": "Harmony Aesthetics and Wellness",
+      "read_more_link": "https://www.harmonyaestheticsandwellness.com/#:~:text=Microneedling,scars%2C%20wrinkles%2C%20and%20large%20pores"
+    },
+    {
+      "position": 10,
+      "title": "Amoura Skin & Body",
+      "link": "https://www.facebook.com/amourapdx/posts/dnd-im-at-the-head-spaconsider-this-your-sign-to-disappear-for-a-whiledeep-scalp/1726016376192946/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.facebook.com/amourapdx/posts/dnd-im-at-the-head-spaconsider-this-your-sign-to-disappear-for-a-whiledeep-scalp/1726016376192946/&ved=2ahUKEwjn7KKQ6Z6WAxXdoCsGHS4GE3A4KBAWegQIJRAB",
+      "displayed_link": "1 reaction · 3 weeks ago",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwHZv8HaP8IZ_8IZ_8IZv8IaP8IZ_8HZv8Haf8IZ_8IaP8IZ_8AXv8AV_8AYv-SqP_P1__m6__e5f9wlP____-tvP9jiv82c_8IZ_8Iaf-fsf________8AW_-wrobhAAAAH3RSTlMAM4bC6v1h7v8Z3UL_______7_________wRiFwenBhp_Z0gAAAOhJREFUeAFtk0UWwzAMBWWHFHOZe_9bBn9Nr7Mdg5AiQjZt17WNFFTTDxwZ-kKNigvUmJw2XGF0dByx1jlnPTPDjiYqDofj8XQ4L9bsL6vozpedq13_3eJk4G-XXPIac8zBHUs5EIl48Q4Tws3ziiAZ5f7j3Vq7O5b0iOGE1Z0cRxpqS3mwSbbU4VHndukW8GwHiQ_BzUO2KceIw7MIqJBHyIZk_WwKSv6KcD_frlsqt_P5joBELJ-3iNZD8YDC_82zz1pWS5U1u5bmmY1JLdMQmVoaOIxmIdVYDXWUxVAD8Xp_FvnN1mEG0f0e5ixC4ikAAAAASUVORK5CYII.png",
+      "snippet": "Luxury SkinPen microneedling treatment at Amoura Skin & Body in Beaverton, Oregon helping improve acne. Professional skincare products used ...",
+      "snippet_highlighted_words": [
+        "SkinPen microneedling",
+        "Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Luxury SkinPen microneedling treatment at Amoura Skin & Body in Beaverton, Oregon helping improve acne. Professional skincare products used ...",
+          "source_info_link": "https://www.facebook.com/amourapdx/posts/dnd-im-at-the-head-spaconsider-this-your-sign-to-disappear-for-a-whiledeep-scalp/1726016376192946/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwHZv8HaP8IZ_8IZ_8IZv8IaP8IZ_8HZv8Haf8IZ_8IaP8IZ_8AXv8AV_8AYv-SqP_P1__m6__e5f9wlP____-tvP9jiv82c_8IZ_8Iaf-fsf________8AW_-wrobhAAAAH3RSTlMAM4bC6v1h7v8Z3UL_______7_________wRiFwenBhp_Z0gAAAOhJREFUeAFtk0UWwzAMBWWHFHOZe_9bBn9Nr7Mdg5AiQjZt17WNFFTTDxwZ-kKNigvUmJw2XGF0dByx1jlnPTPDjiYqDofj8XQ4L9bsL6vozpedq13_3eJk4G-XXPIac8zBHUs5EIl48Q4Tws3ziiAZ5f7j3Vq7O5b0iOGE1Z0cRxpqS3mwSbbU4VHndukW8GwHiQ_BzUO2KceIw7MIqJBHyIZk_WwKSv6KcD_frlsqt_P5joBELJ-3iNZD8YDC_82zz1pWS5U1u5bmmY1JLdMQmVoaOIxmIdVYDXWUxVAD8Xp_FvnN1mEG0f0e5ixC4ikAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.facebook.com/amourapdx/posts/dnd-im-at-the-head-spaconsider-this-your-sign-to-disappear-for-a-whiledeep-scalp/1726016376192946/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.facebook.com%2Famourapdx%2Fposts%2Fdnd-im-at-the-head-spaconsider-this-your-sign-to-disappear-for-a-whiledeep-scalp%2F1726016376192946%2F",
+      "source": "Facebook · Amoura Skin & Body",
+      "read_more_link": "https://www.facebook.com/amourapdx/posts/dnd-im-at-the-head-spaconsider-this-your-sign-to-disappear-for-a-whiledeep-scalp/1726016376192946/#:~:text=%2B6"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Skinpen microneedling beaverton reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvcAgDoggg-BZHcxGdya47vDknSzg:1786665895515&q=Skinpen+microneedling+beaverton+reviews&sa=X&ved=2ahUKEwjn7KKQ6Z6WAxXdoCsGHS4GE3A4KBDVAnoECBsQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Skinpen+microneedling+beaverton+reviews&start=40"
+    },
+    {
+      "block_position": 1,
+      "query": "Skinpen microneedling beaverton reddit",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvcAgDoggg-BZHcxGdya47vDknSzg:1786665895515&q=Skinpen+microneedling+beaverton+reddit&sa=X&ved=2ahUKEwjn7KKQ6Z6WAxXdoCsGHS4GE3A4KBDVAnoECCMQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Skinpen+microneedling+beaverton+reddit&start=40"
+    },
+    {
+      "block_position": 1,
+      "query": "Skinpen microneedling beaverton oregon prices",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvcAgDoggg-BZHcxGdya47vDknSzg:1786665895515&q=Skinpen+microneedling+beaverton+oregon+prices&sa=X&ved=2ahUKEwjn7KKQ6Z6WAxXdoCsGHS4GE3A4KBDVAnoECBwQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Skinpen+microneedling+beaverton+oregon+prices&start=40"
+    }
+  ],
+  "pagination": {
+    "current": 5,
+    "next": "https://www.google.com/search?q=skinpen+microneedling+beaverton&oq=skinpen+microneedling+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=50&sourceid=chrome&ie=UTF-8",
+    "previous": "https://www.google.com/search?q=skinpen+microneedling+beaverton&oq=skinpen+microneedling+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=30&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "3": "https://www.google.com/search?q=skinpen+microneedling+beaverton&oq=skinpen+microneedling+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=20&sourceid=chrome&ie=UTF-8",
+      "4": "https://www.google.com/search?q=skinpen+microneedling+beaverton&oq=skinpen+microneedling+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=30&sourceid=chrome&ie=UTF-8",
+      "6": "https://www.google.com/search?q=skinpen+microneedling+beaverton&oq=skinpen+microneedling+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=50&sourceid=chrome&ie=UTF-8",
+      "7": "https://www.google.com/search?q=skinpen+microneedling+beaverton&oq=skinpen+microneedling+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=60&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 5,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+beaverton&start=30",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+beaverton&start=30",
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+beaverton&start=50",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+beaverton&start=50",
+    "other_pages": {
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+beaverton&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+beaverton&start=30",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+beaverton&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=skinpen+microneedling+beaverton&start=60"
+    }
+  }
+}

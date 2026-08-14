@@ -1,0 +1,386 @@
+{
+  "search_metadata": {
+    "id": "6a7e5c730676dc1d4ee00bed",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/fdZ0AEWkBEMOSljYKId9qg/6a7e5c730676dc1d4ee00bed.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/fdZ0AEWkBEMOSljYKId9qg/6a7e5c730676dc1d4ee00bed.json_with_pixel_position",
+    "created_at": "2026-08-14 00:08:19 UTC",
+    "processed_at": "2026-08-14 00:08:19 UTC",
+    "google_url": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/fdZ0AEWkBEMOSljYKId9qg/6a7e5c730676dc1d4ee00bed.html",
+    "total_time_taken": 4.85
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "medical weight loss beaverton",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 40,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "medical weight loss beaverton",
+    "total_results": 107,
+    "page_number": 5,
+    "time_taken_displayed": 0.27,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Medical Weight Loss - Medical Institution 128",
+      "link": "https://www.swfamilyphysicians.com/services/medical-weight-loss",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.swfamilyphysicians.com/services/medical-weight-loss&ved=2ahUKEwi99srz6Z6WAxW1cPEDHSNtLgQ4KBAWegQIFBAB",
+      "displayed_link": "https://www.swfamilyphysicians.com › services › medic...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAJFBMVEVHcEw7c707c747crw6crs9dsM7crw6cbk8dL87crw7crw7c775JpBmAAAADHRSTlMAUzuQ5Aqs_xl1ySb0BaHqAAABKElEQVR4AU2Qg25sARQAZ61nG7VtG2Ft213Wtu2oVlD742rcCY7JM6J_CJGEIURW2oGQmWWEfNIiZE0rE3SabVxWTACgMetAYdQti0IAlD85iJNs6fM0eUDyFWDD_OaE2P9OO_95dSjmTMtZIyrfhPcHH-yX_6l1KHRIP5wPp2UeupzIDdTrOcX2YMHne6WIdbwb-JiwOePhHpv_nS2Nn5aZXfl3W9vN95WyUnG9iWKpenJq0c_WnyJVfQPLGeqysvKls2HWRdF6QhQlISHhXklilpjXEifrjetIjrMVy3axboADy-HhczbESgP9zXBw8N_sA-_E6FA0wECXvb0ZnIi1SCOBNAD-SW7NDUC5D4jj1Ma46WWAh3s1_2ECQPONTuGPNWb7PHADneBMfdiLZQYAAAAASUVORK5CYII.png",
+      "snippet": "With Oregon Medical Weight Loss, our patients lose an average of 6% of their weight, achieving many health improvements. Concrete results are evident for people ...",
+      "snippet_highlighted_words": [
+        "our patients lose an average of 6% of their weight"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "With Oregon Medical Weight Loss, our patients lose an average of 6% of their weight, achieving many health improvements. Concrete results are evident for people ...",
+          "source_info_link": "https://www.swfamilyphysicians.com/services/medical-weight-loss",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAJFBMVEVHcEw7c707c747crw6crs9dsM7crw6cbk8dL87crw7crw7c775JpBmAAAADHRSTlMAUzuQ5Aqs_xl1ySb0BaHqAAABKElEQVR4AU2Qg25sARQAZ61nG7VtG2Ft213Wtu2oVlD742rcCY7JM6J_CJGEIURW2oGQmWWEfNIiZE0rE3SabVxWTACgMetAYdQti0IAlD85iJNs6fM0eUDyFWDD_OaE2P9OO_95dSjmTMtZIyrfhPcHH-yX_6l1KHRIP5wPp2UeupzIDdTrOcX2YMHne6WIdbwb-JiwOePhHpv_nS2Nn5aZXfl3W9vN95WyUnG9iWKpenJq0c_WnyJVfQPLGeqysvKls2HWRdF6QhQlISHhXklilpjXEifrjetIjrMVy3axboADy-HhczbESgP9zXBw8N_sA-_E6FA0wECXvb0ZnIi1SCOBNAD-SW7NDUC5D4jj1Ma46WWAh3s1_2ECQPONTuGPNWb7PHADneBMfdiLZQYAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.swfamilyphysicians.com/services/medical-weight-loss&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.swfamilyphysicians.com%2Fservices%2Fmedical-weight-loss",
+      "source": "Southwest Family Physicians",
+      "read_more_link": "https://www.swfamilyphysicians.com/services/medical-weight-loss#:~:text=With%20Oregon%20Medical%20Weight%20Loss%2C,with%20metabolic%20syndrome%2C%20for%20example."
+    },
+    {
+      "position": 2,
+      "title": "Transform Weight Loss: Home",
+      "link": "https://www.transformweightloss.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.transformweightloss.com/&ved=2ahUKEwi99srz6Z6WAxW1cPEDHSNtLgQ4KBAWegQIFRAB",
+      "displayed_link": "https://www.transformweightloss.com",
+      "snippet": "Being overweight can be a symptom of metabolic disease that requires medical treatment. Dr. Billing is a pioneer in bariatric procedures with 20 years of ...",
+      "snippet_highlighted_words": [
+        "medical"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Being overweight can be a symptom of metabolic disease that requires medical treatment. Dr. Billing is a pioneer in bariatric procedures with 20 years of ...",
+          "source_info_link": "https://www.transformweightloss.com/"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.transformweightloss.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.transformweightloss.com%2F",
+      "source": "Transform Weight Loss",
+      "read_more_link": "https://www.transformweightloss.com/#:~:text=Being%20overweight%20can%20be%20a,recognized%20both%20nationally%20and%20internationally."
+    },
+    {
+      "position": 3,
+      "title": "Elevation Medical Weight Loss — Pittsburgh, Cranberry ...",
+      "link": "https://elevationweightloss.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://elevationweightloss.com/&ved=2ahUKEwi99srz6Z6WAxW1cPEDHSNtLgQ4KBAWegQIIBAB",
+      "displayed_link": "https://elevationweightloss.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAJCAMAAABkB944AAAAV1BMVEVHcEwrjkstlk4tlk0wdE0umU4nlU0smE4sl00slE0rmU0rlk0llk4rl00smE0shEksmE4smE0sl04slk0rmE0rmk4rmE6dujzByjKItUEsmU4rm04rnE5Nya93AAAAHXRSTlMAFB81A0RUp4p7k1yBZ7ILoLuYbHPXw0-02Mzp_R6oAaUAAACpSURBVHgBVUpFgsMwDBwzq-a2Sv__znVuG-EQ7hISz1JPqo39T43BgzsfjBUuppxtyZFetb06DhCDugdSncuYmOd-f77vDHRl4BCBOuUBUAPC2Kkg8P2AoNxRHBpUPoEKwHgDj-IlDCC9VZjSQPgBpW9JELfmmPu1-WJulXc7bO2rrspNIdFwmxoRB_pdo_lN1Gn_aLUdmCJQwixlzjP3u_-Yp8ZhYw79B0CgCtuLHHexAAAAAElFTkSuQmCC.png",
+      "snippet": "Provider-supervised medical weight loss across Western PA and West Virginia. 16+ clinics. Phentermine, semaglutide, B-vitamins, sermorelin, testosterone, ...",
+      "snippet_highlighted_words": [
+        "medical weight loss"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Provider-supervised medical weight loss across Western PA and West Virginia. 16+ clinics. Phentermine, semaglutide, B-vitamins, sermorelin, testosterone, ...",
+          "source_info_link": "https://elevationweightloss.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAJCAMAAABkB944AAAAV1BMVEVHcEwrjkstlk4tlk0wdE0umU4nlU0smE4sl00slE0rmU0rlk0llk4rl00smE0shEksmE4smE0sl04slk0rmE0rmk4rmE6dujzByjKItUEsmU4rm04rnE5Nya93AAAAHXRSTlMAFB81A0RUp4p7k1yBZ7ILoLuYbHPXw0-02Mzp_R6oAaUAAACpSURBVHgBVUpFgsMwDBwzq-a2Sv__znVuG-EQ7hISz1JPqo39T43BgzsfjBUuppxtyZFetb06DhCDugdSncuYmOd-f77vDHRl4BCBOuUBUAPC2Kkg8P2AoNxRHBpUPoEKwHgDj-IlDCC9VZjSQPgBpW9JELfmmPu1-WJulXc7bO2rrspNIdFwmxoRB_pdo_lN1Gn_aLUdmCJQwixlzjP3u_-Yp8ZhYw79B0CgCtuLHHexAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://elevationweightloss.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Felevationweightloss.com%2F",
+      "source": "Elevation Medical Weight Loss"
+    },
+    {
+      "position": 4,
+      "title": "Providence's whole-person approach to medical weight ...",
+      "link": "https://www.kptv.com/2026/07/23/providences-whole-person-approach-medical-weight-management/",
+      "displayed_link": "https://www.kptv.com · Jul 23, 2026",
+      "thumbnail": "https://serpapi.com/searches/6a7e5c730676dc1d4ee00bed/images/TGe2P4hx1TH_9ud0u9mCU-GM_q3_yvHRXg2h47KPKNw.jpeg",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAkFBMVEULOIkALIUSPImSnr8NOokANYglSZH___-BkbYAKYMAM4cAH4Cut8_x9Ph1hrBccKPR2ORVbKMAI4EAFHw2U5SfqsdHXpp8jbSlsswAL4X3-fzY3ujn7PNRaaEAJoJmf69kdqe6xNhxhLCzvdIACXsAGH1JX5rGzd309_ogQ40nR4-Yp8cAAHiKmr45UZK7wtaN8CW8AAABJklEQVR4AaXQVWKEMBRAUezh7gnu2nb_u2sYHD7n4Fw01Jfol7Mx7Au3N-CFFwbOKEqyomo6b5iWbYqO-oiu6_l2wMgh4sEX8C0qahTaECepKNKS-Yi0ImU0iXReSJz2iGnJVgpEiR34dCreY1CbgpA3btoGNes70S2GRkS-v9K9WC9xl3vXqPVYI3qMNYzJpo_3KMvyMK6Gg7w2SJKkHVMAQLSb7FqOXiLCgoC1ClHgRlg4aAFaoh5p5MAHeooOy5nPW1Hjkd1WpmRJaVbzcmagFhLZxb5MoaH8WYkdicw1olwTLjrpGtOCbNRNmKMlgVIv8bdpSIzTeVU7CpDIF9UydF2R_ZFrikNH3gmusJlIPK1fy1nJh_XrJlcWt47tCkC-ob7wD7O1JYM8L9E4AAAAAElFTkSuQmCC.png",
+      "snippet": "FOX 12's Stephanie Kralevich talks with Kimi Fey Powers from Providence's Center for Weight Management about the center's comprehensive ...",
+      "duration": "2:31",
+      "about_this_result": {
+        "source": {
+          "description": "FOX 12's Stephanie Kralevich talks with Kimi Fey Powers from Providence's Center for Weight Management about the center's comprehensive ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAkFBMVEULOIkALIUSPImSnr8NOokANYglSZH___-BkbYAKYMAM4cAH4Cut8_x9Ph1hrBccKPR2ORVbKMAI4EAFHw2U5SfqsdHXpp8jbSlsswAL4X3-fzY3ujn7PNRaaEAJoJmf69kdqe6xNhxhLCzvdIACXsAGH1JX5rGzd309_ogQ40nR4-Yp8cAAHiKmr45UZK7wtaN8CW8AAABJklEQVR4AaXQVWKEMBRAUezh7gnu2nb_u2sYHD7n4Fw01Jfol7Mx7Au3N-CFFwbOKEqyomo6b5iWbYqO-oiu6_l2wMgh4sEX8C0qahTaECepKNKS-Yi0ImU0iXReSJz2iGnJVgpEiR34dCreY1CbgpA3btoGNes70S2GRkS-v9K9WC9xl3vXqPVYI3qMNYzJpo_3KMvyMK6Gg7w2SJKkHVMAQLSb7FqOXiLCgoC1ClHgRlg4aAFaoh5p5MAHeooOy5nPW1Hjkd1WpmRJaVbzcmagFhLZxb5MoaH8WYkdicw1olwTLjrpGtOCbNRNmKMlgVIv8bdpSIzTeVU7CpDIF9UydF2R_ZFrikNH3gmusJlIPK1fy1nJh_XrJlcWt47tCkC-ob7wD7O1JYM8L9E4AAAAAElFTkSuQmCC.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.kptv.com/2026/07/23/providences-whole-person-approach-medical-weight-management/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.kptv.com%2F2026%2F07%2F23%2Fprovidences-whole-person-approach-medical-weight-management%2F",
+      "source": "KPTV · FOX 12 Staff"
+    },
+    {
+      "position": 5,
+      "title": "METABOLIC RESEARCH CENTER - Beaverton, OR",
+      "link": "https://www.yelp.com/biz/metabolic-research-center-beaverton",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.yelp.com/biz/metabolic-research-center-beaverton&ved=2ahUKEwi99srz6Z6WAxW1cPEDHSNtLgQ4KBAWegQIHhAB",
+      "displayed_link": "https://www.yelp.com › ... › Weight Loss Centers",
+      "favicon": "https://serpapi.com/searches/6a7e5c730676dc1d4ee00bed/images/TGe2P4hx1TH_9ud0u9mCUxu4q1f62rFz_rLERslkV0M.png",
+      "snippet": "People who viewed Metabolic Research Center also viewed. Photo of Oregon Medical Weight Loss. Oregon Medical Weight Loss.",
+      "snippet_highlighted_words": [
+        "Medical Weight Loss",
+        "Medical Weight Loss"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "People who viewed Metabolic Research Center also viewed. Photo of Oregon Medical Weight Loss. Oregon Medical Weight Loss.",
+          "source_info_link": "https://www.yelp.com/biz/metabolic-research-center-beaverton",
+          "icon": "https://serpapi.com/searches/6a7e5c730676dc1d4ee00bed/images/TGe2P4hx1TH_9ud0u9mCU0BaYGCv0aoFWew7xQACFZSNSce2ydnFZqQDYQXTtAiT.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.yelp.com/biz/metabolic-research-center-beaverton&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.yelp.com%2Fbiz%2Fmetabolic-research-center-beaverton",
+      "source": "Yelp",
+      "read_more_link": "https://www.yelp.com/biz/metabolic-research-center-beaverton#:~:text=People%20who%20viewed%20Metabolic%20Research,Oregon%20Medical%20Weight%20Loss"
+    },
+    {
+      "position": 6,
+      "title": "Holistic Health Clinic Beaverton",
+      "link": "https://www.facebook.com/hhcbeaverton/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.facebook.com/hhcbeaverton/&ved=2ahUKEwi99srz6Z6WAxW1cPEDHSNtLgQ4KBAWegQIJhAB",
+      "displayed_link": "60+ followers",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwHZv8HaP8IZ_8IZ_8IZv8IaP8IZ_8HZv8Haf8IZ_8IaP8IZ_8AXv8AV_8AYv-SqP_P1__m6__e5f9wlP____-tvP9jiv82c_8IZ_8Iaf-fsf________8AW_-wrobhAAAAH3RSTlMAM4bC6v1h7v8Z3UL_______7_________wRiFwenBhp_Z0gAAAOhJREFUeAFtk0UWwzAMBWWHFHOZe_9bBn9Nr7Mdg5AiQjZt17WNFFTTDxwZ-kKNigvUmJw2XGF0dByx1jlnPTPDjiYqDofj8XQ4L9bsL6vozpedq13_3eJk4G-XXPIac8zBHUs5EIl48Q4Tws3ziiAZ5f7j3Vq7O5b0iOGE1Z0cRxpqS3mwSbbU4VHndukW8GwHiQ_BzUO2KceIw7MIqJBHyIZk_WwKSv6KcD_frlsqt_P5joBELJ-3iNZD8YDC_82zz1pWS5U1u5bmmY1JLdMQmVoaOIxmIdVYDXWUxVAD8Xp_FvnN1mEG0f0e5ixC4ikAAAAASUVORK5CYII.png",
+      "snippet": "We are an inter-disciplinary team of Chiropractic Physicians, Naturopathic Physician, Acupuncturists and Massage Therapists facilitating healing.",
+      "about_this_result": {
+        "source": {
+          "description": "We are an inter-disciplinary team of Chiropractic Physicians, Naturopathic Physician, Acupuncturists and Massage Therapists facilitating healing.",
+          "source_info_link": "https://www.facebook.com/hhcbeaverton/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwHZv8HaP8IZ_8IZ_8IZv8IaP8IZ_8HZv8Haf8IZ_8IaP8IZ_8AXv8AV_8AYv-SqP_P1__m6__e5f9wlP____-tvP9jiv82c_8IZ_8Iaf-fsf________8AW_-wrobhAAAAH3RSTlMAM4bC6v1h7v8Z3UL_______7_________wRiFwenBhp_Z0gAAAOhJREFUeAFtk0UWwzAMBWWHFHOZe_9bBn9Nr7Mdg5AiQjZt17WNFFTTDxwZ-kKNigvUmJw2XGF0dByx1jlnPTPDjiYqDofj8XQ4L9bsL6vozpedq13_3eJk4G-XXPIac8zBHUs5EIl48Q4Tws3ziiAZ5f7j3Vq7O5b0iOGE1Z0cRxpqS3mwSbbU4VHndukW8GwHiQ_BzUO2KceIw7MIqJBHyIZk_WwKSv6KcD_frlsqt_P5joBELJ-3iNZD8YDC_82zz1pWS5U1u5bmmY1JLdMQmVoaOIxmIdVYDXWUxVAD8Xp_FvnN1mEG0f0e5ixC4ikAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.facebook.com/hhcbeaverton/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.facebook.com%2Fhhcbeaverton%2F",
+      "source": "Facebook · Holistic Health Clinic Beaverton",
+      "read_more_link": "https://www.facebook.com/hhcbeaverton/#:~:text=We%20are%20an%20inter%2Ddisciplinary%20team,and%20Massage%20Therapists%20facilitating%20healing."
+    },
+    {
+      "position": 7,
+      "title": "Active Pain Relief & GLP-1 Medical Weight Loss | Beaverton, OR",
+      "link": "https://vantageregistry.com/clinic/active-pain-relief-and-glp-1-medical-weight-loss-beaverton-or",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://vantageregistry.com/clinic/active-pain-relief-and-glp-1-medical-weight-loss-beaverton-or&ved=2ahUKEwi99srz6Z6WAxW1cPEDHSNtLgQ4KBAWegQIHxAB",
+      "displayed_link": "https://vantageregistry.com › Directory",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAtFBMVEX____05ufNh4yvJjH9-Pj79fbJgITu2Nrrz9HnycvQkJTYpanFc3jSl5u-XWPlvsBzfYUAAAAAABcAAAxGT1zMztHgy6e_kzfDlDDBkCTMrnbSr3DOqWTn1bm_wsUAABLW19nx5tXElTX69vAcKTsAACJmbHX59e3GmD7dxJqjpqsAABy8tKbEljfu4s6zN0BRRjLHmkPMpFmgAAAIHDGFeWXZvItYYG01Pkyws7fh5Onu2riFxD7lAAAAw0lEQVR4AWIYeMCIR46JmQWrOCsbUBc7B5DFyYUpywYzkpObSm5k5eFEE-HmRbABXI7DAQRBAAT7bGNt284_rjOnvs31hhDnfXzZ7vaH4wlnimZYjuYF_CFKexmAotIaBJohVN0wn6IFjbadrzAB4HqHEeAHN1GhmRCT97UINw6eC8SJqihpKmCU3dQvWyOHWNh2yQRnkMgHSa7CgNacgFFAUhvH7eMQb6saCJr9rn2_TUGyq7s0SdIQQmAnwnUMQw0AAJ1HEW8a_s0uAAAAAElFTkSuQmCC.png",
+      "snippet": "Active Pain Relief & GLP-1 Medical Weight Loss is a weight loss & glp-1 clinics serving clients in Beaverton, OR.",
+      "snippet_highlighted_words": [
+        "Medical Weight Loss",
+        "weight loss",
+        "Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Active Pain Relief & GLP-1 Medical Weight Loss is a weight loss & glp-1 clinics serving clients in Beaverton, OR.",
+          "source_info_link": "https://vantageregistry.com/clinic/active-pain-relief-and-glp-1-medical-weight-loss-beaverton-or",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAtFBMVEX____05ufNh4yvJjH9-Pj79fbJgITu2Nrrz9HnycvQkJTYpanFc3jSl5u-XWPlvsBzfYUAAAAAABcAAAxGT1zMztHgy6e_kzfDlDDBkCTMrnbSr3DOqWTn1bm_wsUAABLW19nx5tXElTX69vAcKTsAACJmbHX59e3GmD7dxJqjpqsAABy8tKbEljfu4s6zN0BRRjLHmkPMpFmgAAAIHDGFeWXZvItYYG01Pkyws7fh5Onu2riFxD7lAAAAw0lEQVR4AWIYeMCIR46JmQWrOCsbUBc7B5DFyYUpywYzkpObSm5k5eFEE-HmRbABXI7DAQRBAAT7bGNt284_rjOnvs31hhDnfXzZ7vaH4wlnimZYjuYF_CFKexmAotIaBJohVN0wn6IFjbadrzAB4HqHEeAHN1GhmRCT97UINw6eC8SJqihpKmCU3dQvWyOHWNh2yQRnkMgHSa7CgNacgFFAUhvH7eMQb6saCJr9rn2_TUGyq7s0SdIQQmAnwnUMQw0AAJ1HEW8a_s0uAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://vantageregistry.com/clinic/active-pain-relief-and-glp-1-medical-weight-loss-beaverton-or&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fvantageregistry.com%2Fclinic%2Factive-pain-relief-and-glp-1-medical-weight-loss-beaverton-or",
+      "source": "vantageregistry.com"
+    },
+    {
+      "position": 8,
+      "title": "True Potential Chiropractic: Chiropractic Beaverton | Award ...",
+      "link": "https://tpcportland.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://tpcportland.com/&ved=2ahUKEwi99srz6Z6WAxW1cPEDHSNtLgQ4KBAWegQIIRAB",
+      "displayed_link": "https://tpcportland.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAJFBMVEW32XZHcEy11nW11nW11nW11nW11nW11nW11nW11nW11nW11nXaxnyDAAAAC3RSTlMCANZYfZI-t_EOKHQ_JQoAAABwSURBVCiRzZFJEsAgCAQZd-X__42VxChoPNvXrgGKIToYPCwNBVexZfJAiPySHEG6T93YwSInlrhuYVjTs3ZynPAf7FEsHPsW3UnoW8VYv5C5ybxZSQjamfFFykbxe9Cw14SpFrLeVKIrq0qxafsQLg7WCtTQeOHlAAAAAElFTkSuQmCC.png",
+      "snippet": "Welcome to True Potential Chiropractic, one of the state's leading referral-based healthcare facilities and “Best of Beaverton” winner. Our award-winning ...",
+      "snippet_highlighted_words": [
+        "healthcare",
+        "Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Welcome to True Potential Chiropractic, one of the state's leading referral-based healthcare facilities and “Best of Beaverton” winner. Our award-winning ...",
+          "source_info_link": "https://tpcportland.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAJFBMVEW32XZHcEy11nW11nW11nW11nW11nW11nW11nW11nW11nW11nXaxnyDAAAAC3RSTlMCANZYfZI-t_EOKHQ_JQoAAABwSURBVCiRzZFJEsAgCAQZd-X__42VxChoPNvXrgGKIToYPCwNBVexZfJAiPySHEG6T93YwSInlrhuYVjTs3ZynPAf7FEsHPsW3UnoW8VYv5C5ybxZSQjamfFFykbxe9Cw14SpFrLeVKIrq0qxafsQLg7WCtTQeOHlAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://tpcportland.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ftpcportland.com%2F",
+      "source": "tpcportland.com",
+      "read_more_link": "https://tpcportland.com/#:~:text=Welcome%20to%20True%20Potential%20Chiropractic%2C,of%20Beaverton%E2%80%9D%20winner.%20Our%20award%2Dwinning"
+    },
+    {
+      "position": 9,
+      "title": "Oregon Medical Weight Loss",
+      "link": "https://www.mapquest.com/us/oregon/oregon-medical-weight-loss-345736102",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.mapquest.com/us/oregon/oregon-medical-weight-loss-345736102&ved=2ahUKEwi99srz6Z6WAxW1cPEDHSNtLgQ4KBAWegQIHRAB",
+      "displayed_link": "https://www.mapquest.com › ... › Portland › 97008",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAMFBMVEVHcEw_t2BAt2BAt2A_t2A_t2A_t2A_t2D___81tVlXwHP0-_Z-zZKP0qCt3rnZ8N9tpnraAAAAB3RSTlMAzBILbdbiJwbOygAAAL9JREFUKJF9k0kWhCAMRBnNwHT_2zYICChNLfkvlViJQgwZCSCN2EllVCTVf7aj2sIjq1_sgknXQofn11m_WKZ640lMtDirMQsFl7hSq9Z-RBQR0dPoKx_kvQ8u09j65sx63f1eFWut6YXkEV3WDUMzFt00oWPmgKMpQIfsylsZKEFn0GypQuAUpyT6QA0C0YCmfUqvXCJ8QvjCGn6NLzlemFVz8LwUjpXeK1uYnNZ9Wvb5TM4Hdj7N81GLze_wA989DvysJNO8AAAAAElFTkSuQmCC.png",
+      "snippet": "Oregon Medical Weight Loss in Portland, OR provides a comprehensive approach to weight management. By combining evidence-based obesity medicine, ...",
+      "snippet_highlighted_words": [
+        "Medical Weight Loss"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Oregon Medical Weight Loss in Portland, OR provides a comprehensive approach to weight management. By combining evidence-based obesity medicine, ...",
+          "source_info_link": "https://www.mapquest.com/us/oregon/oregon-medical-weight-loss-345736102",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAMFBMVEVHcEw_t2BAt2BAt2A_t2A_t2A_t2A_t2D___81tVlXwHP0-_Z-zZKP0qCt3rnZ8N9tpnraAAAAB3RSTlMAzBILbdbiJwbOygAAAL9JREFUKJF9k0kWhCAMRBnNwHT_2zYICChNLfkvlViJQgwZCSCN2EllVCTVf7aj2sIjq1_sgknXQofn11m_WKZ640lMtDirMQsFl7hSq9Z-RBQR0dPoKx_kvQ8u09j65sx63f1eFWut6YXkEV3WDUMzFt00oWPmgKMpQIfsylsZKEFn0GypQuAUpyT6QA0C0YCmfUqvXCJ8QvjCGn6NLzlemFVz8LwUjpXeK1uYnNZ9Wvb5TM4Hdj7N81GLze_wA989DvysJNO8AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.mapquest.com/us/oregon/oregon-medical-weight-loss-345736102&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.mapquest.com%2Fus%2Foregon%2Foregon-medical-weight-loss-345736102",
+      "source": "MapQuest",
+      "read_more_link": "https://www.mapquest.com/us/oregon/oregon-medical-weight-loss-345736102#:~:text=Oregon%20Medical%20Weight%20Loss%20in,to%20improve%20their%20health%20conditions."
+    },
+    {
+      "position": 10,
+      "title": "Laser Fat Reduction in Beaverton, OR",
+      "link": "https://bodybalanceportland.com/services/laser-fat-reduction/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://bodybalanceportland.com/services/laser-fat-reduction/&ved=2ahUKEwi99srz6Z6WAxW1cPEDHSNtLgQ4KBAWegQIIhAB",
+      "displayed_link": "https://bodybalanceportland.com › services › laser-fat-r...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEX____7-_vz8_OsrKwAAACPj48iIiIdHR2Wlpa9vb2bm5tLS0sJCQlAQECkpKQUFBRlZWWxsbFbXFvc3NzLy8vGxsatra3V1dW2t7bn5-d_f386OTlFRUV1dXVvb29XV1ceLD1wAAAAf0lEQVR4Ad3ORQKDQBAEwHV3icv_XxkPDneo42iDrYIIzMKE0NkmI4QvbYqZw5J8iOmu0oZYNd1z5M0bZkMcL3Lyl7r1XKqMO5Feba16kfaB9B1GKTv2oOuIT2f2_ugvV1cRhJ0eJSPmJn_NeB93uescLtEphXGMspZ9PoIVegIAnQXFz-Kc9gAAAABJRU5ErkJggg.png",
+      "snippet": "Experience safe, non-invasive Laser Fat Reduction in Beaverton, OR. Reduce stubborn fat with medical laser technology. Book now ... We also find that weight loss ...",
+      "snippet_highlighted_words": [
+        "Beaverton",
+        "medical",
+        "weight loss"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Experience safe, non-invasive Laser Fat Reduction in Beaverton, OR. Reduce stubborn fat with medical laser technology. Book now ... We also find that weight loss ...",
+          "source_info_link": "https://bodybalanceportland.com/services/laser-fat-reduction/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEX____7-_vz8_OsrKwAAACPj48iIiIdHR2Wlpa9vb2bm5tLS0sJCQlAQECkpKQUFBRlZWWxsbFbXFvc3NzLy8vGxsatra3V1dW2t7bn5-d_f386OTlFRUV1dXVvb29XV1ceLD1wAAAAf0lEQVR4Ad3ORQKDQBAEwHV3icv_XxkPDneo42iDrYIIzMKE0NkmI4QvbYqZw5J8iOmu0oZYNd1z5M0bZkMcL3Lyl7r1XKqMO5Feba16kfaB9B1GKTv2oOuIT2f2_ugvV1cRhJ0eJSPmJn_NeB93uescLtEphXGMspZ9PoIVegIAnQXFz-Kc9gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://bodybalanceportland.com/services/laser-fat-reduction/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fbodybalanceportland.com%2Fservices%2Flaser-fat-reduction%2F",
+      "source": "Body Balance Rolfing and Massage",
+      "read_more_link": "https://bodybalanceportland.com/services/laser-fat-reduction/#:~:text=We%20also%20find%20that%20weight,with%20faster%20and%20slower%20weeks."
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Medi Weightloss beaverton reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnuKnSfJQzt-a_4HWBUsyS_n6hn4hA:1786666103793&q=Medi+Weightloss+beaverton+reviews&sa=X&ved=2ahUKEwi99srz6Z6WAxW1cPEDHSNtLgQ4KBDVAnoECBwQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medi+Weightloss+beaverton+reviews&start=40"
+    },
+    {
+      "block_position": 1,
+      "query": "Medi weight loss injections",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnuKnSfJQzt-a_4HWBUsyS_n6hn4hA:1786666103793&q=Medi+weight+loss+injections&sa=X&ved=2ahUKEwi99srz6Z6WAxW1cPEDHSNtLgQ4KBDVAnoECDMQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medi+weight+loss+injections&start=40"
+    },
+    {
+      "block_position": 1,
+      "query": "Medical weight loss programs",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnuKnSfJQzt-a_4HWBUsyS_n6hn4hA:1786666103793&q=Medical+weight+loss+programs&sa=X&ved=2ahUKEwi99srz6Z6WAxW1cPEDHSNtLgQ4KBDVAnoECC4QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medical+weight+loss+programs&start=40"
+    },
+    {
+      "block_position": 1,
+      "query": "How much is Medi weight loss program",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnuKnSfJQzt-a_4HWBUsyS_n6hn4hA:1786666103793&q=How+much+is+Medi+weight+loss+program&sa=X&ved=2ahUKEwi99srz6Z6WAxW1cPEDHSNtLgQ4KBDVAnoECCoQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=How+much+is+Medi+weight+loss+program&start=40"
+    },
+    {
+      "block_position": 1,
+      "query": "Weight loss clinic tigard",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnuKnSfJQzt-a_4HWBUsyS_n6hn4hA:1786666103793&q=Weight+loss+clinic+tigard&sa=X&ved=2ahUKEwi99srz6Z6WAxW1cPEDHSNtLgQ4KBDVAnoECCcQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Weight+loss+clinic+tigard&start=40"
+    },
+    {
+      "block_position": 1,
+      "query": "Medi savvy weight loss reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnuKnSfJQzt-a_4HWBUsyS_n6hn4hA:1786666103793&q=Medi+savvy+weight+loss+reviews&sa=X&ved=2ahUKEwi99srz6Z6WAxW1cPEDHSNtLgQ4KBDVAnoECCUQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medi+savvy+weight+loss+reviews&start=40"
+    },
+    {
+      "block_position": 1,
+      "query": "Portland weight loss",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnuKnSfJQzt-a_4HWBUsyS_n6hn4hA:1786666103793&q=Portland+weight+loss&sa=X&ved=2ahUKEwi99srz6Z6WAxW1cPEDHSNtLgQ4KBDVAnoECCQQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Portland+weight+loss&start=40"
+    },
+    {
+      "block_position": 1,
+      "query": "Weight loss lake oswego",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnuKnSfJQzt-a_4HWBUsyS_n6hn4hA:1786666103793&q=Weight+loss+lake+oswego&sa=X&ved=2ahUKEwi99srz6Z6WAxW1cPEDHSNtLgQ4KBDVAnoECCMQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Weight+loss+lake+oswego&start=40"
+    }
+  ],
+  "pagination": {
+    "current": 5,
+    "next": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=50&sourceid=chrome&ie=UTF-8",
+    "previous": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=30&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "3": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=20&sourceid=chrome&ie=UTF-8",
+      "4": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=30&sourceid=chrome&ie=UTF-8",
+      "6": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=50&sourceid=chrome&ie=UTF-8",
+      "7": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=60&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 5,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=30",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=30",
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=50",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=50",
+    "other_pages": {
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=30",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=60"
+    }
+  }
+}

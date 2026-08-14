@@ -1,0 +1,95 @@
+{
+  "search_metadata": {
+    "id": "6a7e5a5f10b5cf83e6b8ac31",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/rTMtFUAQtqklfCQUTxwOlA/6a7e5a5f10b5cf83e6b8ac31.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/rTMtFUAQtqklfCQUTxwOlA/6a7e5a5f10b5cf83e6b8ac31.json_with_pixel_position",
+    "created_at": "2026-08-13 23:59:27 UTC",
+    "processed_at": "2026-08-13 23:59:27 UTC",
+    "google_url": "https://www.google.com/search?q=botox+beaverton&oq=botox+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=90&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/rTMtFUAQtqklfCQUTxwOlA/6a7e5a5f10b5cf83e6b8ac31.html",
+    "total_time_taken": 2.73
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "botox beaverton",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 90,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "botox beaverton",
+    "total_results": 83,
+    "page_number": 10,
+    "time_taken_displayed": 0.45,
+    "organic_results_state": "Fully empty"
+  },
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Botox beaverton prices",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsHTCRatnDk_LI9d3A5qWliu4XNzA:1786665569211&q=Botox+beaverton+prices&sa=X&ved=2ahUKEwi-5tb0556WAxVFiCsGHfBFOIM4WhDVAnoECBQQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Botox+beaverton+prices&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Best botox beaverton",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsHTCRatnDk_LI9d3A5qWliu4XNzA:1786665569211&q=Best+botox+beaverton&sa=X&ved=2ahUKEwi-5tb0556WAxVFiCsGHfBFOIM4WhDVAnoECBEQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Best+botox+beaverton&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Botox beaverton cost",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsHTCRatnDk_LI9d3A5qWliu4XNzA:1786665569211&q=Botox+beaverton+cost&sa=X&ved=2ahUKEwi-5tb0556WAxVFiCsGHfBFOIM4WhDVAnoECBIQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Botox+beaverton+cost&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Lip filler Beaverton",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsHTCRatnDk_LI9d3A5qWliu4XNzA:1786665569211&q=Lip+filler+Beaverton&sa=X&ved=2ahUKEwi-5tb0556WAxVFiCsGHfBFOIM4WhDVAnoECBUQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Lip+filler+Beaverton&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Botox near me",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsHTCRatnDk_LI9d3A5qWliu4XNzA:1786665569211&q=Botox+near+me&sa=X&ved=2ahUKEwi-5tb0556WAxVFiCsGHfBFOIM4WhDVAnoECA8QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Botox+near+me&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Renew Aesthetic Clinic beaverton",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsHTCRatnDk_LI9d3A5qWliu4XNzA:1786665569211&q=Renew+Aesthetic+Clinic+beaverton&sa=X&ved=2ahUKEwi-5tb0556WAxVFiCsGHfBFOIM4WhDVAnoECBYQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Renew+Aesthetic+Clinic+beaverton&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Medspa Beaverton",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsHTCRatnDk_LI9d3A5qWliu4XNzA:1786665569211&q=Medspa+Beaverton&sa=X&ved=2ahUKEwi-5tb0556WAxVFiCsGHfBFOIM4WhDVAnoECBAQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medspa+Beaverton&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Services offered by Renew Aesthetic Laser Clinic Nimbus Beaverton",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsHTCRatnDk_LI9d3A5qWliu4XNzA:1786665569211&q=Services+offered+by+Renew+Aesthetic+Laser+Clinic+Nimbus+Beaverton&sa=X&ved=2ahUKEwi-5tb0556WAxVFiCsGHfBFOIM4WhDVAnoECBMQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Services+offered+by+Renew+Aesthetic+Laser+Clinic+Nimbus+Beaverton&start=90"
+    }
+  ],
+  "dmca_messages": {
+    "title": "Notices about Filtered Results",
+    "messages": [
+      {
+        "content": "In order to show you the most relevant results, we have omitted some entries very similar to the 83 already displayed.If you like, you can repeat the search with the omitted results included.",
+        "highlighted_words": [
+          {
+            "link": "https://www.google.com/search?q=botox+beaverton&sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnsHTCRatnDk_LI9d3A5qWliu4XNzA:1786665569211&filter=0",
+            "text": "repeat the search with the omitted results included"
+          }
+        ]
+      }
+    ]
+  }
+}

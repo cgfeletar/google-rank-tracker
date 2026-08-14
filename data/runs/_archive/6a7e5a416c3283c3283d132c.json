@@ -1,0 +1,418 @@
+{
+  "search_metadata": {
+    "id": "6a7e5a416c3283c3283d132c",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/JAvwCU8yuwwFEV2rR3XqWQ/6a7e5a416c3283c3283d132c.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/JAvwCU8yuwwFEV2rR3XqWQ/6a7e5a416c3283c3283d132c.json_with_pixel_position",
+    "created_at": "2026-08-13 23:58:57 UTC",
+    "processed_at": "2026-08-13 23:58:57 UTC",
+    "google_url": "https://www.google.com/search?q=botox+portland&oq=botox+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=80&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/JAvwCU8yuwwFEV2rR3XqWQ/6a7e5a416c3283c3283d132c.html",
+    "total_time_taken": 4.37
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "botox portland",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 80,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "botox portland",
+    "total_results": 90,
+    "page_number": 9,
+    "time_taken_displayed": 0.36,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_images": [
+    {
+      "source": "https://www.aurapdx.com/botox",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTb02zjk54fT0xDFvoIN0dXlx6nN2zFkuBMK-cyWDN6v3CacECezfRp42s&s",
+      "original": "https://static.wixstatic.com/media/80a46a_69b64e8b0a5a43edba0405d68a8543d9~mv2.png/v1/fill/w_320,h_240,fp_0.50_0.50,q_95,enc_avif,quality_auto/80a46a_69b64e8b0a5a43edba0405d68a8543d9~mv2.webp",
+      "title": "Botox Injections in Portland - Anti-Wrinkle | Aura Aesthetics",
+      "source_name": "Aura Aesthetics"
+    },
+    {
+      "source": "https://m.yelp.com/search?find_desc=Botox+And+Fillers&find_loc=Portland%2C+OR",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYBfeZCa1jkV1F6eVgInX5ZtOi7q52MvHhPcpQP3xuSEZGLTInlssLAVE&s",
+      "original": "https://s3-media0.fl.yelpcdn.com/bphoto/hgMH-V_3HU30bQS0OqJkTw/1000s.jpg",
+      "title": "TOP 10 BEST Botox and Fillers in Portland, OR - Updated 2026 ...",
+      "source_name": "Yelp"
+    },
+    {
+      "source": "https://www.drheatherfriedman.com/botox-portland",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQP5FJavElmJYY4FynLvw-WqNAsoLqMWX60_Vd4Fd6C21-PFC5l1xkxRmw&s",
+      "original": "https://images.squarespace-cdn.com/content/v1/6167ccfd67ddf841bd089f8f/ca3d09ef-0e36-4721-bb06-88f3d2d1c89c/botoxformen.jpg",
+      "title": "Botox Portland, OR | Portland Botox Injections — Dr. Heather ...",
+      "source_name": "Dr. Heather Friedman"
+    },
+    {
+      "source": "https://www.rejuvenationsmedispa.com/botox",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq3K3jFM9iruul6fQ4PE9_km1T5QmpX6hhM2NH0EcgnGpWqZPHjqeI_AQ&s",
+      "original": "https://images.squarespace-cdn.com/content/v1/63642c9b83e5a7329c53abd4/05c250a9-d8b9-4c3a-8e2a-cd1d6617d197/Botox+Cosmetic.jpeg",
+      "title": "BOTOX Portland Maine | Book Now — Rejuvenations Medi Spa",
+      "source_name": "Rejuvenations Medi Spa"
+    },
+    {
+      "source": "https://www.waldorfcenter.com/non-surgical/injectables/botox-portland/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW4GkuFIvEOJ-qcgxBMcaM4WjVrTbRn-LeH-ayR5wW7pxFfGucS7F2TBA&s",
+      "original": "https://www.waldorfcenter.com/wp-content/uploads/2022/09/WDF3-injectables-AdobeStock_448960782-uai-750x937.jpg",
+      "title": "BOTOX | Portland, Oregon | The Waldorf Center",
+      "source_name": "The Waldorf Center for Plastic Surgery"
+    },
+    {
+      "source": "https://tattooremovalportlandor.com/botox-portland/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkbc7RxFLaESL0uRWyMJdqOqqeR05tlDS7wUJc5Thf0BhvG5R4V9nrTJM&s",
+      "original": "https://tattooremovalportlandor.com/wp-content/uploads/2025/04/Dr.Andrew-Von-Plitt-Mole-removal-specialist-819x1024.jpg",
+      "title": "Botox Alternatives in Portland for Crows Feet, Masseter & Cost",
+      "source_name": "Cascade Medical Spa & Tattoo Removal Center"
+    },
+    {
+      "source": "https://www.waldorfcenter.com/non-surgical/injectables/botox-portland/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_O-hwGWz3WuR4Z4Sv17vDTDXLLNPoztBV6GGK2luPR8RL7CNvcyNBIbs&s",
+      "original": "https://www.waldorfcenter.com/images/graphicbgmob.jpg",
+      "title": "BOTOX | Portland, Oregon | The Waldorf Center",
+      "source_name": "The Waldorf Center for Plastic Surgery"
+    },
+    {
+      "source": "https://www.thriveportland.com/botox-injections-portland-or/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqOdqE5RPTQPIIAULXUfL3B5V3yAG9b67RmgH9aZqWKPCIeKHgKvrzWNY&s",
+      "original": "https://www.thriveportland.com/wp-content/uploads/2024/12/botox-injections-portland-or.jpg",
+      "title": "Botox Injections in Portland, OR - Fine Lines & Wrinkles ...",
+      "source_name": "Thrive Aesthetic & Wellness Portland, OR"
+    },
+    {
+      "source": "https://www.drheatherfriedman.com/botox-portland",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUHYk3D94CmtrQaGoLsU9bD6yxcxBau3sJXRp-7ZjQ-BpoZiNMtVhdEmM&s",
+      "original": "https://images.squarespace-cdn.com/content/v1/6167ccfd67ddf841bd089f8f/1652491314844-DVCCLY0BAX6TM2QMJ1P7/botoxdoctornearmebotoxportland.jpg",
+      "title": "Botox Portland, OR | Portland Botox Injections — Dr. Heather ...",
+      "source_name": "Dr. Heather Friedman"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "BOTOX | Portland, OR",
+      "link": "https://www.aurapdx.com/treatment/botox",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.aurapdx.com/treatment/botox&ved=2ahUKEwiI1cPm556WAxVHUWwGHYvtCvs4UBAWegQIFRAB",
+      "displayed_link": "https://www.aurapdx.com › treatment › botox",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA3ElEQVR4AWL4jwcMM8kHmwF00CEMAjEMBdB5L9B4j8JLJF7hvbjgkPMKe-IU8tzU1JKJJZU1VZfMLJmp-GwHCUDAVPzXbG0BnVohT9fk557L-MRhLRegJjYKewRgja6Y1LgHgjqGDcC6va3oW-8LWcfYs3HfUVIms6yoDeVogSXk1tbQCS8Hi9sOCMpGq4nwLTsNMLmPdb1UTHZmxLMgDNyzaSife6qGv0co4iqUfmGmMJbKXsonuhhpJnKUUpRE0ckb1lKVuCwZUYtmrt_PNum__h5I7wMTQzgNAQBzx97L4h964QAAAABJRU5ErkJggg.png",
+      "snippet": "Discover long-lasting wrinkle reduction with Daxxify in Portland, Oregon. Enjoy smoother, youthful-looking skin with results that last up to 6 months or ...",
+      "snippet_highlighted_words": [
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Discover long-lasting wrinkle reduction with Daxxify in Portland, Oregon. Enjoy smoother, youthful-looking skin with results that last up to 6 months or ...",
+          "source_info_link": "https://www.aurapdx.com/treatment/botox",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA3ElEQVR4AWL4jwcMM8kHmwF00CEMAjEMBdB5L9B4j8JLJF7hvbjgkPMKe-IU8tzU1JKJJZU1VZfMLJmp-GwHCUDAVPzXbG0BnVohT9fk557L-MRhLRegJjYKewRgja6Y1LgHgjqGDcC6va3oW-8LWcfYs3HfUVIms6yoDeVogSXk1tbQCS8Hi9sOCMpGq4nwLTsNMLmPdb1UTHZmxLMgDNyzaSife6qGv0co4iqUfmGmMJbKXsonuhhpJnKUUpRE0ckb1lKVuCwZUYtmrt_PNum__h5I7wMTQzgNAQBzx97L4h964QAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.aurapdx.com/treatment/botox&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.aurapdx.com%2Ftreatment%2Fbotox",
+      "source": "Aura Aesthetics"
+    },
+    {
+      "position": 2,
+      "title": "STOP-Watch This Before Getting Lip Filler Portland",
+      "link": "https://www.youtube.com/watch?v=4qJhLLppF0I",
+      "displayed_link": "8.6K+ views · 7 years ago",
+      "thumbnail": "https://serpapi.com/searches/6a7e5a416c3283c3283d132c/images/9qsCm8QSN66UTeGN1bnSHQ5QExMd_xAugbBMqmoAUKE.jpeg",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "... Botox procedures and dermal fillers in Portland Oregon. Plasmasculpt can also be performed with PlasmaBoosters. Get Cheap Filler: https ...",
+      "duration": "2:25",
+      "key_moments": [
+        {
+          "time": "00:16",
+          "title": "LIP FILLER 3 THINGS TO KNOW ADVICE",
+          "link": "https://www.youtube.com/watch?v=4qJhLLppF0I&t=16",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF6Cy39ykoIIAav3Jq4SiQ00dYev5rEwf5Ml7Ass8wkg&s"
+        },
+        {
+          "time": "00:30",
+          "title": "LIP FILLER IS A PROCESS",
+          "link": "https://www.youtube.com/watch?v=4qJhLLppF0I&t=30",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQfAcbbez2KTRqn-gRUFAf0c8iE5tNzi0MNZETu_nP_g&s"
+        },
+        {
+          "time": "01:11",
+          "title": "INTEGRATION",
+          "link": "https://www.youtube.com/watch?v=4qJhLLppF0I&t=71",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHedtYb-MqmWFjkQbsqk7VzuNFxSAQJGI4eUM2RnfErg&s"
+        }
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "... Botox procedures and dermal fillers in Portland Oregon. Plasmasculpt can also be performed with PlasmaBoosters. Get Cheap Filler: https ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.youtube.com/watch?v=4qJhLLppF0I&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D4qJhLLppF0I",
+      "source": "YouTube · Dr. Anil Rajani"
+    },
+    {
+      "position": 3,
+      "title": "Botox Specials & Med Spa Deals Near Portland & Vancouver",
+      "link": "https://cosmetiqmedicine.com/best-med-spa-deals-portland/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://cosmetiqmedicine.com/best-med-spa-deals-portland/&ved=2ahUKEwiI1cPm556WAxVHUWwGHYvtCvs4UBAWegQIHBAB",
+      "displayed_link": "https://cosmetiqmedicine.com › best-med-spa-deals-portl...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAACJ0lEQVR4AZXPA3AcQBQG4K1t27Zt27Zt24rtTGMbZyu2bfsQJ3-v4_Jy38wb7D6S_6nJpovkORQzoo64gKfbuIYrXVqAGWHuZ6QBX2YGA-gX6nxWHBP4cjv5XZjvuykeT3qMF9ieOskx2ULh6c6EQGskYnxuV8fQNVtFTnfTBabrGUKdMeBoTQFFY74t1-rwEYdrZDTNcPdwkiBxv8i1OplL-zoNrE-DIdIdB67GaIi1hoGnNx1srWkINpwIgfZ4CLXHgvlpCKjKXP73syUijy8byE8A-iayDZ4mM79E-WlvxLPDQ_HxzGBQNeaA8mU63p7oj1cnx4FptK4pgfY-LIGp-wDAJPI3GlemPLB7twVWzxaBa7YJfIstsHm1GHT9tc0U82O6RJVqRevrMDEjR2S5oohvMA8OL6bB4-taJEWyq4kqpaWlXcrKy-sKy2Ub7D5uzwphOUNCs4bQaktheWU1vbKyer-qBhOUUVHdjPkSn9eINB0PvuZo0G3v1MgacU75p6mqQR9lNFU3YL677pFihuN7UOzfQGx_orG8pvFNWVnZ_bac4VYla4jxMT4bEGW7BhG2m0CzfcivqWv9rGwwmqiiTOpQI6t35AdY1nkanAbN-goifW74ABhE1KHxYOc6juGqZrHJElCtz-0n6upNuvZx1jzYzLA605ISbLeEqCsl0n-80OFSA9viQH5WuNN4oq5Ips6USK6dRqSYfi87xGYM-Ycfs0dQwlKijpYAAAAASUVORK5CYII.png",
+      "snippet": "Botox from $11/unit · lip filler $499 · XERF skin tightening $1500. Current med spa specials at Cosmetiq Medicine Portland OR & Vancouver WA.",
+      "snippet_highlighted_words": [
+        "Botox",
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Botox from $11/unit · lip filler $499 · XERF skin tightening $1500. Current med spa specials at Cosmetiq Medicine Portland OR & Vancouver WA.",
+          "source_info_link": "https://cosmetiqmedicine.com/best-med-spa-deals-portland/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAACJ0lEQVR4AZXPA3AcQBQG4K1t27Zt27Zt24rtTGMbZyu2bfsQJ3-v4_Jy38wb7D6S_6nJpovkORQzoo64gKfbuIYrXVqAGWHuZ6QBX2YGA-gX6nxWHBP4cjv5XZjvuykeT3qMF9ieOskx2ULh6c6EQGskYnxuV8fQNVtFTnfTBabrGUKdMeBoTQFFY74t1-rwEYdrZDTNcPdwkiBxv8i1OplL-zoNrE-DIdIdB67GaIi1hoGnNx1srWkINpwIgfZ4CLXHgvlpCKjKXP73syUijy8byE8A-iayDZ4mM79E-WlvxLPDQ_HxzGBQNeaA8mU63p7oj1cnx4FptK4pgfY-LIGp-wDAJPI3GlemPLB7twVWzxaBa7YJfIstsHm1GHT9tc0U82O6RJVqRevrMDEjR2S5oohvMA8OL6bB4-taJEWyq4kqpaWlXcrKy-sKy2Ub7D5uzwphOUNCs4bQaktheWU1vbKyer-qBhOUUVHdjPkSn9eINB0PvuZo0G3v1MgacU75p6mqQR9lNFU3YL677pFihuN7UOzfQGx_orG8pvFNWVnZ_bac4VYla4jxMT4bEGW7BhG2m0CzfcivqWv9rGwwmqiiTOpQI6t35AdY1nkanAbN-goifW74ABhE1KHxYOc6juGqZrHJElCtz-0n6upNuvZx1jzYzLA605ISbLeEqCsl0n-80OFSA9viQH5WuNN4oq5Ips6USK6dRqSYfi87xGYM-Ycfs0dQwlKijpYAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://cosmetiqmedicine.com/best-med-spa-deals-portland/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcosmetiqmedicine.com%2Fbest-med-spa-deals-portland%2F",
+      "source": "Cosmetiq Medicine"
+    },
+    {
+      "position": 4,
+      "title": "Botox Injections in Portland, OR - Fine Lines & Wrinkles ...",
+      "link": "https://www.thriveportland.com/botox-injections-portland-or/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.thriveportland.com/botox-injections-portland-or/&ved=2ahUKEwiI1cPm556WAxVHUWwGHYvtCvs4UBAWegQIHxAB",
+      "displayed_link": "https://www.thriveportland.com › Blog",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAqFBMVEX_______3-___y6NrawojYtnPTsG3XuX3hy6H8-fT__v_9_Pnt38b59u7KnTvMnj_LmS348eHv4sz-__vy8OHLmjPXvYL39uzPmjDTtHXv6tnRqVrHljPUrmPZtn7dyZrInjfKn0DNpUvn3cDs5s3o1rzHlR_InSzRplLm1rPRqmLcvorewZPdyqHJpVDLoEjHoDvVwH3l2bfFlR3Rs2zRmT_Hp0zx6Mn_rcQSAAAB50lEQVR4AW2S52KCMBRGv1wHBEhuFGMcoASQ4epu3__Jund7snN-3YEvBEBvxz8MhqPxOAglfhFRnChKNJvxBJMpUhGJTylmyth57BZLrNZZjgFSfLLZqsLrMq1kvdB6DL_DO0TLJpStZztEWrJ_ll1T0but8ryXe9-yR50VtjwgyMcOACjCCymozhvXN8cZKAUAEREIJ3--2Lr182_gwgTJMkBelpcDAgg7yzpAZ01PUlFgsm2smbWCQKpi9p7Tk70wK8LWejNLrLcHkgS6ihPLtkduiw1Jqxchci68qyoA3RzVhWlqcSyMuG7OFQ5NmyvFISAubKCwmlYx4jp2M5Cqaof6InuR3uYKalXHECp1CpjVqxiJt1sA65d8mpsd9WWTJje3NTaNvYpntgcwVwPDRYhbw0sow-0Oa767j64TApQombU4ZWwfgIPlzCXWZ8PIAQKJ8XqELjMhxTIdW3uS7FlL8SJPmvVWcrDCwYVT9PsRdcWFnoAAgEAQwGTZqN68tQl9VnswCq7l6N7eMdXW8n6L4eYqwjvDJnTtBRcHijV7naNrpvTeXSmGR6k583KaVgvmMc4JffarwEuD3TrpA9SdyeEIAl_E_Qz1hTVLmSZT_EIQuTAIgvm1IIFfUCTo_SY-5RNfwys3orQCagAAAABJRU5ErkJggg.png",
+      "date": "Dec 13, 2024",
+      "snippet": "Discover how Botox injections can reduce fine lines and wrinkles. Consult with Dr. Maddox at Thrive Aesthetic and Wellness in Portland, ...",
+      "snippet_highlighted_words": [
+        "Botox",
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Discover how Botox injections can reduce fine lines and wrinkles. Consult with Dr. Maddox at Thrive Aesthetic and Wellness in Portland, ...",
+          "source_info_link": "https://www.thriveportland.com/botox-injections-portland-or/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAqFBMVEX_______3-___y6NrawojYtnPTsG3XuX3hy6H8-fT__v_9_Pnt38b59u7KnTvMnj_LmS348eHv4sz-__vy8OHLmjPXvYL39uzPmjDTtHXv6tnRqVrHljPUrmPZtn7dyZrInjfKn0DNpUvn3cDs5s3o1rzHlR_InSzRplLm1rPRqmLcvorewZPdyqHJpVDLoEjHoDvVwH3l2bfFlR3Rs2zRmT_Hp0zx6Mn_rcQSAAAB50lEQVR4AW2S52KCMBRGv1wHBEhuFGMcoASQ4epu3__Jund7snN-3YEvBEBvxz8MhqPxOAglfhFRnChKNJvxBJMpUhGJTylmyth57BZLrNZZjgFSfLLZqsLrMq1kvdB6DL_DO0TLJpStZztEWrJ_ll1T0but8ryXe9-yR50VtjwgyMcOACjCCymozhvXN8cZKAUAEREIJ3--2Lr182_gwgTJMkBelpcDAgg7yzpAZ01PUlFgsm2smbWCQKpi9p7Tk70wK8LWejNLrLcHkgS6ihPLtkduiw1Jqxchci68qyoA3RzVhWlqcSyMuG7OFQ5NmyvFISAubKCwmlYx4jp2M5Cqaof6InuR3uYKalXHECp1CpjVqxiJt1sA65d8mpsd9WWTJje3NTaNvYpntgcwVwPDRYhbw0sow-0Oa767j64TApQombU4ZWwfgIPlzCXWZ8PIAQKJ8XqELjMhxTIdW3uS7FlL8SJPmvVWcrDCwYVT9PsRdcWFnoAAgEAQwGTZqN68tQl9VnswCq7l6N7eMdXW8n6L4eYqwjvDJnTtBRcHijV7naNrpvTeXSmGR6k583KaVgvmMc4JffarwEuD3TrpA9SdyeEIAl_E_Qz1hTVLmSZT_EIQuTAIgvm1IIFfUCTo_SY-5RNfwys3orQCagAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.thriveportland.com/botox-injections-portland-or/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.thriveportland.com%2Fbotox-injections-portland-or%2F",
+      "source": "Thrive Aesthetic & Wellness"
+    },
+    {
+      "position": 5,
+      "title": "Suspected botulism case linked to possible fake or mishandled ...",
+      "link": "https://www.youtube.com/watch?v=R9bbHepcA4U",
+      "displayed_link": "400+ views · 1 year ago",
+      "thumbnail": "https://serpapi.com/searches/6a7e5a416c3283c3283d132c/images/9qsCm8QSN66UTeGN1bnSHQiYpYdsXZfgGH0GA9yYhRQ.jpeg",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "Suspected botulism case linked to possible fake or mishandled Botox injections in Multnomah Count... @Fox12oregon9 likes408 views1 year ago",
+      "duration": "1:10",
+      "about_this_result": {
+        "source": {
+          "description": "Suspected botulism case linked to possible fake or mishandled Botox injections in Multnomah Count... @Fox12oregon9 likes408 views1 year ago",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.youtube.com/watch?v=R9bbHepcA4U&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DR9bbHepcA4U",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQP5A95pARw0d--W7cG3q-mxuIkJmhqDEv8zA",
+      "source": "YouTube · KPTV FOX 12 Oregon"
+    },
+    {
+      "position": 6,
+      "title": "Botox in Cedar Mill",
+      "link": "https://www.aurapdx.com/services/botox-in-cedar-mill",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.aurapdx.com/services/botox-in-cedar-mill&ved=2ahUKEwiI1cPm556WAxVHUWwGHYvtCvs4UBAWegQIHRAB",
+      "displayed_link": "https://www.aurapdx.com › services › botox-in-cedar-...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA3ElEQVR4AWL4jwcMM8kHmwF00CEMAjEMBdB5L9B4j8JLJF7hvbjgkPMKe-IU8tzU1JKJJZU1VZfMLJmp-GwHCUDAVPzXbG0BnVohT9fk557L-MRhLRegJjYKewRgja6Y1LgHgjqGDcC6va3oW-8LWcfYs3HfUVIms6yoDeVogSXk1tbQCS8Hi9sOCMpGq4nwLTsNMLmPdb1UTHZmxLMgDNyzaSife6qGv0co4iqUfmGmMJbKXsonuhhpJnKUUpRE0ckb1lKVuCwZUYtmrt_PNum__h5I7wMTQzgNAQBzx97L4h964QAAAABJRU5ErkJggg.png",
+      "snippet": "At Aura Aesthetics, we specialize in delivering natural-looking Botox results, offering some of the best care in Portland, Oregon. Price: 15/unit. Member Price: ...",
+      "snippet_highlighted_words": [
+        "Botox",
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "At Aura Aesthetics, we specialize in delivering natural-looking Botox results, offering some of the best care in Portland, Oregon. Price: 15/unit. Member Price: ...",
+          "source_info_link": "https://www.aurapdx.com/services/botox-in-cedar-mill",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA3ElEQVR4AWL4jwcMM8kHmwF00CEMAjEMBdB5L9B4j8JLJF7hvbjgkPMKe-IU8tzU1JKJJZU1VZfMLJmp-GwHCUDAVPzXbG0BnVohT9fk557L-MRhLRegJjYKewRgja6Y1LgHgjqGDcC6va3oW-8LWcfYs3HfUVIms6yoDeVogSXk1tbQCS8Hi9sOCMpGq4nwLTsNMLmPdb1UTHZmxLMgDNyzaSife6qGv0co4iqUfmGmMJbKXsonuhhpJnKUUpRE0ckb1lKVuCwZUYtmrt_PNum__h5I7wMTQzgNAQBzx97L4h964QAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.aurapdx.com/services/botox-in-cedar-mill&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.aurapdx.com%2Fservices%2Fbotox-in-cedar-mill",
+      "source": "Aura Aesthetics",
+      "read_more_link": "https://www.aurapdx.com/services/botox-in-cedar-mill#:~:text=At%20Aura%20Aesthetics%2C%20we%20specialize,Member%20Price%3A%2014%2Funit"
+    },
+    {
+      "position": 7,
+      "title": "8 Best Botox Clinics in Portland [2026 ]",
+      "link": "https://www.theripcityreview.com/best-botox-portland/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.theripcityreview.com/best-botox-portland/&ved=2ahUKEwiI1cPm556WAxVHUWwGHYvtCvs4UBAWegQIGhAB",
+      "displayed_link": "https://www.theripcityreview.com › Recent articles",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAUCAMAAACpgK3LAAAAdVBMVEUDTIwASIoAQIYAPIUAOIMAO4QAPoUARIkASotXfqqnt83S2-by9fj6_P3____n7PK_ytqInr0ZVZHG0d9TeaaPor90krYxZptGb6BggqtIcqJliLBigau2xNfg5--Dnb0ARomVrMdyj7QmXJUyYZeQqsasvdL9gVbeAAABB0lEQVR4AbVOVWLFMAxzuUnKTYPds5MH9z_iPIbvTUHJJPgDFGVVV1XTtF3_K9KXjZBqGKdxXtatKb7HSpDjNI1q2dU8TZPS9We4r48XxVjnhBBeDky27j3WqWkajNZBBx_jqfUT58bqNdZzp4t1OrxV6hAschQbDrYvU-ZfGFkzJdQ7hzoqqPsEsypx1ALyvYCO5vjEmk9nWb4A1XVdQk9X7XM2JucoXMFguQJuQh077rab02fU7nalniWeQ3BPBtN2S4gZDdZMDRIaGUwykBKuB61QH-Fcz_YuEbflig-bHggiC18CHOi57UY-CixN6w-XXQCiogCeSdQXPbxQAl5dTz3Tf8EzcSMY3gd4ByQAAAAASUVORK5CYII.png",
+      "snippet": "8 Best Places to Get Botox in Portland · 1. Aura Aesthetics · 2. DAELA Cosmetic Tattoo · 3. Skin by Lovely Portland · 4. Fresh Faces Rx · 5. Cascade Medical Spa.",
+      "snippet_highlighted_words": [
+        "Botox",
+        "Portland",
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "8 Best Places to Get Botox in Portland · 1. Aura Aesthetics · 2. DAELA Cosmetic Tattoo · 3. Skin by Lovely Portland · 4. Fresh Faces Rx · 5. Cascade Medical Spa.",
+          "source_info_link": "https://www.theripcityreview.com/best-botox-portland/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAUCAMAAACpgK3LAAAAdVBMVEUDTIwASIoAQIYAPIUAOIMAO4QAPoUARIkASotXfqqnt83S2-by9fj6_P3____n7PK_ytqInr0ZVZHG0d9TeaaPor90krYxZptGb6BggqtIcqJliLBigau2xNfg5--Dnb0ARomVrMdyj7QmXJUyYZeQqsasvdL9gVbeAAABB0lEQVR4AbVOVWLFMAxzuUnKTYPds5MH9z_iPIbvTUHJJPgDFGVVV1XTtF3_K9KXjZBqGKdxXtatKb7HSpDjNI1q2dU8TZPS9We4r48XxVjnhBBeDky27j3WqWkajNZBBx_jqfUT58bqNdZzp4t1OrxV6hAschQbDrYvU-ZfGFkzJdQ7hzoqqPsEsypx1ALyvYCO5vjEmk9nWb4A1XVdQk9X7XM2JucoXMFguQJuQh077rab02fU7nalniWeQ3BPBtN2S4gZDdZMDRIaGUwykBKuB61QH-Fcz_YuEbflig-bHggiC18CHOi57UY-CixN6w-XXQCiogCeSdQXPbxQAl5dTz3Tf8EzcSMY3gd4ByQAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.theripcityreview.com/best-botox-portland/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.theripcityreview.com%2Fbest-botox-portland%2F",
+      "source": "Rip City Review",
+      "read_more_link": "https://www.theripcityreview.com/best-botox-portland/#:~:text=8%20Best%20Places%20to%20Get,Botox%20in%20Portland&text=1.%20Aura%20Aesthetics&text=2.%20DAELA%20Cosmetic%20Tattoo&text=3.%20Skin%20by%20Lovely%20Portland&text=4.%20Fresh%20Faces%20Rx&text=5.%20Cascade%20Medical%20Spa"
+    },
+    {
+      "position": 8,
+      "title": "Portland Med Spa Services | Botox Fillers Laser XERF",
+      "link": "https://cosmetiqmedicine.com/treatments/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://cosmetiqmedicine.com/treatments/&ved=2ahUKEwiI1cPm556WAxVHUWwGHYvtCvs4UBAWegQIHhAB",
+      "displayed_link": "https://cosmetiqmedicine.com › treatments",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAACJ0lEQVR4AZXPA3AcQBQG4K1t27Zt27Zt24rtTGMbZyu2bfsQJ3-v4_Jy38wb7D6S_6nJpovkORQzoo64gKfbuIYrXVqAGWHuZ6QBX2YGA-gX6nxWHBP4cjv5XZjvuykeT3qMF9ieOskx2ULh6c6EQGskYnxuV8fQNVtFTnfTBabrGUKdMeBoTQFFY74t1-rwEYdrZDTNcPdwkiBxv8i1OplL-zoNrE-DIdIdB67GaIi1hoGnNx1srWkINpwIgfZ4CLXHgvlpCKjKXP73syUijy8byE8A-iayDZ4mM79E-WlvxLPDQ_HxzGBQNeaA8mU63p7oj1cnx4FptK4pgfY-LIGp-wDAJPI3GlemPLB7twVWzxaBa7YJfIstsHm1GHT9tc0U82O6RJVqRevrMDEjR2S5oohvMA8OL6bB4-taJEWyq4kqpaWlXcrKy-sKy2Ub7D5uzwphOUNCs4bQaktheWU1vbKyer-qBhOUUVHdjPkSn9eINB0PvuZo0G3v1MgacU75p6mqQR9lNFU3YL677pFihuN7UOzfQGx_orG8pvFNWVnZ_bac4VYla4jxMT4bEGW7BhG2m0CzfcivqWv9rGwwmqiiTOpQI6t35AdY1nkanAbN-goifW74ABhE1KHxYOc6juGqZrHJElCtz-0n6upNuvZx1jzYzLA605ISbLeEqCsl0n-80OFSA9viQH5WuNN4oq5Ips6USK6dRqSYfi87xGYM-Ycfs0dQwlKijpYAAAAASUVORK5CYII.png",
+      "snippet": "Portland & Vancouver med spa — Botox, fillers, XERF, laser treatments & wellness. Natural results. Book online at Cosmetiq Medicine.",
+      "snippet_highlighted_words": [
+        "Portland",
+        "Botox"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Portland & Vancouver med spa — Botox, fillers, XERF, laser treatments & wellness. Natural results. Book online at Cosmetiq Medicine.",
+          "source_info_link": "https://cosmetiqmedicine.com/treatments/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAACJ0lEQVR4AZXPA3AcQBQG4K1t27Zt27Zt24rtTGMbZyu2bfsQJ3-v4_Jy38wb7D6S_6nJpovkORQzoo64gKfbuIYrXVqAGWHuZ6QBX2YGA-gX6nxWHBP4cjv5XZjvuykeT3qMF9ieOskx2ULh6c6EQGskYnxuV8fQNVtFTnfTBabrGUKdMeBoTQFFY74t1-rwEYdrZDTNcPdwkiBxv8i1OplL-zoNrE-DIdIdB67GaIi1hoGnNx1srWkINpwIgfZ4CLXHgvlpCKjKXP73syUijy8byE8A-iayDZ4mM79E-WlvxLPDQ_HxzGBQNeaA8mU63p7oj1cnx4FptK4pgfY-LIGp-wDAJPI3GlemPLB7twVWzxaBa7YJfIstsHm1GHT9tc0U82O6RJVqRevrMDEjR2S5oohvMA8OL6bB4-taJEWyq4kqpaWlXcrKy-sKy2Ub7D5uzwphOUNCs4bQaktheWU1vbKyer-qBhOUUVHdjPkSn9eINB0PvuZo0G3v1MgacU75p6mqQR9lNFU3YL677pFihuN7UOzfQGx_orG8pvFNWVnZ_bac4VYla4jxMT4bEGW7BhG2m0CzfcivqWv9rGwwmqiiTOpQI6t35AdY1nkanAbN-goifW74ABhE1KHxYOc6juGqZrHJElCtz-0n6upNuvZx1jzYzLA605ISbLeEqCsl0n-80OFSA9viQH5WuNN4oq5Ips6USK6dRqSYfi87xGYM-Ycfs0dQwlKijpYAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://cosmetiqmedicine.com/treatments/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fcosmetiqmedicine.com%2Ftreatments%2F",
+      "source": "Cosmetiq Medicine"
+    },
+    {
+      "position": 9,
+      "title": "Brittany Nelson, RN - Aesthetic Injector in Portland, Oregon",
+      "link": "https://www.meettheinjector.com/brittany-nelson-rn-aesthetic-injector-in-portland-oregon/",
+      "displayed_link": "https://www.meettheinjector.com · Apr 22, 2025",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS0mH261bnjCinFi2Ch-rInr-pED1yMwcGbFavugzPTJ8N8aYlSbhKBA&s",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAk1BMVEX_ZsTQUreINKWONqaMMaWNM6WSPamnabeWSayeW7Lk0eLbw9zXv96JJ6KHIqGKK6OGHaCFGJ-LL6Tgz-a9lcrz7PX49Pnt4vD___-iYrWueb6aUq_JqdTSt9rOsdfo2uzFotD17_a1hcSrc7x_AJuYTK2zgsKLNaWJKKKiP6u6SbHZVbmoQaz1YcDmW7zDTbO6kMiNKH9DAAABtElEQVR4AXTSV3ajMBQAUMKTKGNQF4jeO7G9_81Nw8fBObF-daVXLevDhncHYYD3ADngevg9wP6vS3AJ3wOAkPj0xxCEPqPAAxDGGUeYMSQ4I1KFT3wAInUUm8TTkZ9GmhqT4VfAtJJ5EZS6qmOp3aoO4RtoWlmXsjOVU2jZS-OjV4ASzx8ynySpIGkivNGBVwAIY4QwIAEgEGAB3wEA9k6vpsm27ekMZsp0TZ_3y2pZ2zJ9gbBUfax6hAnDANNufV73fVunJ-DGDFWkM6jiAYO9bes-XbfTD6QKeFzKIG_iYp6Wj2X5G2Q9A9l4WpWyjS4Dnvabdb1-3mz4AjirvdF3Uz4qAJjs9XYD-6VMTLHACIGgRxlHjSdAjtYwDOdzzmH8J2btPQQmr0CkA52JEC0WZAZKaHbhQAgWYXiAuezGPO6IdJKq5m081kaRi4S0fOwk0_e6qaPeOFFlfNO6o_FLGQQqytATSN_8BTrIsclr34x1XBUq5kcIqpLu7uW9GbxAETfowkLxvAxdRQ8AFCGKaWI8EVJAIYKQwjwDonBae5GagLzpAxzizwSxyKNlHNooAACMbiqLZiJNGAAAAABJRU5ErkJggg.png",
+      "snippet": "As a post-op nurse at Portland Plastic Surgery Gro ... When patients come in not knowing the difference between Botox and ...",
+      "duration": "19:19",
+      "about_this_result": {
+        "source": {
+          "description": "As a post-op nurse at Portland Plastic Surgery Gro ... When patients come in not knowing the difference between Botox and ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAk1BMVEX_ZsTQUreINKWONqaMMaWNM6WSPamnabeWSayeW7Lk0eLbw9zXv96JJ6KHIqGKK6OGHaCFGJ-LL6Tgz-a9lcrz7PX49Pnt4vD___-iYrWueb6aUq_JqdTSt9rOsdfo2uzFotD17_a1hcSrc7x_AJuYTK2zgsKLNaWJKKKiP6u6SbHZVbmoQaz1YcDmW7zDTbO6kMiNKH9DAAABtElEQVR4AXTSV3ajMBQAUMKTKGNQF4jeO7G9_81Nw8fBObF-daVXLevDhncHYYD3ADngevg9wP6vS3AJ3wOAkPj0xxCEPqPAAxDGGUeYMSQ4I1KFT3wAInUUm8TTkZ9GmhqT4VfAtJJ5EZS6qmOp3aoO4RtoWlmXsjOVU2jZS-OjV4ASzx8ynySpIGkivNGBVwAIY4QwIAEgEGAB3wEA9k6vpsm27ekMZsp0TZ_3y2pZ2zJ9gbBUfax6hAnDANNufV73fVunJ-DGDFWkM6jiAYO9bes-XbfTD6QKeFzKIG_iYp6Wj2X5G2Q9A9l4WpWyjS4Dnvabdb1-3mz4AjirvdF3Uz4qAJjs9XYD-6VMTLHACIGgRxlHjSdAjtYwDOdzzmH8J2btPQQmr0CkA52JEC0WZAZKaHbhQAgWYXiAuezGPO6IdJKq5m081kaRi4S0fOwk0_e6qaPeOFFlfNO6o_FLGQQqytATSN_8BTrIsclr34x1XBUq5kcIqpLu7uW9GbxAETfowkLxvAxdRQ8AFCGKaWI8EVJAIYKQwjwDonBae5GagLzpAxzizwSxyKNlHNooAACMbiqLZiJNGAAAAABJRU5ErkJggg.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.meettheinjector.com/brittany-nelson-rn-aesthetic-injector-in-portland-oregon/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.meettheinjector.com%2Fbrittany-nelson-rn-aesthetic-injector-in-portland-oregon%2F",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTp85V_-eZ9iuSvDPof0AIVJoo-C8nD1ivrpw",
+      "source": "Meet The Injector · Meet the Doctor Podcast"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Botox Portland price",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnudRw-zIfbBk7GTPt0Z9ciIPhdTpg:1786665539557&q=Botox+Portland+price&sa=X&ved=2ahUKEwiI1cPm556WAxVHUWwGHYvtCvs4UBDVAnoECCAQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Botox+Portland+price&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Botox Portland reddit",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnudRw-zIfbBk7GTPt0Z9ciIPhdTpg:1786665539557&q=Botox+Portland+reddit&sa=X&ved=2ahUKEwiI1cPm556WAxVHUWwGHYvtCvs4UBDVAnoECDQQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Botox+Portland+reddit&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Best Botox Portland reddit",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnudRw-zIfbBk7GTPt0Z9ciIPhdTpg:1786665539557&q=Best+Botox+Portland+reddit&sa=X&ved=2ahUKEwiI1cPm556WAxVHUWwGHYvtCvs4UBDVAnoECDIQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Best+Botox+Portland+reddit&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Best botox portland or",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnudRw-zIfbBk7GTPt0Z9ciIPhdTpg:1786665539557&q=Best+botox+portland+or&sa=X&ved=2ahUKEwiI1cPm556WAxVHUWwGHYvtCvs4UBDVAnoECDAQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Best+botox+portland+or&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Portland Botox specials",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnudRw-zIfbBk7GTPt0Z9ciIPhdTpg:1786665539557&q=Portland+Botox+specials&sa=X&ved=2ahUKEwiI1cPm556WAxVHUWwGHYvtCvs4UBDVAnoECC8QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Portland+Botox+specials&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Skin by Lovely Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnudRw-zIfbBk7GTPt0Z9ciIPhdTpg:1786665539557&q=Skin+by+Lovely+Portland&sa=X&ved=2ahUKEwiI1cPm556WAxVHUWwGHYvtCvs4UBDVAnoECCoQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Skin+by+Lovely+Portland&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Masseter Botox Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnudRw-zIfbBk7GTPt0Z9ciIPhdTpg:1786665539557&q=Masseter+Botox+Portland&sa=X&ved=2ahUKEwiI1cPm556WAxVHUWwGHYvtCvs4UBDVAnoECCkQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Masseter+Botox+Portland&start=80"
+    },
+    {
+      "block_position": 1,
+      "query": "Cheap Botox Portland, oregon",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnudRw-zIfbBk7GTPt0Z9ciIPhdTpg:1786665539557&q=Cheap+Botox+Portland,+oregon&sa=X&ved=2ahUKEwiI1cPm556WAxVHUWwGHYvtCvs4UBDVAnoECCIQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Cheap+Botox+Portland%2C+oregon&start=80"
+    }
+  ],
+  "dmca_messages": {
+    "title": "Notices about Filtered Results",
+    "messages": [
+      {
+        "content": "In order to show you the most relevant results, we have omitted some entries very similar to the 90 already displayed.If you like, you can repeat the search with the omitted results included.",
+        "highlighted_words": [
+          {
+            "link": "https://www.google.com/search?q=botox+portland&sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnudRw-zIfbBk7GTPt0Z9ciIPhdTpg:1786665539557&filter=0",
+            "text": "repeat the search with the omitted results included"
+          }
+        ]
+      }
+    ]
+  }
+}

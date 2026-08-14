@@ -1,0 +1,631 @@
+{
+  "search_metadata": {
+    "id": "6a7e56adf9c5e9292297a964",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/Rl3gZZosE_tUo67UDOCieQ/6a7e56adf9c5e9292297a964.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/Rl3gZZosE_tUo67UDOCieQ/6a7e56adf9c5e9292297a964.json_with_pixel_position",
+    "created_at": "2026-08-13 23:43:41 UTC",
+    "processed_at": "2026-08-13 23:43:41 UTC",
+    "google_url": "https://www.google.com/search?q=nurse+injector+portland&oq=nurse+injector+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/Rl3gZZosE_tUo67UDOCieQ/6a7e56adf9c5e9292297a964.html",
+    "total_time_taken": 2.1
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "nurse injector portland",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 0,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "nurse injector portland",
+    "total_results": 133,
+    "time_taken_displayed": 0.25,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "jobs_results": {
+    "link": "https://www.google.com/search?q=nurse+injector+portland&sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvAyZ1Y9RRYTZS3YjKIsU08r3DW4A:1786664623128&udm=8&sa=X&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQ3L8LegQIXRAM",
+    "link_text": "2 more jobs",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_jobs&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland&start=0",
+    "jobs": [
+      {
+        "title": "Aesthetics Injector, Aesthetics Laser Technician Physician Assist,NP, or RN or Aesthetician",
+        "link": "https://www.indeed.com/viewjob?jk=15463d5e746dccf7&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+        "company_name": "US Medical Directors",
+        "location": "Portland, OR",
+        "via": "via Indeed",
+        "extensions": [
+          "40–200 an hour",
+          "Full-time, Part-time, and Contractor"
+        ],
+        "detected_extensions": {
+          "schedule_type": "Full-time, Part-time, and Contractor",
+          "salary": "40–200 an hour"
+        }
+      },
+      {
+        "title": "Injector Nurse Practitioner, Physician Assistant or Registered Nurse",
+        "link": "https://www.monster.com/job-openings/injector-nurse-practitioner-physician-assistant-or-registered-nurse-portland-or--7012c862-f77b-4419-8e94-b2a0faf50e47?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+        "company_name": "Addison Kenway.",
+        "location": "Portland, OR",
+        "via": "via Monster",
+        "extensions": [
+          "Full-time"
+        ],
+        "detected_extensions": {
+          "schedule_type": "Full-time"
+        }
+      },
+      {
+        "title": "Aesthetic Injector - Growth Path, Bonuses & Benefits",
+        "link": "https://www.jobleads.com/us/job/aesthetic-injector-growth-path-bonuses-benefits--portland--e6f3e8e9714849bcc391cc6381f13fc68?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+        "company_name": "The Aesthetic Experience",
+        "location": "Portland, OR",
+        "via": "via JobLeads",
+        "extensions": [
+          "4 days ago",
+          "85K–125K a year",
+          "Full-time",
+          "No degree mentioned"
+        ],
+        "detected_extensions": {
+          "posted_at": "4 days ago",
+          "schedule_type": "Full-time",
+          "salary": "85K–125K a year"
+        }
+      }
+    ]
+  },
+  "local_map": {
+    "image": "https://www.google.com/maps/vt/data=Jde1DQfIc8-LWAKXZFx-AR_LJR8L1LicLuk_-qfsGR2PGVifHIuqU1RpQHYEe6Pb4p0ruZ4892A1amDCcVbsuYoC41g3bWrjlYY6uvEFE-so0MPP7-sqNz130VAwpJRqVUK01c9a4rwKvC5QgGQllUnazgpd__oB0zWnIZT2gKHmvqEpYwDTttpuYhiJE9WS4VPE-PoqRwavAmlzeBnKwPI5FEwRiO2VmaFO6Xr_F13xh6ZJjyT2o1xHB1CJxpAvzKA28sMAhfikoEDS3DqWCEztGsNFyLtPhEXDvnRqfgJcnn7s08L4qZDdEWkgkCr9bQzuMlGZFnm1ezmI-RBGEjRnVFjIv_wRFar-M6iR4g2hZzZfcHCP8Rh80LbUnLi8LDGYtZUbRyJ_tgurh4b0EUb9oIAyWKtwXxprFZQjx-nlTQuCyrSEh5tqF7OpWZ8IKO7qtTlJHQwASuIETLLz9n8Xb6tHDhP-SlF_EUWB0o_-naftm_5yBWmkge1BHs4INs7G_jR9S0SM9PSKC0ScdACtDpBgtbxla6iENFhL-uQXOhn7kV1LF1AYVmiUYE36A_QD0tr1mzkOG-t_ld-yyMQJSaWn8Lg-v8RX0zWMlZCvEcjfW6xi4VnPaqoy2TmDtl85gHZPDjuhkB-VxD7Bwlxbk8yY6qNpkhO_cl2lMNquE77PCkex_YJSM8EYsBrEA294KBpCG26t7IIMUEXzAGadfJ9jYJfyqTwv67x7_2GljixMbRr8Cm5deMHRdrVyLQciM2IPjkZZmAfg0HcS1AFDOkN9NpAug26k41pMPdxGm-yFcXBNgf6B0gImdKe81wfXJAwm_bYtDoZLBazdH5mUd5iRZJDRRp95KAhsfKJAAtNkSWzI8RvO-vZ4tfQRD98Ih1DwCAKAKy_Q4Z8GH1E4bd5VyAVJ38UR5KRpFpoKQH2gsHH-OOEaZWyMFxDd91LdZVVoUADUzCSIazBrqyrt5uIp6NZCsYN5r5K_4a8V5et97DczVehz23jBEEnlFI8omoyAdk5A8G3gQ3JybucZnDsn6_DBAcu_yZ-Ha3GOmt2j0Oi70NeSUhBDK8OuGEooCL15fKA5JIWNQ3iphsXQV7I462TlZ1hpve-9r4HAdBk9n-48uza3Jn71SXEY1uIg6T8QmK9Mfj1zDDC4bSsxGh_5tpQDo3hfa9_GqMs3kt89ktP7IwWUwl8kJsX5c5fn4wPwzDSVU1q6V3SY8TSuGoK7wckj0rk6NWm1Q0hwzLDud773b1vuxMQhhDSUBosVhdfYVgH4wvaDwCFG6ADKpJDhEOCyolfKcVXHYkJny82CwloBpgvcEcxFjjZfl3tcKsQwBCTMlHBaCdegLS85ZY3Th2QqA9SjqlmVYKU4egfOZEe6bHPWyu3Ys7ZEp33SqjupvpU1S7OyrYmF3yxuKmO7HNJkl9W_jnCFKsDn8s2yUQ",
+    "gps_coordinates": {
+      "latitude": 45.52288647485776,
+      "longitude": -122.67179489135742
+    }
+  },
+  "local_results": {
+    "places": [
+      {
+        "position": 1,
+        "rating": 5,
+        "reviews": 210,
+        "reviews_original": "(210)",
+        "description": "\"They did the most INCREDIBLE job on my lip filler.\"",
+        "links": {
+          "website": "http://www.refreshedmd.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+          "directions": "https://www.google.com/maps/dir//Refreshed+M.D.,+1306+NW+Hoyt+St+%23302,+Portland,+OR+97209/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x54950958a433d755:0x53675869fd013465?sa=X&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQ48ADegQIHxAA&hl=en&gl=us",
+          "schedule": "https://dashboard.boulevard.io/booking/businesses/8893ab5f-5769-438b-841e-51869d300c48/widget?location_wl=4df6f263-9c64-4062-a118-1dd8cf1928ee&rwg_token=AE37R_gJAkI_420zfhZLmGiwZhPek4QmJh6rsBvEdkRllmLP0nZFBouJhuCe0nR0kln-BYAd-4WpJe6u-t0ppAau6tqQgBavyA%3D%3D&source=cat"
+        },
+        "place_id": "6009869439988741221",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=6009869439988741221&q=nurse+injector+portland&start=0",
+        "provider_id": "/g/11s37sv3h5",
+        "gps_coordinates": {
+          "latitude": 45.527117,
+          "longitude": -122.684421
+        },
+        "title": "Refreshed M.D.",
+        "type": "Medical spa",
+        "years_in_business": "3+ years in business",
+        "address": "1306 NW Hoyt St #302",
+        "phone": "(503) 208-6479",
+        "hours": "Closes soon · 5 PM"
+      },
+      {
+        "position": 2,
+        "rating": 5,
+        "reviews": 160,
+        "reviews_original": "(160)",
+        "description": "\"She doesn’t just inject anyone with massive amounts of filler for profit.\"",
+        "links": {
+          "website": "https://www.theskinsuiteaesthetics.com/",
+          "directions": "https://www.google.com/maps/dir//The+Skin+Suite+Medical+Aesthetics,+656+SE+Morrison+St,+Portland,+OR+97214/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x5495a1fa4e9a1719:0xf469918002fd34f8?sa=X&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQ48ADegQIHhAA&hl=en&gl=us"
+        },
+        "place_id": "17611767796801025272",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=17611767796801025272&q=nurse+injector+portland&start=0",
+        "provider_id": "/g/11y7dtj9r8",
+        "gps_coordinates": {
+          "latitude": 45.517105,
+          "longitude": -122.659168
+        },
+        "title": "The Skin Suite Medical Aesthetics",
+        "type": "Medical spa",
+        "address": "656 SE Morrison St",
+        "phone": "(971) 990-2748",
+        "hours": "Closes soon · 5 PM"
+      },
+      {
+        "position": 3,
+        "rating": 5,
+        "reviews": 109,
+        "reviews_original": "(109)",
+        "description": "\"She has given me Botox and fillers and they were both done extremely well.\"",
+        "links": {
+          "website": "https://elevatedwithelana.com/?utm_source=Google&utm_medium=GBP&utm_campaign=website_clicks",
+          "directions": "https://www.google.com/maps/dir//Elevated+Aesthetics+with+Elana,+107+SE+Washington+St+%23145,+Portland,+OR+97214/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x5495a1188cfd1a4f:0x4d60ff035f919f4d?sa=X&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQ48ADegQIHRAA&hl=en&gl=us"
+        },
+        "place_id": "5575736728638037837",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=5575736728638037837&q=nurse+injector+portland&start=0",
+        "provider_id": "/g/11y73mmwxr",
+        "gps_coordinates": {
+          "latitude": 45.519026,
+          "longitude": -122.664296
+        },
+        "title": "Elevated Aesthetics with Elana",
+        "type": "Medical spa",
+        "years_in_business": "7+ years in business",
+        "address": "107 SE Washington St #145",
+        "phone": "(971) 266-3205",
+        "hours": "Open · Closes 6 PM"
+      }
+    ],
+    "more_locations_link": "https://www.google.com/search?q=nurse+injector+portland&sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvAyZ1Y9RRYTZS3YjKIsU08r3DW4A:1786664623128&udm=1&lsack=r1Z-ao26B-WoptQP28Kj0QY&sa=X&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQjGp6BAgnEAA"
+  },
+  "related_questions": [
+    {
+      "question": "How to make $300,000 as a nurse?",
+      "type": "ai_overview",
+      "page_token": "dAsl1XicHdBfboIwHADg7DI-zuK_bSZmCUpBIhgK_QF9WWqrIBTLRifK2-6yU-00W3aB7-H7-lbnS_3zcC2NabvleNz3_WOhdaGOj0I3Y97dL2IsuFIHLurl4mlhvZ7Eyvnc2uv3rR3RtoUNQXEj5yT1TZopT2a-GyBnEE0xJy5GCc5vrMFDrMoOvHAvM9uKBt9ieDuP09yIyn4_OP6eQuuC68wCD_o4vQ0cAYM6VNTSiIK_Ybg1hBrEaxmCS_rUYyiZsl0MPttD6TNVplFls8MGOj5BA2C5Jop5slEaJvM7zQoEU6m5wzpBS_9QYZM4Vk4TlQUu-zw2db8HAFaHxCnlPQBt8vT5HtZbA5OXXmIcBVW545VNUqLPESWDqFRDAc5HD3CSsWtEw4An4Sy_1MOfA0zJOJ4AYv3oJK6r6ej_c_V2asyy_dDFL5eLhLc",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=dAsl1XicHdBfboIwHADg7DI-zuK_bSZmCUpBIhgK_QF9WWqrIBTLRifK2-6yU-00W3aB7-H7-lbnS_3zcC2NabvleNz3_WOhdaGOj0I3Y97dL2IsuFIHLurl4mlhvZ7Eyvnc2uv3rR3RtoUNQXEj5yT1TZopT2a-GyBnEE0xJy5GCc5vrMFDrMoOvHAvM9uKBt9ieDuP09yIyn4_OP6eQuuC68wCD_o4vQ0cAYM6VNTSiIK_Ybg1hBrEaxmCS_rUYyiZsl0MPttD6TNVplFls8MGOj5BA2C5Jop5slEaJvM7zQoEU6m5wzpBS_9QYZM4Vk4TlQUu-zw2db8HAFaHxCnlPQBt8vT5HtZbA5OXXmIcBVW545VNUqLPESWDqFRDAc5HD3CSsWtEw4An4Sy_1MOfA0zJOJ4AYv3oJK6r6ej_c_V2asyy_dDFL5eLhLc",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS2VHcGxRMVJoU2xobGJVSk9aMXBwU2xweFRrRkhhblpDY0dkVllYTnRNRms1WTA1NVJ6aE5RM05LU2s5SWNtNUpha1J3U1ZaS1ZVTk1NbEpTYkVOTWQyOHllbko1UTBOUU4yaHZhbWcwZG1sc1VFOU9abkU0TVZkVlVSSVhjakZhTFdGdk1qWkNMVmR2Y0hSUlVESTRTMm93VVZrYUlrRkVjM0k1WmxKVmFGWlJZelk0UTFKUmFHOHljMWt0T1hCQ1dTMHlkMXBPTUhjIiwiZmN2IjoiMyIsImVpIjoicjFaLWFvMjZCLVdvcHRRUDI4S2owUVkiLCJxYyI6IkNoZHVkWEp6WlNCcGJtcGxZM1J2Y2lCd2IzSjBiR0Z1WkJBQWZUU1JJVDgiLCJxdWVzdGlvbiI6IkhvdyB0byBtYWtlICQzMDAsMDAwIGFzIGEgbnVyc2U/IiwibGsiOiJjNU9TeThndlZ5akpWOGhOekU1VlVERTJBQUdGeEdLRlJJVzgwcUxpVkFBIiwiYnMiOiJjNDNQd1FyQ01Bd0dZTHoyNUxrSC1aV3hlZkJRNWdNTWRLQzdpT2dUZExQRHFtMWdyYWh2NzhiY1lJSWc1QkNTTHdsaEtjT1dIdkFFSTY4S3dWS0loUkFDMGtIQzNpdW5raGg4Y3Y0eVE4S09MRXFwemFIdFJSV2VLdGRxaVJ0NVVBbERWcjJTZU03RDAxLVViZGgwTFMzcU9PeVFOLTJDbkZGZUZfMWdFczg0aWhaVjlnZGlleFkyaTdKUEJTdnk5SVF1a1VVR3RqN1pmeHJ5b05tbU81bDNVZ19nZVBRRyIsImlkIjoiZmNfcjFaLWFvMjZCLVdvcHRRUDI4S2owUVlfNiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS2VHcGxRMVJoU2xobGJVSk9aMXBwU2xweFRrRkhhblpDY0dkVllYTnRNRms1WTA1NVJ6aE5RM05LU2s5SWNtNUpha1J3U1ZaS1ZVTk1NbEpTYkVOTWQyOHllbko1UTBOUU4yaHZhbWcwZG1sc1VFOU9abkU0TVZkVlVSSVhjakZhTFdGdk1qWkNMVmR2Y0hSUlVESTRTMm93VVZrYUlrRkVjM0k1WmxKVmFGWlJZelk0UTFKUmFHOHljMWt0T1hCQ1dTMHlkMXBPTUhjIiwiZmN2IjoiMyIsImVpIjoicjFaLWFvMjZCLVdvcHRRUDI4S2owUVkiLCJxYyI6IkNoZHVkWEp6WlNCcGJtcGxZM1J2Y2lCd2IzSjBiR0Z1WkJBQWZUU1JJVDgiLCJxdWVzdGlvbiI6IkhvdyB0byBtYWtlICQzMDAsMDAwIGFzIGEgbnVyc2U%2FIiwibGsiOiJjNU9TeThndlZ5akpWOGhOekU1VlVERTJBQUdGeEdLRlJJVzgwcUxpVkFBIiwiYnMiOiJjNDNQd1FyQ01Bd0dZTHoyNUxrSC1aV3hlZkJRNWdNTWRLQzdpT2dUZExQRHFtMWdyYWh2NzhiY1lJSWc1QkNTTHdsaEtjT1dIdkFFSTY4S3dWS0loUkFDMGtIQzNpdW5raGg4Y3Y0eVE4S09MRXFwemFIdFJSV2VLdGRxaVJ0NVVBbERWcjJTZU03RDAxLVViZGgwTFMzcU9PeVFOLTJDbkZGZUZfMWdFczg0aWhaVjlnZGlleFkyaTdKUEJTdnk5SVF1a1VVR3RqN1pmeHJ5b05tbU81bDNVZ19nZVBRRyIsImlkIjoiZmNfcjFaLWFvMjZCLVdvcHRRUDI4S2owUVlfNiJ9"
+    },
+    {
+      "question": "Do nurse injectors make a lot of money?",
+      "type": "ai_overview",
+      "page_token": "Qfj143icHdBbbqMwFABQzWb62WBQM0mkqBIDTqDBGV_sC_hnRAyEgnm0JUXkb_Yyq-pqKs1Zwvn7z7z27dePz3qaxo_dajXP8-N1GK6mfNRDt8o_ll6vdG7MJdftbv1zTZ4rvfdvgfvrLXC5HEf0wBJeNke925yP4VrZYYOUxeeY4CV1f18W8iQJMN2OL-KgMk3CnAt6wl4dUlLfmBUuua_SiNT9Ceu4pOpJ-HgUEpLYQ67vTOoUJk6iBR3zAk5g66PqRQ8etyBIbbSLbkRMwko4sM7szXIW6p2R7SDajQV3k4Cs2cVRlZCc5FY0qbR4K8y243ZACqRtbDFRIp2hBS9KwPHrYolwmLJks7A2mNDezgWlPGrqU964kMDwyiXcdWM6mWIKBzOUkjtohdP5QLLSNzQzLMqs4hbTMJf8odKfe-fh_-f-T9VNu_F9uH4DPm-BFQ",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=Qfj143icHdBbbqMwFABQzWb62WBQM0mkqBIDTqDBGV_sC_hnRAyEgnm0JUXkb_Yyq-pqKs1Zwvn7z7z27dePz3qaxo_dajXP8-N1GK6mfNRDt8o_ll6vdG7MJdftbv1zTZ4rvfdvgfvrLXC5HEf0wBJeNke925yP4VrZYYOUxeeY4CV1f18W8iQJMN2OL-KgMk3CnAt6wl4dUlLfmBUuua_SiNT9Ceu4pOpJ-HgUEpLYQ67vTOoUJk6iBR3zAk5g66PqRQ8etyBIbbSLbkRMwko4sM7szXIW6p2R7SDajQV3k4Cs2cVRlZCc5FY0qbR4K8y243ZACqRtbDFRIp2hBS9KwPHrYolwmLJks7A2mNDezgWlPGrqU964kMDwyiXcdWM6mWIKBzOUkjtohdP5QLLSNzQzLMqs4hbTMJf8odKfe-fh_-f-T9VNu_F9uH4DPm-BFQ",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS2VHcGxRMVJoU2xobGJVSk9aMXBwU2xweFRrRkhhblpDY0dkVllYTnRNRms1WTA1NVJ6aE5RM05LU2s5SWNtNUpha1J3U1ZaS1ZVTk1NbEpTYkVOTWQyOHllbko1UTBOUU4yaHZhbWcwZG1sc1VFOU9abkU0TVZkVlVSSVhjakZhTFdGdk1qWkNMVmR2Y0hSUlVESTRTMm93VVZrYUlrRkVjM0k1WmxKVmFGWlJZelk0UTFKUmFHOHljMWt0T1hCQ1dTMHlkMXBPTUhjIiwiZmN2IjoiMyIsImVpIjoicjFaLWFvMjZCLVdvcHRRUDI4S2owUVkiLCJxYyI6IkNoZHVkWEp6WlNCcGJtcGxZM1J2Y2lCd2IzSjBiR0Z1WkJBQWZUU1JJVDgiLCJxdWVzdGlvbiI6IkRvIG51cnNlIGluamVjdG9ycyBtYWtlIGEgbG90IG9mIG1vbmV5PyIsImxrIjoiR2laa2J5QnVkWEp6WlNCcGJtcGxZM1J2Y25NZ2JXRnJaU0JoSUd4dmRDQnZaaUJ0YjI1bGVRIiwiYnMiOiJjNDNQd1FyQ01Bd0dZTHoyNUxrSC1aV3hlZkJRNWdNTWRLQzdpT2dUZExQRHFtMWdyYWh2NzhiY1lJSWc1QkNTTHdsaEtjT1dIdkFFSTY4S3dWS0loUkFDMGtIQzNpdW5raGg4Y3Y0eVE4S09MRXFwemFIdFJSV2VLdGRxaVJ0NVVBbERWcjJTZU03RDAxLVViZGgwTFMzcU9PeVFOLTJDbkZGZUZfMWdFczg0aWhaVjlnZGlleFkyaTdKUEJTdnk5SVF1a1VVR3RqN1pmeHJ5b05tbU81bDNVZ19nZVBRRyIsImlkIjoiZmNfcjFaLWFvMjZCLVdvcHRRUDI4S2owUVlfNiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS2VHcGxRMVJoU2xobGJVSk9aMXBwU2xweFRrRkhhblpDY0dkVllYTnRNRms1WTA1NVJ6aE5RM05LU2s5SWNtNUpha1J3U1ZaS1ZVTk1NbEpTYkVOTWQyOHllbko1UTBOUU4yaHZhbWcwZG1sc1VFOU9abkU0TVZkVlVSSVhjakZhTFdGdk1qWkNMVmR2Y0hSUlVESTRTMm93VVZrYUlrRkVjM0k1WmxKVmFGWlJZelk0UTFKUmFHOHljMWt0T1hCQ1dTMHlkMXBPTUhjIiwiZmN2IjoiMyIsImVpIjoicjFaLWFvMjZCLVdvcHRRUDI4S2owUVkiLCJxYyI6IkNoZHVkWEp6WlNCcGJtcGxZM1J2Y2lCd2IzSjBiR0Z1WkJBQWZUU1JJVDgiLCJxdWVzdGlvbiI6IkRvIG51cnNlIGluamVjdG9ycyBtYWtlIGEgbG90IG9mIG1vbmV5PyIsImxrIjoiR2laa2J5QnVkWEp6WlNCcGJtcGxZM1J2Y25NZ2JXRnJaU0JoSUd4dmRDQnZaaUJ0YjI1bGVRIiwiYnMiOiJjNDNQd1FyQ01Bd0dZTHoyNUxrSC1aV3hlZkJRNWdNTWRLQzdpT2dUZExQRHFtMWdyYWh2NzhiY1lJSWc1QkNTTHdsaEtjT1dIdkFFSTY4S3dWS0loUkFDMGtIQzNpdW5raGg4Y3Y0eVE4S09MRXFwemFIdFJSV2VLdGRxaVJ0NVVBbERWcjJTZU03RDAxLVViZGgwTFMzcU9PeVFOLTJDbkZGZUZfMWdFczg0aWhaVjlnZGlleFkyaTdKUEJTdnk5SVF1a1VVR3RqN1pmeHJ5b05tbU81bDNVZ19nZVBRRyIsImlkIjoiZmNfcjFaLWFvMjZCLVdvcHRRUDI4S2owUVlfNiJ9"
+    },
+    {
+      "question": "Can an RN be a cosmetic injector?",
+      "type": "ai_overview",
+      "page_token": "8fjJQXicHdBdboIwAADg7DI-KhZ1YmKWVamDCI7SFuFlKa2KtPw4O1HedpedaqdZsu8I3_ePPtfq9-lWGNNeF6NR13XDU9Oc9GEommrEr49ajATXOudCLWbPs_HLUSzdLw-uLh6MaNuyNbbIRnq0D1ey1vrAWnDYM8J6pLaJbyIwtWOVcbLOwlT5l2Avaaq0DjZOdiijqbDQNqUaCuCNw5qp0DJ3riJDNn6AE8skDFqBa1YChGNOIIx7_5rRdoapXqfAWaUK3UitQY6ctazusez9nVA4jhSq8Bue4RID7hZxZN0ngVtMZDXusI1MRiRnmzYN7OKcE5hiprF0jScZhG4hHwFrTJrMH6HyDANOJxGKgrLY8hLiBDfniOJelLqiVljn9WuHlQOFW0BaIrPbwwfpCy-z2XsO5pOsGxzFbWkP_j-XH8fKLNrP5vQHHZqDUA",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=8fjJQXicHdBdboIwAADg7DI-KhZ1YmKWVamDCI7SFuFlKa2KtPw4O1HedpedaqdZsu8I3_ePPtfq9-lWGNNeF6NR13XDU9Oc9GEommrEr49ajATXOudCLWbPs_HLUSzdLw-uLh6MaNuyNbbIRnq0D1ey1vrAWnDYM8J6pLaJbyIwtWOVcbLOwlT5l2Avaaq0DjZOdiijqbDQNqUaCuCNw5qp0DJ3riJDNn6AE8skDFqBa1YChGNOIIx7_5rRdoapXqfAWaUK3UitQY6ctazusez9nVA4jhSq8Bue4RID7hZxZN0ngVtMZDXusI1MRiRnmzYN7OKcE5hiprF0jScZhG4hHwFrTJrMH6HyDANOJxGKgrLY8hLiBDfniOJelLqiVljn9WuHlQOFW0BaIrPbwwfpCy-z2XsO5pOsGxzFbWkP_j-XH8fKLNrP5vQHHZqDUA",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS2VHcGxRMVJoU2xobGJVSk9aMXBwU2xweFRrRkhhblpDY0dkVllYTnRNRms1WTA1NVJ6aE5RM05LU2s5SWNtNUpha1J3U1ZaS1ZVTk1NbEpTYkVOTWQyOHllbko1UTBOUU4yaHZhbWcwZG1sc1VFOU9abkU0TVZkVlVSSVhjakZhTFdGdk1qWkNMVmR2Y0hSUlVESTRTMm93VVZrYUlrRkVjM0k1WmxKVmFGWlJZelk0UTFKUmFHOHljMWt0T1hCQ1dTMHlkMXBPTUhjIiwiZmN2IjoiMyIsImVpIjoicjFaLWFvMjZCLVdvcHRRUDI4S2owUVkiLCJxYyI6IkNoZHVkWEp6WlNCcGJtcGxZM1J2Y2lCd2IzSjBiR0Z1WkJBQWZUU1JJVDgiLCJxdWVzdGlvbiI6IkNhbiBhbiBSTiBiZSBhIGNvc21ldGljIGluamVjdG9yPyIsImxrIjoiR2lCallXNGdZVzRnY200Z1ltVWdZU0JqYjNOdFpYUnBZeUJwYm1wbFkzUnZjZyIsImJzIjoiYzQzUHdRckNNQXdHWUx6MjVMa0gtWld4ZWZCUTVnTU1kS0M3aU9nVGRMUERxbTFncmFodjc4YmNZSUlnNUJDU0x3bGhLY09XSHZBRUk2OEt3VktJaFJBQzBrSEMzaXVua2hoOGN2NHlROEtPTEVxcHphSHRSUldlS3RkcWlSdDVVQWxEVnIyU2VNN0QwMS1VYmRoMExTM3FPT3lRTi0yQ25GRmVGXzFnRXM4NGloWlY5Z2RpZXhZMmk3SlBCU3Z5OUlRdWtVVUd0ajdaZnhyeW9ObW1PNWwzVWdfZ2VQUUciLCJpZCI6ImZjX3IxWi1hbzI2Qi1Xb3B0UVAyOEtqMFFZXzYifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS2VHcGxRMVJoU2xobGJVSk9aMXBwU2xweFRrRkhhblpDY0dkVllYTnRNRms1WTA1NVJ6aE5RM05LU2s5SWNtNUpha1J3U1ZaS1ZVTk1NbEpTYkVOTWQyOHllbko1UTBOUU4yaHZhbWcwZG1sc1VFOU9abkU0TVZkVlVSSVhjakZhTFdGdk1qWkNMVmR2Y0hSUlVESTRTMm93VVZrYUlrRkVjM0k1WmxKVmFGWlJZelk0UTFKUmFHOHljMWt0T1hCQ1dTMHlkMXBPTUhjIiwiZmN2IjoiMyIsImVpIjoicjFaLWFvMjZCLVdvcHRRUDI4S2owUVkiLCJxYyI6IkNoZHVkWEp6WlNCcGJtcGxZM1J2Y2lCd2IzSjBiR0Z1WkJBQWZUU1JJVDgiLCJxdWVzdGlvbiI6IkNhbiBhbiBSTiBiZSBhIGNvc21ldGljIGluamVjdG9yPyIsImxrIjoiR2lCallXNGdZVzRnY200Z1ltVWdZU0JqYjNOdFpYUnBZeUJwYm1wbFkzUnZjZyIsImJzIjoiYzQzUHdRckNNQXdHWUx6MjVMa0gtWld4ZWZCUTVnTU1kS0M3aU9nVGRMUERxbTFncmFodjc4YmNZSUlnNUJDU0x3bGhLY09XSHZBRUk2OEt3VktJaFJBQzBrSEMzaXVua2hoOGN2NHlROEtPTEVxcHphSHRSUldlS3RkcWlSdDVVQWxEVnIyU2VNN0QwMS1VYmRoMExTM3FPT3lRTi0yQ25GRmVGXzFnRXM4NGloWlY5Z2RpZXhZMmk3SlBCU3Z5OUlRdWtVVUd0ajdaZnhyeW9ObW1PNWwzVWdfZ2VQUUciLCJpZCI6ImZjX3IxWi1hbzI2Qi1Xb3B0UVAyOEtqMFFZXzYifQ%3D%3D"
+    },
+    {
+      "question": "Can I inject Botox if I'm not a nurse?",
+      "type": "ai_overview",
+      "page_token": "WkBwHnicHdBbbptAFABQdTP5jAE_aixZkShgTAt0LjM85qeCARvDHSDJ2AT_dS9ZVVaTKDs4Ov_f8dJ3Hz9ujVLj626xmKbp8TwMZ6wfxSAXxevci4UoEMtCdLvNz43-dBJ753q0fj0fLcLGMbFBox6ntd3Escd7yPCFpH7PDTJzA11hJKsEfTvsgnsp3QJcjKIMESgEQj_rzGjsmIXPRDqqTk0KyCE8BAYk5rpkbwDSPJQMIlhWlDu6k3fVESjew4PvMWmqPHNWVBv1RNveOfIolm9OmTXLUA9XlWtuohSvnPKJdGur7rhf264We5aRf6Fiqc95hqxwFK09XgSH9V-BVe801Rwkg8rT7Rx2R5UY5lS5Lgna5k_RWpDCcCEM7qJFydqkrdH6DZ2Zx67vZ8Z4IxRZnvGrYGpdtZXGyMNJ3PbLh-_P_b-TVLvxZTh_AofngwY",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=WkBwHnicHdBbbptAFABQdTP5jAE_aixZkShgTAt0LjM85qeCARvDHSDJ2AT_dS9ZVVaTKDs4Ov_f8dJ3Hz9ujVLj626xmKbp8TwMZ6wfxSAXxevci4UoEMtCdLvNz43-dBJ753q0fj0fLcLGMbFBox6ntd3Escd7yPCFpH7PDTJzA11hJKsEfTvsgnsp3QJcjKIMESgEQj_rzGjsmIXPRDqqTk0KyCE8BAYk5rpkbwDSPJQMIlhWlDu6k3fVESjew4PvMWmqPHNWVBv1RNveOfIolm9OmTXLUA9XlWtuohSvnPKJdGur7rhf264We5aRf6Fiqc95hqxwFK09XgSH9V-BVe801Rwkg8rT7Rx2R5UY5lS5Lgna5k_RWpDCcCEM7qJFydqkrdH6DZ2Zx67vZ8Z4IxRZnvGrYGpdtZXGyMNJ3PbLh-_P_b-TVLvxZTh_AofngwY",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS2VHcGxRMVJoU2xobGJVSk9aMXBwU2xweFRrRkhhblpDY0dkVllYTnRNRms1WTA1NVJ6aE5RM05LU2s5SWNtNUpha1J3U1ZaS1ZVTk1NbEpTYkVOTWQyOHllbko1UTBOUU4yaHZhbWcwZG1sc1VFOU9abkU0TVZkVlVSSVhjakZhTFdGdk1qWkNMVmR2Y0hSUlVESTRTMm93VVZrYUlrRkVjM0k1WmxKVmFGWlJZelk0UTFKUmFHOHljMWt0T1hCQ1dTMHlkMXBPTUhjIiwiZmN2IjoiMyIsImVpIjoicjFaLWFvMjZCLVdvcHRRUDI4S2owUVkiLCJxYyI6IkNoZHVkWEp6WlNCcGJtcGxZM1J2Y2lCd2IzSjBiR0Z1WkJBQWZUU1JJVDgiLCJxdWVzdGlvbiI6IkNhbiBJIGluamVjdCBCb3RveCBpZiBJJ20gbm90IGEgbnVyc2U/IiwibGsiOiJHaVJqWVc0Z2FTQnBibXBsWTNRZ1ltOTBiM2dnYVdZZ2FXMGdibTkwSUdFZ2JuVnljMlUiLCJicyI6ImM0M1B3UXJDTUF3R1lMejI1TGtILVpXeGVmQlE1Z01NZEtDN2lPZ1RkTFBEcW0xZ3JhaHY3OGJjWUlJZzVCQ1NMd2xoS2NPV0h2QUVJNjhLd1ZLSWhSQUMwa0hDM2l1bmtoaDhjdjR5UThLT0xFcXB6YUh0UlJXZUt0ZHFpUnQ1VUFsRFZyMlNlTTdEMDEtVWJkaDBMUzNxT095UU4tMkNuRkZlRl8xZ0VzODRpaFpWOWdkaWV4WTJpN0pQQlN2eTlJUXVrVVVHdGo3WmZ4cnlvTm1tTzVsM1VnX2dlUFFHIiwiaWQiOiJmY19yMVotYW8yNkItV29wdFFQMjhLajBRWV82In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS2VHcGxRMVJoU2xobGJVSk9aMXBwU2xweFRrRkhhblpDY0dkVllYTnRNRms1WTA1NVJ6aE5RM05LU2s5SWNtNUpha1J3U1ZaS1ZVTk1NbEpTYkVOTWQyOHllbko1UTBOUU4yaHZhbWcwZG1sc1VFOU9abkU0TVZkVlVSSVhjakZhTFdGdk1qWkNMVmR2Y0hSUlVESTRTMm93VVZrYUlrRkVjM0k1WmxKVmFGWlJZelk0UTFKUmFHOHljMWt0T1hCQ1dTMHlkMXBPTUhjIiwiZmN2IjoiMyIsImVpIjoicjFaLWFvMjZCLVdvcHRRUDI4S2owUVkiLCJxYyI6IkNoZHVkWEp6WlNCcGJtcGxZM1J2Y2lCd2IzSjBiR0Z1WkJBQWZUU1JJVDgiLCJxdWVzdGlvbiI6IkNhbiBJIGluamVjdCBCb3RveCBpZiBJJ20gbm90IGEgbnVyc2U%2FIiwibGsiOiJHaVJqWVc0Z2FTQnBibXBsWTNRZ1ltOTBiM2dnYVdZZ2FXMGdibTkwSUdFZ2JuVnljMlUiLCJicyI6ImM0M1B3UXJDTUF3R1lMejI1TGtILVpXeGVmQlE1Z01NZEtDN2lPZ1RkTFBEcW0xZ3JhaHY3OGJjWUlJZzVCQ1NMd2xoS2NPV0h2QUVJNjhLd1ZLSWhSQUMwa0hDM2l1bmtoaDhjdjR5UThLT0xFcXB6YUh0UlJXZUt0ZHFpUnQ1VUFsRFZyMlNlTTdEMDEtVWJkaDBMUzNxT095UU4tMkNuRkZlRl8xZ0VzODRpaFpWOWdkaWV4WTJpN0pQQlN2eTlJUXVrVVVHdGo3WmZ4cnlvTm1tTzVsM1VnX2dlUFFHIiwiaWQiOiJmY19yMVotYW8yNkItV29wdFFQMjhLajBRWV82In0%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Aesthetic Nurse jobs in Portland, OR",
+      "link": "https://www.indeed.com/q-aesthetic-nurse-l-portland,-or-jobs.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.indeed.com/q-aesthetic-nurse-l-portland,-or-jobs.html&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQFnoECDAQAQ",
+      "displayed_link": "https://www.indeed.com › q-aesthetic-nurse-l-portland,-o...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAflBMVEUAAAD_______________________________________________-_zuZvkMZQd7pAa7Sgtdnv8_gAOptgg8AgUqcgU6evweCAnc0QRqF_nc3v8vhwkMcwXq3f5vLP2uz____f5_JfhMB_nM0wX66AnM1PeLqPqdOftdrv8_mN6_jEAAAAIXRSTlMAEGCfz-__XyCQj98w_________________________6AQ1BAWAAABD0lEQVR4AYWThRZCIQxAR-11h939_z-oHECHGNd4sbvR8IJxIRWikiJiEBInCl-IGHxYim-kfnqGARkpkj_jRVnVVdMaIw_yi7qr-7IaxolXg7n4dDZfGHEojGFG4_q3XK3RsSE9jV3-SqevC6ToRrbmdjc84m3ddeOOCAkAQ8Oo6--7BzURFANuB3DQ_8dOgwTuWjjpAnjW8YEKAqS5KU0dLVyoIEGZYdnOr8veH4YCN-5vWGGBVtxc68IXFFLqrus8QYH8LUjY_hYE8N9CBEz9FBhA8ksQZLmpQJeblAiFxNtyoZCxYNMvu252CzY-2fa3fVU84_nfg0NgyXs8YeATb0lUJTGEML61x5-T7DuGyRy8BcS3-wAAAABJRU5ErkJggg.png",
+      "snippet": "The aesthetic RN Injector provides patient-centered aesthetic nursing care in a med spa setting. Injection experience required (aesthetic injectables preferred ...",
+      "snippet_highlighted_words": [
+        "provides patient-centered aesthetic nursing care"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The aesthetic RN Injector provides patient-centered aesthetic nursing care in a med spa setting. Injection experience required (aesthetic injectables preferred ...",
+          "source_info_link": "https://www.indeed.com/q-aesthetic-nurse-l-portland,-or-jobs.html",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAflBMVEUAAAD_______________________________________________-_zuZvkMZQd7pAa7Sgtdnv8_gAOptgg8AgUqcgU6evweCAnc0QRqF_nc3v8vhwkMcwXq3f5vLP2uz____f5_JfhMB_nM0wX66AnM1PeLqPqdOftdrv8_mN6_jEAAAAIXRSTlMAEGCfz-__XyCQj98w_________________________6AQ1BAWAAABD0lEQVR4AYWThRZCIQxAR-11h939_z-oHECHGNd4sbvR8IJxIRWikiJiEBInCl-IGHxYim-kfnqGARkpkj_jRVnVVdMaIw_yi7qr-7IaxolXg7n4dDZfGHEojGFG4_q3XK3RsSE9jV3-SqevC6ToRrbmdjc84m3ddeOOCAkAQ8Oo6--7BzURFANuB3DQ_8dOgwTuWjjpAnjW8YEKAqS5KU0dLVyoIEGZYdnOr8veH4YCN-5vWGGBVtxc68IXFFLqrus8QYH8LUjY_hYE8N9CBEz9FBhA8ksQZLmpQJeblAiFxNtyoZCxYNMvu252CzY-2fa3fVU84_nfg0NgyXs8YeATb0lUJTGEML61x5-T7DuGyRy8BcS3-wAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.indeed.com/q-aesthetic-nurse-l-portland,-or-jobs.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.indeed.com%2Fq-aesthetic-nurse-l-portland%2C-or-jobs.html",
+      "source": "Indeed"
+    },
+    {
+      "position": 2,
+      "title": "Nurse Injector jobs in Portland, OR",
+      "link": "https://www.indeed.com/q-nurse-injector-l-portland,-or-jobs.html",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.indeed.com/q-nurse-injector-l-portland,-or-jobs.html&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQFnoECC0QAQ",
+      "displayed_link": "https://www.indeed.com › q-nurse-injector-l-portland,-or...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAflBMVEUAAAD_______________________________________________-_zuZvkMZQd7pAa7Sgtdnv8_gAOptgg8AgUqcgU6evweCAnc0QRqF_nc3v8vhwkMcwXq3f5vLP2uz____f5_JfhMB_nM0wX66AnM1PeLqPqdOftdrv8_mN6_jEAAAAIXRSTlMAEGCfz-__XyCQj98w_________________________6AQ1BAWAAABD0lEQVR4AYWThRZCIQxAR-11h939_z-oHECHGNd4sbvR8IJxIRWikiJiEBInCl-IGHxYim-kfnqGARkpkj_jRVnVVdMaIw_yi7qr-7IaxolXg7n4dDZfGHEojGFG4_q3XK3RsSE9jV3-SqevC6ToRrbmdjc84m3ddeOOCAkAQ8Oo6--7BzURFANuB3DQ_8dOgwTuWjjpAnjW8YEKAqS5KU0dLVyoIEGZYdnOr8veH4YCN-5vWGGBVtxc68IXFFLqrus8QYH8LUjY_hYE8N9CBEz9FBhA8ksQZLmpQJeblAiFxNtyoZCxYNMvu252CzY-2fa3fVU84_nfg0NgyXs8YeATb0lUJTGEML61x5-T7DuGyRy8BcS3-wAAAABJRU5ErkJggg.png",
+      "snippet": "Nurse injector jobs in Portland, OR Dermatology … $40–$75/hour starting rate.",
+      "snippet_highlighted_words": [
+        "Nurse injector jobs in Portland, OR"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Nurse injector jobs in Portland, OR Dermatology … $40–$75/hour starting rate.",
+          "source_info_link": "https://www.indeed.com/q-nurse-injector-l-portland,-or-jobs.html",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAflBMVEUAAAD_______________________________________________-_zuZvkMZQd7pAa7Sgtdnv8_gAOptgg8AgUqcgU6evweCAnc0QRqF_nc3v8vhwkMcwXq3f5vLP2uz____f5_JfhMB_nM0wX66AnM1PeLqPqdOftdrv8_mN6_jEAAAAIXRSTlMAEGCfz-__XyCQj98w_________________________6AQ1BAWAAABD0lEQVR4AYWThRZCIQxAR-11h939_z-oHECHGNd4sbvR8IJxIRWikiJiEBInCl-IGHxYim-kfnqGARkpkj_jRVnVVdMaIw_yi7qr-7IaxolXg7n4dDZfGHEojGFG4_q3XK3RsSE9jV3-SqevC6ToRrbmdjc84m3ddeOOCAkAQ8Oo6--7BzURFANuB3DQ_8dOgwTuWjjpAnjW8YEKAqS5KU0dLVyoIEGZYdnOr8veH4YCN-5vWGGBVtxc68IXFFLqrus8QYH8LUjY_hYE8N9CBEz9FBhA8ksQZLmpQJeblAiFxNtyoZCxYNMvu252CzY-2fa3fVU84_nfg0NgyXs8YeATb0lUJTGEML61x5-T7DuGyRy8BcS3-wAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.indeed.com/q-nurse-injector-l-portland,-or-jobs.html&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.indeed.com%2Fq-nurse-injector-l-portland%2C-or-jobs.html",
+      "source": "Indeed"
+    },
+    {
+      "position": 3,
+      "title": "Aesthetic Nurse Injector (NP or RN) | Portland, OR",
+      "link": "https://diamondaccelerator.com/job-board/aesthetic-nurse-injector-portland-or/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://diamondaccelerator.com/job-board/aesthetic-nurse-injector-portland-or/&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQFnoECCoQAQ",
+      "displayed_link": "https://diamondaccelerator.com › Job Openings",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAJFBMVEVHcEyCgoKCgoKDg4ODg4OCgoKDg4OBgYGDg4ODg4ODg4ODg4N-G5oBAAAAC3RSTlMAQyaI5We6D6T2x0pKLT8AAACKSURBVCiRvZJHEsAgDAMxpsTR__8bID0jc4yO7LggKwSqhT8PRaTqwgwglUxZNXRKiyMGcyaKFuBuKt_1MuTR6Fsu10R7dnmPUPPmKw6lSOhyUiihYgdchdDaSWGkq33ZP4NgdVkIM_aP4mwFmSVIR4KYmWdKQB2TnbEbtYBosZmdzWwnGPtOo-sGkXEEbwkx3wEAAAAASUVORK5CYII.png",
+      "snippet": "Nurse Injector (NP or RN) – $200K+ Potential |. Perform injectable treatments: This job is no longer accepting applications. (208) 845-6479 team@ ...",
+      "snippet_highlighted_words": [
+        "Nurse Injector (NP or RN) – $200K+ Potential"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Nurse Injector (NP or RN) – $200K+ Potential |. Perform injectable treatments: This job is no longer accepting applications. (208) 845-6479 team@ ...",
+          "source_info_link": "https://diamondaccelerator.com/job-board/aesthetic-nurse-injector-portland-or/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAJFBMVEVHcEyCgoKCgoKDg4ODg4OCgoKDg4OBgYGDg4ODg4ODg4ODg4N-G5oBAAAAC3RSTlMAQyaI5We6D6T2x0pKLT8AAACKSURBVCiRvZJHEsAgDAMxpsTR__8bID0jc4yO7LggKwSqhT8PRaTqwgwglUxZNXRKiyMGcyaKFuBuKt_1MuTR6Fsu10R7dnmPUPPmKw6lSOhyUiihYgdchdDaSWGkq33ZP4NgdVkIM_aP4mwFmSVIR4KYmWdKQB2TnbEbtYBosZmdzWwnGPtOo-sGkXEEbwkx3wEAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://diamondaccelerator.com/job-board/aesthetic-nurse-injector-portland-or/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fdiamondaccelerator.com%2Fjob-board%2Faesthetic-nurse-injector-portland-or%2F",
+      "source": "Diamond Accelerator"
+    },
+    {
+      "position": 4,
+      "title": "Anatomy-Driven Aesthetic Care at Plump Med Spa in ...",
+      "link": "https://www.plumpmedspa.com/about",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.plumpmedspa.com/about&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQFnoECCwQAQ",
+      "displayed_link": "https://www.plumpmedspa.com › about",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAJ1BMVEVHcEwYEhAWEQ8GBQUKCgkICAcJCAgNDAoAAAAKCggKCgkJCQgPDAsvJNINAAAADXRSTlMABwmR5trEQf9pr7cnvrNUPQAAAHlJREFUeAFjoBYQVFJSUkTiM7sAgWtyAUKgAwzaCtAEOjrRBToKEAJuaalAgQCEwAIGhtKOjnaEwAYGBp6OjmYUAYaMjm5UgRUdbagCO-AqEGag2HIUxRavVVvh7sB0KcIv-Hzbgh4eCdAQQwgAKeoKsM-cWUBJtAIA0nRMHL7AyroAAAAASUVORK5CYII.png",
+      "snippet": "Nina is an aesthetic injector. She is a board-certified Family Nurse Practitioner with six years of full-time injecting experience. Emma is an aesthetic nurse ...",
+      "snippet_highlighted_words": [
+        "Nina is an aesthetic injector"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Nina is an aesthetic injector. She is a board-certified Family Nurse Practitioner with six years of full-time injecting experience. Emma is an aesthetic nurse ...",
+          "source_info_link": "https://www.plumpmedspa.com/about",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAJ1BMVEVHcEwYEhAWEQ8GBQUKCgkICAcJCAgNDAoAAAAKCggKCgkJCQgPDAsvJNINAAAADXRSTlMABwmR5trEQf9pr7cnvrNUPQAAAHlJREFUeAFjoBYQVFJSUkTiM7sAgWtyAUKgAwzaCtAEOjrRBToKEAJuaalAgQCEwAIGhtKOjnaEwAYGBp6OjmYUAYaMjm5UgRUdbagCO-AqEGag2HIUxRavVVvh7sB0KcIv-Hzbgh4eCdAQQwgAKeoKsM-cWUBJtAIA0nRMHL7AyroAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.plumpmedspa.com/about&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.plumpmedspa.com%2Fabout",
+      "source": "plump medspa"
+    },
+    {
+      "position": 5,
+      "title": "Botox Training For Nurses In Portland, Oregon",
+      "link": "https://www.cosmeticinjectors.org/botox-training-nurses-portland/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.cosmeticinjectors.org/botox-training-nurses-portland/&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQFnoECCsQAQ",
+      "displayed_link": "https://www.cosmeticinjectors.org › botox-training-nurs...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAQlBMVEX9_f3____h7Pjg7Pj________M4PNHcEzi7fn___9Yn97-__9Pm91HmNxUnt6YwenF2_JvrOK20u-DteXn8PrS4_V_U0CkAAAACnRSTlMBi8nJHWbyAOs_yrchHgAAATZJREFUKJFdU9uigyAMQ88U6QUQ3f__6ukFmFteNggJTakhOGJMy7q3tq9LijE8EeN2FCB-38xQju1Jx9dxMQEVxCI_fB2vD5sqZQDgG_Fm-ZOpps7G1HQH8om14aXHgJuz8VWNA654Ar7HwpzjQeAQT34jmBToEDJuV1-JJeULm5_N1xZF6D7AiGxFdSMWaSq-kByqyQXnRgpLv1AkZp89jWIJa79CctgmVRxF_IXdSSnzzP1UT0N7qEZmmG7i72modpJGa2ZlRrotizA7yDOZrRWkp8-J5mlo9Sj6Hk_4_Ys1QSq8ywO3FqBN0PZJjsI0wUXTaPuk8QS9hAEpCUgbr9I2nmKQsqFCe2wcj9ghLcHaxyiNhn2kFccQyYDxt5LngAl8NDt-RnMMteF3qOfnUOvX5_APlmkeXC--uU4AAAAASUVORK5CYII.png",
+      "snippet": "AACM™ offers the top aesthetic injection training for nurses and other medical professionals in Portland. With multiple course options, flexibility, hands-on ...",
+      "snippet_highlighted_words": [
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "AACM™ offers the top aesthetic injection training for nurses and other medical professionals in Portland. With multiple course options, flexibility, hands-on ...",
+          "source_info_link": "https://www.cosmeticinjectors.org/botox-training-nurses-portland/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAQlBMVEX9_f3____h7Pjg7Pj________M4PNHcEzi7fn___9Yn97-__9Pm91HmNxUnt6YwenF2_JvrOK20u-DteXn8PrS4_V_U0CkAAAACnRSTlMBi8nJHWbyAOs_yrchHgAAATZJREFUKJFdU9uigyAMQ88U6QUQ3f__6ukFmFteNggJTakhOGJMy7q3tq9LijE8EeN2FCB-38xQju1Jx9dxMQEVxCI_fB2vD5sqZQDgG_Fm-ZOpps7G1HQH8om14aXHgJuz8VWNA654Ar7HwpzjQeAQT34jmBToEDJuV1-JJeULm5_N1xZF6D7AiGxFdSMWaSq-kByqyQXnRgpLv1AkZp89jWIJa79CctgmVRxF_IXdSSnzzP1UT0N7qEZmmG7i72modpJGa2ZlRrotizA7yDOZrRWkp8-J5mlo9Sj6Hk_4_Ys1QSq8ywO3FqBN0PZJjsI0wUXTaPuk8QS9hAEpCUgbr9I2nmKQsqFCe2wcj9ghLcHaxyiNhn2kFccQyYDxt5LngAl8NDt-RnMMteF3qOfnUOvX5_APlmkeXC--uU4AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.cosmeticinjectors.org/botox-training-nurses-portland/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.cosmeticinjectors.org%2Fbotox-training-nurses-portland%2F",
+      "source": "American Academy of Cosmetic Medicine",
+      "read_more_link": "https://www.cosmeticinjectors.org/botox-training-nurses-portland/#:~:text=AACM%E2%84%A2%20offers%20the%20top%20aesthetic,of%20aesthetic%20medicine%20at%20AACM%E2%84%A2."
+    },
+    {
+      "position": 6,
+      "title": "Aesthetic Nurse Jobs in Portland, OR (NOW HIRING)",
+      "link": "https://www.ziprecruiter.com/Jobs/Aesthetic-Nurse/-in-Portland,OR",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.ziprecruiter.com/Jobs/Aesthetic-Nurse/-in-Portland,OR&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQFnoECFcQAQ",
+      "displayed_link": "https://www.ziprecruiter.com › ... › Aesthetic Nurse Jobs",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAPFBMVEVHcEwAIyUAIyUBIyUAIyUAISUAGiMCJSUbYzcgbztH4mNF22EAAh4AESEqi0Q1rFBAzVwtlkg6vVYZWzR6wT5nAAAAA3RSTlMATNwp31ooAAAAwklEQVR4Aa3TQRKDIAwFUEWJKAmEcP-7Vh3itEFd9a-cPP8iAwzD6KbbuHG3-THj4PTTQ4vXiRsmtSW0LKrThbBuLSvcYTzzX8QLA1qklGNLTvSL3nPRZmLwBiUoVvHPGKRvVsXaI4uisMGZhPnUjVmo2xMxcIwcEM2erV23rbaWQQ-EOSOB75EolMycSyCySGmfryJryZzIYkQiLAUJMaJB5Ap7fS9BZYsLwvHHMQe7ih64HnRDN3_raRr3eqlfn8MHhzkTceQ2NrIAAAAASUVORK5CYII.png",
+      "snippet": "Apres Plastic Surgery is seeking an experienced, passionate Aesthetic Nurse Injector to join our growing team. Led by board-certified plastic surgeon Dr. Aric ...",
+      "snippet_highlighted_words": [
+        "Apres Plastic Surgery is seeking an experienced, passionate Aesthetic Nurse Injector"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Apres Plastic Surgery is seeking an experienced, passionate Aesthetic Nurse Injector to join our growing team. Led by board-certified plastic surgeon Dr. Aric ...",
+          "source_info_link": "https://www.ziprecruiter.com/Jobs/Aesthetic-Nurse/-in-Portland,OR",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAPFBMVEVHcEwAIyUAIyUBIyUAIyUAISUAGiMCJSUbYzcgbztH4mNF22EAAh4AESEqi0Q1rFBAzVwtlkg6vVYZWzR6wT5nAAAAA3RSTlMATNwp31ooAAAAwklEQVR4Aa3TQRKDIAwFUEWJKAmEcP-7Vh3itEFd9a-cPP8iAwzD6KbbuHG3-THj4PTTQ4vXiRsmtSW0LKrThbBuLSvcYTzzX8QLA1qklGNLTvSL3nPRZmLwBiUoVvHPGKRvVsXaI4uisMGZhPnUjVmo2xMxcIwcEM2erV23rbaWQQ-EOSOB75EolMycSyCySGmfryJryZzIYkQiLAUJMaJB5Ap7fS9BZYsLwvHHMQe7ih64HnRDN3_raRr3eqlfn8MHhzkTceQ2NrIAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.ziprecruiter.com/Jobs/Aesthetic-Nurse/-in-Portland,OR&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.ziprecruiter.com%2FJobs%2FAesthetic-Nurse%2F-in-Portland%2COR",
+      "source": "ZipRecruiter",
+      "read_more_link": "https://www.ziprecruiter.com/Jobs/Aesthetic-Nurse/-in-Portland,OR#:~:text=Apres%20Plastic%20Surgery%20is%20seeking,%2C%20Apres%20combines%20surgical%20..."
+    },
+    {
+      "position": 7,
+      "title": "Fresh Faces RX Med Spa | Portland & Lake Oswego -",
+      "link": "https://freshfacesrx.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://freshfacesrx.com/&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQFnoECDEQAQ",
+      "displayed_link": "https://freshfacesrx.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAJ1BMVEVHcEy_qny_q3y_qny_qny_q3y_q3y_qny_q3y_q3y_qXy_qny_q3xQHUNAAAAADHRSTlMAS5EZbeqoXNS6Dy1j2Hk4AAAAl0lEQVQokX2R2RJDIQhDFVFc-P_vrb2LUoHmxRnPJBIMQWpQcEXM4DHkqWKzyJdMb-JH0YD1heyG2sFtQ20VjIc3zlfnKv7Cn1hVpgqoBsLN5AYTAlAPWRgjAF4jl_umrS0g3GeVhufVfcGBCjtqeFZUfYbF8J3XSM6rTHdDTes2TuUDJvdT1OZT9tkUrPJdsSmC1goK9AHUxBFtOVjf1QAAAABJRU5ErkJggg.png",
+      "snippet": "As a female-physician led med spa in Portland,&nbsp;... 503-880-5755. Dr. JoDee Anderson, has been recognized as among the Best Aesthetic Injectors in America, ...",
+      "snippet_highlighted_words": [
+        "Dr. JoDee Anderson"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "As a female-physician led med spa in Portland,&nbsp;... 503-880-5755. Dr. JoDee Anderson, has been recognized as among the Best Aesthetic Injectors in America, ...",
+          "source_info_link": "https://freshfacesrx.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAJ1BMVEVHcEy_qny_q3y_qny_qny_q3y_q3y_qny_q3y_q3y_qXy_qny_q3xQHUNAAAAADHRSTlMAS5EZbeqoXNS6Dy1j2Hk4AAAAl0lEQVQokX2R2RJDIQhDFVFc-P_vrb2LUoHmxRnPJBIMQWpQcEXM4DHkqWKzyJdMb-JH0YD1heyG2sFtQ20VjIc3zlfnKv7Cn1hVpgqoBsLN5AYTAlAPWRgjAF4jl_umrS0g3GeVhufVfcGBCjtqeFZUfYbF8J3XSM6rTHdDTes2TuUDJvdT1OZT9tkUrPJdsSmC1goK9AHUxBFtOVjf1QAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://freshfacesrx.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ffreshfacesrx.com%2F",
+      "source": "Fresh Faces RX"
+    },
+    {
+      "position": 8,
+      "title": "Natalya Tebor, FNP-BC (@natalyathenurse)",
+      "link": "https://www.instagram.com/natalyathenurse/?hl=en",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.instagram.com/natalyathenurse/%3Fhl%3Den&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQFnoECC4QAQ",
+      "displayed_link": "3.8K+ followers",
+      "favicon": "https://serpapi.com/searches/6a7e56adf9c5e9292297a964/images/JXUAelq-Gzgs2ZOQda7b48smHXiBfIA9kh0XoPYRTFA.png",
+      "snippet": "PDX INJECTOR | Natalya Tebor, FNP-BC. Facial Balancing Expert + Natural Results @skinspirit Portland ・ 📍Portland, OR ・ booking details are in my bio📍Portland ...",
+      "snippet_highlighted_words": [
+        "PDX INJECTOR"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "PDX INJECTOR | Natalya Tebor, FNP-BC. Facial Balancing Expert + Natural Results @skinspirit Portland ・ 📍Portland, OR ・ booking details are in my bio📍Portland ...",
+          "source_info_link": "https://www.instagram.com/natalyathenurse/?hl=en",
+          "icon": "https://serpapi.com/searches/6a7e56adf9c5e9292297a964/images/JXUAelq-Gzgs2ZOQda7b4xu9lPdtriPLpRhJbMfo7ln_YUdoaLVwxb_W9uey6S9e.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.instagram.com/natalyathenurse/?hl=en&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.instagram.com%2Fnatalyathenurse%2F%3Fhl%3Den",
+      "source": "Instagram · natalyathenurse"
+    }
+  ],
+  "filters": [
+    {
+      "name": "Open now",
+      "parameters": {
+        "uds": "AJ5uw1_a2D0D09lxm8gpKKOTUn4rtJmt1p3ZIICiJ5ya1pQo9sCYFe1d6zlBLqwun4Zg0JBsOaxhPrTwCh1M09JtOOLFsuaAtMB-CnQT43-8Gj54fTmg_aGMnd355AVn9iPJw2G9RQQnQn1SKK71Z5ELmHEmo_zOeT1q32i6ivqEpH7BtC7qvY98YBVx029gZ7v6oWy00p6gC5c1zLtsdQCmQqboZ9cLwg",
+        "q": "nurse injector portland open now"
+      },
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvAyZ1Y9RRYTZS3YjKIsU08r3DW4A:1786664623128&q=nurse+injector+portland+open+now&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4rtJmt1p3ZIICiJ5ya1pQo9sCYFe1d6zlBLqwun4Zg0JBsOaxhPrTwCh1M09JtOOLFsuaAtMB-CnQT43-8Gj54fTmg_aGMnd355AVn9iPJw2G9RQQnQn1SKK71Z5ELmHEmo_zOeT1q32i6ivqEpH7BtC7qvY98YBVx029gZ7v6oWy00p6gC5c1zLtsdQCmQqboZ9cLwg&sa=X&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQxKsJKAB6BAgZEAE&ictx=0",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland+open+now&start=0&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4rtJmt1p3ZIICiJ5ya1pQo9sCYFe1d6zlBLqwun4Zg0JBsOaxhPrTwCh1M09JtOOLFsuaAtMB-CnQT43-8Gj54fTmg_aGMnd355AVn9iPJw2G9RQQnQn1SKK71Z5ELmHEmo_zOeT1q32i6ivqEpH7BtC7qvY98YBVx029gZ7v6oWy00p6gC5c1zLtsdQCmQqboZ9cLwg"
+    },
+    {
+      "name": "Top rated",
+      "parameters": {
+        "uds": "AJ5uw1_a2D0D09lxm8gpKKOTUn4rUD4sMjdVSgEAGJs5RXi277PawXoLNEtA7V3GySTyLi4W6hzfJgM5VbvH2is-Mkc1XewxfLsL-Z5KpWYhJl6h3covS8XCG2tPIeUgyEnPy0tC2cokzi_3m5YGG4POZflkp13tODCjY-jZjuNL-vUWY3RFBchYQEAmU9fgy-q22j3w4jgfHq-vUN7GU050mZIKTl1k6Q",
+        "q": "top rated nurse injector portland"
+      },
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvAyZ1Y9RRYTZS3YjKIsU08r3DW4A:1786664623128&q=top+rated+nurse+injector+portland&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4rUD4sMjdVSgEAGJs5RXi277PawXoLNEtA7V3GySTyLi4W6hzfJgM5VbvH2is-Mkc1XewxfLsL-Z5KpWYhJl6h3covS8XCG2tPIeUgyEnPy0tC2cokzi_3m5YGG4POZflkp13tODCjY-jZjuNL-vUWY3RFBchYQEAmU9fgy-q22j3w4jgfHq-vUN7GU050mZIKTl1k6Q&sa=X&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQxKsJKAF6BAgYEAE&ictx=0",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=top+rated+nurse+injector+portland&start=0&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4rUD4sMjdVSgEAGJs5RXi277PawXoLNEtA7V3GySTyLi4W6hzfJgM5VbvH2is-Mkc1XewxfLsL-Z5KpWYhJl6h3covS8XCG2tPIeUgyEnPy0tC2cokzi_3m5YGG4POZflkp13tODCjY-jZjuNL-vUWY3RFBchYQEAmU9fgy-q22j3w4jgfHq-vUN7GU050mZIKTl1k6Q"
+    },
+    {
+      "name": "Remote",
+      "parameters": {
+        "uds": "AJ5uw1_a2D0D09lxm8gpKKOTUn4rFa2o0JhNkSECFiglsbMkHwId-SsQ4hI5pimfejNHWz4M4RR7YYkYuEKeKpVa7-PJ3cWVV7OCb32Rs7lCvw1PQR94s9TZ6AhS8JR4AsuD9NwoBRtjGIvP9PVxK31hzIAWe98c8QuXGZgAoF1YtXcNZ-8U3sSPGp_REBVLbv7G2sKJmMtB",
+        "q": "nurse injector portland remote"
+      },
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvAyZ1Y9RRYTZS3YjKIsU08r3DW4A:1786664623128&q=nurse+injector+portland+remote&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4rFa2o0JhNkSECFiglsbMkHwId-SsQ4hI5pimfejNHWz4M4RR7YYkYuEKeKpVa7-PJ3cWVV7OCb32Rs7lCvw1PQR94s9TZ6AhS8JR4AsuD9NwoBRtjGIvP9PVxK31hzIAWe98c8QuXGZgAoF1YtXcNZ-8U3sSPGp_REBVLbv7G2sKJmMtB&sa=X&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQxKsJKAJ6BAgXEAE&ictx=0",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland+remote&start=0&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4rFa2o0JhNkSECFiglsbMkHwId-SsQ4hI5pimfejNHWz4M4RR7YYkYuEKeKpVa7-PJ3cWVV7OCb32Rs7lCvw1PQR94s9TZ6AhS8JR4AsuD9NwoBRtjGIvP9PVxK31hzIAWe98c8QuXGZgAoF1YtXcNZ-8U3sSPGp_REBVLbv7G2sKJmMtB"
+    },
+    {
+      "name": "No degree",
+      "parameters": {
+        "uds": "AJ5uw1_a2D0D09lxm8gpKKOTUn4rDl2wzj05RRnvsrTws3MXcI6xL7fVBHeB30SvkXNcYgZV_BNJTLXftCzImp-OMPvyTfbUAJNozH-x1VIAO1ez8O1Nqg0PBN8FC23N1TelMXR-YwI3vFjZ3BJdSMLqxaMxEJYDArY-Qt_WKcYtYInJ8lcyolwXg_4JnJXmJIdxGQH_AKbG",
+        "q": "nurse injector portland no degree"
+      },
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvAyZ1Y9RRYTZS3YjKIsU08r3DW4A:1786664623128&q=nurse+injector+portland+no+degree&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4rDl2wzj05RRnvsrTws3MXcI6xL7fVBHeB30SvkXNcYgZV_BNJTLXftCzImp-OMPvyTfbUAJNozH-x1VIAO1ez8O1Nqg0PBN8FC23N1TelMXR-YwI3vFjZ3BJdSMLqxaMxEJYDArY-Qt_WKcYtYInJ8lcyolwXg_4JnJXmJIdxGQH_AKbG&sa=X&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQxKsJKAN6BAgcEAE&ictx=0",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland+no+degree&start=0&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4rDl2wzj05RRnvsrTws3MXcI6xL7fVBHeB30SvkXNcYgZV_BNJTLXftCzImp-OMPvyTfbUAJNozH-x1VIAO1ez8O1Nqg0PBN8FC23N1TelMXR-YwI3vFjZ3BJdSMLqxaMxEJYDArY-Qt_WKcYtYInJ8lcyolwXg_4JnJXmJIdxGQH_AKbG"
+    },
+    {
+      "name": "Date posted",
+      "options": [
+        {
+          "name": "Yesterday",
+          "parameters": {
+            "uds": "AJ5uw1_a2D0D09lxm8gpKKOTUn4rsSSlpZni-nNC0orbf20KUCxGqwalQhpa8EAwK7SCO4frxsDAPhSjluQORgnhKLzdOjbEHqdRxQ3iglhUroIlcKLgkk8eDFzN5CxXFxX4k7QFVoxWtSc95Ju_NlcJwrbdNijtwX03X_6Ggd6PcjnLHg7U03QXZvDAZo4Q2legKbRaLxitUzL1mkGPJdg0Iwt-01LM_OMIXBGHM8EtfT5zcqsjZyAymhhHO10dx92cnzWngBPh0pkuKxKySQhpOs1QEDRgxa6VFdnSW7mZ6hqDs-KW2Bx6pvPYucYNy6czWXkZoDak9CQZHnzGpCdmEkfst62kNjwIcIs4tvioVY7fTjS-i2A",
+            "q": "nurse injector portland since yesterday"
+          },
+          "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvAyZ1Y9RRYTZS3YjKIsU08r3DW4A:1786664623128&q=nurse+injector+portland+since+yesterday&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4rsSSlpZni-nNC0orbf20KUCxGqwalQhpa8EAwK7SCO4frxsDAPhSjluQORgnhKLzdOjbEHqdRxQ3iglhUroIlcKLgkk8eDFzN5CxXFxX4k7QFVoxWtSc95Ju_NlcJwrbdNijtwX03X_6Ggd6PcjnLHg7U03QXZvDAZo4Q2legKbRaLxitUzL1mkGPJdg0Iwt-01LM_OMIXBGHM8EtfT5zcqsjZyAymhhHO10dx92cnzWngBPh0pkuKxKySQhpOs1QEDRgxa6VFdnSW7mZ6hqDs-KW2Bx6pvPYucYNy6czWXkZoDak9CQZHnzGpCdmEkfst62kNjwIcIs4tvioVY7fTjS-i2A&sa=X&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQkbEKegQIGhAC",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland+since+yesterday&start=0&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4rsSSlpZni-nNC0orbf20KUCxGqwalQhpa8EAwK7SCO4frxsDAPhSjluQORgnhKLzdOjbEHqdRxQ3iglhUroIlcKLgkk8eDFzN5CxXFxX4k7QFVoxWtSc95Ju_NlcJwrbdNijtwX03X_6Ggd6PcjnLHg7U03QXZvDAZo4Q2legKbRaLxitUzL1mkGPJdg0Iwt-01LM_OMIXBGHM8EtfT5zcqsjZyAymhhHO10dx92cnzWngBPh0pkuKxKySQhpOs1QEDRgxa6VFdnSW7mZ6hqDs-KW2Bx6pvPYucYNy6czWXkZoDak9CQZHnzGpCdmEkfst62kNjwIcIs4tvioVY7fTjS-i2A"
+        },
+        {
+          "name": "Last 3 days",
+          "parameters": {
+            "uds": "AJ5uw1_a2D0D09lxm8gpKKOTUn4rAlLcxTnQUMFHkS1jXZHlGtZNGPEEAZgyp09J_q9pWsZnWx4_lFCQ9pSuWb-XjKcQ6gX1u7FV38CduhNzySN8xWVpHIX_RLCtJHRv1eE5AIO1Pw0jc-wooiVcv08hIj5RA4Z-217RHSeVAIUnnVxKoTPS_8joqYyci_BmBEpDjQXBC_is-p31uZl9MwqDYjiVcYQk3XVDFEhRZBqjuvO-g9COTr_PJ3KPTDmWI7TtNaKpcDSlSnGykH_KB7fq4h3QDqNLm_0COr5ilnZRo1eqODJF9-1oswNSEZ-WvxX_SXT-O6c9sYN_XEOYIkSGpihZ8evimArPB1EYEBmT9Zd7sZHSK5Q",
+            "q": "nurse injector portland in the last 3 days"
+          },
+          "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvAyZ1Y9RRYTZS3YjKIsU08r3DW4A:1786664623128&q=nurse+injector+portland+in+the+last+3+days&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4rAlLcxTnQUMFHkS1jXZHlGtZNGPEEAZgyp09J_q9pWsZnWx4_lFCQ9pSuWb-XjKcQ6gX1u7FV38CduhNzySN8xWVpHIX_RLCtJHRv1eE5AIO1Pw0jc-wooiVcv08hIj5RA4Z-217RHSeVAIUnnVxKoTPS_8joqYyci_BmBEpDjQXBC_is-p31uZl9MwqDYjiVcYQk3XVDFEhRZBqjuvO-g9COTr_PJ3KPTDmWI7TtNaKpcDSlSnGykH_KB7fq4h3QDqNLm_0COr5ilnZRo1eqODJF9-1oswNSEZ-WvxX_SXT-O6c9sYN_XEOYIkSGpihZ8evimArPB1EYEBmT9Zd7sZHSK5Q&sa=X&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQkbEKegQIGhAD",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland+in+the+last+3+days&start=0&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4rAlLcxTnQUMFHkS1jXZHlGtZNGPEEAZgyp09J_q9pWsZnWx4_lFCQ9pSuWb-XjKcQ6gX1u7FV38CduhNzySN8xWVpHIX_RLCtJHRv1eE5AIO1Pw0jc-wooiVcv08hIj5RA4Z-217RHSeVAIUnnVxKoTPS_8joqYyci_BmBEpDjQXBC_is-p31uZl9MwqDYjiVcYQk3XVDFEhRZBqjuvO-g9COTr_PJ3KPTDmWI7TtNaKpcDSlSnGykH_KB7fq4h3QDqNLm_0COr5ilnZRo1eqODJF9-1oswNSEZ-WvxX_SXT-O6c9sYN_XEOYIkSGpihZ8evimArPB1EYEBmT9Zd7sZHSK5Q"
+        },
+        {
+          "name": "Last week",
+          "parameters": {
+            "uds": "AJ5uw1_a2D0D09lxm8gpKKOTUn4reZWwy-ge31WEtdDaCtBKIZrgJh3h_D-lglTfNJJgZ2qZv7FUeDpNbxtT2nIvVFya9VaS_9UvuHemknzeHdCPI_917m18VtF0Vl4AIIsC9gpSUUGnXc0RikSON1Baxfkf-YztyJfqdnt56TYmVsb1-8tz6HF9tkC8i1_1rEc8S__sfseMobefYgV-z4EVHlzduQjUmp-Do2XukPqD_ePq_KijNLVdD4LImWx7YfZ49r6FYgU1zKUq0Y0Arf25ld7Rn9d5MQrFZre_UyuNL7EdpDQVjrF6_ZJIOt5SI1Nzcc_zYBpUk5LddnRURvFhdQNcBDPPMpLxpGVisepIdD03bAMRO3c",
+            "q": "nurse injector portland in the last week"
+          },
+          "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvAyZ1Y9RRYTZS3YjKIsU08r3DW4A:1786664623128&q=nurse+injector+portland+in+the+last+week&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4reZWwy-ge31WEtdDaCtBKIZrgJh3h_D-lglTfNJJgZ2qZv7FUeDpNbxtT2nIvVFya9VaS_9UvuHemknzeHdCPI_917m18VtF0Vl4AIIsC9gpSUUGnXc0RikSON1Baxfkf-YztyJfqdnt56TYmVsb1-8tz6HF9tkC8i1_1rEc8S__sfseMobefYgV-z4EVHlzduQjUmp-Do2XukPqD_ePq_KijNLVdD4LImWx7YfZ49r6FYgU1zKUq0Y0Arf25ld7Rn9d5MQrFZre_UyuNL7EdpDQVjrF6_ZJIOt5SI1Nzcc_zYBpUk5LddnRURvFhdQNcBDPPMpLxpGVisepIdD03bAMRO3c&sa=X&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQkbEKegQIGhAE",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland+in+the+last+week&start=0&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4reZWwy-ge31WEtdDaCtBKIZrgJh3h_D-lglTfNJJgZ2qZv7FUeDpNbxtT2nIvVFya9VaS_9UvuHemknzeHdCPI_917m18VtF0Vl4AIIsC9gpSUUGnXc0RikSON1Baxfkf-YztyJfqdnt56TYmVsb1-8tz6HF9tkC8i1_1rEc8S__sfseMobefYgV-z4EVHlzduQjUmp-Do2XukPqD_ePq_KijNLVdD4LImWx7YfZ49r6FYgU1zKUq0Y0Arf25ld7Rn9d5MQrFZre_UyuNL7EdpDQVjrF6_ZJIOt5SI1Nzcc_zYBpUk5LddnRURvFhdQNcBDPPMpLxpGVisepIdD03bAMRO3c"
+        },
+        {
+          "name": "Last month",
+          "parameters": {
+            "uds": "AJ5uw1_a2D0D09lxm8gpKKOTUn4rsy9QfN7W8EV9F3llGxf3GpZNykJz7iBnCzOzvH3zfatmgUjvmbAekOdlCq_vw9NcRw_kBSk85d48qBtp_G8TYoABXHYJ5zVYrlmAnPIT9Wym0hvG3OI4liwoHzBHmfLqciniQzPMLkPTHcrDJM_f4ZfBtadpoys9HIjJNwM2MNc_5Vab1daXjiGL4XGMu5wETYIJJkbc3TIaDiTHbm7EhBPI_ofhHPnB7_ITKsOI5G-WySOrViknUvFzE1fuXx7X5k0pxG3Ux7nt5s9abfOoAgSDIU-neKxJlr7PO7npJO13HA6ZsPTaAqLagg1WzR7mDSiC63dT0Gct4ilxVKmWOtwQNks",
+            "q": "nurse injector portland in the last month"
+          },
+          "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvAyZ1Y9RRYTZS3YjKIsU08r3DW4A:1786664623128&q=nurse+injector+portland+in+the+last+month&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4rsy9QfN7W8EV9F3llGxf3GpZNykJz7iBnCzOzvH3zfatmgUjvmbAekOdlCq_vw9NcRw_kBSk85d48qBtp_G8TYoABXHYJ5zVYrlmAnPIT9Wym0hvG3OI4liwoHzBHmfLqciniQzPMLkPTHcrDJM_f4ZfBtadpoys9HIjJNwM2MNc_5Vab1daXjiGL4XGMu5wETYIJJkbc3TIaDiTHbm7EhBPI_ofhHPnB7_ITKsOI5G-WySOrViknUvFzE1fuXx7X5k0pxG3Ux7nt5s9abfOoAgSDIU-neKxJlr7PO7npJO13HA6ZsPTaAqLagg1WzR7mDSiC63dT0Gct4ilxVKmWOtwQNks&sa=X&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQkbEKegQIGhAF",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland+in+the+last+month&start=0&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4rsy9QfN7W8EV9F3llGxf3GpZNykJz7iBnCzOzvH3zfatmgUjvmbAekOdlCq_vw9NcRw_kBSk85d48qBtp_G8TYoABXHYJ5zVYrlmAnPIT9Wym0hvG3OI4liwoHzBHmfLqciniQzPMLkPTHcrDJM_f4ZfBtadpoys9HIjJNwM2MNc_5Vab1daXjiGL4XGMu5wETYIJJkbc3TIaDiTHbm7EhBPI_ofhHPnB7_ITKsOI5G-WySOrViknUvFzE1fuXx7X5k0pxG3Ux7nt5s9abfOoAgSDIU-neKxJlr7PO7npJO13HA6ZsPTaAqLagg1WzR7mDSiC63dT0Gct4ilxVKmWOtwQNks"
+        }
+      ]
+    },
+    {
+      "name": "Date posted",
+      "options": [
+        {
+          "name": "Yesterday",
+          "parameters": {
+            "uds": "AJ5uw1_a2D0D09lxm8gpKKOTUn4rsSSlpZni-nNC0orbf20KUCxGqwalQhpa8EAwK7SCO4frxsDAPhSjluQORgnhKLzdOjbEHqdRxQ3iglhUroIlcKLgkk8eDFzN5CxXFxX4k7QFVoxWtSc95Ju_NlcJwrbdNijtwX03X_6Ggd6PcjnLHg7U03QXZvDAZo4Q2legKbRaLxitUzL1mkGPJdg0Iwt-01LM_OMIXBGHM8EtfT5zcqsjZyAymhhHO10dx92cnzWngBPh0pkuKxKySQhpOs1QEDRgxa6VFdnSW7mZ6hqDs-KW2Bx6pvPYucYNy6czWXkZoDak9CQZHnzGpCdmEkfst62kNjwIcIs4tvioVY7fTjS-i2A",
+            "q": "nurse injector portland since yesterday"
+          },
+          "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvAyZ1Y9RRYTZS3YjKIsU08r3DW4A:1786664623128&q=nurse+injector+portland+since+yesterday&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4rsSSlpZni-nNC0orbf20KUCxGqwalQhpa8EAwK7SCO4frxsDAPhSjluQORgnhKLzdOjbEHqdRxQ3iglhUroIlcKLgkk8eDFzN5CxXFxX4k7QFVoxWtSc95Ju_NlcJwrbdNijtwX03X_6Ggd6PcjnLHg7U03QXZvDAZo4Q2legKbRaLxitUzL1mkGPJdg0Iwt-01LM_OMIXBGHM8EtfT5zcqsjZyAymhhHO10dx92cnzWngBPh0pkuKxKySQhpOs1QEDRgxa6VFdnSW7mZ6hqDs-KW2Bx6pvPYucYNy6czWXkZoDak9CQZHnzGpCdmEkfst62kNjwIcIs4tvioVY7fTjS-i2A&sa=X&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQkbEKegQIGhAC",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland+since+yesterday&start=0&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4rsSSlpZni-nNC0orbf20KUCxGqwalQhpa8EAwK7SCO4frxsDAPhSjluQORgnhKLzdOjbEHqdRxQ3iglhUroIlcKLgkk8eDFzN5CxXFxX4k7QFVoxWtSc95Ju_NlcJwrbdNijtwX03X_6Ggd6PcjnLHg7U03QXZvDAZo4Q2legKbRaLxitUzL1mkGPJdg0Iwt-01LM_OMIXBGHM8EtfT5zcqsjZyAymhhHO10dx92cnzWngBPh0pkuKxKySQhpOs1QEDRgxa6VFdnSW7mZ6hqDs-KW2Bx6pvPYucYNy6czWXkZoDak9CQZHnzGpCdmEkfst62kNjwIcIs4tvioVY7fTjS-i2A"
+        },
+        {
+          "name": "Last 3 days",
+          "parameters": {
+            "uds": "AJ5uw1_a2D0D09lxm8gpKKOTUn4rAlLcxTnQUMFHkS1jXZHlGtZNGPEEAZgyp09J_q9pWsZnWx4_lFCQ9pSuWb-XjKcQ6gX1u7FV38CduhNzySN8xWVpHIX_RLCtJHRv1eE5AIO1Pw0jc-wooiVcv08hIj5RA4Z-217RHSeVAIUnnVxKoTPS_8joqYyci_BmBEpDjQXBC_is-p31uZl9MwqDYjiVcYQk3XVDFEhRZBqjuvO-g9COTr_PJ3KPTDmWI7TtNaKpcDSlSnGykH_KB7fq4h3QDqNLm_0COr5ilnZRo1eqODJF9-1oswNSEZ-WvxX_SXT-O6c9sYN_XEOYIkSGpihZ8evimArPB1EYEBmT9Zd7sZHSK5Q",
+            "q": "nurse injector portland in the last 3 days"
+          },
+          "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvAyZ1Y9RRYTZS3YjKIsU08r3DW4A:1786664623128&q=nurse+injector+portland+in+the+last+3+days&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4rAlLcxTnQUMFHkS1jXZHlGtZNGPEEAZgyp09J_q9pWsZnWx4_lFCQ9pSuWb-XjKcQ6gX1u7FV38CduhNzySN8xWVpHIX_RLCtJHRv1eE5AIO1Pw0jc-wooiVcv08hIj5RA4Z-217RHSeVAIUnnVxKoTPS_8joqYyci_BmBEpDjQXBC_is-p31uZl9MwqDYjiVcYQk3XVDFEhRZBqjuvO-g9COTr_PJ3KPTDmWI7TtNaKpcDSlSnGykH_KB7fq4h3QDqNLm_0COr5ilnZRo1eqODJF9-1oswNSEZ-WvxX_SXT-O6c9sYN_XEOYIkSGpihZ8evimArPB1EYEBmT9Zd7sZHSK5Q&sa=X&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQkbEKegQIGhAD",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland+in+the+last+3+days&start=0&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4rAlLcxTnQUMFHkS1jXZHlGtZNGPEEAZgyp09J_q9pWsZnWx4_lFCQ9pSuWb-XjKcQ6gX1u7FV38CduhNzySN8xWVpHIX_RLCtJHRv1eE5AIO1Pw0jc-wooiVcv08hIj5RA4Z-217RHSeVAIUnnVxKoTPS_8joqYyci_BmBEpDjQXBC_is-p31uZl9MwqDYjiVcYQk3XVDFEhRZBqjuvO-g9COTr_PJ3KPTDmWI7TtNaKpcDSlSnGykH_KB7fq4h3QDqNLm_0COr5ilnZRo1eqODJF9-1oswNSEZ-WvxX_SXT-O6c9sYN_XEOYIkSGpihZ8evimArPB1EYEBmT9Zd7sZHSK5Q"
+        },
+        {
+          "name": "Last week",
+          "parameters": {
+            "uds": "AJ5uw1_a2D0D09lxm8gpKKOTUn4reZWwy-ge31WEtdDaCtBKIZrgJh3h_D-lglTfNJJgZ2qZv7FUeDpNbxtT2nIvVFya9VaS_9UvuHemknzeHdCPI_917m18VtF0Vl4AIIsC9gpSUUGnXc0RikSON1Baxfkf-YztyJfqdnt56TYmVsb1-8tz6HF9tkC8i1_1rEc8S__sfseMobefYgV-z4EVHlzduQjUmp-Do2XukPqD_ePq_KijNLVdD4LImWx7YfZ49r6FYgU1zKUq0Y0Arf25ld7Rn9d5MQrFZre_UyuNL7EdpDQVjrF6_ZJIOt5SI1Nzcc_zYBpUk5LddnRURvFhdQNcBDPPMpLxpGVisepIdD03bAMRO3c",
+            "q": "nurse injector portland in the last week"
+          },
+          "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvAyZ1Y9RRYTZS3YjKIsU08r3DW4A:1786664623128&q=nurse+injector+portland+in+the+last+week&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4reZWwy-ge31WEtdDaCtBKIZrgJh3h_D-lglTfNJJgZ2qZv7FUeDpNbxtT2nIvVFya9VaS_9UvuHemknzeHdCPI_917m18VtF0Vl4AIIsC9gpSUUGnXc0RikSON1Baxfkf-YztyJfqdnt56TYmVsb1-8tz6HF9tkC8i1_1rEc8S__sfseMobefYgV-z4EVHlzduQjUmp-Do2XukPqD_ePq_KijNLVdD4LImWx7YfZ49r6FYgU1zKUq0Y0Arf25ld7Rn9d5MQrFZre_UyuNL7EdpDQVjrF6_ZJIOt5SI1Nzcc_zYBpUk5LddnRURvFhdQNcBDPPMpLxpGVisepIdD03bAMRO3c&sa=X&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQkbEKegQIGhAE",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland+in+the+last+week&start=0&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4reZWwy-ge31WEtdDaCtBKIZrgJh3h_D-lglTfNJJgZ2qZv7FUeDpNbxtT2nIvVFya9VaS_9UvuHemknzeHdCPI_917m18VtF0Vl4AIIsC9gpSUUGnXc0RikSON1Baxfkf-YztyJfqdnt56TYmVsb1-8tz6HF9tkC8i1_1rEc8S__sfseMobefYgV-z4EVHlzduQjUmp-Do2XukPqD_ePq_KijNLVdD4LImWx7YfZ49r6FYgU1zKUq0Y0Arf25ld7Rn9d5MQrFZre_UyuNL7EdpDQVjrF6_ZJIOt5SI1Nzcc_zYBpUk5LddnRURvFhdQNcBDPPMpLxpGVisepIdD03bAMRO3c"
+        },
+        {
+          "name": "Last month",
+          "parameters": {
+            "uds": "AJ5uw1_a2D0D09lxm8gpKKOTUn4rsy9QfN7W8EV9F3llGxf3GpZNykJz7iBnCzOzvH3zfatmgUjvmbAekOdlCq_vw9NcRw_kBSk85d48qBtp_G8TYoABXHYJ5zVYrlmAnPIT9Wym0hvG3OI4liwoHzBHmfLqciniQzPMLkPTHcrDJM_f4ZfBtadpoys9HIjJNwM2MNc_5Vab1daXjiGL4XGMu5wETYIJJkbc3TIaDiTHbm7EhBPI_ofhHPnB7_ITKsOI5G-WySOrViknUvFzE1fuXx7X5k0pxG3Ux7nt5s9abfOoAgSDIU-neKxJlr7PO7npJO13HA6ZsPTaAqLagg1WzR7mDSiC63dT0Gct4ilxVKmWOtwQNks",
+            "q": "nurse injector portland in the last month"
+          },
+          "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvAyZ1Y9RRYTZS3YjKIsU08r3DW4A:1786664623128&q=nurse+injector+portland+in+the+last+month&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4rsy9QfN7W8EV9F3llGxf3GpZNykJz7iBnCzOzvH3zfatmgUjvmbAekOdlCq_vw9NcRw_kBSk85d48qBtp_G8TYoABXHYJ5zVYrlmAnPIT9Wym0hvG3OI4liwoHzBHmfLqciniQzPMLkPTHcrDJM_f4ZfBtadpoys9HIjJNwM2MNc_5Vab1daXjiGL4XGMu5wETYIJJkbc3TIaDiTHbm7EhBPI_ofhHPnB7_ITKsOI5G-WySOrViknUvFzE1fuXx7X5k0pxG3Ux7nt5s9abfOoAgSDIU-neKxJlr7PO7npJO13HA6ZsPTaAqLagg1WzR7mDSiC63dT0Gct4ilxVKmWOtwQNks&sa=X&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQkbEKegQIGhAF",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland+in+the+last+month&start=0&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4rsy9QfN7W8EV9F3llGxf3GpZNykJz7iBnCzOzvH3zfatmgUjvmbAekOdlCq_vw9NcRw_kBSk85d48qBtp_G8TYoABXHYJ5zVYrlmAnPIT9Wym0hvG3OI4liwoHzBHmfLqciniQzPMLkPTHcrDJM_f4ZfBtadpoys9HIjJNwM2MNc_5Vab1daXjiGL4XGMu5wETYIJJkbc3TIaDiTHbm7EhBPI_ofhHPnB7_ITKsOI5G-WySOrViknUvFzE1fuXx7X5k0pxG3Ux7nt5s9abfOoAgSDIU-neKxJlr7PO7npJO13HA6ZsPTaAqLagg1WzR7mDSiC63dT0Gct4ilxVKmWOtwQNks"
+        }
+      ]
+    },
+    {
+      "name": "Job type",
+      "options": [
+        {
+          "name": "Full time",
+          "parameters": {
+            "uds": "AJ5uw1_a2D0D09lxm8gpKKOTUn4r-xpUZ_26_ZO9vkRZA6fxwQvdL6XjOFVfURVYw_9aN9FNnJMq8KFQHKpUVf8dZkUYKBDCPTIeSa01sQWZOOqlGsd6WBnnVkWyYjQE_bq1lZ8v_bI7fZ28acxjomVcCCl4daeWnyzApdGHmw3u4oLvTDuTsIV784Uo47Fcsr4QkNH2-zIq64sDgGXsarNkGhUqWW2wNuhfHJp-5YnJlSsmhtjp6_RJRWcWyTUVJkMwsrwi-E4n0uc3rgj7tQgNMHo0Q0XmyraZUln4Vr85Ao_fgPn7NlP9pfhom7Zv9CTWi-0mzBDpz3V0vgNCUXfpNnatuIlAh0hSR95nX4UPck86EBR6CWI",
+            "q": "nurse injector portland full time"
+          },
+          "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvAyZ1Y9RRYTZS3YjKIsU08r3DW4A:1786664623128&q=nurse+injector+portland+full+time&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4r-xpUZ_26_ZO9vkRZA6fxwQvdL6XjOFVfURVYw_9aN9FNnJMq8KFQHKpUVf8dZkUYKBDCPTIeSa01sQWZOOqlGsd6WBnnVkWyYjQE_bq1lZ8v_bI7fZ28acxjomVcCCl4daeWnyzApdGHmw3u4oLvTDuTsIV784Uo47Fcsr4QkNH2-zIq64sDgGXsarNkGhUqWW2wNuhfHJp-5YnJlSsmhtjp6_RJRWcWyTUVJkMwsrwi-E4n0uc3rgj7tQgNMHo0Q0XmyraZUln4Vr85Ao_fgPn7NlP9pfhom7Zv9CTWi-0mzBDpz3V0vgNCUXfpNnatuIlAh0hSR95nX4UPck86EBR6CWI&sa=X&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQkbEKegQIYxAC",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland+full+time&start=0&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4r-xpUZ_26_ZO9vkRZA6fxwQvdL6XjOFVfURVYw_9aN9FNnJMq8KFQHKpUVf8dZkUYKBDCPTIeSa01sQWZOOqlGsd6WBnnVkWyYjQE_bq1lZ8v_bI7fZ28acxjomVcCCl4daeWnyzApdGHmw3u4oLvTDuTsIV784Uo47Fcsr4QkNH2-zIq64sDgGXsarNkGhUqWW2wNuhfHJp-5YnJlSsmhtjp6_RJRWcWyTUVJkMwsrwi-E4n0uc3rgj7tQgNMHo0Q0XmyraZUln4Vr85Ao_fgPn7NlP9pfhom7Zv9CTWi-0mzBDpz3V0vgNCUXfpNnatuIlAh0hSR95nX4UPck86EBR6CWI"
+        },
+        {
+          "name": "Part time",
+          "parameters": {
+            "uds": "AJ5uw1_a2D0D09lxm8gpKKOTUn4r-xpUZ_26_ZO9vkRZA6fxwQvdL6XjOFVfURVYw_9aN9G4c4NQj_nf9F26UIIcvaFmwzdFT_2DucmX6qUXHwwnk6Dq0zd8Pm5Ksa503Wb2EkLt2FTs7mO57CpCLVFPeoS3bH5HA7nzrjGDIMfqCnKrRbkQ_9_YDCPsHQ0sLxgno4Yzxv5TDUPdEOMgMmJZAN2C6GZWr8znmQ14JSgNJUhUh97oKxUv05UbLgjDlTyXDCdnWhssqsiy68_GLTWhCHuGPxs-tOtrQ-EOdOobjegPfJpw6_EVg7vUgILTUEbNtmbtNclbKsV8TncwDMZyvreb0wbwZNFiZI4jjDbzlxVCnq07ljQ",
+            "q": "nurse injector portland part time"
+          },
+          "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvAyZ1Y9RRYTZS3YjKIsU08r3DW4A:1786664623128&q=nurse+injector+portland+part+time&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4r-xpUZ_26_ZO9vkRZA6fxwQvdL6XjOFVfURVYw_9aN9G4c4NQj_nf9F26UIIcvaFmwzdFT_2DucmX6qUXHwwnk6Dq0zd8Pm5Ksa503Wb2EkLt2FTs7mO57CpCLVFPeoS3bH5HA7nzrjGDIMfqCnKrRbkQ_9_YDCPsHQ0sLxgno4Yzxv5TDUPdEOMgMmJZAN2C6GZWr8znmQ14JSgNJUhUh97oKxUv05UbLgjDlTyXDCdnWhssqsiy68_GLTWhCHuGPxs-tOtrQ-EOdOobjegPfJpw6_EVg7vUgILTUEbNtmbtNclbKsV8TncwDMZyvreb0wbwZNFiZI4jjDbzlxVCnq07ljQ&sa=X&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQkbEKegQIYxAD",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland+part+time&start=0&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4r-xpUZ_26_ZO9vkRZA6fxwQvdL6XjOFVfURVYw_9aN9G4c4NQj_nf9F26UIIcvaFmwzdFT_2DucmX6qUXHwwnk6Dq0zd8Pm5Ksa503Wb2EkLt2FTs7mO57CpCLVFPeoS3bH5HA7nzrjGDIMfqCnKrRbkQ_9_YDCPsHQ0sLxgno4Yzxv5TDUPdEOMgMmJZAN2C6GZWr8znmQ14JSgNJUhUh97oKxUv05UbLgjDlTyXDCdnWhssqsiy68_GLTWhCHuGPxs-tOtrQ-EOdOobjegPfJpw6_EVg7vUgILTUEbNtmbtNclbKsV8TncwDMZyvreb0wbwZNFiZI4jjDbzlxVCnq07ljQ"
+        },
+        {
+          "name": "Contract",
+          "parameters": {
+            "uds": "AJ5uw1_a2D0D09lxm8gpKKOTUn4raTQwLFdlf9S4KSCgVzHOS4G8WpqUwvlH8fC63OWsj_6lCD7ivLg6eSXHUlowsewXvKfiRBWkpf_W2ml9-PEiBl-HZjjVk0h0zXPY_yGAS40Q_t_4FQRnHclXLzn-g3ci_fzaeJg_rP0lTVnnu3tRrdx_7AKtrcwi3XspwEs0LCIMoC_xzStunfBTn4m1zDVSceVWR3zGEy83leNc26ZY6MyGV0eS4scLU9QWAq3y_hW8dNpkaGBanK-u9z-tC_F06CLNQT_uITMOL4KGyoONF4451YldYtQkkkenCTZ2l_CGvEXG98tlZHBTTC-BHncXxVzGvg",
+            "q": "nurse injector portland contract"
+          },
+          "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvAyZ1Y9RRYTZS3YjKIsU08r3DW4A:1786664623128&q=nurse+injector+portland+contract&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4raTQwLFdlf9S4KSCgVzHOS4G8WpqUwvlH8fC63OWsj_6lCD7ivLg6eSXHUlowsewXvKfiRBWkpf_W2ml9-PEiBl-HZjjVk0h0zXPY_yGAS40Q_t_4FQRnHclXLzn-g3ci_fzaeJg_rP0lTVnnu3tRrdx_7AKtrcwi3XspwEs0LCIMoC_xzStunfBTn4m1zDVSceVWR3zGEy83leNc26ZY6MyGV0eS4scLU9QWAq3y_hW8dNpkaGBanK-u9z-tC_F06CLNQT_uITMOL4KGyoONF4451YldYtQkkkenCTZ2l_CGvEXG98tlZHBTTC-BHncXxVzGvg&sa=X&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQkbEKegQIYxAE",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland+contract&start=0&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4raTQwLFdlf9S4KSCgVzHOS4G8WpqUwvlH8fC63OWsj_6lCD7ivLg6eSXHUlowsewXvKfiRBWkpf_W2ml9-PEiBl-HZjjVk0h0zXPY_yGAS40Q_t_4FQRnHclXLzn-g3ci_fzaeJg_rP0lTVnnu3tRrdx_7AKtrcwi3XspwEs0LCIMoC_xzStunfBTn4m1zDVSceVWR3zGEy83leNc26ZY6MyGV0eS4scLU9QWAq3y_hW8dNpkaGBanK-u9z-tC_F06CLNQT_uITMOL4KGyoONF4451YldYtQkkkenCTZ2l_CGvEXG98tlZHBTTC-BHncXxVzGvg"
+        },
+        {
+          "name": "Internship",
+          "parameters": {
+            "uds": "AJ5uw1_a2D0D09lxm8gpKKOTUn4rL16Zr1sJtoY9wJKefioVsn13-sslfCqCjzZEctsmyhPS4v-ZIMHs_gl6HmWqmGKph3frWs9zhROj77Xht4iiAb4Ikv16X45aiHrNpM_fme23Wml54ql_ZbOYrnPy0wIUnLlrSqt4E_aUfuegPWfvz_2ZF36S-mjj5uWKzc0cD4YAD9nUEGm3tDkLnKwB5aTgB1yjg_fcB2SSaN6WzmWTk_dF2UC3vVwLorWt5JJuuTOuBDzHoXCKV2GG0Kob5RUzc__OQouyOLreJkTOx0NcvpFn1Gj2xzsES9fuMhRUXVfBZ0i0deQBoDO97O4JNqpv4VM2rg",
+            "q": "nurse injector portland internship"
+          },
+          "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvAyZ1Y9RRYTZS3YjKIsU08r3DW4A:1786664623128&q=nurse+injector+portland+internship&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4rL16Zr1sJtoY9wJKefioVsn13-sslfCqCjzZEctsmyhPS4v-ZIMHs_gl6HmWqmGKph3frWs9zhROj77Xht4iiAb4Ikv16X45aiHrNpM_fme23Wml54ql_ZbOYrnPy0wIUnLlrSqt4E_aUfuegPWfvz_2ZF36S-mjj5uWKzc0cD4YAD9nUEGm3tDkLnKwB5aTgB1yjg_fcB2SSaN6WzmWTk_dF2UC3vVwLorWt5JJuuTOuBDzHoXCKV2GG0Kob5RUzc__OQouyOLreJkTOx0NcvpFn1Gj2xzsES9fuMhRUXVfBZ0i0deQBoDO97O4JNqpv4VM2rg&sa=X&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQkbEKegQIYxAF",
+          "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland+internship&start=0&uds=AJ5uw1_a2D0D09lxm8gpKKOTUn4rL16Zr1sJtoY9wJKefioVsn13-sslfCqCjzZEctsmyhPS4v-ZIMHs_gl6HmWqmGKph3frWs9zhROj77Xht4iiAb4Ikv16X45aiHrNpM_fme23Wml54ql_ZbOYrnPy0wIUnLlrSqt4E_aUfuegPWfvz_2ZF36S-mjj5uWKzc0cD4YAD9nUEGm3tDkLnKwB5aTgB1yjg_fcB2SSaN6WzmWTk_dF2UC3vVwLorWt5JJuuTOuBDzHoXCKV2GG0Kob5RUzc__OQouyOLreJkTOx0NcvpFn1Gj2xzsES9fuMhRUXVfBZ0i0deQBoDO97O4JNqpv4VM2rg"
+        }
+      ]
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Nurse injector portland reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvAyZ1Y9RRYTZS3YjKIsU08r3DW4A:1786664623128&q=Nurse+injector+portland+reviews&sa=X&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQ1QJ6BAhSEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Nurse+injector+portland+reviews&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Aesthetic nurse injector portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvAyZ1Y9RRYTZS3YjKIsU08r3DW4A:1786664623128&q=Aesthetic+nurse+injector+portland&sa=X&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQ1QJ6BAhUEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Aesthetic+nurse+injector+portland&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Aesthetic Nurse jobs",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&gl=us&hl=en&sxsrf=APpeQnvAyZ1Y9RRYTZS3YjKIsU08r3DW4A:1786664623128&q=Aesthetic+Nurse+jobs&sa=X&ved=2ahUKEwjNzcax5J6WAxVllIkEHVvhKGoQ1QJ6BAhTEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Aesthetic+Nurse+jobs&start=0"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=nurse+injector+portland&oq=nurse+injector+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=nurse+injector+portland&oq=nurse+injector+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+      "3": "https://www.google.com/search?q=nurse+injector+portland&oq=nurse+injector+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=20&sourceid=chrome&ie=UTF-8",
+      "4": "https://www.google.com/search?q=nurse+injector+portland&oq=nurse+injector+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=30&sourceid=chrome&ie=UTF-8",
+      "5": "https://www.google.com/search?q=nurse+injector+portland&oq=nurse+injector+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland&start=40"
+    }
+  }
+}

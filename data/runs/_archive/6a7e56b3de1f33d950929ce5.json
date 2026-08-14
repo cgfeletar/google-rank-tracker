@@ -1,0 +1,472 @@
+{
+  "search_metadata": {
+    "id": "6a7e56b3de1f33d950929ce5",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/mCAdcE79p9SA4fXcwumvkw/6a7e56b3de1f33d950929ce5.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/mCAdcE79p9SA4fXcwumvkw/6a7e56b3de1f33d950929ce5.json_with_pixel_position",
+    "created_at": "2026-08-13 23:43:47 UTC",
+    "processed_at": "2026-08-13 23:43:47 UTC",
+    "google_url": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/mCAdcE79p9SA4fXcwumvkw/6a7e56b3de1f33d950929ce5.html",
+    "total_time_taken": 1.48
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "medical weight loss beaverton",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 0,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "medical weight loss beaverton",
+    "total_results": 107,
+    "time_taken_displayed": 0.26,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "local_map": {
+    "image": "https://www.google.com/maps/vt/data=mJULZzSLhQSbmq-PvbHDcE_-dbzxQZcjSYhSoNXZ7DOUICSWLRdERhI3d95ledcFIi9RaadEzPqq5h2n6-aaeJJA2kg5yjC_kOQlQcCeZpzWJh8zQ9hr85RAJetxR2Ap_d6DcQiV9Yvt7lnt2xNshIc-xDn8LG3YQWRhuPVR5AeMYLVUk7pUNKJAJQ-7jxnZkltQ0gg-BThEnhc3C5HQlsCuq_WnTACzeHTUUpR0kSlf9oz91jJIRSyrgYLdNT38FHraO2Ehl_XSOhcbTpN8o8m9N-sGaKMe-B_ZZ-t7ZjywIUIE66z3dOcOh5jSEyDc9h77TmQZgnEfCFx7YVTnkEGy09gaUj4hq4fcA0-9RLnUGfsGAxgTHYKoYQlxZtWNF0n5NQ8FaGtIDhzlk4osmdUyLSr324-7mhQBkb0OHNDadFy9n1LqQNYpB0zEr9XB3_i9dk4brX4V_zPr1TVVtFYo4wv4g7GZ_DA2QQfaNE5Rq75KfwYWyk-NcfmZ-6PW8kEAxuqqpwk7D74Lp4s4qDH7LL3cVSG4jkAuMnucQhBBzJjczGdwWgL_BdKQW6gCbDYBelwqIaf1zSSXzCHMw-c9bsNZep2LgX0-jkgfyosuIwVp1O72MXU4oHZMwsjSHbcWMkHxtF4bkD4Ak8zcrqLQd1f5YS9SmVAdQ7lh9xISeJwLhth81ixeDsNBIbRe4beYsD-IecB3gN-0Vuh8DAZrhGxScJm1a_ao_IEQRpmGdedFfxfqilEkictoOhQ2sxSyUVy5_w-Cu2tynDmSE6usPt4fy1niWrhJchN5zs6SkRAYVkjdyRYgRQqO1QlEfgi9dPfW8JHx8-oGEHzZ8xmDu2bDG3eulT1EW3lBIO9kZpNVGKZXLTTG_OnAbVxRFQffBD6nw-UF91AZ2Z2lDMyomClVy-cMYvCExRrJmqZ3c8FTyd1tXyzAi9Mes9Mql5GBtvsAj4IOrJ4a7OD3Wbyjo0LgGy20enEHim3a_9zF6QSK-R1qYOpCpyB-x24VIqE1-NYF5ix_aDBJvyQ7qU0Vn0ho44QWG-QHaZ8tzF6e1Kf0MOgd3U8ogVaH7kjcfrmnAK-ZQ5rAj9mnbZSOfmVDOZq6ox31dcogVk0kMDsAT7Sl3uU9IN2F_TkVt_Wqs_-d9fi6m4WmKsG6oqAgOSvU5huzQndHcFQifGydVbTM0wjDaAYuLihpCJVTBREqV6MME5qUEy0E9AUBqU62epMwHIalEVLLgeLISfU37CEQJyVKYyLkOtNj6gMk-SV9QfhKuP0jNslAYnX6QQoGNsMUD5AQeix5F1x6XpMvHXsYekgEjJzp1TLf6DSl2iOoNooxFWKaKKeZt-d-1EvHltNXvsDSoupeuKYFNafRfiw3wNmFowXQsRhb30eEsR6uVtBqYgn07kkPQ1JGrerbTX5IuRFSkJgFSFKy0HjdTLuhpRUTxnyGJ-xuJgifNbDkFA1kLeb1YRQFvk-GUBW73HfUoQX-ar9B9Zks3t-JNaM-N81ac4_oSlt1JKVsY1_NMvdRpGEwq_RZeRjO-6wNQjziyHI1FqR7omZI6N7LpOZjlkE-d_a-wWbJwdfljt0dvEZlIC9L_rV7FzD0VzKXlvjdrpHWcHFuU0grC8mJqKyQrjlr3qBPh96jap3I-lJmtdktINAEXUgxX8KjHb3gSGqM1eC6WTDYlIYXHjtu-UTKk10oAarUJDCDdzVdlo34Y4uwRybuV5JGxxRBNR3L_W6ZkOYga2brgnukeW9jc-9W-QjCWYaVgPz2K2ncUMdZO3i2bbYFYLaomCL0zQYsmvHUZurRw_AwKqQyB0c4kS5KjfTarXur7QaWhl_NLD7GyMMX2RBs-bijMoyrPYsQlalWPenVQSRm6vWCyclgvHO_UlFXqcqXXD2Vr4zMHvPFGL1z2YbSwpdmQIprKLrMiATomfwS2ku2LDE92DA9bglOi723Xt1ubAR_9wl9MvZ6cXBaazOIh01FnmuKOXrSHiZN6jOXbCR5ecE4vavDr6_Q8tQu2lwqJIOL6BSBw07XL8A4_kTnbbth6FQ3M4Th1RcGzBOTpOX1lUfg5sT2uPKzofXrRqiHdBENaCVgXUKUAE-w3vc_afFfYpcQVL3UquPWLPdl2TzkkFrxnbshEqeaD7Ux6U5sdIyKwtm23bFeXTsuuEUb3G2VKWv2K784_y5s2ZSwnYQVOdiwwhbRPCzsIXVQ6CVc52-WgxoPxR1c7JIetWRPHYBo2_IfaCD1qMiMnbvrB4OPnIKgm8uaHeOCCsVMWXUgjEuoSm7OyE_DruhjkbZmugRwbmRBPMLTPWg30-IntmFH9NQC6s5OXM1xxHpqXLz_hREfZXDY3aLgN10oFKCVmLJTAFkTEco",
+    "gps_coordinates": {
+      "latitude": 45.50153447596235,
+      "longitude": -122.80036926269533
+    }
+  },
+  "local_results": {
+    "places": [
+      {
+        "position": 1,
+        "rating": 5,
+        "reviews": 23,
+        "reviews_original": "(23)",
+        "description": "\"I am reaching my weight loss goals and my health has significantly improved.\"",
+        "links": {
+          "website": "https://weightlossclinicportland.com/",
+          "directions": "https://www.google.com/maps/dir//Weight+Loss+Clinic+Portland,+15160+NW+Laidlaw+Rd+%23222-C,+Portland,+OR+97229/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x549509d8a064fc91:0x51acd4f82a60c7d0?sa=X&ved=2ahUKEwjU_IS05J6WAxX5R_EDHfSNIgkQ48ADegQIFhAA&hl=en&gl=us"
+        },
+        "place_id": "5885312975394359248",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=5885312975394359248&q=medical+weight+loss+beaverton&start=0",
+        "provider_id": "/g/11y463rcrd",
+        "gps_coordinates": {
+          "latitude": 45.555704,
+          "longitude": -122.833061
+        },
+        "title": "Weight Loss Clinic Portland",
+        "type": "Weight loss service",
+        "years_in_business": "3+ years in business",
+        "address": "Portland, OR",
+        "phone": "(971) 435-5677",
+        "hours": "Closes soon · 5 PM"
+      },
+      {
+        "position": 2,
+        "rating": 4.8,
+        "reviews": 20,
+        "reviews_original": "(20)",
+        "links": {
+          "website": "https://www.swfamilyphysicians.com/contents/oregon-medical-weight-loss",
+          "directions": "https://www.google.com/maps/dir//Oregon+Medical+Weight+Loss,+11900+SW+Greenburg+Rd+Unit+2,+Tigard,+OR+97223/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x54950cde238a34e9:0xfcd15aaa81890dfb?sa=X&ved=2ahUKEwjU_IS05J6WAxX5R_EDHfSNIgkQ48ADegQIGBAA&hl=en&gl=us"
+        },
+        "place_id": "18217441656054550011",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=18217441656054550011&q=medical+weight+loss+beaverton&start=0",
+        "provider_id": "/g/1tjmdch2",
+        "gps_coordinates": {
+          "latitude": 45.434529,
+          "longitude": -122.767863
+        },
+        "title": "Oregon Medical Weight Loss",
+        "type": "Weight loss service",
+        "years_in_business": "15+ years in business",
+        "address": "Tigard, OR",
+        "phone": "(503) 567-3669",
+        "hours": "Open · Closes 6 PM"
+      },
+      {
+        "position": 3,
+        "rating": 4.7,
+        "reviews": 15,
+        "reviews_original": "(15)",
+        "description": "\"The staff at the clinic are so welcoming and care deeply.\"",
+        "links": {
+          "website": "https://mediweightloss.com/weight-loss-clinic/beaverton/?_ppc=RLTMYKTS5E&utm_source=listings&utm_medium=organic&utm_campaign=listings",
+          "directions": "https://www.google.com/maps/dir//Medi-Weightloss+Beaverton,+4655+SW+Griffith+Dr+%23120,+Beaverton,+OR+97005/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x54950d277a160433:0x7a3573945f9b9569?sa=X&ved=2ahUKEwjU_IS05J6WAxX5R_EDHfSNIgkQ48ADegQIFxAA&hl=en&gl=us"
+        },
+        "place_id": "8806071727489258857",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=8806071727489258857&q=medical+weight+loss+beaverton&start=0",
+        "provider_id": "/g/11xh25rd14",
+        "gps_coordinates": {
+          "latitude": 45.48636,
+          "longitude": -122.796588
+        },
+        "title": "Medi-Weightloss Beaverton",
+        "type": "Weight loss service",
+        "address": "4655 SW Griffith Dr #120",
+        "phone": "(971) 438-2285",
+        "hours": "Closed · Opens 7 AM Fri"
+      }
+    ],
+    "more_locations_link": "https://www.google.com/search?q=medical+weight+loss+beaverton&sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvD7qvMvEELI-i6udD53cN27-Vtrg:1786664628344&udm=1&lsack=tFZ-atTSFPmPxc8P9JuKSQ&sa=X&ved=2ahUKEwjU_IS05J6WAxX5R_EDHfSNIgkQjGp6BAggEAA"
+  },
+  "related_questions": [
+    {
+      "question": "Does Medi-Weightloss offer weight loss programs in Oregon?",
+      "type": "ai_overview",
+      "page_token": "YyB58XicHdBfUoJAHADg6TI-CgthkzNOE8EqJCgLv13hpVlYdYXlT0pivHWXTtVpajrA9_J9fatTU_3cMdn33WWuacMwTI9te1T7adHWGr98NoVWcKVyXlTz2cMMPR2KhXu52C_tYEfQddQheoKJHtHOi6FFgZF9UAjHlGYtr-UQ6JgIJEiwU9eg9JfMJXFa-lsOdEbdzia6QNQJIUPeQAzBQqYSaihFaixzkCOrhntq6ANUknPH9teJMPcrnEYgzwygz4xbzRLf-nMkH_3XhMrNnt2A1aLKQYTZSl05kw7DYGWjb0U7NSYojXFDluyEpMAkIcruYSXLDX624oauAbncq7BbmJ6VKbIUJZZgim3QdO-UET-ij5sQUJPHaJcqecuUOzkU14U5-Q9bvB3qft6d2-MvHEp4xw",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=YyB58XicHdBfUoJAHADg6TI-CgthkzNOE8EqJCgLv13hpVlYdYXlT0pivHWXTtVpajrA9_J9fatTU_3cMdn33WWuacMwTI9te1T7adHWGr98NoVWcKVyXlTz2cMMPR2KhXu52C_tYEfQddQheoKJHtHOi6FFgZF9UAjHlGYtr-UQ6JgIJEiwU9eg9JfMJXFa-lsOdEbdzia6QNQJIUPeQAzBQqYSaihFaixzkCOrhntq6ANUknPH9teJMPcrnEYgzwygz4xbzRLf-nMkH_3XhMrNnt2A1aLKQYTZSl05kw7DYGWjb0U7NSYojXFDluyEpMAkIcruYSXLDX624oauAbncq7BbmJ6VKbIUJZZgim3QdO-UET-ij5sQUJPHaJcqecuUOzkU14U5-Q9bvB3qft6d2-MvHEp4xw",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJTbWxVTkhSTFprSXdiMVJIV1ZOcFdsOTVObEpsUjJ4QllTMVBkM1UzWmpaTVpYY3pTV05tUVRWeVZuRXlMWEpNYTBSM2FsTm5XbEl3UjAwMVlUQkRTblpKUmtWbWVtOWpObmcxWTNkeU0yNTZVa1YzTlV0Vk5sVjBPVVEzVWpCTFp4SVdkRVphTFdGMFZGTkdVRzFRZUdNNFVEbEtkVXRUVVJvaVFVUnpjamxtVVRCa1pVaGFWMVZ1VDB0TGRVNVdjRUZtVVdwb2IzSXlhWGxUWnciLCJmY3YiOiIzIiwiZWkiOiJ0RlotYXRUU0ZQbVB4YzhQOUp1S1NRIiwicWMiOiJDaDF0WldScFkyRnNJSGRsYVdkb2RDQnNiM056SUdKbFlYWmxjblJ2YmhBQUdBRjliLUVwUHciLCJxdWVzdGlvbiI6IkRvZXMgTWVkaS1XZWlnaHRsb3NzIG9mZmVyIHdlaWdodCBsb3NzIHByb2dyYW1zIGluIE9yZWdvbj8iLCJsayI6IkdoZHRaV1JwSUhkbGFXZG9kQ0JzYjNOeklHOXlaV2R2YmciLCJicyI6ImM1V1BQUS1DTUJSRjQ5ckpUY1dZM0I4Z2ZwQzR1TEE0NkVBY21TdVV0Z24wTlcwSmYxOW9IRFJoY2Izbm5mdmVZeVc3M2toNEZLTFdhU20wVktFbDcwRk5JeHlHR0NBbTFwRjB2UFBRQms4bkpKazgyeVNyYmhSXzVpZ3l4dG5oVGdPNnZsS29wdzA2b0NJZjBKRERKRlc4X2ZieTdKaWs2aC1EWGRpNlZEeEFlOVNPTElJU3NOU2Iyc2ZMaG5uR0NyWl94SEk3bHVoWEt4Qm9LaFE0bno0ejA0OGNIWm1nOG15WGJFZXFqWnpseThVYiIsImlkIjoiZmNfdEZaLWF0VFNGUG1QeGM4UDlKdUtTUV82In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJTbWxVTkhSTFprSXdiMVJIV1ZOcFdsOTVObEpsUjJ4QllTMVBkM1UzWmpaTVpYY3pTV05tUVRWeVZuRXlMWEpNYTBSM2FsTm5XbEl3UjAwMVlUQkRTblpKUmtWbWVtOWpObmcxWTNkeU0yNTZVa1YzTlV0Vk5sVjBPVVEzVWpCTFp4SVdkRVphTFdGMFZGTkdVRzFRZUdNNFVEbEtkVXRUVVJvaVFVUnpjamxtVVRCa1pVaGFWMVZ1VDB0TGRVNVdjRUZtVVdwb2IzSXlhWGxUWnciLCJmY3YiOiIzIiwiZWkiOiJ0RlotYXRUU0ZQbVB4YzhQOUp1S1NRIiwicWMiOiJDaDF0WldScFkyRnNJSGRsYVdkb2RDQnNiM056SUdKbFlYWmxjblJ2YmhBQUdBRjliLUVwUHciLCJxdWVzdGlvbiI6IkRvZXMgTWVkaS1XZWlnaHRsb3NzIG9mZmVyIHdlaWdodCBsb3NzIHByb2dyYW1zIGluIE9yZWdvbj8iLCJsayI6IkdoZHRaV1JwSUhkbGFXZG9kQ0JzYjNOeklHOXlaV2R2YmciLCJicyI6ImM1V1BQUS1DTUJSRjQ5ckpUY1dZM0I4Z2ZwQzR1TEE0NkVBY21TdVV0Z24wTlcwSmYxOW9IRFJoY2Izbm5mdmVZeVc3M2toNEZLTFdhU20wVktFbDcwRk5JeHlHR0NBbTFwRjB2UFBRQms4bkpKazgyeVNyYmhSXzVpZ3l4dG5oVGdPNnZsS29wdzA2b0NJZjBKRERKRlc4X2ZieTdKaWs2aC1EWGRpNlZEeEFlOVNPTElJU3NOU2Iyc2ZMaG5uR0NyWl94SEk3bHVoWEt4Qm9LaFE0bno0ejA0OGNIWm1nOG15WGJFZXFqWnpseThVYiIsImlkIjoiZmNfdEZaLWF0VFNGUG1QeGM4UDlKdUtTUV82In0%3D"
+    },
+    {
+      "question": "How much does it cost for medical weight loss?",
+      "type": "ai_overview",
+      "page_token": "opM4BHicHdBdbpswAABg7TJ9bLBJMxEpqkpDsmXBCOP_lwkwBLD5WWEF8rYb7BA91U6zaTf49P36sHVn_nz6XU3TMO43m3meH299f7PFY963m3Rcu3yTp9ZmaW72u8878Fzmh-Bd-q9vuR_TYWBH7CSdWbkBZcK9EQWTm3EVMwiiMGCQ8sHHjX_VBPuceRCJauFn-42J2KU1UOhkVsI8mh4DwBrtSBfNoZnXkHx1ebss0myfJMQkcYM5N_pn4mAVceUnrfeDNMoqc3lFLboWJ71Lm5sT0nlGfCCZ0VA47EqEOnJ7cqjFaUJBVBgMs2DZxlAtkuoxdeOZNPiOVxCh-0VoXvWZ9QRrWSe5rTSpykJIJzOMxxyfgko52PaTFJhSR8UZ87fyXsURHUACED7XFx9_Qes_Iw6JWhGcxuKsasr0Uyxe7pnxIK7BKuAQYXrpHsr8_eA-_J8-fC_baT-89be_0waMAg",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=opM4BHicHdBdbpswAABg7TJ9bLBJMxEpqkpDsmXBCOP_lwkwBLD5WWEF8rYb7BA91U6zaTf49P36sHVn_nz6XU3TMO43m3meH299f7PFY963m3Rcu3yTp9ZmaW72u8878Fzmh-Bd-q9vuR_TYWBH7CSdWbkBZcK9EQWTm3EVMwiiMGCQ8sHHjX_VBPuceRCJauFn-42J2KU1UOhkVsI8mh4DwBrtSBfNoZnXkHx1ebss0myfJMQkcYM5N_pn4mAVceUnrfeDNMoqc3lFLboWJ71Lm5sT0nlGfCCZ0VA47EqEOnJ7cqjFaUJBVBgMs2DZxlAtkuoxdeOZNPiOVxCh-0VoXvWZ9QRrWSe5rTSpykJIJzOMxxyfgko52PaTFJhSR8UZ87fyXsURHUACED7XFx9_Qes_Iw6JWhGcxuKsasr0Uyxe7pnxIK7BKuAQYXrpHsr8_eA-_J8-fC_baT-89be_0waMAg",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJTbWxVTkhSTFprSXdiMVJIV1ZOcFdsOTVObEpsUjJ4QllTMVBkM1UzWmpaTVpYY3pTV05tUVRWeVZuRXlMWEpNYTBSM2FsTm5XbEl3UjAwMVlUQkRTblpKUmtWbWVtOWpObmcxWTNkeU0yNTZVa1YzTlV0Vk5sVjBPVVEzVWpCTFp4SVdkRVphTFdGMFZGTkdVRzFRZUdNNFVEbEtkVXRUVVJvaVFVUnpjamxtVVRCa1pVaGFWMVZ1VDB0TGRVNVdjRUZtVVdwb2IzSXlhWGxUWnciLCJmY3YiOiIzIiwiZWkiOiJ0RlotYXRUU0ZQbVB4YzhQOUp1S1NRIiwicWMiOiJDaDF0WldScFkyRnNJSGRsYVdkb2RDQnNiM056SUdKbFlYWmxjblJ2YmhBQUdBRjliLUVwUHciLCJxdWVzdGlvbiI6IkhvdyBtdWNoIGRvZXMgaXQgY29zdCBmb3IgbWVkaWNhbCB3ZWlnaHQgbG9zcz8iLCJsayI6IkdpMW9iM2NnYlhWamFDQmtiMlZ6SUdsMElHTnZjM1FnWm05eUlHMWxaR2xqWVd3Z2QyVnBaMmgwSUd4dmMzTSIsImJzIjoiYzVXUFBRLUNNQlJGNDlySlRjV1kzQjhnZnBDNHVMQTQ2RUFjbVN1VXRnbjBOVzBKZjE5b0hEUmhjYjNubmZ2ZVl5Vzcza2g0RktMV2FTbTBWS0VsNzBGTkl4eUdHQ0FtMXBGMHZQUFFCazhuSkprODJ5U3JiaFJfNWlneXh0bmhUZ082dmxLb3B3MDZvQ0lmMEpEREpGVzhfZmJ5N0ppazZoLURYZGk2VkR4QWU5U09MSUlTc05TYjJzZkxobm5HQ3JaX3hISTdsdWhYS3hCb0toUTRuejR6MDQ4Y0habWc4bXlYYkVlcWpaemx5OFViIiwiaWQiOiJmY190RlotYXRUU0ZQbVB4YzhQOUp1S1NRXzYifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJTbWxVTkhSTFprSXdiMVJIV1ZOcFdsOTVObEpsUjJ4QllTMVBkM1UzWmpaTVpYY3pTV05tUVRWeVZuRXlMWEpNYTBSM2FsTm5XbEl3UjAwMVlUQkRTblpKUmtWbWVtOWpObmcxWTNkeU0yNTZVa1YzTlV0Vk5sVjBPVVEzVWpCTFp4SVdkRVphTFdGMFZGTkdVRzFRZUdNNFVEbEtkVXRUVVJvaVFVUnpjamxtVVRCa1pVaGFWMVZ1VDB0TGRVNVdjRUZtVVdwb2IzSXlhWGxUWnciLCJmY3YiOiIzIiwiZWkiOiJ0RlotYXRUU0ZQbVB4YzhQOUp1S1NRIiwicWMiOiJDaDF0WldScFkyRnNJSGRsYVdkb2RDQnNiM056SUdKbFlYWmxjblJ2YmhBQUdBRjliLUVwUHciLCJxdWVzdGlvbiI6IkhvdyBtdWNoIGRvZXMgaXQgY29zdCBmb3IgbWVkaWNhbCB3ZWlnaHQgbG9zcz8iLCJsayI6IkdpMW9iM2NnYlhWamFDQmtiMlZ6SUdsMElHTnZjM1FnWm05eUlHMWxaR2xqWVd3Z2QyVnBaMmgwSUd4dmMzTSIsImJzIjoiYzVXUFBRLUNNQlJGNDlySlRjV1kzQjhnZnBDNHVMQTQ2RUFjbVN1VXRnbjBOVzBKZjE5b0hEUmhjYjNubmZ2ZVl5Vzcza2g0RktMV2FTbTBWS0VsNzBGTkl4eUdHQ0FtMXBGMHZQUFFCazhuSkprODJ5U3JiaFJfNWlneXh0bmhUZ082dmxLb3B3MDZvQ0lmMEpEREpGVzhfZmJ5N0ppazZoLURYZGk2VkR4QWU5U09MSUlTc05TYjJzZkxobm5HQ3JaX3hISTdsdWhYS3hCb0toUTRuejR6MDQ4Y0habWc4bXlYYkVlcWpaemx5OFViIiwiaWQiOiJmY190RlotYXRUU0ZQbVB4YzhQOUp1S1NRXzYifQ%3D%3D"
+    },
+    {
+      "question": "What is drop the pounds?",
+      "type": "ai_overview",
+      "page_token": "CRepwXicHdDNToMwAADg-DI7CqUyzZLFjA0Ybiuj0HbtxUD5Hb8OIrCb7-JT-TQaT9_9-_quiqb8eWD5MHT9SlHGcXzM2jarkkfZ1krYz41UZFhVUSjL1fJ5CV5TuTb73ti2o-GRrqM7rPrAhL46NNKmRRDwOdgbJiUvgBRgyQI0-pfYpYGncqa7jEwhYgJSK7cxRNDdiVTsLYMTfOYXzHk5Facr0SNNb0MWH8gMDEoRi8lwTqg5CY36LhEHXnUq2ll_ZlpgYy8wy1lCdIxK58knrZZchIqaE4hqcU9YN5Em34ZlNkX1QCM2-laDbVaAPLZwgCtjIPv86lob3W_okQAzdErLlNDRRYWNE5k-hP3mCRIjCjmM6OZOmXPntLuFZuwiTS5S-bmGi_-w9XtaD6vu1ma_7st3qA",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=CRepwXicHdDNToMwAADg-DI7CqUyzZLFjA0Ybiuj0HbtxUD5Hb8OIrCb7-JT-TQaT9_9-_quiqb8eWD5MHT9SlHGcXzM2jarkkfZ1krYz41UZFhVUSjL1fJ5CV5TuTb73ti2o-GRrqM7rPrAhL46NNKmRRDwOdgbJiUvgBRgyQI0-pfYpYGncqa7jEwhYgJSK7cxRNDdiVTsLYMTfOYXzHk5Facr0SNNb0MWH8gMDEoRi8lwTqg5CY36LhEHXnUq2ll_ZlpgYy8wy1lCdIxK58knrZZchIqaE4hqcU9YN5Em34ZlNkX1QCM2-laDbVaAPLZwgCtjIPv86lob3W_okQAzdErLlNDRRYWNE5k-hP3mCRIjCjmM6OZOmXPntLuFZuwiTS5S-bmGi_-w9XtaD6vu1ma_7st3qA",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJTbWxVTkhSTFprSXdiMVJIV1ZOcFdsOTVObEpsUjJ4QllTMVBkM1UzWmpaTVpYY3pTV05tUVRWeVZuRXlMWEpNYTBSM2FsTm5XbEl3UjAwMVlUQkRTblpKUmtWbWVtOWpObmcxWTNkeU0yNTZVa1YzTlV0Vk5sVjBPVVEzVWpCTFp4SVdkRVphTFdGMFZGTkdVRzFRZUdNNFVEbEtkVXRUVVJvaVFVUnpjamxtVVRCa1pVaGFWMVZ1VDB0TGRVNVdjRUZtVVdwb2IzSXlhWGxUWnciLCJmY3YiOiIzIiwiZWkiOiJ0RlotYXRUU0ZQbVB4YzhQOUp1S1NRIiwicWMiOiJDaDF0WldScFkyRnNJSGRsYVdkb2RDQnNiM056SUdKbFlYWmxjblJ2YmhBQUdBRjliLUVwUHciLCJxdWVzdGlvbiI6IldoYXQgaXMgZHJvcCB0aGUgcG91bmRzPyIsImxrIjoiR2hkM2FHRjBJR2x6SUdSeWIzQWdkR2hsSUhCdmRXNWtjdyIsImJzIjoiYzVXUFBRLUNNQlJGNDlySlRjV1kzQjhnZnBDNHVMQTQ2RUFjbVN1VXRnbjBOVzBKZjE5b0hEUmhjYjNubmZ2ZVl5Vzcza2g0RktMV2FTbTBWS0VsNzBGTkl4eUdHQ0FtMXBGMHZQUFFCazhuSkprODJ5U3JiaFJfNWlneXh0bmhUZ082dmxLb3B3MDZvQ0lmMEpEREpGVzhfZmJ5N0ppazZoLURYZGk2VkR4QWU5U09MSUlTc05TYjJzZkxobm5HQ3JaX3hISTdsdWhYS3hCb0toUTRuejR6MDQ4Y0habWc4bXlYYkVlcWpaemx5OFViIiwiaWQiOiJmY190RlotYXRUU0ZQbVB4YzhQOUp1S1NRXzYifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJTbWxVTkhSTFprSXdiMVJIV1ZOcFdsOTVObEpsUjJ4QllTMVBkM1UzWmpaTVpYY3pTV05tUVRWeVZuRXlMWEpNYTBSM2FsTm5XbEl3UjAwMVlUQkRTblpKUmtWbWVtOWpObmcxWTNkeU0yNTZVa1YzTlV0Vk5sVjBPVVEzVWpCTFp4SVdkRVphTFdGMFZGTkdVRzFRZUdNNFVEbEtkVXRUVVJvaVFVUnpjamxtVVRCa1pVaGFWMVZ1VDB0TGRVNVdjRUZtVVdwb2IzSXlhWGxUWnciLCJmY3YiOiIzIiwiZWkiOiJ0RlotYXRUU0ZQbVB4YzhQOUp1S1NRIiwicWMiOiJDaDF0WldScFkyRnNJSGRsYVdkb2RDQnNiM056SUdKbFlYWmxjblJ2YmhBQUdBRjliLUVwUHciLCJxdWVzdGlvbiI6IldoYXQgaXMgZHJvcCB0aGUgcG91bmRzPyIsImxrIjoiR2hkM2FHRjBJR2x6SUdSeWIzQWdkR2hsSUhCdmRXNWtjdyIsImJzIjoiYzVXUFBRLUNNQlJGNDlySlRjV1kzQjhnZnBDNHVMQTQ2RUFjbVN1VXRnbjBOVzBKZjE5b0hEUmhjYjNubmZ2ZVl5Vzcza2g0RktMV2FTbTBWS0VsNzBGTkl4eUdHQ0FtMXBGMHZQUFFCazhuSkprODJ5U3JiaFJfNWlneXh0bmhUZ082dmxLb3B3MDZvQ0lmMEpEREpGVzhfZmJ5N0ppazZoLURYZGk2VkR4QWU5U09MSUlTc05TYjJzZkxobm5HQ3JaX3hISTdsdWhYS3hCb0toUTRuejR6MDQ4Y0habWc4bXlYYkVlcWpaemx5OFViIiwiaWQiOiJmY190RlotYXRUU0ZQbVB4YzhQOUp1S1NRXzYifQ%3D%3D"
+    },
+    {
+      "question": "Is it possible to lose 10 pounds in a month?",
+      "type": "ai_overview",
+      "page_token": "3ejoXHicHdDNToMwAADg-DI7DkrH1CWLEYUx5EdKWzYuBloHG6U0UsfYzXfxqXwajffv9H19i6Nsf27yRms1rAxjHMd53fe1eJ-zvjPKYZLMYKUQVcna1fJ2CR4ObO0Og_PUj05KlKLPyMxgsCG-uHCzGRmJw72lPyqpttjlp1SiEeWLMd2JjntqGf25CNYmdVNY0CLdE5VmJnjF7t1UWvoTt3zCmAAmUJ5jBsL8nlRAlTvTBvFG2USqCGOehNR7qdrLNe0uEMnCi6SjSFsQKpAfd-ZE8iYo2wZnPj2FO444DhrSab-4xlZhscyTaJMfQcM9hJFwNPGbU-I92pmkIQFuuW09l8GtXYggiWSjYqD6LA_OCIojlmJR-bFOKYNFSxMm3NmBnddw9h-2fjt0eqU--voXhiB5TQ",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=3ejoXHicHdDNToMwAADg-DI7DkrH1CWLEYUx5EdKWzYuBloHG6U0UsfYzXfxqXwajffv9H19i6Nsf27yRms1rAxjHMd53fe1eJ-zvjPKYZLMYKUQVcna1fJ2CR4ObO0Og_PUj05KlKLPyMxgsCG-uHCzGRmJw72lPyqpttjlp1SiEeWLMd2JjntqGf25CNYmdVNY0CLdE5VmJnjF7t1UWvoTt3zCmAAmUJ5jBsL8nlRAlTvTBvFG2USqCGOehNR7qdrLNe0uEMnCi6SjSFsQKpAfd-ZE8iYo2wZnPj2FO444DhrSab-4xlZhscyTaJMfQcM9hJFwNPGbU-I92pmkIQFuuW09l8GtXYggiWSjYqD6LA_OCIojlmJR-bFOKYNFSxMm3NmBnddw9h-2fjt0eqU--voXhiB5TQ",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJTbWxVTkhSTFprSXdiMVJIV1ZOcFdsOTVObEpsUjJ4QllTMVBkM1UzWmpaTVpYY3pTV05tUVRWeVZuRXlMWEpNYTBSM2FsTm5XbEl3UjAwMVlUQkRTblpKUmtWbWVtOWpObmcxWTNkeU0yNTZVa1YzTlV0Vk5sVjBPVVEzVWpCTFp4SVdkRVphTFdGMFZGTkdVRzFRZUdNNFVEbEtkVXRUVVJvaVFVUnpjamxtVVRCa1pVaGFWMVZ1VDB0TGRVNVdjRUZtVVdwb2IzSXlhWGxUWnciLCJmY3YiOiIzIiwiZWkiOiJ0RlotYXRUU0ZQbVB4YzhQOUp1S1NRIiwicWMiOiJDaDF0WldScFkyRnNJSGRsYVdkb2RDQnNiM056SUdKbFlYWmxjblJ2YmhBQUdBRjliLUVwUHciLCJxdWVzdGlvbiI6IklzIGl0IHBvc3NpYmxlIHRvIGxvc2UgMTAgcG91bmRzIGluIGEgbW9udGg/IiwibGsiOiJHaHRzYjNOcGJtY2dNVEFnY0c5MWJtUnpJR2x1SUdFZ2JXOXVkR2ciLCJicyI6ImM1V1BQUS1DTUJSRjQ5ckpUY1dZM0I4Z2ZwQzR1TEE0NkVBY21TdVV0Z24wTlcwSmYxOW9IRFJoY2Izbm5mdmVZeVc3M2toNEZLTFdhU20wVktFbDcwRk5JeHlHR0NBbTFwRjB2UFBRQms4bkpKazgyeVNyYmhSXzVpZ3l4dG5oVGdPNnZsS29wdzA2b0NJZjBKRERKRlc4X2ZieTdKaWs2aC1EWGRpNlZEeEFlOVNPTElJU3NOU2Iyc2ZMaG5uR0NyWl94SEk3bHVoWEt4Qm9LaFE0bno0ejA0OGNIWm1nOG15WGJFZXFqWnpseThVYiIsImlkIjoiZmNfdEZaLWF0VFNGUG1QeGM4UDlKdUtTUV82In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJTbWxVTkhSTFprSXdiMVJIV1ZOcFdsOTVObEpsUjJ4QllTMVBkM1UzWmpaTVpYY3pTV05tUVRWeVZuRXlMWEpNYTBSM2FsTm5XbEl3UjAwMVlUQkRTblpKUmtWbWVtOWpObmcxWTNkeU0yNTZVa1YzTlV0Vk5sVjBPVVEzVWpCTFp4SVdkRVphTFdGMFZGTkdVRzFRZUdNNFVEbEtkVXRUVVJvaVFVUnpjamxtVVRCa1pVaGFWMVZ1VDB0TGRVNVdjRUZtVVdwb2IzSXlhWGxUWnciLCJmY3YiOiIzIiwiZWkiOiJ0RlotYXRUU0ZQbVB4YzhQOUp1S1NRIiwicWMiOiJDaDF0WldScFkyRnNJSGRsYVdkb2RDQnNiM056SUdKbFlYWmxjblJ2YmhBQUdBRjliLUVwUHciLCJxdWVzdGlvbiI6IklzIGl0IHBvc3NpYmxlIHRvIGxvc2UgMTAgcG91bmRzIGluIGEgbW9udGg%2FIiwibGsiOiJHaHRzYjNOcGJtY2dNVEFnY0c5MWJtUnpJR2x1SUdFZ2JXOXVkR2ciLCJicyI6ImM1V1BQUS1DTUJSRjQ5ckpUY1dZM0I4Z2ZwQzR1TEE0NkVBY21TdVV0Z24wTlcwSmYxOW9IRFJoY2Izbm5mdmVZeVc3M2toNEZLTFdhU20wVktFbDcwRk5JeHlHR0NBbTFwRjB2UFBRQms4bkpKazgyeVNyYmhSXzVpZ3l4dG5oVGdPNnZsS29wdzA2b0NJZjBKRERKRlc4X2ZieTdKaWs2aC1EWGRpNlZEeEFlOVNPTElJU3NOU2Iyc2ZMaG5uR0NyWl94SEk3bHVoWEt4Qm9LaFE0bno0ejA0OGNIWm1nOG15WGJFZXFqWnpseThVYiIsImlkIjoiZmNfdEZaLWF0VFNGUG1QeGM4UDlKdUtTUV82In0%3D"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Weight Loss Clinics in Beaverton",
+      "link": "https://mediweightloss.com/weight-loss-clinic/beaverton/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://mediweightloss.com/weight-loss-clinic/beaverton/&ved=2ahUKEwjU_IS05J6WAxX5R_EDHfSNIgkQFnoECCYQAQ",
+      "displayed_link": "https://mediweightloss.com › weight-loss-clinic › beave...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd-UAAAAwElEQVR4AWJwL_ChKx4mFo5aqL1uMYCXMjABEISC6AaO4BhO0AqN4BDO4RYO4iitUQZXRJRcegY8BNX_QL0_FxJGqyq-10LNWAgQnou5sF5YMJeOA8DfCCBib8bZ9crjlWJxBPZNOA2QheqnwdWoZJn6pccbCDCs0ApkE51DSH2HLDYF_x4VkqWr07RHoF3oPsi8pJeSUcm65k1EBfukQlMROrkQ0pmPgEAIaWIjwAv59zR_CV3Bbxtt04xaSBcMAFJ_T-Xf2-q5AAAAAElFTkSuQmCC.png",
+      "snippet": "Visit Medi-Weightloss Beaverton to join a medically supervised weight loss program near you. Book your free assessment or first visit to get started.",
+      "snippet_highlighted_words": [
+        "join a medically supervised weight loss program near you"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Visit Medi-Weightloss Beaverton to join a medically supervised weight loss program near you. Book your free assessment or first visit to get started.",
+          "source_info_link": "https://mediweightloss.com/weight-loss-clinic/beaverton/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd-UAAAAwElEQVR4AWJwL_ChKx4mFo5aqL1uMYCXMjABEISC6AaO4BhO0AqN4BDO4RYO4iitUQZXRJRcegY8BNX_QL0_FxJGqyq-10LNWAgQnou5sF5YMJeOA8DfCCBib8bZ9crjlWJxBPZNOA2QheqnwdWoZJn6pccbCDCs0ApkE51DSH2HLDYF_x4VkqWr07RHoF3oPsi8pJeSUcm65k1EBfukQlMROrkQ0pmPgEAIaWIjwAv59zR_CV3Bbxtt04xaSBcMAFJ_T-Xf2-q5AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://mediweightloss.com/weight-loss-clinic/beaverton/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fmediweightloss.com%2Fweight-loss-clinic%2Fbeaverton%2F",
+      "source": "Medi-Weightloss"
+    },
+    {
+      "position": 2,
+      "title": "Oregon Medical Weight Loss - Tigard, OR",
+      "link": "https://www.swfamilyphysicians.com/contents/oregon-medical-weight-loss",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.swfamilyphysicians.com/contents/oregon-medical-weight-loss&ved=2ahUKEwjU_IS05J6WAxX5R_EDHfSNIgkQFnoECCUQAQ",
+      "displayed_link": "https://www.swfamilyphysicians.com › contents › orego...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAJFBMVEVHcEw7c707c747crw6crs9dsM7crw6cbk8dL87crw7crw7c775JpBmAAAADHRSTlMAUzuQ5Aqs_xl1ySb0BaHqAAABKElEQVR4AU2Qg25sARQAZ61nG7VtG2Ft213Wtu2oVlD742rcCY7JM6J_CJGEIURW2oGQmWWEfNIiZE0rE3SabVxWTACgMetAYdQti0IAlD85iJNs6fM0eUDyFWDD_OaE2P9OO_95dSjmTMtZIyrfhPcHH-yX_6l1KHRIP5wPp2UeupzIDdTrOcX2YMHne6WIdbwb-JiwOePhHpv_nS2Nn5aZXfl3W9vN95WyUnG9iWKpenJq0c_WnyJVfQPLGeqysvKls2HWRdF6QhQlISHhXklilpjXEifrjetIjrMVy3axboADy-HhczbESgP9zXBw8N_sA-_E6FA0wECXvb0ZnIi1SCOBNAD-SW7NDUC5D4jj1Ma46WWAh3s1_2ECQPONTuGPNWb7PHADneBMfdiLZQYAAAAASUVORK5CYII.png",
+      "snippet": "Trusted Family Practice serving Tigard, OR. Contact us at 503-620-5556 or visit us at 11900 Southwest Greenburg Road, Tigard, OR 97223: Southwest Family ...",
+      "snippet_highlighted_words": [
+        "11900 Southwest Greenburg Road, Tigard, OR 97223"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Trusted Family Practice serving Tigard, OR. Contact us at 503-620-5556 or visit us at 11900 Southwest Greenburg Road, Tigard, OR 97223: Southwest Family ...",
+          "source_info_link": "https://www.swfamilyphysicians.com/contents/oregon-medical-weight-loss",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAJFBMVEVHcEw7c707c747crw6crs9dsM7crw6cbk8dL87crw7crw7c775JpBmAAAADHRSTlMAUzuQ5Aqs_xl1ySb0BaHqAAABKElEQVR4AU2Qg25sARQAZ61nG7VtG2Ft213Wtu2oVlD742rcCY7JM6J_CJGEIURW2oGQmWWEfNIiZE0rE3SabVxWTACgMetAYdQti0IAlD85iJNs6fM0eUDyFWDD_OaE2P9OO_95dSjmTMtZIyrfhPcHH-yX_6l1KHRIP5wPp2UeupzIDdTrOcX2YMHne6WIdbwb-JiwOePhHpv_nS2Nn5aZXfl3W9vN95WyUnG9iWKpenJq0c_WnyJVfQPLGeqysvKls2HWRdF6QhQlISHhXklilpjXEifrjetIjrMVy3axboADy-HhczbESgP9zXBw8N_sA-_E6FA0wECXvb0ZnIi1SCOBNAD-SW7NDUC5D4jj1Ma46WWAh3s1_2ECQPONTuGPNWb7PHADneBMfdiLZQYAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.swfamilyphysicians.com/contents/oregon-medical-weight-loss&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.swfamilyphysicians.com%2Fcontents%2Foregon-medical-weight-loss",
+      "source": "Southwest Family Physicians"
+    },
+    {
+      "position": 3,
+      "title": "Best Medical Weight Loss Doctors & Clinics in Beaverton ...",
+      "link": "https://klinic.com/medical-weight-loss/oregon/beaverton",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://klinic.com/medical-weight-loss/oregon/beaverton&ved=2ahUKEwjU_IS05J6WAxX5R_EDHfSNIgkQFnoECCkQAQ",
+      "displayed_link": "https://klinic.com › medical-weight-loss › oregon › bea...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEwY37US1LUW3LUY37UY37UT1rYOybUW27UU2LUR0bUHsbQR1LYS1LUS0rUR0bUR0LUPzbUNyrQJwLQMxrQKw7QKw7QJwLQFuLUCpbQHv7UGu7QFtbQFtbQFtbQEsrQCqbQDr7QCqbQCqbQCqrQBobQBp7QBo7MAm7MAn7MAmLMAmLPhtg_BAAAAK3RSTlMA_3j-WeUpDYr_oAU2_1T_0___tv-j__5DGSX_oP-J_3H-YOD_tP__y_-YJbwgcgAAALhJREFUeAGFygMWxEAURNEa21bs7H9_81Md8x40XmHQaNwXR5NpdxSzeVekBVpNaIlWK1qDNluaZ3FHKo53yj6LB2LcH5QjMidiPJ-UOTJnSuL4rFyQu9KNN2WB3J0k3tTtsQXRgyQ-X-8Eyj70lct3g7rLj5ErDTUL_Sck_hIGajRd1yXqZFq1uvmaEs2U_azll-ydnFurG8D1cjKts_1MgCYrTNWjYnRGimLRFbGJuiLry-2MzAD-E28ZjAt2PRAAAAAASUVORK5CYII.png",
+      "snippet": "At Klinic in Beaverton, Oregon, we offer a comprehensive medical weight loss program that provides access to FDA-approved prescription weight loss medications,",
+      "snippet_highlighted_words": [
+        "provides access to FDA-approved prescription weight loss medications"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "At Klinic in Beaverton, Oregon, we offer a comprehensive medical weight loss program that provides access to FDA-approved prescription weight loss medications,",
+          "source_info_link": "https://klinic.com/medical-weight-loss/oregon/beaverton",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEwY37US1LUW3LUY37UY37UT1rYOybUW27UU2LUR0bUHsbQR1LYS1LUS0rUR0bUR0LUPzbUNyrQJwLQMxrQKw7QKw7QJwLQFuLUCpbQHv7UGu7QFtbQFtbQFtbQEsrQCqbQDr7QCqbQCqbQCqrQBobQBp7QBo7MAm7MAn7MAmLMAmLPhtg_BAAAAK3RSTlMA_3j-WeUpDYr_oAU2_1T_0___tv-j__5DGSX_oP-J_3H-YOD_tP__y_-YJbwgcgAAALhJREFUeAGFygMWxEAURNEa21bs7H9_81Md8x40XmHQaNwXR5NpdxSzeVekBVpNaIlWK1qDNluaZ3FHKo53yj6LB2LcH5QjMidiPJ-UOTJnSuL4rFyQu9KNN2WB3J0k3tTtsQXRgyQ-X-8Eyj70lct3g7rLj5ErDTUL_Sck_hIGajRd1yXqZFq1uvmaEs2U_azll-ydnFurG8D1cjKts_1MgCYrTNWjYnRGimLRFbGJuiLry-2MzAD-E28ZjAt2PRAAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://klinic.com/medical-weight-loss/oregon/beaverton&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fklinic.com%2Fmedical-weight-loss%2Foregon%2Fbeaverton",
+      "source": "Klinic Care"
+    },
+    {
+      "position": 4,
+      "title": "Medical Weight Loss Near Beaverton, OR",
+      "link": "https://bioloungepdx.com/pages/medical-weight-loss-near-beaverton-or",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://bioloungepdx.com/pages/medical-weight-loss-near-beaverton-or&ved=2ahUKEwjU_IS05J6WAxX5R_EDHfSNIgkQFnoECCcQAQ",
+      "displayed_link": "https://bioloungepdx.com › pages › medical-weight-los...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAM1BMVEVHcEyOrYuProyOroyPrYyQsZCOrYuPrYyOrYuKa06DYkODYkKCYUGAXz-CYUGEYkOCYUGYdouvAAAAEXRSTlMANwMVSAtrVC8MXFmt9axYqZiQzuEAAADPSURBVHgBfZMFDsMwEATHe2CX-__PllyrPSnKhLOGQwqtsYHsc3fnjamIkQIxRWVQ6A6idwDvVCLtLTrCMqio-ZwpvMFC8X2uZcWHEGDZpzzFNaPn14FstkQJwFq6lpM9R_xciZHdWEgjcwgi4POOfhqEZ-NwPB3w9Jj__jA7nC-X68EMFs29D_HmeHlxm4uN7t52xbLs9XK5z2Ur1SAKH_P_XfmxE4QSPmr4auDFZAZ-N2WLmuyKpU1xq0y6s6xVLbBamlLGRlGzXdTb7fAERtAF0CIRaDQAAAAASUVORK5CYII.png",
+      "snippet": "At BioLounge, we offer a comprehensive medical weight loss program near Beaverton, OR, include FDA-approved medications like Semaglutide, personalized ...",
+      "snippet_highlighted_words": [
+        "comprehensive medical weight loss program"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "At BioLounge, we offer a comprehensive medical weight loss program near Beaverton, OR, include FDA-approved medications like Semaglutide, personalized ...",
+          "source_info_link": "https://bioloungepdx.com/pages/medical-weight-loss-near-beaverton-or",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAM1BMVEVHcEyOrYuProyOroyPrYyQsZCOrYuPrYyOrYuKa06DYkODYkKCYUGAXz-CYUGEYkOCYUGYdouvAAAAEXRSTlMANwMVSAtrVC8MXFmt9axYqZiQzuEAAADPSURBVHgBfZMFDsMwEATHe2CX-__PllyrPSnKhLOGQwqtsYHsc3fnjamIkQIxRWVQ6A6idwDvVCLtLTrCMqio-ZwpvMFC8X2uZcWHEGDZpzzFNaPn14FstkQJwFq6lpM9R_xciZHdWEgjcwgi4POOfhqEZ-NwPB3w9Jj__jA7nC-X68EMFs29D_HmeHlxm4uN7t52xbLs9XK5z2Ur1SAKH_P_XfmxE4QSPmr4auDFZAZ-N2WLmuyKpU1xq0y6s6xVLbBamlLGRlGzXdTb7fAERtAF0CIRaDQAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://bioloungepdx.com/pages/medical-weight-loss-near-beaverton-or&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fbioloungepdx.com%2Fpages%2Fmedical-weight-loss-near-beaverton-or",
+      "source": "BioLounge"
+    },
+    {
+      "position": 5,
+      "title": "New Clinic in Beaverton, Oregon",
+      "link": "https://mediweightloss.com/weight-loss-resources/pressrelease/new-clinic-in-beaverton-oregon/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://mediweightloss.com/weight-loss-resources/pressrelease/new-clinic-in-beaverton-oregon/&ved=2ahUKEwjU_IS05J6WAxX5R_EDHfSNIgkQFnoECCgQAQ",
+      "displayed_link": "https://mediweightloss.com › pressrelease › new-clinic-i...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd-UAAAAwElEQVR4AWJwL_ChKx4mFo5aqL1uMYCXMjABEISC6AaO4BhO0AqN4BDO4RYO4iitUQZXRJRcegY8BNX_QL0_FxJGqyq-10LNWAgQnou5sF5YMJeOA8DfCCBib8bZ9crjlWJxBPZNOA2QheqnwdWoZJn6pccbCDCs0ApkE51DSH2HLDYF_x4VkqWr07RHoF3oPsi8pJeSUcm65k1EBfukQlMROrkQ0pmPgEAIaWIjwAv59zR_CV3Bbxtt04xaSBcMAFJ_T-Xf2-q5AAAAAElFTkSuQmCC.png",
+      "snippet": "We are officially open in Beaverton! Visit Medi-Weightloss Beaverton to book an appointment. Medi-Weightloss® patients lose 29 pounds in 13 weeks. Medical ...",
+      "snippet_highlighted_words": [
+        "Medi-Weightloss® patients lose 29 pounds in 13 weeks"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "We are officially open in Beaverton! Visit Medi-Weightloss Beaverton to book an appointment. Medi-Weightloss® patients lose 29 pounds in 13 weeks. Medical ...",
+          "source_info_link": "https://mediweightloss.com/weight-loss-resources/pressrelease/new-clinic-in-beaverton-oregon/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd-UAAAAwElEQVR4AWJwL_ChKx4mFo5aqL1uMYCXMjABEISC6AaO4BhO0AqN4BDO4RYO4iitUQZXRJRcegY8BNX_QL0_FxJGqyq-10LNWAgQnou5sF5YMJeOA8DfCCBib8bZ9crjlWJxBPZNOA2QheqnwdWoZJn6pccbCDCs0ApkE51DSH2HLDYF_x4VkqWr07RHoF3oPsi8pJeSUcm65k1EBfukQlMROrkQ0pmPgEAIaWIjwAv59zR_CV3Bbxtt04xaSBcMAFJ_T-Xf2-q5AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://mediweightloss.com/weight-loss-resources/pressrelease/new-clinic-in-beaverton-oregon/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fmediweightloss.com%2Fweight-loss-resources%2Fpressrelease%2Fnew-clinic-in-beaverton-oregon%2F",
+      "source": "Medi-Weightloss"
+    },
+    {
+      "position": 6,
+      "title": "Obesity Medicine Weight Management Weight Loss Kelly ...",
+      "link": "https://www.merritthw.com/blog/obesity-medicine-weight-management-medical-weight-loss-in-portland-or/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.merritthw.com/blog/obesity-medicine-weight-management-medical-weight-loss-in-portland-or/&ved=2ahUKEwjU_IS05J6WAxX5R_EDHfSNIgkQFnoECCoQAQ",
+      "displayed_link": "https://www.merritthw.com › blog › obesity-medicine-...",
+      "favicon": "https://serpapi.com/searches/6a7e56b3de1f33d950929ce5/images/mje9VGiQ-5wcOf1TrYpiNnJQ62DExhoN9es5Lw5vf5s.png",
+      "snippet": "MHW is an independent wellness clinic. MHW specializes in medical weight management, obesity medicine, disease reversal, functional medicine and primary care.",
+      "snippet_highlighted_words": [
+        "MHW is an independent wellness clinic"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "MHW is an independent wellness clinic. MHW specializes in medical weight management, obesity medicine, disease reversal, functional medicine and primary care.",
+          "source_info_link": "https://www.merritthw.com/blog/obesity-medicine-weight-management-medical-weight-loss-in-portland-or/",
+          "icon": "https://serpapi.com/searches/6a7e56b3de1f33d950929ce5/images/mje9VGiQ-5wcOf1TrYpiNuT5eMpi9CXMsNUqys63Yie1JcB_wd0xznhLxKGkbq2q.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.merritthw.com/blog/obesity-medicine-weight-management-medical-weight-loss-in-portland-or/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.merritthw.com%2Fblog%2Fobesity-medicine-weight-management-medical-weight-loss-in-portland-or%2F",
+      "source": "Merritt Health and Wellness"
+    },
+    {
+      "position": 7,
+      "title": "Weight Loss - Natural Family Health Clinic | Beaverton, OR",
+      "link": "https://naturalfamilyhealthclinic.com/weight-loss/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://naturalfamilyhealthclinic.com/weight-loss/&ved=2ahUKEwjU_IS05J6WAxX5R_EDHfSNIgkQFnoECE4QAQ",
+      "displayed_link": "https://naturalfamilyhealthclinic.com › weight-loss",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAJ1BMVEVHcExfhXVfhXVehHRfhXVehHRehHRfhXVehHRehXRfhXVfhXVfhXU1hgefAAAADHRSTlMA6aQx00VhvRt4-pBM6LPAAAAAvklEQVQokX1SWRaEMAiDYjfk_ucdu9AWh2e-KgESQAAHMeDlxR9UaYgeVbBzElYkVE2MooAzkhtPixMyKoIEuMmkXTVwwyX7PZBX5Fosq6OdLhlYrN2DlKqebocUFUl_mq1dsaPcYkp7I9YlJEOmekrCaERTOvfPvW08xRia6feVytR-RjXn7EGcqwVGc8U0lzLtvm48Rk1kvSiGVYqt-z-CssEhoYTmh2ht1U3i_ME-Cl_FhOj-txOR8bM64w_eMw8chcAFKgAAAABJRU5ErkJggg.png",
+      "snippet": "At the Natural Family Health Clinic we take a holistic approach to weight loss. 14900 SW Barrows Road Bldg. B Suite 201, Beaverton, OR 97007 Phone: (503) 246- ...",
+      "snippet_highlighted_words": [
+        "14900 SW Barrows Road Bldg. B Suite 201, Beaverton, OR 97007"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "At the Natural Family Health Clinic we take a holistic approach to weight loss. 14900 SW Barrows Road Bldg. B Suite 201, Beaverton, OR 97007 Phone: (503) 246- ...",
+          "source_info_link": "https://naturalfamilyhealthclinic.com/weight-loss/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAJ1BMVEVHcExfhXVfhXVehHRfhXVehHRehHRfhXVehHRehXRfhXVfhXVfhXU1hgefAAAADHRSTlMA6aQx00VhvRt4-pBM6LPAAAAAvklEQVQokX1SWRaEMAiDYjfk_ucdu9AWh2e-KgESQAAHMeDlxR9UaYgeVbBzElYkVE2MooAzkhtPixMyKoIEuMmkXTVwwyX7PZBX5Fosq6OdLhlYrN2DlKqebocUFUl_mq1dsaPcYkp7I9YlJEOmekrCaERTOvfPvW08xRia6feVytR-RjXn7EGcqwVGc8U0lzLtvm48Rk1kvSiGVYqt-z-CssEhoYTmh2ht1U3i_ME-Cl_FhOj-txOR8bM64w_eMw8chcAFKgAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://naturalfamilyhealthclinic.com/weight-loss/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fnaturalfamilyhealthclinic.com%2Fweight-loss%2F",
+      "source": "Natural Family Health Clinic"
+    },
+    {
+      "position": 8,
+      "title": "Center for Weight Management Portland| Digestive Health ...",
+      "link": "https://www.providence.org/locations/or/digestive-health-institute/center-for-weight-management",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.providence.org/locations/or/digestive-health-institute/center-for-weight-management&ved=2ahUKEwjU_IS05J6WAxX5R_EDHfSNIgkQFnoECCQQAQ",
+      "displayed_link": "https://www.providence.org › digestive-health-institute",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAANlBMVEVHcEwTLh8daHNBlzRLpQwAUJwAUZtClTJAljhAlTgGU5gAUZtAlThAljgAUJtAljhPqggAT5wy2xo0AAAAEnRSTlMAAQ1HLlqVE7bjQf-n_-P1I8tA0vD2AAAA3UlEQVR4AZVSAQ6DIAykrdiiAuz_n51tAyHOuexiUnpnTlsuBDgf8BJ6GeRAADwBM9PfRVogrmuEhXCQvbIk2vY9UhIeZHfgIwuXwpIPHiT4t1Ws7VVaddFJh4lZxaziADyIAMgnsEkXpbEx5k2HIXUxeU9mSSnXWnPtoiOR25JY62L1o5DZYty4LYoWSoHmR94i6t7WvbwcZZ-O6y8RzNbMGpSCzdBtb3-oik-iozhuRvlcgmgrBODrw5v18ddbcWFkaRavAbtc9iVgc0z-CxgSoUZT6zVgc6gH-Yg3argTKJ1ghAkAAAAASUVORK5CYII.png",
+      "snippet": "For information about medical weight management options, call 844-987-0491. whole‐person approach to weight loss, Call 844-987-0491 or contact us to make an ...",
+      "snippet_highlighted_words": [
+        "844-987-0491"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "For information about medical weight management options, call 844-987-0491. whole‐person approach to weight loss, Call 844-987-0491 or contact us to make an ...",
+          "source_info_link": "https://www.providence.org/locations/or/digestive-health-institute/center-for-weight-management",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAANlBMVEVHcEwTLh8daHNBlzRLpQwAUJwAUZtClTJAljhAlTgGU5gAUZtAlThAljgAUJtAljhPqggAT5wy2xo0AAAAEnRSTlMAAQ1HLlqVE7bjQf-n_-P1I8tA0vD2AAAA3UlEQVR4AZVSAQ6DIAykrdiiAuz_n51tAyHOuexiUnpnTlsuBDgf8BJ6GeRAADwBM9PfRVogrmuEhXCQvbIk2vY9UhIeZHfgIwuXwpIPHiT4t1Ws7VVaddFJh4lZxaziADyIAMgnsEkXpbEx5k2HIXUxeU9mSSnXWnPtoiOR25JY62L1o5DZYty4LYoWSoHmR94i6t7WvbwcZZ-O6y8RzNbMGpSCzdBtb3-oik-iozhuRvlcgmgrBODrw5v18ddbcWFkaRavAbtc9iVgc0z-CxgSoUZT6zVgc6gH-Yg3argTKJ1ghAkAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.providence.org/locations/or/digestive-health-institute/center-for-weight-management&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.providence.org%2Flocations%2For%2Fdigestive-health-institute%2Fcenter-for-weight-management",
+      "source": "Providence"
+    },
+    {
+      "position": 9,
+      "title": "Weight and well-being,beyond BMI",
+      "link": "https://www.theportlandclinic.com/weight-and-well-being-beyond-bmi/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.theportlandclinic.com/weight-and-well-being-beyond-bmi/&ved=2ahUKEwjU_IS05J6WAxX5R_EDHfSNIgkQFnoECCsQAQ",
+      "displayed_link": "https://www.theportlandclinic.com › Health Matters",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAk1BMVEVHcEx6mHHr6E67xlz39EX28kjP1VVhhXmWqmnk40_S1lXc3VLAylvn5E_L0VetvF-Vq2eMom54lnEAR5AAQ5EBSo8VTI8VU4xPenzEzFmWrGisu2BqjXQwZY0JTo5_nW-KpG4kXYi1wmCitWFBcYilvc90lXJjjrJ6nruMq8Xb5vC3y9xvlIyhuKD7_P7b3FOCo5-OGyCjAAAAE3RSTlMA5S3AHAlT-_Q-oXjVVZPt593kQrY8aQAAAfdJREFUOI11k9d62zAMhVXLKr2dlGC4t6b3-z9dSdlJFac-N6SInwf4CKgoivnyleZF1ny1eKVyloHZ28crqe3oUFKMjfEGYwwYk7RgQglJG7vMQLVjQBVzDDBhtFYGQ_pGTIMuq7GIbYuNYlGl8-CEpFh76hiqga2Le5W_iEG10pghzp3ziDOqNKsB_f4CUmaiqeNSMiHitQZijPkH_En1gOdBXEUbAw_RG5or_gZQ7VXrWimjbLmTCp4A0AGxIGon1ElKG2zK-d3Bc47sqeuj6NoW8fgjhWm55HV3DOfhxIVsKXwDAOogJXeiPw-d5TfJW6fwBPCIxWsQQXaHxsbuFgQPbOKAax6UbbuTPR0bLof-7FqPpw9FNBNB3Dohm0aeG-t40BPgLfeHRYuac2ya_jjwGBHFoB5AtfFAULBS9MfmcBncyaYS0tn77A4UKwZeRCUZ0c3lSKIglDkNvpw_gO3CpAmh6f1BHxpgKG0IAfXodp6pNCzjIGF_aPIydm_zmSFZ7E0ap6TkcMxgAoj9MkhaO5pPCe4vh5qMHmpVTYBqlR4_D00_DJ0eG1XOiqlmpQXIw2ww-UiteY7n30foe6XpOrWbefGsardHBMb66sXqZzwR243zAGDUZl39J57TrDe2RvvVc_qJyXK3221fXP9knsN_AYN2QJEmI95sAAAAAElFTkSuQmCC.png",
+      "date": "Jan 16, 2024",
+      "snippet": "Weight management, beyond BMI. We focus on your well-being, your feelings, your body's functionality, and your relationship with food.",
+      "snippet_highlighted_words": [
+        "Weight management, beyond BMI"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Weight management, beyond BMI. We focus on your well-being, your feelings, your body's functionality, and your relationship with food.",
+          "source_info_link": "https://www.theportlandclinic.com/weight-and-well-being-beyond-bmi/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAk1BMVEVHcEx6mHHr6E67xlz39EX28kjP1VVhhXmWqmnk40_S1lXc3VLAylvn5E_L0VetvF-Vq2eMom54lnEAR5AAQ5EBSo8VTI8VU4xPenzEzFmWrGisu2BqjXQwZY0JTo5_nW-KpG4kXYi1wmCitWFBcYilvc90lXJjjrJ6nruMq8Xb5vC3y9xvlIyhuKD7_P7b3FOCo5-OGyCjAAAAE3RSTlMA5S3AHAlT-_Q-oXjVVZPt593kQrY8aQAAAfdJREFUOI11k9d62zAMhVXLKr2dlGC4t6b3-z9dSdlJFac-N6SInwf4CKgoivnyleZF1ny1eKVyloHZ28crqe3oUFKMjfEGYwwYk7RgQglJG7vMQLVjQBVzDDBhtFYGQ_pGTIMuq7GIbYuNYlGl8-CEpFh76hiqga2Le5W_iEG10pghzp3ziDOqNKsB_f4CUmaiqeNSMiHitQZijPkH_En1gOdBXEUbAw_RG5or_gZQ7VXrWimjbLmTCp4A0AGxIGon1ElKG2zK-d3Bc47sqeuj6NoW8fgjhWm55HV3DOfhxIVsKXwDAOogJXeiPw-d5TfJW6fwBPCIxWsQQXaHxsbuFgQPbOKAax6UbbuTPR0bLof-7FqPpw9FNBNB3Dohm0aeG-t40BPgLfeHRYuac2ya_jjwGBHFoB5AtfFAULBS9MfmcBncyaYS0tn77A4UKwZeRCUZ0c3lSKIglDkNvpw_gO3CpAmh6f1BHxpgKG0IAfXodp6pNCzjIGF_aPIydm_zmSFZ7E0ap6TkcMxgAoj9MkhaO5pPCe4vh5qMHmpVTYBqlR4_D00_DJ0eG1XOiqlmpQXIw2ww-UiteY7n30foe6XpOrWbefGsardHBMb66sXqZzwR243zAGDUZl39J57TrDe2RvvVc_qJyXK3221fXP9knsN_AYN2QJEmI95sAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.theportlandclinic.com/weight-and-well-being-beyond-bmi/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.theportlandclinic.com%2Fweight-and-well-being-beyond-bmi%2F",
+      "source": "The Portland Clinic"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Medi Weightloss beaverton reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvD7qvMvEELI-i6udD53cN27-Vtrg:1786664628344&q=Medi+Weightloss+beaverton+reviews&sa=X&ved=2ahUKEwjU_IS05J6WAxX5R_EDHfSNIgkQ1QJ6BAhIEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medi+Weightloss+beaverton+reviews&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Medi weight loss injections",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvD7qvMvEELI-i6udD53cN27-Vtrg:1786664628344&q=Medi+weight+loss+injections&sa=X&ved=2ahUKEwjU_IS05J6WAxX5R_EDHfSNIgkQ1QJ6BAhNEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medi+weight+loss+injections&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Medical weight loss programs",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvD7qvMvEELI-i6udD53cN27-Vtrg:1786664628344&q=Medical+weight+loss+programs&sa=X&ved=2ahUKEwjU_IS05J6WAxX5R_EDHfSNIgkQ1QJ6BAhMEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medical+weight+loss+programs&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "How much is Medi weight loss program",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvD7qvMvEELI-i6udD53cN27-Vtrg:1786664628344&q=How+much+is+Medi+weight+loss+program&sa=X&ved=2ahUKEwjU_IS05J6WAxX5R_EDHfSNIgkQ1QJ6BAhJEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=How+much+is+Medi+weight+loss+program&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Weight loss clinic tigard",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvD7qvMvEELI-i6udD53cN27-Vtrg:1786664628344&q=Weight+loss+clinic+tigard&sa=X&ved=2ahUKEwjU_IS05J6WAxX5R_EDHfSNIgkQ1QJ6BAhLEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Weight+loss+clinic+tigard&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Medi savvy weight loss reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvD7qvMvEELI-i6udD53cN27-Vtrg:1786664628344&q=Medi+savvy+weight+loss+reviews&sa=X&ved=2ahUKEwjU_IS05J6WAxX5R_EDHfSNIgkQ1QJ6BAhGEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medi+savvy+weight+loss+reviews&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Portland weight loss",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvD7qvMvEELI-i6udD53cN27-Vtrg:1786664628344&q=Portland+weight+loss&sa=X&ved=2ahUKEwjU_IS05J6WAxX5R_EDHfSNIgkQ1QJ6BAhHEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Portland+weight+loss&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Weight loss lake oswego",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnvD7qvMvEELI-i6udD53cN27-Vtrg:1786664628344&q=Weight+loss+lake+oswego&sa=X&ved=2ahUKEwjU_IS05J6WAxX5R_EDHfSNIgkQ1QJ6BAhKEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Weight+loss+lake+oswego&start=0"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+      "3": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=20&sourceid=chrome&ie=UTF-8",
+      "4": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=30&sourceid=chrome&ie=UTF-8",
+      "5": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=medical+weight+loss+beaverton&start=40"
+    }
+  }
+}

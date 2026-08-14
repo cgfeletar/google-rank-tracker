@@ -1,0 +1,525 @@
+{
+  "search_metadata": {
+    "id": "6a7e55f3919dfa190ac85964",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/AGPtsHCLdnC4gjq10faMMQ/6a7e55f3919dfa190ac85964.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/AGPtsHCLdnC4gjq10faMMQ/6a7e55f3919dfa190ac85964.json_with_pixel_position",
+    "created_at": "2026-08-13 23:40:35 UTC",
+    "processed_at": "2026-08-13 23:40:35 UTC",
+    "google_url": "https://www.google.com/search?q=botox+portland&oq=botox+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/AGPtsHCLdnC4gjq10faMMQ/6a7e55f3919dfa190ac85964.html",
+    "total_time_taken": 2.75
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "botox portland",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 0,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "botox portland",
+    "total_results": 114,
+    "time_taken_displayed": 0.25,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "local_map": {
+    "image": "https://www.google.com/maps/vt/data=I9kfFJ5NWBMsmSyqbvTzFNplkVRWe4a1HFUmt_9pctXB_vqaldNpZf7GHWykMp1Ti1Ou1paN0kNROV520rTxyoGDIyGwT38bJ2l53vDr3BbJFj_TC0pkF6xWkVFcidruezB-Miv_7rUZIWUo2-rmQ1I6Po29Y6HYCgMGswKste7veIZmkl42wkIR3wRkOr1g_sgPOPrKLTKCBZPGr8Avt9k3tBbZxgITnaZRhOS-P9ivwPh4_OeMPWBrTX8nqVhEfkDyN2s89I6WshEDZ6_uRAHFINI-Btaq1JINE3ZUKQuQe7heIS6pSy5kRtuvbwK1Hzo6JzokF9j5_2rx9yKv4jcdAuFz0UsaAj4c70FPALKfw8LK6fFmB8TJ50bEbYq9pDsEYloFXz-huie19cVqrxdSpdC_jfofoNa8OilDoNQrfn72mCjE8rZmC5WGmF8v-0WwWqCmINS0_9IIXbRk2pDtAqeJF9Fcz-QvcGS9pvJDHl5Izy-n4NFHT82YFt-gwA4C352x1epKPvfTTO7KsDKGDsAVpz49VD6B9aQ5fbTrI0TLMkSlvMus_cUxHG-BxsbKDYQDpzyaFucr6u7M5VHTNd8ildzbkd8wMkN4bZ3HvmOiK3L4EflRgmxKettB-PASBfuwsTI4m0j1VosdwOZxNR24tbNA3FMR8urN8OlXhOiV6hcGo5UpXH5p_L0yG0D0OYTTDNFn2ID7rWeisp3eQ3a_SWPoNJ1lpdNnqr8TQKche3RhpPbcw2zRlJwk7z0Ok47hgx1hJlxQcuz2OsKvUAfoT2khS9NFU-TL7WElvlte6JflQH1bEYw0P_5uSC18BnOmJFYof--xEHsfLBCPzMnZ6qEtAb44e0KJNN9gxE1JSofv721s_QcDwUHvUqgBWZzfCM9mJi4HgGgaW874fEVzeMsjFBVqhdvW8X_Id3RTrpi9I_iksIXUgIKEb_lokkdkQVm2fjQsmiTyrZXcKMqpNa9THHSPwvkix4WlCBDDjOedsoLe6N1XCFEZhDKtRgcrc7GFiKR4MgN5SpDM5es0c7fCv7-eWPGGt5dlfZjp3xhbcUDjexBg5lpLckZAgAZ5oY1FRwJ8M1ItvKRUKanDCsWJFiWpXQIEhGlbM91OeEhro6jolusEbw6Jpj1OXnwjodQlC9GjDeJuBGqC51lSRmj7j-iXhJMU2USH6K7QGavEkcbvJHH0ozX4nbt5lkT-U2howNLfUQArBdTqtaoDPTMdNAODn2RNCp2XoCeksTY_6t3zuQKmqSPvrokCWdasS9Ye3Akn1uPnt8f7vOT3irLmeyYmxIBJulZKBx2b_5-F92OV7amg1eGuxEIPebTZEIIA2Zf-Rm_LUfMFCGKhzw9PvCRNkxmCKkHeJzeQ8saGf-s2psHMwM9GH9oQJ59XXmUfv9sGof7daB11Ya6iGBysmT_u0ZsKvUupHt7omEn8cng",
+    "gps_coordinates": {
+      "latitude": 45.52799772330074,
+      "longitude": -122.68192291259767
+    }
+  },
+  "local_results": {
+    "places": [
+      {
+        "position": 1,
+        "rating": 5,
+        "reviews": 109,
+        "reviews_original": "(109)",
+        "links": {
+          "website": "https://elevatedwithelana.com/?utm_source=Google&utm_medium=GBP&utm_campaign=website_clicks",
+          "directions": "https://www.google.com/maps/dir//Elevated+Aesthetics+with+Elana,+107+SE+Washington+St+%23145,+Portland,+OR+97214/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x5495a1188cfd1a4f:0x4d60ff035f919f4d?sa=X&ved=2ahUKEwjYk_DY456WAxXrZvUHHdgcG_8Q48ADegQIFhAA&hl=en&gl=us"
+        },
+        "place_id": "5575736728638037837",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=5575736728638037837&q=botox+portland&start=0",
+        "provider_id": "/g/11y73mmwxr",
+        "gps_coordinates": {
+          "latitude": 45.519026,
+          "longitude": -122.664296
+        },
+        "title": "Elevated Aesthetics with Elana",
+        "type": "Medical spa",
+        "years_in_business": "7+ years in business",
+        "address": "Portland, OR",
+        "phone": "(971) 266-3205",
+        "hours": "Open · Closes 6 PM",
+        "extensions": [
+          "Provides: Botox treatments"
+        ]
+      },
+      {
+        "position": 2,
+        "rating": 4.9,
+        "reviews": 638,
+        "reviews_original": "(638)",
+        "links": {
+          "website": "https://www.skinbylovely.com/",
+          "directions": "https://www.google.com/maps/dir//Skin+by+Lovely,+2055+NW+Savier+St+Suite+300,+Portland,+OR+97209/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x54950a0289ef05e5:0x41d057fb4df88810?sa=X&ved=2ahUKEwjYk_DY456WAxXrZvUHHdgcG_8Q48ADegQIGBAA&hl=en&gl=us",
+          "schedule": "https://booking.skinbylovely.com/webstoreNew/services/93987313-a323-496b-961c-a2c0b2718679?merchantId=93987313-a323-496b-961c-a2c0b2718679&booking_source=booknow&booking_medium=google&rwg_token=AE37R_hcytnrvtrCJlXY6JDp_eYECF7l53P6_sge6G_MxJCETkEbTVJ_vXTiS5C1cxV2cWZWCWI5GtJS_fP2tmt-E7d7-Irnaw%3D%3D&source=cat"
+        },
+        "place_id": "4742387144477673488",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=4742387144477673488&q=botox+portland&start=0",
+        "provider_id": "/g/1q63cm5bq",
+        "gps_coordinates": {
+          "latitude": 45.53529,
+          "longitude": -122.69409
+        },
+        "title": "Skin by Lovely",
+        "type": "Medical spa",
+        "address": "Portland, OR",
+        "phone": "(971) 303-8060",
+        "hours": "Closes soon · 5 PM",
+        "extensions": [
+          "Provides: Botox Cosmetic Injections"
+        ]
+      },
+      {
+        "position": 3,
+        "rating": 4.9,
+        "reviews": 167,
+        "reviews_original": "(167)",
+        "description": "\"I’ve done botox, filler, and PRF gel with her and have seen amazing results!\"",
+        "links": {
+          "website": "https://www.skinspirit.com/locations/portland/",
+          "directions": "https://www.google.com/maps/dir//SkinSpirit+Portland,+26+NW+23rd+Pl,+Portland,+OR+97210/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x549509f5cab4ffa5:0xfa5105f7d4d0a34c?sa=X&ved=2ahUKEwjYk_DY456WAxXrZvUHHdgcG_8Q48ADegQIFxAA&hl=en&gl=us",
+          "schedule": "https://booking.skinspirit.com/webstoreNew/services/6e469f6c-4868-4358-8468-7562fc6d84b6?merchantId=6e469f6c-4868-4358-8468-7562fc6d84b6&booking_source=booknow&booking_medium=google&rwg_token=AE37R_i5Vqt8yo5yTspNYLd2mD5dIjSFo9pRC_1MR9cfa-brU3lKuuGirRYABJC6b_0c7YQR3vPbMSQmNmLmcN4l1vW_-fxg4w%3D%3D&source=cat"
+        },
+        "place_id": "18037204544581051212",
+        "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&ludocid=18037204544581051212&q=botox+portland&start=0",
+        "provider_id": "/g/11spr308qh",
+        "gps_coordinates": {
+          "latitude": 45.524066,
+          "longitude": -122.699532
+        },
+        "title": "SkinSpirit Portland",
+        "type": "Medical spa",
+        "years_in_business": "3+ years in business",
+        "address": "Portland, OR",
+        "phone": "(971) 369-7400",
+        "hours": "Open · Closes 6 PM"
+      }
+    ],
+    "more_locations_link": "https://www.google.com/search?q=botox+portland&sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntkFJYqkDQ4E18SnHqTJ9PU6CGpmg:1786664437164&udm=1&lsack=9VV-apjFCevN1e8P2Lns-A8&sa=X&ved=2ahUKEwjYk_DY456WAxXrZvUHHdgcG_8QjGp6BAggEAA"
+  },
+  "related_questions": [
+    {
+      "question": "How much does Botox cost in Portland, Oregon?",
+      "type": "ai_overview",
+      "page_token": "kLr9UnicHZBtbqJAAEDTy_RnnQGxqYnZhMJgSQfDfAJ_NuOMgMsgVFFH__UKe4Y91Z5mzR7gvZe87z92f-j-Pv1up2k8LWez6_X60gxDY3cveuhn6nQ76JlW1m6V7paL1wX8UetVfNHh-1GHOR9HERHAEjdU3CyMdBvit0fipZJ3aauSD7BliAuW1kaIs4mqgPYWYwl9HGtH74juirEyCTxXCO1lDAvDjM26j6tB400laYYjy2UhaMmnUwkyIK2JiEAPj6iMhPWOiSGDOsDQxo_OfQuCTVY0N2yruexbpTqyFg-GxdNF94FPWQ5KvyWltI5xq3QcYBal58qiu_bGjHjQUpAxueZuk6D37ND4dD0K4bmIxDmIWx0IW05lEX6RLrOmm7uKtTnu3FnfYLgJh33OyV3_sr1AoqSdw1QgLhP3xQ9hIZO3SXkOlnIOPjk65flzrS8r__n_69XPup-W43Fo_gGQj40a",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=kLr9UnicHZBtbqJAAEDTy_RnnQGxqYnZhMJgSQfDfAJ_NuOMgMsgVFFH__UKe4Y91Z5mzR7gvZe87z92f-j-Pv1up2k8LWez6_X60gxDY3cveuhn6nQ76JlW1m6V7paL1wX8UetVfNHh-1GHOR9HERHAEjdU3CyMdBvit0fipZJ3aauSD7BliAuW1kaIs4mqgPYWYwl9HGtH74juirEyCTxXCO1lDAvDjM26j6tB400laYYjy2UhaMmnUwkyIK2JiEAPj6iMhPWOiSGDOsDQxo_OfQuCTVY0N2yruexbpTqyFg-GxdNF94FPWQ5KvyWltI5xq3QcYBal58qiu_bGjHjQUpAxueZuk6D37ND4dD0K4bmIxDmIWx0IW05lEX6RLrOmm7uKtTnu3FnfYLgJh33OyV3_sr1AoqSdw1QgLhP3xQ9hIZO3SXkOlnIOPjk65flzrS8r__n_69XPup-W43Fo_gGQj40a",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSTFJUQmlkbXd0UzA5V1RFUnZZbk42U2xObGIxUllhRWgzTW5SUFRIRnRSVGd5YWxveE5IbGZTR3hXWTFoWmJrVlJaV2d3Y2psb1JIZFlka0Z0ZUZWeFVEQTBObWRxTmswd09YWk1VRGxDTmtnMFRucGxlRTlZVTJJeVVSSVhPVlpXTFdGd2FrWkRaWFpPTVdVNFVESk1ibk10UVRnYUlrRkVjM0k1WmxGNlQwbFpNRWMzZURneWFUaEVUVk5qVTFoM1ZGUkZaemhvU1djIiwiZmN2IjoiMyIsImVpIjoiOVZWLWFwakZDZXZOMWU4UDJMbnMtQTgiLCJxYyI6IkNnNWliM1J2ZUNCd2IzSjBiR0Z1WkJBQUdBRjl4U0F3UHciLCJxdWVzdGlvbiI6IkhvdyBtdWNoIGRvZXMgQm90b3ggY29zdCBpbiBQb3J0bGFuZCwgT3JlZ29uPyIsImxrIjoiR2hwaWIzUnZlQ0J3YjNKMGJHRnVaQ0J2Y21WbmIyNGdZMjl6ZEEiLCJicyI6ImMyM09NUXZDTUJRRVlGd3pPUWVIVTFBWGl6Vl9vT0NpaTZpVDRDS3BqVzFwbWlkcHBOWmZyOFFPTFRxXzctNGUyN0ZnU3pYS3h6VkRRcXJDbWh3OWNhWEtJVGM0a0hWYW1tU0J2VlVwbVVpTU9JODl1YmNua0xfNENMdXdSYWNPSXNURDVLNEMzZHBpUTdhVVdqZWVSMkxKZzZ3MzMwM0V2d20yWWVOVDFrQmFoWTB5T0tPU1RXN1NqNEtqNzBZa0poeDFpOUlQZXZXUnIyVkhOanRsMG4xWFZ5RWFKVzNuVDAxVVFPZUZpc1NjVC11X011N0w0ZUFOIiwiaWQiOiJmY185VlYtYXBqRkNldk4xZThQMkxucy1BOF82In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSTFJUQmlkbXd0UzA5V1RFUnZZbk42U2xObGIxUllhRWgzTW5SUFRIRnRSVGd5YWxveE5IbGZTR3hXWTFoWmJrVlJaV2d3Y2psb1JIZFlka0Z0ZUZWeFVEQTBObWRxTmswd09YWk1VRGxDTmtnMFRucGxlRTlZVTJJeVVSSVhPVlpXTFdGd2FrWkRaWFpPTVdVNFVESk1ibk10UVRnYUlrRkVjM0k1WmxGNlQwbFpNRWMzZURneWFUaEVUVk5qVTFoM1ZGUkZaemhvU1djIiwiZmN2IjoiMyIsImVpIjoiOVZWLWFwakZDZXZOMWU4UDJMbnMtQTgiLCJxYyI6IkNnNWliM1J2ZUNCd2IzSjBiR0Z1WkJBQUdBRjl4U0F3UHciLCJxdWVzdGlvbiI6IkhvdyBtdWNoIGRvZXMgQm90b3ggY29zdCBpbiBQb3J0bGFuZCwgT3JlZ29uPyIsImxrIjoiR2hwaWIzUnZlQ0J3YjNKMGJHRnVaQ0J2Y21WbmIyNGdZMjl6ZEEiLCJicyI6ImMyM09NUXZDTUJRRVlGd3pPUWVIVTFBWGl6Vl9vT0NpaTZpVDRDS3BqVzFwbWlkcHBOWmZyOFFPTFRxXzctNGUyN0ZnU3pYS3h6VkRRcXJDbWh3OWNhWEtJVGM0a0hWYW1tU0J2VlVwbVVpTU9JODl1YmNua0xfNENMdXdSYWNPSXNURDVLNEMzZHBpUTdhVVdqZWVSMkxKZzZ3MzMwM0V2d20yWWVOVDFrQmFoWTB5T0tPU1RXN1NqNEtqNzBZa0poeDFpOUlQZXZXUnIyVkhOanRsMG4xWFZ5RWFKVzNuVDAxVVFPZUZpc1NjVC11X011N0w0ZUFOIiwiaWQiOiJmY185VlYtYXBqRkNldk4xZThQMkxucy1BOF82In0%3D"
+    },
+    {
+      "question": "How much do 20 units of Botox normally cost?",
+      "type": "ai_overview",
+      "page_token": "b_Q-NXicHdBRbtowGABg7TJ9LDEBJpBQJScxNCzJbGIb-2UyDmDwnyaloQm87S47VU9Tad8Rvr__4Pzmv358uq5rPxajUd_3z6emOcHh2Tb1yHzc3-zIGoC9sX4x-zlDL0e7TG6vOHp_xZS3rYhZsA2mfYbmhVnpVq_TmSGwzsaOV6UDO57ct4EesyBtzSN1hqipEXqzr5lmsbuJAAaLcCcTfZXcjpmE30q6WS6zkILGInRcr-ZGoLTIheASYGLrgXKfQrHLqS39YHeOFDEJ5EpcVaB_HTwpDHepOaMwv0ChgHSHSx5tBdvsAxdJaJCqWalJahSfHqkXUZbQu4lZrEPCEmenAlSndvid-RwqPxl06Wjmh5u9I1zg5kw5e9gL1LxMc4rmmz2wc7YmJUV4kEmD8qTC6lFBlUCk-6ej_VyGT_8_l3-Odbdor83pGzlbgp8",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=b_Q-NXicHdBRbtowGABg7TJ9LDEBJpBQJScxNCzJbGIb-2UyDmDwnyaloQm87S47VU9Tad8Rvr__4Pzmv358uq5rPxajUd_3z6emOcHh2Tb1yHzc3-zIGoC9sX4x-zlDL0e7TG6vOHp_xZS3rYhZsA2mfYbmhVnpVq_TmSGwzsaOV6UDO57ct4EesyBtzSN1hqipEXqzr5lmsbuJAAaLcCcTfZXcjpmE30q6WS6zkILGInRcr-ZGoLTIheASYGLrgXKfQrHLqS39YHeOFDEJ5EpcVaB_HTwpDHepOaMwv0ChgHSHSx5tBdvsAxdJaJCqWalJahSfHqkXUZbQu4lZrEPCEmenAlSndvid-RwqPxl06Wjmh5u9I1zg5kw5e9gL1LxMc4rmmz2wc7YmJUV4kEmD8qTC6lFBlUCk-6ej_VyGT_8_l3-Odbdor83pGzlbgp8",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSTFJUQmlkbXd0UzA5V1RFUnZZbk42U2xObGIxUllhRWgzTW5SUFRIRnRSVGd5YWxveE5IbGZTR3hXWTFoWmJrVlJaV2d3Y2psb1JIZFlka0Z0ZUZWeFVEQTBObWRxTmswd09YWk1VRGxDTmtnMFRucGxlRTlZVTJJeVVSSVhPVlpXTFdGd2FrWkRaWFpPTVdVNFVESk1ibk10UVRnYUlrRkVjM0k1WmxGNlQwbFpNRWMzZURneWFUaEVUVk5qVTFoM1ZGUkZaemhvU1djIiwiZmN2IjoiMyIsImVpIjoiOVZWLWFwakZDZXZOMWU4UDJMbnMtQTgiLCJxYyI6IkNnNWliM1J2ZUNCd2IzSjBiR0Z1WkJBQUdBRjl4U0F3UHciLCJxdWVzdGlvbiI6IkhvdyBtdWNoIGRvIDIwIHVuaXRzIG9mIEJvdG94IG5vcm1hbGx5IGNvc3Q/IiwibGsiOiJHaTFvYjNjZ2JYVmphQ0JrYjJWeklESXdJSFZ1YVhSeklHOW1JR0p2ZEc5NElHNXZjbTFoYkd4NUlHTnZjM1EiLCJicyI6ImMyM09NUXZDTUJRRVlGd3pPUWVIVTFBWGl6Vl9vT0NpaTZpVDRDS3BqVzFwbWlkcHBOWmZyOFFPTFRxXzctNGUyN0ZnU3pYS3h6VkRRcXJDbWh3OWNhWEtJVGM0a0hWYW1tU0J2VlVwbVVpTU9JODl1YmNua0xfNENMdXdSYWNPSXNURDVLNEMzZHBpUTdhVVdqZWVSMkxKZzZ3MzMwM0V2d20yWWVOVDFrQmFoWTB5T0tPU1RXN1NqNEtqNzBZa0poeDFpOUlQZXZXUnIyVkhOanRsMG4xWFZ5RWFKVzNuVDAxVVFPZUZpc1NjVC11X011N0w0ZUFOIiwiaWQiOiJmY185VlYtYXBqRkNldk4xZThQMkxucy1BOF82In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSTFJUQmlkbXd0UzA5V1RFUnZZbk42U2xObGIxUllhRWgzTW5SUFRIRnRSVGd5YWxveE5IbGZTR3hXWTFoWmJrVlJaV2d3Y2psb1JIZFlka0Z0ZUZWeFVEQTBObWRxTmswd09YWk1VRGxDTmtnMFRucGxlRTlZVTJJeVVSSVhPVlpXTFdGd2FrWkRaWFpPTVdVNFVESk1ibk10UVRnYUlrRkVjM0k1WmxGNlQwbFpNRWMzZURneWFUaEVUVk5qVTFoM1ZGUkZaemhvU1djIiwiZmN2IjoiMyIsImVpIjoiOVZWLWFwakZDZXZOMWU4UDJMbnMtQTgiLCJxYyI6IkNnNWliM1J2ZUNCd2IzSjBiR0Z1WkJBQUdBRjl4U0F3UHciLCJxdWVzdGlvbiI6IkhvdyBtdWNoIGRvIDIwIHVuaXRzIG9mIEJvdG94IG5vcm1hbGx5IGNvc3Q%2FIiwibGsiOiJHaTFvYjNjZ2JYVmphQ0JrYjJWeklESXdJSFZ1YVhSeklHOW1JR0p2ZEc5NElHNXZjbTFoYkd4NUlHTnZjM1EiLCJicyI6ImMyM09NUXZDTUJRRVlGd3pPUWVIVTFBWGl6Vl9vT0NpaTZpVDRDS3BqVzFwbWlkcHBOWmZyOFFPTFRxXzctNGUyN0ZnU3pYS3h6VkRRcXJDbWh3OWNhWEtJVGM0a0hWYW1tU0J2VlVwbVVpTU9JODl1YmNua0xfNENMdXdSYWNPSXNURDVLNEMzZHBpUTdhVVdqZWVSMkxKZzZ3MzMwM0V2d20yWWVOVDFrQmFoWTB5T0tPU1RXN1NqNEtqNzBZa0poeDFpOUlQZXZXUnIyVkhOanRsMG4xWFZ5RWFKVzNuVDAxVVFPZUZpc1NjVC11X011N0w0ZUFOIiwiaWQiOiJmY185VlYtYXBqRkNldk4xZThQMkxucy1BOF82In0%3D"
+    },
+    {
+      "question": "Why are Gen Z saying no to Botox?",
+      "type": "ai_overview",
+      "page_token": "qQ2cRnicHZDRboIwFECzn_FRBZnLTMwyFKZu7UbhFsvLUluV0QJVUbBv-5d91b5mZs8nJzk53z_6q1K_d5e8acxpMhi0bdvf1_Veb_uiLgf8dK3EQHCtN1yoyfhh7DztxDQ4L_3ZYelHYAydk2FshZXuCouAtbIgSRaY67aQXpaEVx76H1CtQKadjh1o43DZIZcUAIallI4ZQBPR7BhT0kg3qzbqMRXr8MR0dtqW0sNaNyLAnhgZy9d-F1vytlVgkzIa8gS5qGQtFJKxtO42c4xjiy2kOeHhfoSGpopLaW_-a-bgRQqRTVL8KkNK6MLnWN9KAuQhJ5sxRS5IdS9oiKsgF_dUs4at_QNRWEvldVmSRzd-FlfHf_frrwiIFYUuAcIjgdpBLjZS6d3aXRU8eXbIKETCEkxB57Lt7cRlOur9_5x-7spmYo71_g-zj4Zw",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=qQ2cRnicHZDRboIwFECzn_FRBZnLTMwyFKZu7UbhFsvLUluV0QJVUbBv-5d91b5mZs8nJzk53z_6q1K_d5e8acxpMhi0bdvf1_Veb_uiLgf8dK3EQHCtN1yoyfhh7DztxDQ4L_3ZYelHYAydk2FshZXuCouAtbIgSRaY67aQXpaEVx76H1CtQKadjh1o43DZIZcUAIallI4ZQBPR7BhT0kg3qzbqMRXr8MR0dtqW0sNaNyLAnhgZy9d-F1vytlVgkzIa8gS5qGQtFJKxtO42c4xjiy2kOeHhfoSGpopLaW_-a-bgRQqRTVL8KkNK6MLnWN9KAuQhJ5sxRS5IdS9oiKsgF_dUs4at_QNRWEvldVmSRzd-FlfHf_frrwiIFYUuAcIjgdpBLjZS6d3aXRU8eXbIKETCEkxB57Lt7cRlOur9_5x-7spmYo71_g-zj4Zw",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSTFJUQmlkbXd0UzA5V1RFUnZZbk42U2xObGIxUllhRWgzTW5SUFRIRnRSVGd5YWxveE5IbGZTR3hXWTFoWmJrVlJaV2d3Y2psb1JIZFlka0Z0ZUZWeFVEQTBObWRxTmswd09YWk1VRGxDTmtnMFRucGxlRTlZVTJJeVVSSVhPVlpXTFdGd2FrWkRaWFpPTVdVNFVESk1ibk10UVRnYUlrRkVjM0k1WmxGNlQwbFpNRWMzZURneWFUaEVUVk5qVTFoM1ZGUkZaemhvU1djIiwiZmN2IjoiMyIsImVpIjoiOVZWLWFwakZDZXZOMWU4UDJMbnMtQTgiLCJxYyI6IkNnNWliM1J2ZUNCd2IzSjBiR0Z1WkJBQUdBRjl4U0F3UHciLCJxdWVzdGlvbiI6IldoeSBhcmUgR2VuIFogc2F5aW5nIG5vIHRvIEJvdG94PyIsImxrIjoiR2lCM2FIa2dZWEpsSUdkbGJpQjZJSE5oZVdsdVp5QnVieUIwYnlCaWIzUnZlQSIsImJzIjoiYzIzT01RdkNNQlFFWUZ3ek9RZUhVMUFYaXpWX29PQ2lpNmlUNENLcGpXMXBtaWRwcE5aZnI4UU9MVHFfNy00ZTI3RmdTelhLeHpWRFFxckNtaHc5Y2FYS0lUYzRrSFZhbW1TQnZWVXBtVWlNT0k4OXViY25rTF80Q0x1d1JhY09Jc1RENUs0QzNkcGlRN2FVV2plZVIyTEpnNnczMzAzRXZ3bTJZZU5UMWtCYWhZMHlPS09TVFc3U2o0S2o3MFlrSmh4MWk5SVBldldScjJWSE5qdGwwbjFYVnlFYUpXM25UMDFVUU9lRmlzU2NULXVfTXU3TDRlQU4iLCJpZCI6ImZjXzlWVi1hcGpGQ2V2TjFlOFAyTG5zLUE4XzYifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSTFJUQmlkbXd0UzA5V1RFUnZZbk42U2xObGIxUllhRWgzTW5SUFRIRnRSVGd5YWxveE5IbGZTR3hXWTFoWmJrVlJaV2d3Y2psb1JIZFlka0Z0ZUZWeFVEQTBObWRxTmswd09YWk1VRGxDTmtnMFRucGxlRTlZVTJJeVVSSVhPVlpXTFdGd2FrWkRaWFpPTVdVNFVESk1ibk10UVRnYUlrRkVjM0k1WmxGNlQwbFpNRWMzZURneWFUaEVUVk5qVTFoM1ZGUkZaemhvU1djIiwiZmN2IjoiMyIsImVpIjoiOVZWLWFwakZDZXZOMWU4UDJMbnMtQTgiLCJxYyI6IkNnNWliM1J2ZUNCd2IzSjBiR0Z1WkJBQUdBRjl4U0F3UHciLCJxdWVzdGlvbiI6IldoeSBhcmUgR2VuIFogc2F5aW5nIG5vIHRvIEJvdG94PyIsImxrIjoiR2lCM2FIa2dZWEpsSUdkbGJpQjZJSE5oZVdsdVp5QnVieUIwYnlCaWIzUnZlQSIsImJzIjoiYzIzT01RdkNNQlFFWUZ3ek9RZUhVMUFYaXpWX29PQ2lpNmlUNENLcGpXMXBtaWRwcE5aZnI4UU9MVHFfNy00ZTI3RmdTelhLeHpWRFFxckNtaHc5Y2FYS0lUYzRrSFZhbW1TQnZWVXBtVWlNT0k4OXViY25rTF80Q0x1d1JhY09Jc1RENUs0QzNkcGlRN2FVV2plZVIyTEpnNnczMzAzRXZ3bTJZZU5UMWtCYWhZMHlPS09TVFc3U2o0S2o3MFlrSmh4MWk5SVBldldScjJWSE5qdGwwbjFYVnlFYUpXM25UMDFVUU9lRmlzU2NULXVfTXU3TDRlQU4iLCJpZCI6ImZjXzlWVi1hcGpGQ2V2TjFlOFAyTG5zLUE4XzYifQ%3D%3D"
+    },
+    {
+      "question": "What does 10 years of Botox look like?",
+      "type": "ai_overview",
+      "page_token": "3WFZIXicHdBdToMwAADgeBkfx8-mxiWLCULJjK3S0Xb0xdB2jNEWcOs24M27eCpPo_EGX76vb3No9c_NpXauPy0973q9zvZdtze7meysV57GVnqyNEaUUi_vH-6Dp0qukvM6ev5cRxnpexpjP08QoSE6sCayxLoXSQDapWiUzXqQiZ5EXjdIg2IHEMC5MtCnuUhVuolBJW0NZYqxYipHYQ9hDq5lzBmdKMwoHRVxbRHgiszNgjKlywkXMDEQa9BklB85jd4F-zOAGvNWD5l9RNyYu9y6V8z6WAB14kSlIhlCtCWLHcONmGos4vXEbTEJRn3cmID7w_MmoO1bzOdJLe-oKVyxjT6xRkbpxcDzOoN6OMsxiN6i7pARPMnGWGKQE2zvYMozQR6pDORCUbrFIW9w8jJXYT-S7LaSl9X89v9z9VFZt-yP3f4X_-CF0g",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=3WFZIXicHdBdToMwAADgeBkfx8-mxiWLCULJjK3S0Xb0xdB2jNEWcOs24M27eCpPo_EGX76vb3No9c_NpXauPy0973q9zvZdtze7meysV57GVnqyNEaUUi_vH-6Dp0qukvM6ev5cRxnpexpjP08QoSE6sCayxLoXSQDapWiUzXqQiZ5EXjdIg2IHEMC5MtCnuUhVuolBJW0NZYqxYipHYQ9hDq5lzBmdKMwoHRVxbRHgiszNgjKlywkXMDEQa9BklB85jd4F-zOAGvNWD5l9RNyYu9y6V8z6WAB14kSlIhlCtCWLHcONmGos4vXEbTEJRn3cmID7w_MmoO1bzOdJLe-oKVyxjT6xRkbpxcDzOoN6OMsxiN6i7pARPMnGWGKQE2zvYMozQR6pDORCUbrFIW9w8jJXYT-S7LaSl9X89v9z9VFZt-yP3f4X_-CF0g",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSTFJUQmlkbXd0UzA5V1RFUnZZbk42U2xObGIxUllhRWgzTW5SUFRIRnRSVGd5YWxveE5IbGZTR3hXWTFoWmJrVlJaV2d3Y2psb1JIZFlka0Z0ZUZWeFVEQTBObWRxTmswd09YWk1VRGxDTmtnMFRucGxlRTlZVTJJeVVSSVhPVlpXTFdGd2FrWkRaWFpPTVdVNFVESk1ibk10UVRnYUlrRkVjM0k1WmxGNlQwbFpNRWMzZURneWFUaEVUVk5qVTFoM1ZGUkZaemhvU1djIiwiZmN2IjoiMyIsImVpIjoiOVZWLWFwakZDZXZOMWU4UDJMbnMtQTgiLCJxYyI6IkNnNWliM1J2ZUNCd2IzSjBiR0Z1WkJBQUdBRjl4U0F3UHciLCJxdWVzdGlvbiI6IldoYXQgZG9lcyAxMCB5ZWFycyBvZiBCb3RveCBsb29rIGxpa2U/IiwibGsiOiJHaVYzYUdGMElHUnZaWE1nTVRBZ2VXVmhjbk1nYjJZZ1ltOTBiM2dnYkc5dmF5QnNhV3RsIiwiYnMiOiJjMjNPTVF2Q01CUUVZRnd6T1FlSFUxQVhpelZfb09DaWk2aVQ0Q0twalcxcG1pZHBwTlpmcjhRT0xUcV83LTRlMjdGZ1N6WEt4elZEUXFyQ21odzljYVhLSVRjNGtIVmFtbVNCdlZVcG1VaU1PSTg5dWJjbmtMXzRDTHV3UmFjT0lzVEQ1SzRDM2RwaVE3YVVXamVlUjJMSmc2dzMzMDNFdndtMlllTlQxa0JhaFkweU9LT1NUVzdTajRLajcwWWtKaHgxaTlJUGV2V1JyMlZITmp0bDBuMVhWeUVhSlczblQwMVVRT2VGaXNTY1QtdV9NdTdMNGVBTiIsImlkIjoiZmNfOVZWLWFwakZDZXZOMWU4UDJMbnMtQThfNiJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSTFJUQmlkbXd0UzA5V1RFUnZZbk42U2xObGIxUllhRWgzTW5SUFRIRnRSVGd5YWxveE5IbGZTR3hXWTFoWmJrVlJaV2d3Y2psb1JIZFlka0Z0ZUZWeFVEQTBObWRxTmswd09YWk1VRGxDTmtnMFRucGxlRTlZVTJJeVVSSVhPVlpXTFdGd2FrWkRaWFpPTVdVNFVESk1ibk10UVRnYUlrRkVjM0k1WmxGNlQwbFpNRWMzZURneWFUaEVUVk5qVTFoM1ZGUkZaemhvU1djIiwiZmN2IjoiMyIsImVpIjoiOVZWLWFwakZDZXZOMWU4UDJMbnMtQTgiLCJxYyI6IkNnNWliM1J2ZUNCd2IzSjBiR0Z1WkJBQUdBRjl4U0F3UHciLCJxdWVzdGlvbiI6IldoYXQgZG9lcyAxMCB5ZWFycyBvZiBCb3RveCBsb29rIGxpa2U%2FIiwibGsiOiJHaVYzYUdGMElHUnZaWE1nTVRBZ2VXVmhjbk1nYjJZZ1ltOTBiM2dnYkc5dmF5QnNhV3RsIiwiYnMiOiJjMjNPTVF2Q01CUUVZRnd6T1FlSFUxQVhpelZfb09DaWk2aVQ0Q0twalcxcG1pZHBwTlpmcjhRT0xUcV83LTRlMjdGZ1N6WEt4elZEUXFyQ21odzljYVhLSVRjNGtIVmFtbVNCdlZVcG1VaU1PSTg5dWJjbmtMXzRDTHV3UmFjT0lzVEQ1SzRDM2RwaVE3YVVXamVlUjJMSmc2dzMzMDNFdndtMlllTlQxa0JhaFkweU9LT1NUVzdTajRLajcwWWtKaHgxaTlJUGV2V1JyMlZITmp0bDBuMVhWeUVhSlczblQwMVVRT2VGaXNTY1QtdV9NdTdMNGVBTiIsImlkIjoiZmNfOVZWLWFwakZDZXZOMWU4UDJMbnMtQThfNiJ9"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Plush",
+      "link": "https://www.plushbotoxbar.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.plushbotoxbar.com/&ved=2ahUKEwjYk_DY456WAxXrZvUHHdgcG_8QFnoECDcQAQ",
+      "displayed_link": "https://www.plushbotoxbar.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAxlBMVEVHcEyUfUKnjEqskk1UORWrlE-ojkuokE2plVGqkU2slE6pkEymjUyojkqvllCXgEWHej2ullCxnVS2n1a8p1q7o1q8pVvCrWDFsWLEsWTDr2HGt2rEr2HTwnHFsWTYyXbEr2PMumnLt2fMuGjEr2PLt2nPvGvWxnPRv27XxXPPv27dznjXxnLWx3TVxXPbynfYx3Dez3fez3rby3bezXjf0Xzj1X_e03zg0nzo2oTl14Li1IDNwG7m2YPp3IXr3obs34ns34fVlr2AAAAAQnRSTlMADlhJDS6u2x2FYWz_O5NIAnoTrEXAhXxkU5gey7WtmNVGwmi83olzW8EofI4746gvWpBIaINuTuGXrPYLvXiExaG6C4MnAAABcElEQVR4AYTMRwIDIQwDQNHB3kbn_y_NOcVkjrYkfFDaYMtY57CjfIj7hRQIW3yoP_-D-YQsBfL-chCRgTvvzYQiPKRvkiOR0pm5XI-8ceWQ-coQPdVZTklHCMzVYLheBoKzAA93ygMbyow25a-bbfVaCwTVDXq1SQ1YEgNBdG1ObJvtiZP7H2qNQZ7L9XF3o6jaWvHDDryoS4b5bNlrjDuuxHumqqqu4utrQE0lUGTflTdyqDj8SoMnaYHryqEc2bwar_2QuGa4ScMg85XcO6htCidOjTCOIzUOyyT2nIOGsiitF6uqjTwGdZxuwnqnqEBUJWVhGNhBIFcqUJEg2qmnNC9hZiUQVtCyGMhQkeD8v14DQtCWGndNWwPspEUGM2DtOIARK2JdnfCIAkJJoHwsAvi_oW9aRtjQtWMbNwhuKy1u6l0bTmMzL_MChnYqWspoM_X7ltTGplnmaaLjMoNxmpY1nS--jxVjk_b9Tv4dy2MvVIvxbU4AAAAASUVORK5CYII.png",
+      "snippet": "Portland's first injectable bar focusing exclusively on the art and skill of Botox and Fillers. Plush is entirely doctor-owned and operated … providing ...",
+      "snippet_highlighted_words": [
+        "Portland's first injectable bar focusing exclusively on the art and skill of Botox"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Portland's first injectable bar focusing exclusively on the art and skill of Botox and Fillers. Plush is entirely doctor-owned and operated … providing ...",
+          "source_info_link": "https://www.plushbotoxbar.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAxlBMVEVHcEyUfUKnjEqskk1UORWrlE-ojkuokE2plVGqkU2slE6pkEymjUyojkqvllCXgEWHej2ullCxnVS2n1a8p1q7o1q8pVvCrWDFsWLEsWTDr2HGt2rEr2HTwnHFsWTYyXbEr2PMumnLt2fMuGjEr2PLt2nPvGvWxnPRv27XxXPPv27dznjXxnLWx3TVxXPbynfYx3Dez3fez3rby3bezXjf0Xzj1X_e03zg0nzo2oTl14Li1IDNwG7m2YPp3IXr3obs34ns34fVlr2AAAAAQnRSTlMADlhJDS6u2x2FYWz_O5NIAnoTrEXAhXxkU5gey7WtmNVGwmi83olzW8EofI4746gvWpBIaINuTuGXrPYLvXiExaG6C4MnAAABcElEQVR4AYTMRwIDIQwDQNHB3kbn_y_NOcVkjrYkfFDaYMtY57CjfIj7hRQIW3yoP_-D-YQsBfL-chCRgTvvzYQiPKRvkiOR0pm5XI-8ceWQ-coQPdVZTklHCMzVYLheBoKzAA93ygMbyow25a-bbfVaCwTVDXq1SQ1YEgNBdG1ObJvtiZP7H2qNQZ7L9XF3o6jaWvHDDryoS4b5bNlrjDuuxHumqqqu4utrQE0lUGTflTdyqDj8SoMnaYHryqEc2bwar_2QuGa4ScMg85XcO6htCidOjTCOIzUOyyT2nIOGsiitF6uqjTwGdZxuwnqnqEBUJWVhGNhBIFcqUJEg2qmnNC9hZiUQVtCyGMhQkeD8v14DQtCWGndNWwPspEUGM2DtOIARK2JdnfCIAkJJoHwsAvi_oW9aRtjQtWMbNwhuKy1u6l0bTmMzL_MChnYqWspoM_X7ltTGplnmaaLjMoNxmpY1nS--jxVjk_b9Tv4dy2MvVIvxbU4AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.plushbotoxbar.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.plushbotoxbar.com%2F",
+      "source": "plushbotoxbar.com"
+    },
+    {
+      "position": 2,
+      "title": "BOTOX | Portland, Oregon",
+      "link": "https://www.waldorfcenter.com/non-surgical/injectables/botox-portland/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.waldorfcenter.com/non-surgical/injectables/botox-portland/&ved=2ahUKEwjYk_DY456WAxXrZvUHHdgcG_8QFnoECDwQAQ",
+      "displayed_link": "https://www.waldorfcenter.com › injectables › botox-po...",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD99ofTfM2MW8_qolR_Ma_TpzPYOzZQG2ZfbOh-mMOG7ypKJ03g3RA&usqp=CAE&s",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABQAAAAcCAMAAABWBG9SAAAAYFBMVEX____4-PjJycmtrKz-_v7c3NzX19fR0dG_vr7t7e2pqKi9vLyZmJijoqLg39_FxcXp6emqqamdnJzy8vKJiIiWlJW3trZ8entycHFnZWWNjI0sKSpfXl7S0tKAf394dndOnNs4AAABHklEQVR4AWIgBABV0AWWxSAMQFEaCgmShFoqY_tf5Xy3d6znFu8cON9_UohIKX9gcdVxiO8oom1w40TDC9HNbumIXX6tOU25HzQxCr-QUKCksST_GuknBG0LiOXhgcEZBPVi7F_YMzQOxOZ9rnyzLksahcGGMdd1vqH0YgDeD2PdlnW_YadWYrG8HNu-bV83pFIQCs38XUUEbxilBfXFtoxFIf70F0xN0Mbfv71pHY3054KgisVgnqMdfGT6SWcMqkBQ62-s0RYu1Nw5obPmulEZsbKGy8iuxYJm-di98h-Tgjv3kwiJrNZ1q2wKyV2yBqrFjDkTAXS3F0GIUHwY7EwY3K3UVAHBgml82FmDICrFiNK5Vy3ECB90q-8fXyfhThAt1LApigAAAABJRU5ErkJggg.png",
+      "snippet": "BOTOX at Portland, Oregon's Waldorf Center restores a more youthful, softened appearance by reducing dynamic wrinkles and correcting facial asymmetry.",
+      "snippet_highlighted_words": [
+        "BOTOX at Portland, Oregon's Waldorf Center"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "BOTOX at Portland, Oregon's Waldorf Center restores a more youthful, softened appearance by reducing dynamic wrinkles and correcting facial asymmetry.",
+          "source_info_link": "https://www.waldorfcenter.com/non-surgical/injectables/botox-portland/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABQAAAAcCAMAAABWBG9SAAAAYFBMVEX____4-PjJycmtrKz-_v7c3NzX19fR0dG_vr7t7e2pqKi9vLyZmJijoqLg39_FxcXp6emqqamdnJzy8vKJiIiWlJW3trZ8entycHFnZWWNjI0sKSpfXl7S0tKAf394dndOnNs4AAABHklEQVR4AWIgBABV0AWWxSAMQFEaCgmShFoqY_tf5Xy3d6znFu8cON9_UohIKX9gcdVxiO8oom1w40TDC9HNbumIXX6tOU25HzQxCr-QUKCksST_GuknBG0LiOXhgcEZBPVi7F_YMzQOxOZ9rnyzLksahcGGMdd1vqH0YgDeD2PdlnW_YadWYrG8HNu-bV83pFIQCs38XUUEbxilBfXFtoxFIf70F0xN0Mbfv71pHY3054KgisVgnqMdfGT6SWcMqkBQ62-s0RYu1Nw5obPmulEZsbKGy8iuxYJm-di98h-Tgjv3kwiJrNZ1q2wKyV2yBqrFjDkTAXS3F0GIUHwY7EwY3K3UVAHBgml82FmDICrFiNK5Vy3ECB90q-8fXyfhThAt1LApigAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.waldorfcenter.com/non-surgical/injectables/botox-portland/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.waldorfcenter.com%2Fnon-surgical%2Finjectables%2Fbotox-portland%2F",
+      "source": "The Waldorf Center for Plastic Surgery"
+    },
+    {
+      "position": 3,
+      "title": "Botox Injections in Portland, Oregon",
+      "link": "https://www.drmichaelkim.com/non-surgical/botox/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.drmichaelkim.com/non-surgical/botox/&ved=2ahUKEwjYk_DY456WAxXrZvUHHdgcG_8QFnoECDoQAQ",
+      "displayed_link": "https://www.drmichaelkim.com › non-surgical › botox",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAKlBMVEUjHyAjHyAjHyAjHyAjHyAjHyAjHyBHcEwmIiUjHyAjHyAjHyAlICEjHyAlRP0RAAAADnRSTlP_5b0j1DurAAlQmYgV8_0jzsEAAACkSURBVHgBY0ADjLQSYDJ2AJLBCnABtvIAINmegCRQhC5QzMCggCxQXJ7AGIAsUDm9gRVVgL3KfQKKAHeF-QaQwO4EqABDew3IFtaKCzAB9SKQwPQDDDAB5gCgAGcNA1yARQAoMN0AJlAKMr49qdwBKsDrCBZICD8A9z5EgKMSTYClfAGqAMP2QjQB1ho0AYbyCUgC5UAB9yq0QGZRolJECaICEQCMhy4epztpJQAAAABJRU5ErkJggg.png",
+      "snippet": "Take the first step toward looking and feeling your best. Call us at 503-850-0414 or use our online contact form to schedule your personal BOTOX consultation in ...",
+      "snippet_highlighted_words": [
+        "Call us at 503-850-0414"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Take the first step toward looking and feeling your best. Call us at 503-850-0414 or use our online contact form to schedule your personal BOTOX consultation in ...",
+          "source_info_link": "https://www.drmichaelkim.com/non-surgical/botox/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAKlBMVEUjHyAjHyAjHyAjHyAjHyAjHyAjHyBHcEwmIiUjHyAjHyAjHyAlICEjHyAlRP0RAAAADnRSTlP_5b0j1DurAAlQmYgV8_0jzsEAAACkSURBVHgBY0ADjLQSYDJ2AJLBCnABtvIAINmegCRQhC5QzMCggCxQXJ7AGIAsUDm9gRVVgL3KfQKKAHeF-QaQwO4EqABDew3IFtaKCzAB9SKQwPQDDDAB5gCgAGcNA1yARQAoMN0AJlAKMr49qdwBKsDrCBZICD8A9z5EgKMSTYClfAGqAMP2QjQB1ho0AYbyCUgC5UAB9yq0QGZRolJECaICEQCMhy4epztpJQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.drmichaelkim.com/non-surgical/botox/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.drmichaelkim.com%2Fnon-surgical%2Fbotox%2F",
+      "source": "Dr. Michael Kim",
+      "read_more_link": "https://www.drmichaelkim.com/non-surgical/botox/#:~:text=Take%20the%20first%20step%20toward,BOTOX%20consultation%20in%20Portland%20today."
+    },
+    {
+      "position": 4,
+      "title": "Skin by Lovely | Injectables & Skin Treatments in OR, WA & CA",
+      "link": "https://www.skinbylovely.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.skinbylovely.com/&ved=2ahUKEwjYk_DY456WAxXrZvUHHdgcG_8QFnoECD4QAQ",
+      "displayed_link": "https://www.skinbylovely.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEX____49PTq3N7iz9Lw5uj9_Pzy6uv38vKyeoK6ipG8jZS5h4_FnaPZwMP07e6-kZi3g4vdx8rIo6jNrLDRs7fEm6Hj0dP8wbDeAAAAe0lEQVR4Ad3MhQECMAwEwK-7y_6j4k4GgKs3gv_CGB64kApM69ufsc674GPK0KWGWpt8Su_OHzlXRzjeisKzXM_RY_y4qsQrXa7ho4IPsl-jYeKIaNz1l8pS_TrGasI3CiK4KEHYwU1QdPU1g-J9MKCIWkCLQYGkEn7XAYQHBWN-ng3vAAAAAElFTkSuQmCC.png",
+      "snippet": "Expert injectables and skin treatments designed for natural, refined results. Visit Skin by Lovely in Oregon, Washington, or California. 877.568.3594. Portland ...",
+      "snippet_highlighted_words": [
+        "Expert injectables and skin treatments designed for natural, refined results"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Portland, OR",
+            "link": "https://www.skinbylovely.com/contact/portland/"
+          },
+          {
+            "title": "Injectables",
+            "link": "https://www.skinbylovely.com/services/dermal-fillers/"
+          },
+          {
+            "title": "Facials & Peels",
+            "link": "https://www.skinbylovely.com/services/chemical-peels/"
+          },
+          {
+            "title": "Body & Wellness",
+            "link": "https://www.skinbylovely.com/services/prf-hair-restoration/"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Expert injectables and skin treatments designed for natural, refined results. Visit Skin by Lovely in Oregon, Washington, or California. 877.568.3594. Portland ...",
+          "source_info_link": "https://www.skinbylovely.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEX____49PTq3N7iz9Lw5uj9_Pzy6uv38vKyeoK6ipG8jZS5h4_FnaPZwMP07e6-kZi3g4vdx8rIo6jNrLDRs7fEm6Hj0dP8wbDeAAAAe0lEQVR4Ad3MhQECMAwEwK-7y_6j4k4GgKs3gv_CGB64kApM69ufsc674GPK0KWGWpt8Su_OHzlXRzjeisKzXM_RY_y4qsQrXa7ho4IPsl-jYeKIaNz1l8pS_TrGasI3CiK4KEHYwU1QdPU1g-J9MKCIWkCLQYGkEn7XAYQHBWN-ng3vAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.skinbylovely.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.skinbylovely.com%2F",
+      "source": "Skin by Lovely"
+    },
+    {
+      "position": 5,
+      "title": "TOP 10 BEST Botox in Portland, OR - Updated 2026",
+      "link": "https://www.yelp.com/search?find_desc=Botox&find_loc=Portland%2C+OR",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.yelp.com/search%3Ffind_desc%3DBotox%26find_loc%3DPortland%252C%2BOR&ved=2ahUKEwjYk_DY456WAxXrZvUHHdgcG_8QFnoECDYQAQ",
+      "displayed_link": "https://www.yelp.com › Beauty & Spas",
+      "favicon": "https://serpapi.com/searches/6a7e55f3919dfa190ac85964/images/hBnsiV0R94Zp2eZzEf-VoLKKDrOCbL5c4IUAz_HJrkA.png",
+      "snippet": "Top 10 Best Botox Near Portland, Oregon · Radiante Aesthetics · MD Beauty Lab · Renew Aesthetic & Laser Clinic · Art of Injectables · Balm Pearl · LaserAway.",
+      "snippet_highlighted_words": [
+        "Radiante Aesthetics"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Top 10 Best Botox Near Portland, Oregon · Radiante Aesthetics · MD Beauty Lab · Renew Aesthetic & Laser Clinic · Art of Injectables · Balm Pearl · LaserAway.",
+          "source_info_link": "https://www.yelp.com/search?find_desc=Botox&find_loc=Portland%2C+OR",
+          "icon": "https://serpapi.com/searches/6a7e55f3919dfa190ac85964/images/hBnsiV0R94Zp2eZzEf-VoL4E3spEGQWFw8woZDtPMplhuARXUI1FJZbl9OEROiQs.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.yelp.com/search?find_desc=Botox&find_loc=Portland%2C+OR&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.yelp.com%2Fsearch%3Ffind_desc%3DBotox%26find_loc%3DPortland%252C%2BOR",
+      "source": "Yelp",
+      "read_more_link": "https://www.yelp.com/search?find_desc=Botox&find_loc=Portland,+OR#:~:text=Top%2010%20Best%20Botox%20Near,Portland%2C%20Oregon&text=Radiante%20Aesthetics&text=MD%20Beauty%20Lab&text=Renew%20Aesthetic%20%26%20Laser%20Clinic&text=Art%20of%20Injectables&text=Balm%20Pearl&text=LaserAway"
+    },
+    {
+      "position": 6,
+      "title": "How Much Does Botox Cost in Portland, OR?",
+      "link": "https://www.drheatherfriedman.com/blog/how-does-botox-cost-in-portland-or",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.drheatherfriedman.com/blog/how-does-botox-cost-in-portland-or&ved=2ahUKEwjYk_DY456WAxXrZvUHHdgcG_8QFnoECGIQAQ",
+      "displayed_link": "https://www.drheatherfriedman.com › blog › how-does...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAAAAABWESUoAAAA_0lEQVR4AazSIQzDIBAF0O-rJ-fmVeVUzVxNFT5TtSj0VN10FT5BNqmdQuJq8KYzJJgmJCykWQoTYIYidy8_BwBfWP8D5p0HK2Cz4DZdVQ5oeOgcYHxBdga4_hkVV6pToIjDdvQtCEvB8BqGKIA9GpWCZoU7-uYyknQG0_ZTFMD7yqZAgsRz36B8CkaYqGJwxLkd1LO3x1NQyO-JXtABuMpS4LHXtjvuHdBSRjvUiw_A4Eq9hwhtjvHMvddyEkKG1AAUWLi9U8M69KvD8_eq53rfSiFt4PQXuC0ucNbmvxyd6jxo5DkPsFQFoEtAXQpgJgXQic_wK9hWQv28SQAAALYmpbZ0fxJpAAAAAElFTkSuQmCC.png",
+      "date": "May 24, 2026",
+      "snippet": "The price per Botox® unit varies from place to place with the range of Botox® cost in Portland about $12 - $17 per unit. The full and ...",
+      "snippet_highlighted_words": [
+        "Botox® cost in Portland about $12 - $17 per unit"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The price per Botox® unit varies from place to place with the range of Botox® cost in Portland about $12 - $17 per unit. The full and ...",
+          "source_info_link": "https://www.drheatherfriedman.com/blog/how-does-botox-cost-in-portland-or",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAAAAABWESUoAAAA_0lEQVR4AazSIQzDIBAF0O-rJ-fmVeVUzVxNFT5TtSj0VN10FT5BNqmdQuJq8KYzJJgmJCykWQoTYIYidy8_BwBfWP8D5p0HK2Cz4DZdVQ5oeOgcYHxBdga4_hkVV6pToIjDdvQtCEvB8BqGKIA9GpWCZoU7-uYyknQG0_ZTFMD7yqZAgsRz36B8CkaYqGJwxLkd1LO3x1NQyO-JXtABuMpS4LHXtjvuHdBSRjvUiw_A4Eq9hwhtjvHMvddyEkKG1AAUWLi9U8M69KvD8_eq53rfSiFt4PQXuC0ucNbmvxyd6jxo5DkPsFQFoEtAXQpgJgXQic_wK9hWQv28SQAAALYmpbZ0fxJpAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.drheatherfriedman.com/blog/how-does-botox-cost-in-portland-or&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.drheatherfriedman.com%2Fblog%2Fhow-does-botox-cost-in-portland-or",
+      "source": "Dr. Heather Friedman",
+      "read_more_link": "https://www.drheatherfriedman.com/blog/how-does-botox-cost-in-portland-or#:~:text=The%20price%20per%20Botox%C2%AE%20unit,per%20unit.%20The%20full%20and"
+    },
+    {
+      "position": 7,
+      "title": "BOTOX® & Dysport in Portland, Oregon",
+      "link": "https://www.portlandplasticsurgerygroup.com/mdbeautylab/botox/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.portlandplasticsurgerygroup.com/mdbeautylab/botox/&ved=2ahUKEwjYk_DY456WAxXrZvUHHdgcG_8QFnoECDgQAQ",
+      "displayed_link": "https://www.portlandplasticsurgerygroup.com › botox",
+      "snippet": "BOTOX are non-surgical injectables that treat the lines and wrinkles … call us at (503) 855-6001.",
+      "snippet_highlighted_words": [
+        "503) 855-6001"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "BOTOX are non-surgical injectables that treat the lines and wrinkles … call us at (503) 855-6001.",
+          "source_info_link": "https://www.portlandplasticsurgerygroup.com/mdbeautylab/botox/"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.portlandplasticsurgerygroup.com/mdbeautylab/botox/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.portlandplasticsurgerygroup.com%2Fmdbeautylab%2Fbotox%2F",
+      "source": "Portland Plastic Surgery Group"
+    },
+    {
+      "position": 8,
+      "title": "Botox - Portland Med Spa",
+      "link": "https://freshfacesrx.com/botox/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://freshfacesrx.com/botox/&ved=2ahUKEwjYk_DY456WAxXrZvUHHdgcG_8QFnoECDkQAQ",
+      "displayed_link": "https://freshfacesrx.com › botox",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAJ1BMVEVHcEy_qny_q3y_qny_qny_q3y_q3y_qny_q3y_q3y_qXy_qny_q3xQHUNAAAAADHRSTlMAS5EZbeqoXNS6Dy1j2Hk4AAAAl0lEQVQokX2R2RJDIQhDFVFc-P_vrb2LUoHmxRnPJBIMQWpQcEXM4DHkqWKzyJdMb-JH0YD1heyG2sFtQ20VjIc3zlfnKv7Cn1hVpgqoBsLN5AYTAlAPWRgjAF4jl_umrS0g3GeVhufVfcGBCjtqeFZUfYbF8J3XSM6rTHdDTes2TuUDJvdT1OZT9tkUrPJdsSmC1goK9AHUxBFtOVjf1QAAAABJRU5ErkJggg.png",
+      "snippet": "BOTOX® is the most popular injectable in the world, effective in the use of smoothing dynamic wrinkles and fine lines caused by repetitive muscle movement.",
+      "snippet_highlighted_words": [
+        "BOTOX® is the most popular injectable in the world"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "BOTOX® is the most popular injectable in the world, effective in the use of smoothing dynamic wrinkles and fine lines caused by repetitive muscle movement.",
+          "source_info_link": "https://freshfacesrx.com/botox/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAJ1BMVEVHcEy_qny_q3y_qny_qny_q3y_q3y_qny_q3y_q3y_qXy_qny_q3xQHUNAAAAADHRSTlMAS5EZbeqoXNS6Dy1j2Hk4AAAAl0lEQVQokX2R2RJDIQhDFVFc-P_vrb2LUoHmxRnPJBIMQWpQcEXM4DHkqWKzyJdMb-JH0YD1heyG2sFtQ20VjIc3zlfnKv7Cn1hVpgqoBsLN5AYTAlAPWRgjAF4jl_umrS0g3GeVhufVfcGBCjtqeFZUfYbF8J3XSM6rTHdDTes2TuUDJvdT1OZT9tkUrPJdsSmC1goK9AHUxBFtOVjf1QAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://freshfacesrx.com/botox/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Ffreshfacesrx.com%2Fbotox%2F",
+      "source": "Fresh Faces RX",
+      "read_more_link": "https://freshfacesrx.com/botox/#:~:text=BOTOX%C2%AE%20is%20the%20most%20popular,caused%20by%20repetitive%20muscle%20movement."
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Botox Portland price",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntkFJYqkDQ4E18SnHqTJ9PU6CGpmg:1786664437164&q=Botox+Portland+price&sa=X&ved=2ahUKEwjYk_DY456WAxXrZvUHHdgcG_8Q1QJ6BAhbEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Botox+Portland+price&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Botox Portland reddit",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntkFJYqkDQ4E18SnHqTJ9PU6CGpmg:1786664437164&q=Botox+Portland+reddit&sa=X&ved=2ahUKEwjYk_DY456WAxXrZvUHHdgcG_8Q1QJ6BAhhEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Botox+Portland+reddit&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Best Botox Portland reddit",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntkFJYqkDQ4E18SnHqTJ9PU6CGpmg:1786664437164&q=Best+Botox+Portland+reddit&sa=X&ved=2ahUKEwjYk_DY456WAxXrZvUHHdgcG_8Q1QJ6BAhfEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Best+Botox+Portland+reddit&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Best botox portland or",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntkFJYqkDQ4E18SnHqTJ9PU6CGpmg:1786664437164&q=Best+botox+portland+or&sa=X&ved=2ahUKEwjYk_DY456WAxXrZvUHHdgcG_8Q1QJ6BAhgEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Best+botox+portland+or&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Portland Botox specials",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntkFJYqkDQ4E18SnHqTJ9PU6CGpmg:1786664437164&q=Portland+Botox+specials&sa=X&ved=2ahUKEwjYk_DY456WAxXrZvUHHdgcG_8Q1QJ6BAhdEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Portland+Botox+specials&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Skin by Lovely Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntkFJYqkDQ4E18SnHqTJ9PU6CGpmg:1786664437164&q=Skin+by+Lovely+Portland&sa=X&ved=2ahUKEwjYk_DY456WAxXrZvUHHdgcG_8Q1QJ6BAhcEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Skin+by+Lovely+Portland&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Masseter Botox Portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntkFJYqkDQ4E18SnHqTJ9PU6CGpmg:1786664437164&q=Masseter+Botox+Portland&sa=X&ved=2ahUKEwjYk_DY456WAxXrZvUHHdgcG_8Q1QJ6BAhaEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Masseter+Botox+Portland&start=0"
+    },
+    {
+      "block_position": 1,
+      "query": "Cheap Botox Portland, oregon",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQntkFJYqkDQ4E18SnHqTJ9PU6CGpmg:1786664437164&q=Cheap+Botox+Portland,+oregon&sa=X&ved=2ahUKEwjYk_DY456WAxXrZvUHHdgcG_8Q1QJ6BAheEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Cheap+Botox+Portland%2C+oregon&start=0"
+    }
+  ],
+  "discussions_and_forums": [
+    {
+      "title": "Best light Botox providers who don't leave you looking plastic?",
+      "link": "https://www.reddit.com/r/askportland/comments/1n7tezj/best_light_botox_providers_who_dont_leave_you/",
+      "date": "11 months ago",
+      "extensions": [
+        "r/askportland",
+        "40+ comments"
+      ],
+      "source": "Reddit",
+      "answers": [
+        {
+          "link": "https://www.reddit.com/r/askportland/comments/1n7tezj/best_light_botox_providers_who_dont_leave_you/nca0yhv/",
+          "extensions": [
+            "Top answer",
+            "56 votes",
+            "11 months ago"
+          ]
+        },
+        {
+          "link": "https://www.reddit.com/r/askportland/comments/1n7tezj/best_light_botox_providers_who_dont_leave_you/nca766o/",
+          "extensions": [
+            "21 votes",
+            "11 months ago"
+          ]
+        },
+        {
+          "link": "https://www.reddit.com/r/askportland/comments/1n7tezj/best_light_botox_providers_who_dont_leave_you/ncaiyjb/",
+          "extensions": [
+            "16 votes",
+            "11 months ago"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Best place for Botox in Portland Oregon?",
+      "link": "https://www.reddit.com/r/askportland/comments/1hy9o94/best_place_for_botox_in_portland_oregon/",
+      "date": "1 year ago",
+      "extensions": [
+        "r/askportland",
+        "10+ comments"
+      ],
+      "source": "Reddit",
+      "answers": [
+        {
+          "link": "https://www.reddit.com/r/askportland/comments/1hy9o94/best_place_for_botox_in_portland_oregon/"
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=botox+portland&oq=botox+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=botox+portland&oq=botox+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=10&sourceid=chrome&ie=UTF-8",
+      "3": "https://www.google.com/search?q=botox+portland&oq=botox+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=20&sourceid=chrome&ie=UTF-8",
+      "4": "https://www.google.com/search?q=botox+portland&oq=botox+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=30&sourceid=chrome&ie=UTF-8",
+      "5": "https://www.google.com/search?q=botox+portland&oq=botox+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=botox+portland&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=botox+portland&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=botox+portland&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=botox+portland&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=botox+portland&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=botox+portland&start=40"
+    }
+  }
+}

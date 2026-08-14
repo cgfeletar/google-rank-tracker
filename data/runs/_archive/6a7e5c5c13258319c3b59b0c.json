@@ -1,0 +1,359 @@
+{
+  "search_metadata": {
+    "id": "6a7e5c5c13258319c3b59b0c",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/aDsNkyqHMK6MjbRYdVDjTQ/6a7e5c5c13258319c3b59b0c.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/aDsNkyqHMK6MjbRYdVDjTQ/6a7e5c5c13258319c3b59b0c.json_with_pixel_position",
+    "created_at": "2026-08-14 00:07:56 UTC",
+    "processed_at": "2026-08-14 00:07:56 UTC",
+    "google_url": "https://www.google.com/search?q=nurse+injector+portland&oq=nurse+injector+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=60&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/aDsNkyqHMK6MjbRYdVDjTQ/6a7e5c5c13258319c3b59b0c.html",
+    "total_time_taken": 1.9
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "nurse injector portland",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 60,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "nurse injector portland",
+    "total_results": 132,
+    "page_number": 7,
+    "time_taken_displayed": 0.35,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Maddy Hough | Portland Nurse Injector (@injector.maddy)",
+      "link": "https://www.instagram.com/injector.maddy/?hl=en",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.instagram.com/injector.maddy/%3Fhl%3Den&ved=2ahUKEwisqvjm6Z6WAxVrm68BHUo2MSQ4PBAWegQIFhAB",
+      "displayed_link": "2K+ followers",
+      "favicon": "https://serpapi.com/searches/6a7e5c5c13258319c3b59b0c/images/WYPyvNHumouPZyvk7ALuag7ppaiWQtJHoi6gjmRmgX8.png",
+      "snippet": "aesthetic nurse injector | Portland, OR specializing in facial balancing, natural results, + skin health @skinspirit NW Portland · First time Botox treatment ...",
+      "snippet_highlighted_words": [
+        "nurse injector",
+        "Portland",
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "aesthetic nurse injector | Portland, OR specializing in facial balancing, natural results, + skin health @skinspirit NW Portland · First time Botox treatment ...",
+          "source_info_link": "https://www.instagram.com/injector.maddy/?hl=en",
+          "icon": "https://serpapi.com/searches/6a7e5c5c13258319c3b59b0c/images/WYPyvNHumouPZyvk7ALuauEIvGME38v9G_2mewsFsLzJB6ELozgQeIwjYnLhft8C.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.instagram.com/injector.maddy/?hl=en&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.instagram.com%2Finjector.maddy%2F%3Fhl%3Den",
+      "source": "Instagram · injector.maddy",
+      "read_more_link": "https://www.instagram.com/injector.maddy/?hl=en#:~:text=aesthetic%20nurse%20injector%20%7C%20Portland%2C,%F0%9F%93%8D%40skinspirit%20NW%20Portland"
+    },
+    {
+      "position": 2,
+      "title": "Nurse Injector Jobs in Portland, OR (NOW HIRING)",
+      "link": "https://www.ziprecruiter.com/Jobs/Nurse-Injector/-in-Portland,OR",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.ziprecruiter.com/Jobs/Nurse-Injector/-in-Portland,OR&ved=2ahUKEwisqvjm6Z6WAxVrm68BHUo2MSQ4PBAWegQIFBAB",
+      "displayed_link": "https://www.ziprecruiter.com › ... › Nurse Injector Jobs",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAPFBMVEVHcEwAIyUAIyUBIyUAIyUAISUAGiMCJSUbYzcgbztH4mNF22EAAh4AESEqi0Q1rFBAzVwtlkg6vVYZWzR6wT5nAAAAA3RSTlMATNwp31ooAAAAwklEQVR4Aa3TQRKDIAwFUEWJKAmEcP-7Vh3itEFd9a-cPP8iAwzD6KbbuHG3-THj4PTTQ4vXiRsmtSW0LKrThbBuLSvcYTzzX8QLA1qklGNLTvSL3nPRZmLwBiUoVvHPGKRvVsXaI4uisMGZhPnUjVmo2xMxcIwcEM2erV23rbaWQQ-EOSOB75EolMycSyCySGmfryJryZzIYkQiLAUJMaJB5Ap7fS9BZYsLwvHHMQe7ih64HnRDN3_raRr3eqlfn8MHhzkTceQ2NrIAAAAASUVORK5CYII.png",
+      "snippet": "Browse 1000+ PORTLAND, OR NURSE INJECTOR jobs ($30-$72/hr) hiring now. New openings posted daily. Apply early, get seen first & 1-click apply ...",
+      "snippet_highlighted_words": [
+        "PORTLAND",
+        "NURSE INJECTOR"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Browse 1000+ PORTLAND, OR NURSE INJECTOR jobs ($30-$72/hr) hiring now. New openings posted daily. Apply early, get seen first & 1-click apply ...",
+          "source_info_link": "https://www.ziprecruiter.com/Jobs/Nurse-Injector/-in-Portland,OR",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAPFBMVEVHcEwAIyUAIyUBIyUAIyUAISUAGiMCJSUbYzcgbztH4mNF22EAAh4AESEqi0Q1rFBAzVwtlkg6vVYZWzR6wT5nAAAAA3RSTlMATNwp31ooAAAAwklEQVR4Aa3TQRKDIAwFUEWJKAmEcP-7Vh3itEFd9a-cPP8iAwzD6KbbuHG3-THj4PTTQ4vXiRsmtSW0LKrThbBuLSvcYTzzX8QLA1qklGNLTvSL3nPRZmLwBiUoVvHPGKRvVsXaI4uisMGZhPnUjVmo2xMxcIwcEM2erV23rbaWQQ-EOSOB75EolMycSyCySGmfryJryZzIYkQiLAUJMaJB5Ap7fS9BZYsLwvHHMQe7ih64HnRDN3_raRr3eqlfn8MHhzkTceQ2NrIAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.ziprecruiter.com/Jobs/Nurse-Injector/-in-Portland,OR&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.ziprecruiter.com%2FJobs%2FNurse-Injector%2F-in-Portland%2COR",
+      "source": "ZipRecruiter"
+    },
+    {
+      "position": 3,
+      "title": "Limelight Medical Aesthetics: Medical Aesthetics | Portland, OR",
+      "link": "https://www.limelightmedicalaesthetics.com/?srsltid=AfmBOoqPhHvkGmT8GbSoqTiTex28XZIjoyl_L5GIogs2wsxk4dYaaXim",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.limelightmedicalaesthetics.com/%3Fsrsltid%3DAfmBOoqPhHvkGmT8GbSoqTiTex28XZIjoyl_L5GIogs2wsxk4dYaaXim&ved=2ahUKEwisqvjm6Z6WAxVrm68BHUo2MSQ4PBAWegQIHhAB",
+      "displayed_link": "https://www.limelightmedicalaesthetics.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAbCAMAAABY1h8eAAAAXVBMVEVHcEz____________7-_v-_v7____9_f3___________________________8mNykHJQ8YLR0AHQLq6-re396Nk47P0tDEx8SytrM8Sj9-hYCeo6BZY1ttdW4ABQAfAe4WAAAADnRSTlMA18ZU9f0t-Wc6jqFzjMCMTgYAAAEZSURBVCiRfVLpGoIgEMTUTC32AFS83v8x45A8-mp-KOzsOawQCfXrVkhZ3F61uOJZyg_K54m6V_KE6r5zj2DR_YF-nLkVrfxm63ibAdWRjX1tl4HAbEer_ddzTXIF4GBUFrBz_yYG9sHYMdCgtGEAUDE09zEIg_dxLCIAznGyXLRuhhWArJNHjYjIcxqpFZmTrB-dPwSD0rsemYjnaiQa5QVVGqQ0wFFePS3zYrrQUcpSIgXDwuRK0Bois5QEyXdsidAC8xJqthunkVyXI-EQZu5Ct7lM0rKSimnaG8qTtBPB7PU9ip-0ndAHSgNYfLgmvYpB9rXM8dn29zRTTB7n8aiPm-DRMyedLnsSdNLlhfu_ff_39sfGvwF90iOYruuz9QAAAABJRU5ErkJggg.png",
+      "snippet": "Experience expert medical aesthetics in Portland, OR at Limelight Medical Aesthetics. Call (971) 808-4759 to book your personalized treatment today!",
+      "snippet_highlighted_words": [
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Experience expert medical aesthetics in Portland, OR at Limelight Medical Aesthetics. Call (971) 808-4759 to book your personalized treatment today!",
+          "source_info_link": "https://www.limelightmedicalaesthetics.com/?srsltid=AfmBOoqPhHvkGmT8GbSoqTiTex28XZIjoyl_L5GIogs2wsxk4dYaaXim",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAbCAMAAABY1h8eAAAAXVBMVEVHcEz____________7-_v-_v7____9_f3___________________________8mNykHJQ8YLR0AHQLq6-re396Nk47P0tDEx8SytrM8Sj9-hYCeo6BZY1ttdW4ABQAfAe4WAAAADnRSTlMA18ZU9f0t-Wc6jqFzjMCMTgYAAAEZSURBVCiRfVLpGoIgEMTUTC32AFS83v8x45A8-mp-KOzsOawQCfXrVkhZ3F61uOJZyg_K54m6V_KE6r5zj2DR_YF-nLkVrfxm63ibAdWRjX1tl4HAbEer_ddzTXIF4GBUFrBz_yYG9sHYMdCgtGEAUDE09zEIg_dxLCIAznGyXLRuhhWArJNHjYjIcxqpFZmTrB-dPwSD0rsemYjnaiQa5QVVGqQ0wFFePS3zYrrQUcpSIgXDwuRK0Bois5QEyXdsidAC8xJqthunkVyXI-EQZu5Ct7lM0rKSimnaG8qTtBPB7PU9ip-0ndAHSgNYfLgmvYpB9rXM8dn29zRTTB7n8aiPm-DRMyedLnsSdNLlhfu_ff_39sfGvwF90iOYruuz9QAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.limelightmedicalaesthetics.com/?srsltid=AfmBOoqPhHvkGmT8GbSoqTiTex28XZIjoyl_L5GIogs2wsxk4dYaaXim&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.limelightmedicalaesthetics.com%2F%3Fsrsltid%3DAfmBOoqPhHvkGmT8GbSoqTiTex28XZIjoyl_L5GIogs2wsxk4dYaaXim",
+      "source": "Limelight Medical Aesthetics"
+    },
+    {
+      "position": 4,
+      "title": "Maine Aesthetic Medicine | Skincare & Wellness | Portland ...",
+      "link": "https://maineaestheticmedicine.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://maineaestheticmedicine.com/&ved=2ahUKEwisqvjm6Z6WAxVrm68BHUo2MSQ4PBAWegQIHxAB",
+      "displayed_link": "https://maineaestheticmedicine.com",
+      "favicon": "https://serpapi.com/searches/6a7e5c5c13258319c3b59b0c/images/WYPyvNHumouPZyvk7ALuatbHIhzcp3jty7FuV0XaTG0.png",
+      "snippet": "Portland, Maine. Maine Aesthetic Medicine was founded by Brooke Harris, a local Maine Aesthetic Nurse practicing since 2015. Widely regarded as one of the ...",
+      "snippet_highlighted_words": [
+        "Portland",
+        "Nurse"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Portland, Maine. Maine Aesthetic Medicine was founded by Brooke Harris, a local Maine Aesthetic Nurse practicing since 2015. Widely regarded as one of the ...",
+          "source_info_link": "https://maineaestheticmedicine.com/",
+          "icon": "https://serpapi.com/searches/6a7e5c5c13258319c3b59b0c/images/WYPyvNHumouPZyvk7ALuasdOoL--ELL26tmeZmGa2gA3GmK1jxaT0KURmBjggYv_.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://maineaestheticmedicine.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fmaineaestheticmedicine.com%2F",
+      "source": "Maine Aesthetic Medicine",
+      "read_more_link": "https://maineaestheticmedicine.com/#:~:text=Portland%2C%20Maine,regarded%20as%20one%20of%20the"
+    },
+    {
+      "position": 5,
+      "title": "SkinSpirit on Instagram: \"Your face, only better ...",
+      "link": "https://www.instagram.com/reel/DS2tkJaicly/?hl=en",
+      "displayed_link": "110+ likes · 7 months ago",
+      "thumbnail": "https://serpapi.com/searches/6a7e5c5c13258319c3b59b0c/images/WYPyvNHumouPZyvk7ALuar8dDoMWllhuFDhoFeQB2Ys.jpeg",
+      "favicon": "https://serpapi.com/searches/6a7e5c5c13258319c3b59b0c/images/WYPyvNHumouPZyvk7ALuaiABSKA1l-Uy4aDgJCANeEI.png",
+      "snippet": "downtown Portland, custom treatment plans Portland, RN injector Portland, consult-first aesthetics ... Find me for: Aesthetic Nurse Practitioner ...",
+      "duration": "0:46",
+      "about_this_result": {
+        "source": {
+          "description": "downtown Portland, custom treatment plans Portland, RN injector Portland, consult-first aesthetics ... Find me for: Aesthetic Nurse Practitioner ...",
+          "icon": "https://serpapi.com/searches/6a7e5c5c13258319c3b59b0c/images/WYPyvNHumouPZyvk7ALuauCofFINzwQlVy4S8QkfO1g3FXNaLRresu8FwrrdTkws.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.instagram.com/reel/DS2tkJaicly/?hl=en&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.instagram.com%2Freel%2FDS2tkJaicly%2F%3Fhl%3Den",
+      "source": "Instagram · skinspirit"
+    },
+    {
+      "position": 6,
+      "title": "Art of Injectables | Facial Aesthetics | Hydrafacials | Esthetician ...",
+      "link": "https://www.aoipdx.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.aoipdx.com/&ved=2ahUKEwisqvjm6Z6WAxVrm68BHUo2MSQ4PBAWegQIIhAB",
+      "displayed_link": "https://www.aoipdx.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEW-imK9iF-7hFm5gVTClHHMqI7Ss53IoILj08jz8e739_b19PL39_Xz8O3gzsHFm3zBk2_p3tb18_Hl182_jmnWvKnz7-vw6uXaw7LdybrJo4i3eknPrpbr4dm3flHTtqKOvyNwAAABd0lEQVR4AW2SB3LEIAxFQdiwqBgbcNt6_1uGkp48FzTz1Qf1gQYzjNaOgwGtfqKNu3ikAssUzA8Z5oWjvBMxZfjSjCUv34hxhE9tRfkF23cVLPo_4Njrztv-D9v7DMN_gNNFc-uBjD9gRq9x0Aomhi2eS_rGLnid6ARltjhd8bgN9v6OvSVaZva7UTMK5gWDOZEamAJzfnhBpUYS_8j4yO6OXgqkdzpHLoZTdxLhccJxskMsKh2WotmqNTbRbyZuTzxhp2IK2ZWkidd2ri88LC7PhONJO5BIS5uxGbBjidv1mpHDJUqBlTJ7bSNeHF4Cei5jpIGlUkaBs7sNCUOiKTCqR-s6HqD00PL6h8Jd19RHabHCWZe8vQLdT7T5RWKkB06gKt5LG0dkjnQ_Ysskumn6ir3Gndg_dO8GQxcV9MWx3n3pK9Y4_LpE4CSW0BTKODUwbqFrDa0njp5DKsE-4vnrXkM-dt5uK_LjyKB-ocHokK9Bmy_pDY-7IID3EAo3AAAAAElFTkSuQmCC.png",
+      "snippet": "... Portland, OR | SE Portland | PNW | Med Spa. ... This is my first consultation for any cosmetic work on my face, so I was excited by anxious at the same time ...",
+      "snippet_highlighted_words": [
+        "Portland",
+        "Portland",
+        "cosmetic"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "... Portland, OR | SE Portland | PNW | Med Spa. ... This is my first consultation for any cosmetic work on my face, so I was excited by anxious at the same time ...",
+          "source_info_link": "https://www.aoipdx.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEW-imK9iF-7hFm5gVTClHHMqI7Ss53IoILj08jz8e739_b19PL39_Xz8O3gzsHFm3zBk2_p3tb18_Hl182_jmnWvKnz7-vw6uXaw7LdybrJo4i3eknPrpbr4dm3flHTtqKOvyNwAAABd0lEQVR4AW2SB3LEIAxFQdiwqBgbcNt6_1uGkp48FzTz1Qf1gQYzjNaOgwGtfqKNu3ikAssUzA8Z5oWjvBMxZfjSjCUv34hxhE9tRfkF23cVLPo_4Njrztv-D9v7DMN_gNNFc-uBjD9gRq9x0Aomhi2eS_rGLnid6ARltjhd8bgN9v6OvSVaZva7UTMK5gWDOZEamAJzfnhBpUYS_8j4yO6OXgqkdzpHLoZTdxLhccJxskMsKh2WotmqNTbRbyZuTzxhp2IK2ZWkidd2ri88LC7PhONJO5BIS5uxGbBjidv1mpHDJUqBlTJ7bSNeHF4Cei5jpIGlUkaBs7sNCUOiKTCqR-s6HqD00PL6h8Jd19RHabHCWZe8vQLdT7T5RWKkB06gKt5LG0dkjnQ_Ysskumn6ir3Gndg_dO8GQxcV9MWx3n3pK9Y4_LpE4CSW0BTKODUwbqFrDa0njp5DKsE-4vnrXkM-dt5uK_LjyKB-ocHokK9Bmy_pDY-7IID3EAo3AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.aoipdx.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.aoipdx.com%2F",
+      "source": "Art Of Injectables",
+      "read_more_link": "https://www.aoipdx.com/#:~:text=This%20is%20my%20first%20consultation,anxious%20at%20the%20same%20time!"
+    },
+    {
+      "position": 7,
+      "title": "Evolve Aesthetics & Wellness: Home",
+      "link": "https://evolveaesthetics.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://evolveaesthetics.com/&ved=2ahUKEwisqvjm6Z6WAxVrm68BHUo2MSQ4PBAWegQIIxAB",
+      "displayed_link": "https://evolveaesthetics.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAJ1BMVEVHcEy6qKC-sq66qKK8rai7qKG7rKa6qaLEvru7qqS7qKK7qaO7qKF7w6rtAAAADHRSTlMA7Ru8LdQ8jw1co3vK7kdDAAAA2ElEQVQokY1TWxLEIAgDUZGW-593RcWq3Z3Z_BRNyiO0AI7MiQEkcYYTgqoqALE-UDYqJDWUGrYglYfL7UbJYu5xdC7qchF0Y_149eM1jj1zr6foiXApIkMZzir5Ec4OZn_JdRhgQcSR67YHn560rqS2g1xOro7AWFvK4c0MPv5i_kBK_PX1cBMB2USvFQZqft6rr45-KW47ruPQtP70fXLm_HDSrOzgdaNDqHfnXDza0G29uJfxT6HZL5vS2KFuprxXSL778m3sTD2vtUNvP4tc9jtc8tjxAaeEDdEzSMi8AAAAAElFTkSuQmCC.png",
+      "snippet": "Evolve Aesthetics & Wellness is a premier med spa with a custom, holistic approach to aesthetics with locations in Portland and Vancouver.",
+      "snippet_highlighted_words": [
+        "Portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Evolve Aesthetics & Wellness is a premier med spa with a custom, holistic approach to aesthetics with locations in Portland and Vancouver.",
+          "source_info_link": "https://evolveaesthetics.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAJ1BMVEVHcEy6qKC-sq66qKK8rai7qKG7rKa6qaLEvru7qqS7qKK7qaO7qKF7w6rtAAAADHRSTlMA7Ru8LdQ8jw1co3vK7kdDAAAA2ElEQVQokY1TWxLEIAgDUZGW-593RcWq3Z3Z_BRNyiO0AI7MiQEkcYYTgqoqALE-UDYqJDWUGrYglYfL7UbJYu5xdC7qchF0Y_149eM1jj1zr6foiXApIkMZzir5Ec4OZn_JdRhgQcSR67YHn560rqS2g1xOro7AWFvK4c0MPv5i_kBK_PX1cBMB2USvFQZqft6rr45-KW47ruPQtP70fXLm_HDSrOzgdaNDqHfnXDza0G29uJfxT6HZL5vS2KFuprxXSL778m3sTD2vtUNvP4tc9jtc8tjxAaeEDdEzSMi8AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://evolveaesthetics.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fevolveaesthetics.com%2F",
+      "source": "evolveaesthetics.com"
+    },
+    {
+      "position": 8,
+      "title": "Aesthetic NP Rx Med Spa | Botox, Skincare, & Injectables ...",
+      "link": "https://www.aestheticnprx.co/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.aestheticnprx.co/&ved=2ahUKEwisqvjm6Z6WAxVrm68BHUo2MSQ4PBAWegQIIBAB",
+      "displayed_link": "https://www.aestheticnprx.co",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEU5QUw1PUk0PEhbYGlkaXEvOEQrNUErNEFtcnk-RVAoMj9lanF2eoG-wMPDxccSITGYm6ChpKixs7d7f4Xu7_CGiY_U1tje3-Dd3uC2uLy5u79MU1ysrrLNztAeKTiSlZp7GZvRAAAAmklEQVR4AeWJBQLEIAwEE9qFCqTuwv9fee7HDzrxDB0J5vtUdFuY1IeLYgZYmySNM9LI2ULzQ2ZOirKK6qbt-opqO1wOFz3tMObjVM25LKu7zJVl25e7QtXZVaZk8uLLKdm8r2YviXpYKJ0ZpZEBWl0aNIyibwwBBhREu8x3UpmgzNrV1Uu_BKWRelzFIyhRZc6noDAgA6YDcgZfXQfnf7ItCAAAAABJRU5ErkJggg.png",
+      "snippet": "Aesthetic NP is owned and operated by a licensed nurse practitioner who specializes in aesthetic medical services such as Botox, injectables, and advanced ...",
+      "snippet_highlighted_words": [
+        "nurse"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Aesthetic NP is owned and operated by a licensed nurse practitioner who specializes in aesthetic medical services such as Botox, injectables, and advanced ...",
+          "source_info_link": "https://www.aestheticnprx.co/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEU5QUw1PUk0PEhbYGlkaXEvOEQrNUErNEFtcnk-RVAoMj9lanF2eoG-wMPDxccSITGYm6ChpKixs7d7f4Xu7_CGiY_U1tje3-Dd3uC2uLy5u79MU1ysrrLNztAeKTiSlZp7GZvRAAAAmklEQVR4AeWJBQLEIAwEE9qFCqTuwv9fee7HDzrxDB0J5vtUdFuY1IeLYgZYmySNM9LI2ULzQ2ZOirKK6qbt-opqO1wOFz3tMObjVM25LKu7zJVl25e7QtXZVaZk8uLLKdm8r2YviXpYKJ0ZpZEBWl0aNIyibwwBBhREu8x3UpmgzNrV1Uu_BKWRelzFIyhRZc6noDAgA6YDcgZfXQfnf7ItCAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.aestheticnprx.co/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.aestheticnprx.co%2F",
+      "source": "aestheticnprx.co",
+      "read_more_link": "https://www.aestheticnprx.co/#:~:text=Aesthetic%20NP%20is%20owned%20and,injectables%2C%20and%20advanced%20skin%20treatments."
+    },
+    {
+      "position": 9,
+      "title": "Chrysalis Aesthetics — Portland, Oregon",
+      "link": "https://www.hellochrysalis.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.hellochrysalis.com/&ved=2ahUKEwisqvjm6Z6WAxVrm68BHUo2MSQ4PBAWegQIIRAB",
+      "displayed_link": "https://www.hellochrysalis.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAABAlBMVEVHcEz1nEX-rFX-vFv7pFv5o1H4tnr7pmDyezT8rl38rUb9u4n-wIn8xFb9ylr6r0j9rCj9mDf7rET93674mkTRABb7tFPrd0T7tzD8rVj5tS_8lDT93Xv3nT3yjSX9x4L8wkj_yoj5tSf-ukv6qyn8zU3yfRb_xVvxMGb7wT_9tF76ymf7kUH-qVX7jzv-r1T8rVj-tVL1pSH-x2f5oif-2Hv9zYH-wmD94GX_x0f4vjv_3oz93FT_4jr94Dz43Dn96lT9zjD95En_5mj-0lL93Tv8uir9wzf-zD7-5T397Xj81i7_44D_4U7-21X62TX-1j7_2Tv_qy39my__6YD97mRjHJAMAAAAPHRSTlMAM2eRGigDBhVaQgwest6Kv0xMDlkDbQzDoeGb_GdCQeEW7vHT_B_5CNTBdIeTyLfn1qiVeueRx_eFjd2eLtu7AAABVElEQVQ4jY2T2XaCMBCGIyiLVZEWBXertW7d9y3sgqJW7fL-r1KOJRpIzmnnhvkzX2YSZgLAv-zgL0DkcJXjCYCNLTFpAng8xtV5hgD6LVxdZpNx4f0Zl9dMLMrx2delNT7ar3TZGJCRepvZxOoyCFH9fLKEtrbG-4wZt0CcwdcwJTr1UpLolDFxay-Iexbxi91D5yEJ1HJ7n_2CcHGYABTUrTRTcGYQ6tOiLOBAGM-1ypWrvruEYVjX4WbqfXxenMnY7wHh0VP5emDrk4lhzKxqI5YD2WkhMHXD0DtNMhY1efhtG_MTyt5S4_crrM2Vp1IAvhY5mjm_oVZHae9sS6EBshc5zTefHCkABsN5NAaC6w0SQS6tjNyVufFHYjicpV6VVqHsBE9RB9pFGgBebNTSvEQFUlM0JpJIBdQ28sQUFQCVXS7yZW1tNyQ8-Ta3xlFXfwApWyLNGzSXqQAAAABJRU5ErkJggg.png",
+      "snippet": "Chrysalis is an aesthetic clinic empowering all people to define what beauty means to them. · Your Chrysalis. Step into a space where transformation unfolds. At ...",
+      "about_this_result": {
+        "source": {
+          "description": "Chrysalis is an aesthetic clinic empowering all people to define what beauty means to them. · Your Chrysalis. Step into a space where transformation unfolds. At ...",
+          "source_info_link": "https://www.hellochrysalis.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAABAlBMVEVHcEz1nEX-rFX-vFv7pFv5o1H4tnr7pmDyezT8rl38rUb9u4n-wIn8xFb9ylr6r0j9rCj9mDf7rET93674mkTRABb7tFPrd0T7tzD8rVj5tS_8lDT93Xv3nT3yjSX9x4L8wkj_yoj5tSf-ukv6qyn8zU3yfRb_xVvxMGb7wT_9tF76ymf7kUH-qVX7jzv-r1T8rVj-tVL1pSH-x2f5oif-2Hv9zYH-wmD94GX_x0f4vjv_3oz93FT_4jr94Dz43Dn96lT9zjD95En_5mj-0lL93Tv8uir9wzf-zD7-5T397Xj81i7_44D_4U7-21X62TX-1j7_2Tv_qy39my__6YD97mRjHJAMAAAAPHRSTlMAM2eRGigDBhVaQgwest6Kv0xMDlkDbQzDoeGb_GdCQeEW7vHT_B_5CNTBdIeTyLfn1qiVeueRx_eFjd2eLtu7AAABVElEQVQ4jY2T2XaCMBCGIyiLVZEWBXertW7d9y3sgqJW7fL-r1KOJRpIzmnnhvkzX2YSZgLAv-zgL0DkcJXjCYCNLTFpAng8xtV5hgD6LVxdZpNx4f0Zl9dMLMrx2delNT7ar3TZGJCRepvZxOoyCFH9fLKEtrbG-4wZt0CcwdcwJTr1UpLolDFxay-Iexbxi91D5yEJ1HJ7n_2CcHGYABTUrTRTcGYQ6tOiLOBAGM-1ypWrvruEYVjX4WbqfXxenMnY7wHh0VP5emDrk4lhzKxqI5YD2WkhMHXD0DtNMhY1efhtG_MTyt5S4_crrM2Vp1IAvhY5mjm_oVZHae9sS6EBshc5zTefHCkABsN5NAaC6w0SQS6tjNyVufFHYjicpV6VVqHsBE9RB9pFGgBebNTSvEQFUlM0JpJIBdQ28sQUFQCVXS7yZW1tNyQ8-Ta3xlFXfwApWyLNGzSXqQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.hellochrysalis.com/&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.hellochrysalis.com%2F",
+      "source": "Chrysalis Aesthetics — Portland, Oregon",
+      "read_more_link": "https://www.hellochrysalis.com/#:~:text=Chrysalis%20is%20an%20aesthetic%20clinic,what%20beauty%20means%20to%20them."
+    },
+    {
+      "position": 10,
+      "title": "About Us",
+      "link": "https://www.aurapdx.com/about",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.aurapdx.com/about&ved=2ahUKEwisqvjm6Z6WAxVrm68BHUo2MSQ4PBAWegQIJBAB",
+      "displayed_link": "https://www.aurapdx.com › about",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA3ElEQVR4AWL4jwcMM8kHmwF00CEMAjEMBdB5L9B4j8JLJF7hvbjgkPMKe-IU8tzU1JKJJZU1VZfMLJmp-GwHCUDAVPzXbG0BnVohT9fk557L-MRhLRegJjYKewRgja6Y1LgHgjqGDcC6va3oW-8LWcfYs3HfUVIms6yoDeVogSXk1tbQCS8Hi9sOCMpGq4nwLTsNMLmPdb1UTHZmxLMgDNyzaSife6qGv0co4iqUfmGmMJbKXsonuhhpJnKUUpRE0ckb1lKVuCwZUYtmrt_PNum__h5I7wMTQzgNAQBzx97L4h964QAAAABJRU5ErkJggg.png",
+      "snippet": "Lead Nurse Injector. ErinRamseyMSN,NP,NurseInjector.jpg. ERIN RAMSEY. MSN, NP ... YOUR PREMIERE portland, or MEDSPA. Aura Aesthetics a Top Medical Spa in ...",
+      "snippet_highlighted_words": [
+        "Nurse Injector",
+        "NurseInjector",
+        "portland"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Lead Nurse Injector. ErinRamseyMSN,NP,NurseInjector.jpg. ERIN RAMSEY. MSN, NP ... YOUR PREMIERE portland, or MEDSPA. Aura Aesthetics a Top Medical Spa in ...",
+          "source_info_link": "https://www.aurapdx.com/about",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA3ElEQVR4AWL4jwcMM8kHmwF00CEMAjEMBdB5L9B4j8JLJF7hvbjgkPMKe-IU8tzU1JKJJZU1VZfMLJmp-GwHCUDAVPzXbG0BnVohT9fk557L-MRhLRegJjYKewRgja6Y1LgHgjqGDcC6va3oW-8LWcfYs3HfUVIms6yoDeVogSXk1tbQCS8Hi9sOCMpGq4nwLTsNMLmPdb1UTHZmxLMgDNyzaSife6qGv0co4iqUfmGmMJbKXsonuhhpJnKUUpRE0ckb1lKVuCwZUYtmrt_PNum__h5I7wMTQzgNAQBzx97L4h964QAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.aurapdx.com/about&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.aurapdx.com%2Fabout",
+      "source": "Aura Aesthetics",
+      "read_more_link": "https://www.aurapdx.com/about#:~:text=Lead%20Nurse%20Injector,MSN%2C%20NP&text=YOUR%20PREMIERE%20portland%2C%20or%20MEDSPA"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Nurse injector portland reviews",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnuBLLrG5IGHDsAhw9Jprc3KX9uXTg:1786666077283&q=Nurse+injector+portland+reviews&sa=X&ved=2ahUKEwisqvjm6Z6WAxVrm68BHUo2MSQ4PBDVAnoECBwQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Nurse+injector+portland+reviews&start=60"
+    },
+    {
+      "block_position": 1,
+      "query": "Aesthetic nurse injector portland",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnuBLLrG5IGHDsAhw9Jprc3KX9uXTg:1786666077283&q=Aesthetic+nurse+injector+portland&sa=X&ved=2ahUKEwisqvjm6Z6WAxVrm68BHUo2MSQ4PBDVAnoECCUQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Aesthetic+nurse+injector+portland&start=60"
+    },
+    {
+      "block_position": 1,
+      "query": "Aesthetic Nurse jobs",
+      "link": "https://www.google.com/search?sca_esv=bd7a251fbcb9a8c5&hl=en&gl=us&sxsrf=APpeQnuBLLrG5IGHDsAhw9Jprc3KX9uXTg:1786666077283&q=Aesthetic+Nurse+jobs&sa=X&ved=2ahUKEwisqvjm6Z6WAxVrm68BHUo2MSQ4PBDVAnoECB0QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Aesthetic+Nurse+jobs&start=60"
+    }
+  ],
+  "pagination": {
+    "current": 7,
+    "next": "https://www.google.com/search?q=nurse+injector+portland&oq=nurse+injector+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=70&sourceid=chrome&ie=UTF-8",
+    "previous": "https://www.google.com/search?q=nurse+injector+portland&oq=nurse+injector+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=50&sourceid=chrome&ie=UTF-8",
+    "other_pages": {
+      "5": "https://www.google.com/search?q=nurse+injector+portland&oq=nurse+injector+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=40&sourceid=chrome&ie=UTF-8",
+      "6": "https://www.google.com/search?q=nurse+injector+portland&oq=nurse+injector+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=50&sourceid=chrome&ie=UTF-8",
+      "8": "https://www.google.com/search?q=nurse+injector+portland&oq=nurse+injector+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=70&sourceid=chrome&ie=UTF-8",
+      "9": "https://www.google.com/search?q=nurse+injector+portland&oq=nurse+injector+portland&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=80&sourceid=chrome&ie=UTF-8"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 7,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland&start=50",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland&start=50",
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland&start=70",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland&start=70",
+    "other_pages": {
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland&start=50",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=nurse+injector+portland&start=80"
+    }
+  }
+}

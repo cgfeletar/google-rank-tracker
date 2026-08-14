@@ -1,0 +1,378 @@
+{
+  "search_metadata": {
+    "id": "6a7e5c911de06410aff57a9e",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/ybbeKLlBSixFjdAjpx2UZQ/6a7e5c911de06410aff57a9e.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/ybbeKLlBSixFjdAjpx2UZQ/6a7e5c911de06410aff57a9e.json_with_pixel_position",
+    "created_at": "2026-08-14 00:08:49 UTC",
+    "processed_at": "2026-08-14 00:08:49 UTC",
+    "google_url": "https://www.google.com/search?q=medical+weight+loss+beaverton&oq=medical+weight+loss+beaverton&uule=w+CAIQICIdUG9ydGxhbmQsT3JlZ29uLFVuaXRlZCBTdGF0ZXM&hl=en&gl=us&start=90&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/ybbeKLlBSixFjdAjpx2UZQ/6a7e5c911de06410aff57a9e.html",
+    "total_time_taken": 1.86
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "medical weight loss beaverton",
+    "location_requested": "Portland, Oregon, United States",
+    "location_used": "Portland,Oregon,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 90,
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "medical weight loss beaverton",
+    "total_results": 99,
+    "page_number": 10,
+    "time_taken_displayed": 0.39,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "SE Portland aesthetic medicine experts talk treatments ...",
+      "link": "https://www.youtube.com/watch?v=qsbCfXKJxeg",
+      "displayed_link": "170+ views · 3 years ago",
+      "thumbnail": "https://serpapi.com/searches/6a7e5c911de06410aff57a9e/images/4n11WwgEaz9bI_B7nrCvc6qzSm2dvWwceKOWLWK-sAk.jpeg",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "Ozempic Arm & Body Is Real —Weight Loss Doctor Explains What's Actually Happening to Your Body. Bazgha Khalid, MD•189K views · 21:32. Go to ...",
+      "duration": "4:38",
+      "about_this_result": {
+        "source": {
+          "description": "Ozempic Arm & Body Is Real —Weight Loss Doctor Explains What's Actually Happening to Your Body. Bazgha Khalid, MD•189K views · 21:32. Go to ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.youtube.com/watch?v=qsbCfXKJxeg&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DqsbCfXKJxeg",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcSHifTll-iONQfzIqiJoO6NY6vxbV1sY8dcAw",
+      "source": "YouTube · KOIN 6"
+    },
+    {
+      "position": 2,
+      "title": "Weight Loss - GLP-1 | Enhance Your Wellbeing — Book Now",
+      "link": "https://www.columbiametabolic.com/about-columbia-metabolic?srsltid=AfmBOoosZKMi_B6kyZb13RQjavJmVxajh2nB_lW5k480BLuskxL-1MP2",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.columbiametabolic.com/about-columbia-metabolic%3Fsrsltid%3DAfmBOoosZKMi_B6kyZb13RQjavJmVxajh2nB_lW5k480BLuskxL-1MP2&ved=2ahUKEwiEuYiA6p6WAxW2QfEDHVNDI404WhAWegQIFRAB",
+      "displayed_link": "https://www.columbiametabolic.com › about-columbia-...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAA-klEQVR4AWL4TwMwaigKGDV01FBA--SsHQEQQNHvTB12aWLbtm3btp21bdtv2c9Wq3PueOaOnS6XWKZSaw2RGrvDBcwWGyoNRks00scPalblaH7z3OjCydzWTXXfGihuX0CM-pb-1ZeXv4Glq_3rbwLpN41X3L3WMnmEkYhrh7cQl3Qvgtzm6dHZ7b2j-5zmNTIpV6SAZWj9FtKyoe0gOU3TIKN2HHFmy1Ja5Qy6EUhxcDgBrJfBYgURCvlBIkWZUk52prilBxovwj2T88vlwQJgRD4I7o1A-saVzb8wwNgdpevyA8y9_EGNCVDZfvoGUJP6USlpShq3Uh_Tq-Qk8UZ8mQAAAABJRU5ErkJggg.png",
+      "snippet": "Columbia Metabolic Clinic offers personalized telehealth services focusing on medical weight loss, metabolic health, men's health, and cardiovascular risk ...",
+      "snippet_highlighted_words": [
+        "medical weight loss"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Columbia Metabolic Clinic offers personalized telehealth services focusing on medical weight loss, metabolic health, men's health, and cardiovascular risk ...",
+          "source_info_link": "https://www.columbiametabolic.com/about-columbia-metabolic?srsltid=AfmBOoosZKMi_B6kyZb13RQjavJmVxajh2nB_lW5k480BLuskxL-1MP2",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAA-klEQVR4AWL4TwMwaigKGDV01FBA--SsHQEQQNHvTB12aWLbtm3btp21bdtv2c9Wq3PueOaOnS6XWKZSaw2RGrvDBcwWGyoNRks00scPalblaH7z3OjCydzWTXXfGihuX0CM-pb-1ZeXv4Glq_3rbwLpN41X3L3WMnmEkYhrh7cQl3Qvgtzm6dHZ7b2j-5zmNTIpV6SAZWj9FtKyoe0gOU3TIKN2HHFmy1Ja5Qy6EUhxcDgBrJfBYgURCvlBIkWZUk52prilBxovwj2T88vlwQJgRD4I7o1A-saVzb8wwNgdpevyA8y9_EGNCVDZfvoGUJP6USlpShq3Uh_Tq-Qk8UZ8mQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.columbiametabolic.com/about-columbia-metabolic?srsltid=AfmBOoosZKMi_B6kyZb13RQjavJmVxajh2nB_lW5k480BLuskxL-1MP2&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.columbiametabolic.com%2Fabout-columbia-metabolic%3Fsrsltid%3DAfmBOoosZKMi_B6kyZb13RQjavJmVxajh2nB_lW5k480BLuskxL-1MP2",
+      "source": "Columbia Metabolic Clinic"
+    },
+    {
+      "position": 3,
+      "title": "KIMMI CLINIC - Updated August 2026 - 12795 SW ...",
+      "link": "https://www.yelp.com/biz/kimmi-clinic-beaverton",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.yelp.com/biz/kimmi-clinic-beaverton&ved=2ahUKEwiEuYiA6p6WAxW2QfEDHVNDI404WhAWegQIGxAB",
+      "displayed_link": "https://www.yelp.com › ... › Doctors › Family Practice",
+      "favicon": "https://serpapi.com/searches/6a7e5c911de06410aff57a9e/images/4n11WwgEaz9bI_B7nrCvczNP6ugVXkgraOBROfJQV_E.png",
+      "snippet": "KIMMI CLINIC, 12795 SW 3rd St, Beaverton, OR 97005, 4 Photos, (503) 641-4244, Mon - 9:00 am - 6:00 pm, Tue - 9:00 am - 6:00 pm, Wed - 9:00 am - 6:00 pm, ...",
+      "snippet_highlighted_words": [
+        "Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "KIMMI CLINIC, 12795 SW 3rd St, Beaverton, OR 97005, 4 Photos, (503) 641-4244, Mon - 9:00 am - 6:00 pm, Tue - 9:00 am - 6:00 pm, Wed - 9:00 am - 6:00 pm, ...",
+          "source_info_link": "https://www.yelp.com/biz/kimmi-clinic-beaverton",
+          "icon": "https://serpapi.com/searches/6a7e5c911de06410aff57a9e/images/4n11WwgEaz9bI_B7nrCvc9mSeDoGBr_k0SiDL8JHbq-ZRuPT5e0P_eancGsIKiGv.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.yelp.com/biz/kimmi-clinic-beaverton&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.yelp.com%2Fbiz%2Fkimmi-clinic-beaverton",
+      "source": "Yelp"
+    },
+    {
+      "position": 4,
+      "title": "Practice, Beaverton, OR",
+      "link": "https://www.healthgrades.com/group-directory/or-oregon/beaverton/practice-u3shn38",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.healthgrades.com/group-directory/or-oregon/beaverton/practice-u3shn38&ved=2ahUKEwiEuYiA6p6WAxW2QfEDHVNDI404WhAWegQIGBAB",
+      "displayed_link": "https://www.healthgrades.com › ... › OR › Beaverton",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAY1BMVEX____e3vuhofWQkPSwsPb19f79_f9aWu8AAOkAAOru7v3p6f06Ou0AAOuGhvMyMu2oqPYpKey8vPjk5Px_f_LU1Pqzs_dxcfGcnPV1dfG2tveYmPTIyPkYGOz39_7a2vtnZ_D1Hax-AAAAn0lEQVR4AcXNRxLDQAhE0VYGWzk7-_6nNKJwomavv5t6A2C3ojhJszDlBbEU2ys-ADimhiVXW1yrNVSIMbVqrZipWMfUi1U8KJZmouPUVTSrRdC4-io7Q_WbGH4MC_8bSGylXnGgj7HsbFZIJ1qhnb8q95iA6YIJ8FpW270r2VKnalzd7vBqRmZe-REwUzfn1JlTNguqWVDZLFT_zLBzLwfPD10NQqVjAAAAAElFTkSuQmCC.png",
+      "snippet": "Practice is a medical group practice located in Beaverton, OR that specializes in Internal Medicine.",
+      "snippet_highlighted_words": [
+        "medical",
+        "Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Practice is a medical group practice located in Beaverton, OR that specializes in Internal Medicine.",
+          "source_info_link": "https://www.healthgrades.com/group-directory/or-oregon/beaverton/practice-u3shn38",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAY1BMVEX____e3vuhofWQkPSwsPb19f79_f9aWu8AAOkAAOru7v3p6f06Ou0AAOuGhvMyMu2oqPYpKey8vPjk5Px_f_LU1Pqzs_dxcfGcnPV1dfG2tveYmPTIyPkYGOz39_7a2vtnZ_D1Hax-AAAAn0lEQVR4AcXNRxLDQAhE0VYGWzk7-_6nNKJwomavv5t6A2C3ojhJszDlBbEU2ys-ADimhiVXW1yrNVSIMbVqrZipWMfUi1U8KJZmouPUVTSrRdC4-io7Q_WbGH4MC_8bSGylXnGgj7HsbFZIJ1qhnb8q95iA6YIJ8FpW270r2VKnalzd7vBqRmZe-REwUzfn1JlTNguqWVDZLFT_zLBzLwfPD10NQqVjAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.healthgrades.com/group-directory/or-oregon/beaverton/practice-u3shn38&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.healthgrades.com%2Fgroup-directory%2For-oregon%2Fbeaverton%2Fpractice-u3shn38",
+      "source": "Healthgrades"
+    },
+    {
+      "position": 5,
+      "title": "MEDIPRO HOLISTIC HEALTH - Updated August 2026",
+      "link": "https://www.yelp.com/biz/medipro-holistic-health-beaverton-3",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.yelp.com/biz/medipro-holistic-health-beaverton-3&ved=2ahUKEwiEuYiA6p6WAxW2QfEDHVNDI404WhAWegQIFhAB",
+      "displayed_link": "https://www.yelp.com › ... › Acupuncture",
+      "favicon": "https://serpapi.com/searches/6a7e5c911de06410aff57a9e/images/4n11WwgEaz9bI_B7nrCvc1dzO6GQiLY3arCcaj8tTCU.png",
+      "snippet": "MEDIPRO HOLISTIC HEALTH - Explore Popular Services - 17933 NW Evergreen Pl, Ste 285, Beaverton, OR 97006, 63 Photos, +15038289265, Mon - 9:00 AM - 5:00 PM, ...",
+      "snippet_highlighted_words": [
+        "Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "MEDIPRO HOLISTIC HEALTH - Explore Popular Services - 17933 NW Evergreen Pl, Ste 285, Beaverton, OR 97006, 63 Photos, +15038289265, Mon - 9:00 AM - 5:00 PM, ...",
+          "source_info_link": "https://www.yelp.com/biz/medipro-holistic-health-beaverton-3",
+          "icon": "https://serpapi.com/searches/6a7e5c911de06410aff57a9e/images/4n11WwgEaz9bI_B7nrCvc8GPL7B8rPgbbK6K1ji5NxC89UvlAKHX-g06jGNRmiQH.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.yelp.com/biz/medipro-holistic-health-beaverton-3&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.yelp.com%2Fbiz%2Fmedipro-holistic-health-beaverton-3",
+      "source": "Yelp"
+    },
+    {
+      "position": 6,
+      "title": "Health Services",
+      "link": "https://www.columbiametabolic.com/services-store?srsltid=AfmBOorbY1cFWFh_yszbnpITwe4DU8yBMJ3llCb1_HMPKhf7Ds-2Qx_p",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.columbiametabolic.com/services-store%3Fsrsltid%3DAfmBOorbY1cFWFh_yszbnpITwe4DU8yBMJ3llCb1_HMPKhf7Ds-2Qx_p&ved=2ahUKEwiEuYiA6p6WAxW2QfEDHVNDI404WhAWegQIHRAB",
+      "displayed_link": "https://www.columbiametabolic.com › services-store",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAA-klEQVR4AWL4TwMwaigKGDV01FBA--SsHQEQQNHvTB12aWLbtm3btp21bdtv2c9Wq3PueOaOnS6XWKZSaw2RGrvDBcwWGyoNRks00scPalblaH7z3OjCydzWTXXfGihuX0CM-pb-1ZeXv4Glq_3rbwLpN41X3L3WMnmEkYhrh7cQl3Qvgtzm6dHZ7b2j-5zmNTIpV6SAZWj9FtKyoe0gOU3TIKN2HHFmy1Ja5Qy6EUhxcDgBrJfBYgURCvlBIkWZUk52prilBxovwj2T88vlwQJgRD4I7o1A-saVzb8wwNgdpevyA8y9_EGNCVDZfvoGUJP6USlpShq3Uh_Tq-Qk8UZ8mQAAAABJRU5ErkJggg.png",
+      "snippet": "Medical Weight Loss · Virtual Urgent Care · Columbia Diagnostic Labs · Cholesterol Testing Oregon · Cholesterol Testing Washington. Services. Services · Men's ...",
+      "snippet_highlighted_words": [
+        "Medical Weight Loss"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Medical Weight Loss · Virtual Urgent Care · Columbia Diagnostic Labs · Cholesterol Testing Oregon · Cholesterol Testing Washington. Services. Services · Men's ...",
+          "source_info_link": "https://www.columbiametabolic.com/services-store?srsltid=AfmBOorbY1cFWFh_yszbnpITwe4DU8yBMJ3llCb1_HMPKhf7Ds-2Qx_p",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAA-klEQVR4AWL4TwMwaigKGDV01FBA--SsHQEQQNHvTB12aWLbtm3btp21bdtv2c9Wq3PueOaOnS6XWKZSaw2RGrvDBcwWGyoNRks00scPalblaH7z3OjCydzWTXXfGihuX0CM-pb-1ZeXv4Glq_3rbwLpN41X3L3WMnmEkYhrh7cQl3Qvgtzm6dHZ7b2j-5zmNTIpV6SAZWj9FtKyoe0gOU3TIKN2HHFmy1Ja5Qy6EUhxcDgBrJfBYgURCvlBIkWZUk52prilBxovwj2T88vlwQJgRD4I7o1A-saVzb8wwNgdpevyA8y9_EGNCVDZfvoGUJP6USlpShq3Uh_Tq-Qk8UZ8mQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.columbiametabolic.com/services-store?srsltid=AfmBOorbY1cFWFh_yszbnpITwe4DU8yBMJ3llCb1_HMPKhf7Ds-2Qx_p&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.columbiametabolic.com%2Fservices-store%3Fsrsltid%3DAfmBOorbY1cFWFh_yszbnpITwe4DU8yBMJ3llCb1_HMPKhf7Ds-2Qx_p",
+      "source": "Columbia Metabolic Clinic",
+      "read_more_link": "https://www.columbiametabolic.com/services-store?srsltid=AfmBOorbY1cFWFh_yszbnpITwe4DU8yBMJ3llCb1_HMPKhf7Ds-2Qx_p#:~:text=Discover%20our%20services"
+    },
+    {
+      "position": 7,
+      "title": "Columbia Metabolic Clinic, Portland, OR",
+      "link": "https://www.healthgrades.com/group-directory/or-oregon/portland/columbia-metabolic-clinic-u3njy5q",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.healthgrades.com/group-directory/or-oregon/portland/columbia-metabolic-clinic-u3njy5q&ved=2ahUKEwiEuYiA6p6WAxW2QfEDHVNDI404WhAWegQIHBAB",
+      "displayed_link": "https://www.healthgrades.com › ... › OR › Portland",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAY1BMVEX____e3vuhofWQkPSwsPb19f79_f9aWu8AAOkAAOru7v3p6f06Ou0AAOuGhvMyMu2oqPYpKey8vPjk5Px_f_LU1Pqzs_dxcfGcnPV1dfG2tveYmPTIyPkYGOz39_7a2vtnZ_D1Hax-AAAAn0lEQVR4AcXNRxLDQAhE0VYGWzk7-_6nNKJwomavv5t6A2C3ojhJszDlBbEU2ys-ADimhiVXW1yrNVSIMbVqrZipWMfUi1U8KJZmouPUVTSrRdC4-io7Q_WbGH4MC_8bSGylXnGgj7HsbFZIJ1qhnb8q95iA6YIJ8FpW270r2VKnalzd7vBqRmZe-REwUzfn1JlTNguqWVDZLFT_zLBzLwfPD10NQqVjAAAAAElFTkSuQmCC.png",
+      "snippet": "Medical Services. Search for your condition or procedure. Acute ... Weight Loss; Weight-Related Conditions. Common Questions and Answers. Have free ...",
+      "snippet_highlighted_words": [
+        "Medical",
+        "Weight Loss"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Medical Services. Search for your condition or procedure. Acute ... Weight Loss; Weight-Related Conditions. Common Questions and Answers. Have free ...",
+          "source_info_link": "https://www.healthgrades.com/group-directory/or-oregon/portland/columbia-metabolic-clinic-u3njy5q",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAY1BMVEX____e3vuhofWQkPSwsPb19f79_f9aWu8AAOkAAOru7v3p6f06Ou0AAOuGhvMyMu2oqPYpKey8vPjk5Px_f_LU1Pqzs_dxcfGcnPV1dfG2tveYmPTIyPkYGOz39_7a2vtnZ_D1Hax-AAAAn0lEQVR4AcXNRxLDQAhE0VYGWzk7-_6nNKJwomavv5t6A2C3ojhJszDlBbEU2ys-ADimhiVXW1yrNVSIMbVqrZipWMfUi1U8KJZmouPUVTSrRdC4-io7Q_WbGH4MC_8bSGylXnGgj7HsbFZIJ1qhnb8q95iA6YIJ8FpW270r2VKnalzd7vBqRmZe-REwUzfn1JlTNguqWVDZLFT_zLBzLwfPD10NQqVjAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.healthgrades.com/group-directory/or-oregon/portland/columbia-metabolic-clinic-u3njy5q&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.healthgrades.com%2Fgroup-directory%2For-oregon%2Fportland%2Fcolumbia-metabolic-clinic-u3njy5q",
+      "source": "Healthgrades",
+      "read_more_link": "https://www.healthgrades.com/group-directory/or-oregon/portland/columbia-metabolic-clinic-u3njy5q#:~:text=Medical%20Services,for%20your%20condition%20or%20procedure&text=Common%20Questions%20and%20Answers,Have%20free%20onsite%20parking%3F"
+    },
+    {
+      "position": 8,
+      "title": "TOTAL HEALTH CARE OF OREGON - Updated August 2026",
+      "link": "https://www.yelp.com/biz/total-health-care-of-oregon-beaverton",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.yelp.com/biz/total-health-care-of-oregon-beaverton&ved=2ahUKEwiEuYiA6p6WAxW2QfEDHVNDI404WhAWegQIGhAB",
+      "displayed_link": "https://www.yelp.com › ... › Massage Therapy",
+      "favicon": "https://serpapi.com/searches/6a7e5c911de06410aff57a9e/images/4n11WwgEaz9bI_B7nrCvc-y0Trnmde5SJfw0dfTYzBU.png",
+      "snippet": "TOTAL HEALTH CARE OF OREGON - Explore Popular Services - 12195 SW Allen Blvd, Beaverton, OR 97005, 2 Photos, +19714469191, Mon - 9:00 AM - 6:00 PM, ...",
+      "snippet_highlighted_words": [
+        "Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "TOTAL HEALTH CARE OF OREGON - Explore Popular Services - 12195 SW Allen Blvd, Beaverton, OR 97005, 2 Photos, +19714469191, Mon - 9:00 AM - 6:00 PM, ...",
+          "source_info_link": "https://www.yelp.com/biz/total-health-care-of-oregon-beaverton",
+          "icon": "https://serpapi.com/searches/6a7e5c911de06410aff57a9e/images/4n11WwgEaz9bI_B7nrCvc1a0O-eUaxi-39_9pecShvgDi01Ail000dk_LeQSBqIT.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.yelp.com/biz/total-health-care-of-oregon-beaverton&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.yelp.com%2Fbiz%2Ftotal-health-care-of-oregon-beaverton",
+      "source": "Yelp"
+    },
+    {
+      "position": 9,
+      "title": "THE BEAVERTON HCG DIET CENTER",
+      "link": "https://www.yelp.com/biz/the-beaverton-hcg-diet-center-beaverton",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.yelp.com/biz/the-beaverton-hcg-diet-center-beaverton&ved=2ahUKEwiEuYiA6p6WAxW2QfEDHVNDI404WhAWegQIGRAB",
+      "displayed_link": "https://www.yelp.com › ... › Weight Loss Centers",
+      "favicon": "https://serpapi.com/searches/6a7e5c911de06410aff57a9e/images/4n11WwgEaz9bI_B7nrCvc1E6bZCb3ev3bzX44tE1CdI.png",
+      "snippet": "THE BEAVERTON HCG DIET CENTER - CLOSED in Beaverton, reviews by real people. Yelp is a fun and easy way to find, recommend and talk about what's great and ...",
+      "snippet_highlighted_words": [
+        "BEAVERTON",
+        "DIET",
+        "Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "THE BEAVERTON HCG DIET CENTER - CLOSED in Beaverton, reviews by real people. Yelp is a fun and easy way to find, recommend and talk about what's great and ...",
+          "source_info_link": "https://www.yelp.com/biz/the-beaverton-hcg-diet-center-beaverton",
+          "icon": "https://serpapi.com/searches/6a7e5c911de06410aff57a9e/images/4n11WwgEaz9bI_B7nrCvcw3cGaas2WmY-2ce4VqQaPBalpQe_S00--y1LKOVvTga.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.yelp.com/biz/the-beaverton-hcg-diet-center-beaverton&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.yelp.com%2Fbiz%2Fthe-beaverton-hcg-diet-center-beaverton",
+      "source": "Yelp"
+    },
+    {
+      "position": 10,
+      "title": "MIR CLINIC - Updated August 2026 - 12 Reviews",
+      "link": "https://www.yelp.com/biz/mir-clinic-beaverton",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.yelp.com/biz/mir-clinic-beaverton&ved=2ahUKEwiEuYiA6p6WAxW2QfEDHVNDI404WhAWegQIFxAB",
+      "displayed_link": "https://www.yelp.com › ... › Doctors › Internal Medicine",
+      "favicon": "https://serpapi.com/searches/6a7e5c911de06410aff57a9e/images/4n11WwgEaz9bI_B7nrCvc_Lzkh4wWsdmLUK4mrP81A0.png",
+      "snippet": "Medical in Beaverton, OR · Family Medicine in Beaverton, OR · Vaccine Friendly ... The entire time spent with her was a waste! she fat shamed me and blamed my ...",
+      "snippet_highlighted_words": [
+        "Medical",
+        "Beaverton",
+        "Beaverton"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Medical in Beaverton, OR · Family Medicine in Beaverton, OR · Vaccine Friendly ... The entire time spent with her was a waste! she fat shamed me and blamed my ...",
+          "source_info_link": "https://www.yelp.com/biz/mir-clinic-beaverton",
+          "icon": "https://serpapi.com/searches/6a7e5c911de06410aff57a9e/images/4n11WwgEaz9bI_B7nrCvc0Pfy51n81xi2ZolPocxi4nNWX8bNx69BmrJ2gxkF0Ow.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search?q=About+https://www.yelp.com/biz/mir-clinic-beaverton&tbm=ilp",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.yelp.com%2Fbiz%2Fmir-clinic-beaverton",
+      "source": "Yelp",
+      "read_more_link": "https://www.yelp.com/biz/mir-clinic-beaverton#:~:text=Show%20more&text=Dr.%20Jordan%20is%20the%20best!"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Medi Weightloss beaverton reviews",
+      "link": "https://www.google.com/search?sca_esv=5af3cc99ef743818&hl=en&gl=us&sxsrf=APpeQnscKDB6Sg5WSkrlER_uxS7SVcpD9Q:1786666129980&q=Medi+Weightloss+beaverton+reviews&sa=X&ved=2ahUKEwiEuYiA6p6WAxW2QfEDHVNDI404WhDVAnoECDMQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medi+Weightloss+beaverton+reviews&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Medi weight loss injections",
+      "link": "https://www.google.com/search?sca_esv=5af3cc99ef743818&hl=en&gl=us&sxsrf=APpeQnscKDB6Sg5WSkrlER_uxS7SVcpD9Q:1786666129980&q=Medi+weight+loss+injections&sa=X&ved=2ahUKEwiEuYiA6p6WAxW2QfEDHVNDI404WhDVAnoECDkQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medi+weight+loss+injections&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Medical weight loss programs",
+      "link": "https://www.google.com/search?sca_esv=5af3cc99ef743818&hl=en&gl=us&sxsrf=APpeQnscKDB6Sg5WSkrlER_uxS7SVcpD9Q:1786666129980&q=Medical+weight+loss+programs&sa=X&ved=2ahUKEwiEuYiA6p6WAxW2QfEDHVNDI404WhDVAnoECDcQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medical+weight+loss+programs&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "How much is Medi weight loss program",
+      "link": "https://www.google.com/search?sca_esv=5af3cc99ef743818&hl=en&gl=us&sxsrf=APpeQnscKDB6Sg5WSkrlER_uxS7SVcpD9Q:1786666129980&q=How+much+is+Medi+weight+loss+program&sa=X&ved=2ahUKEwiEuYiA6p6WAxW2QfEDHVNDI404WhDVAnoECDYQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=How+much+is+Medi+weight+loss+program&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Weight loss clinic tigard",
+      "link": "https://www.google.com/search?sca_esv=5af3cc99ef743818&hl=en&gl=us&sxsrf=APpeQnscKDB6Sg5WSkrlER_uxS7SVcpD9Q:1786666129980&q=Weight+loss+clinic+tigard&sa=X&ved=2ahUKEwiEuYiA6p6WAxW2QfEDHVNDI404WhDVAnoECDQQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Weight+loss+clinic+tigard&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Medi savvy weight loss reviews",
+      "link": "https://www.google.com/search?sca_esv=5af3cc99ef743818&hl=en&gl=us&sxsrf=APpeQnscKDB6Sg5WSkrlER_uxS7SVcpD9Q:1786666129980&q=Medi+savvy+weight+loss+reviews&sa=X&ved=2ahUKEwiEuYiA6p6WAxW2QfEDHVNDI404WhDVAnoECDUQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Medi+savvy+weight+loss+reviews&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Portland weight loss",
+      "link": "https://www.google.com/search?sca_esv=5af3cc99ef743818&hl=en&gl=us&sxsrf=APpeQnscKDB6Sg5WSkrlER_uxS7SVcpD9Q:1786666129980&q=Portland+weight+loss&sa=X&ved=2ahUKEwiEuYiA6p6WAxW2QfEDHVNDI404WhDVAnoECDgQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Portland+weight+loss&start=90"
+    },
+    {
+      "block_position": 1,
+      "query": "Weight loss lake oswego",
+      "link": "https://www.google.com/search?sca_esv=5af3cc99ef743818&hl=en&gl=us&sxsrf=APpeQnscKDB6Sg5WSkrlER_uxS7SVcpD9Q:1786666129980&q=Weight+loss+lake+oswego&sa=X&ved=2ahUKEwiEuYiA6p6WAxW2QfEDHVNDI404WhDVAnoECDIQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Portland%2C+Oregon%2C+United+States&q=Weight+loss+lake+oswego&start=90"
+    }
+  ],
+  "dmca_messages": {
+    "title": "Notices about Filtered Results",
+    "messages": [
+      {
+        "content": "In order to show you the most relevant results, we have omitted some entries very similar to the 99 already displayed.If you like, you can repeat the search with the omitted results included.",
+        "highlighted_words": [
+          {
+            "link": "https://www.google.com/search?q=medical+weight+loss+beaverton&sca_esv=5af3cc99ef743818&hl=en&gl=us&sxsrf=APpeQnscKDB6Sg5WSkrlER_uxS7SVcpD9Q:1786666129980&filter=0",
+            "text": "repeat the search with the omitted results included"
+          }
+        ]
+      }
+    ]
+  }
+}
